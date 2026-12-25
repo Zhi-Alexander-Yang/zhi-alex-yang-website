@@ -167,6 +167,28 @@ input:focus-visible,
   flex-shrink: 0;
 }
 
+.name-zh {
+  display: none;
+}
+
+html[lang="zh-Hans"] .name-zh {
+  display: inline;
+  margin-right: 0.32em;
+}
+
+html[lang="zh-Hans"] .brand-name .name-en {
+  font-size: 0.86em;
+  font-weight: 500;
+  color: #D5DCE6;
+}
+
+html[lang="zh-Hans"] .hero-name .name-en {
+  font-size: 0.68em;
+  font-weight: 600;
+  color: #D5DCE6;
+  letter-spacing: -0.02em;
+}
+
 .brand-sub {
   display: none;
   font-family: var(--font-mono);
@@ -1365,9 +1387,29 @@ a.footer-link:hover {
     gap: 10px;
   }
 
+  .header-inner {
+    gap: 10px;
+  }
+
   .brand {
     font-size: 0.92rem;
     gap: 8px;
+  }
+
+  html[lang="zh-Hans"] .brand-name {
+    font-size: 0.88rem;
+  }
+
+  html[lang="zh-Hans"] .brand-name .name-en {
+    font-size: 0.82em;
+  }
+
+  html[lang="zh-Hans"] .hero-name {
+    font-size: clamp(1.95rem, 7vw, 2.35rem);
+  }
+
+  html[lang="zh-Hans"] .hero-name .name-en {
+    font-size: 0.64em;
   }
 
   .lang-btn {

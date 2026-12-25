@@ -206,16 +206,16 @@ window.I18N = {
 
   "zh-Hans": {
     // Page titles & descriptions
-    "meta.title.home": "Zhi (Alex) Yang | 露天与地下岩土工程频道",
-    "meta.desc.home": "Zhi (Alex) Yang，澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。通过 Mining Terms 视频系列与双语矿山 Shorts，让矿山术语人人听得懂。",
-    "meta.title.terms": "矿山术语系列 | Zhi (Alex) Yang",
-    "meta.desc.terms": "约 5 分钟英文矿山术语系列视频（HR & ERF、稳定数 N′）将于 2027 年在 LinkedIn 与 YouTube 上线，附 20 条可搜索中英双语术语表。",
-    "meta.title.shorts": "双语 Shorts | Zhi (Alex) Yang",
-    "meta.desc.shorts": "Mining Terms Shorts (English) 与「矿业术语说（中文短视频）」双语频道介绍，2027 年上线。",
-    "meta.title.about": "关于 | Zhi (Alex) Yang",
-    "meta.desc.about": "Zhi (Alex) Yang 专业背景简介：澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。独立教育科普，仅代表个人观点。",
-    "meta.title.404": "404 — 页面未找到 | Zhi (Alex) Yang",
-    "meta.desc.404": "未找到您访问的页面，请返回 Zhi (Alex) Yang 个人频道首页。",
+    "meta.title.home": "杨志 Zhi (Alex) Yang | 露天与地下岩土工程频道",
+    "meta.desc.home": "杨志 Zhi (Alex) Yang，澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。通过 Mining Terms 视频系列与双语矿山 Shorts，让矿山术语人人听得懂。",
+    "meta.title.terms": "矿山术语系列 | 杨志 Zhi (Alex) Yang",
+    "meta.desc.terms": "杨志 Zhi (Alex) Yang 打造的约 5 分钟英文矿山术语系列视频（HR & ERF、稳定数 N′），将于 2027 年在 LinkedIn 与 YouTube 上线，附 20 条可搜索中英双语术语表。",
+    "meta.title.shorts": "双语 Shorts | 杨志 Zhi (Alex) Yang",
+    "meta.desc.shorts": "杨志 Zhi (Alex) Yang 的 Mining Terms Shorts (English) 与「矿业术语说（中文短视频）」双语频道介绍，2027 年上线。",
+    "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
+    "meta.desc.about": "杨志 Zhi (Alex) Yang 专业背景简介：澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。独立教育科普，仅代表个人观点。",
+    "meta.title.404": "404 — 页面未找到 | 杨志 Zhi (Alex) Yang",
+    "meta.desc.404": "未找到您访问的页面，请返回杨志 Zhi (Alex) Yang 个人频道首页。",
 
     // Global nav & status
     "nav.home": "首页",
@@ -364,7 +364,7 @@ window.I18N = {
     "about.intro.lead": "澳大利亚露天与地下金矿高级岩土工程师，常驻西澳大利亚州珀斯（Perth, Western Australia）。",
     "about.bio.kicker": "专业背景",
     "about.bio.title": "把岩土工程术语讲明白",
-    "about.bio.p1": "Zhi (Alex) Yang 是一名高级岩土工程师（Senior Geotechnical Engineer），从事澳大利亚露天与地下金矿岩土工程工作，常驻西澳珀斯。",
+    "about.bio.p1": "杨志（Zhi (Alex) Yang）是一名高级岩土工程师（Senior Geotechnical Engineer），从事澳大利亚露天与地下金矿岩土工程工作，常驻西澳珀斯。",
     "about.bio.p2": "在露天与地下矿山日常运作中，岩土工程师、采矿工程师、地质师、一线作业团队以及管理层需要高效沟通；但高度专业化的工程术语和缩写，往往容易造成跨岗位理解隔阂。",
     "about.bio.p3": "2027 年启动的 Mining Terms 英文长视频系列与双语短视频频道，希望以克制、准确、通俗的方式，让更多人听得懂矿山与岩土工程的基础语言。",
     "about.focus.title": "关注与分享方向",
