@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Episode 01 Schematic: Hydraulic Radius (HR) and Effective Radius Factor (ERF), not to scale">
+  <defs>
+    <pattern id="grid-ep1" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#222731" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#101317"/>
+  <rect width="1280" height="720" fill="url(#grid-ep1)"/>
+  <rect x="32" y="32" width="1216" height="656" fill="none" stroke="#2C3341" stroke-width="1.5"/>
+
+  <!-- Top Left Episode Tag -->
+  <rect x="64" y="58" width="388" height="44" rx="4" fill="#171B22" stroke="#E8A317" stroke-opacity="0.55"/>
+  <text x="84" y="87" fill="#E8A317" font-family="Consolas, monospace" font-size="20" font-weight="700" letter-spacing="1.2">EP 01 · LAUNCHING 7 JAN 2027</text>
+
+  <!-- Top Right Schematic Note -->
+  <text x="1216" y="87" text-anchor="end" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18" letter-spacing="0.8">SCHEMATIC — NOT TO SCALE</text>
+
+  <!-- Left Panel: Hydraulic Radius (HR) -->
+  <g transform="translate(88, 178)">
+    <text x="0" y="-22" fill="#D5DCE6" font-family="Consolas, monospace" font-size="21" font-weight="700" letter-spacing="1">01 / HYDRAULIC RADIUS (HR)</text>
+    <rect x="0" y="0" width="376" height="236" fill="#171B22" stroke="#E8A317" stroke-width="2.5"/>
+
+    <!-- Span dimension -->
+    <line x1="0" y1="270" x2="376" y2="270" stroke="#929CAB" stroke-width="1.8"/>
+    <line x1="0" y1="260" x2="0" y2="280" stroke="#929CAB" stroke-width="1.8"/>
+    <line x1="376" y1="260" x2="376" y2="280" stroke="#929CAB" stroke-width="1.8"/>
+    <text x="188" y="304" text-anchor="middle" fill="#D5DCE6" font-family="Consolas, monospace" font-size="19">SPAN (L)</text>
+
+    <!-- Height dimension -->
+    <line x1="406" y1="0" x2="406" y2="236" stroke="#929CAB" stroke-width="1.8"/>
+    <line x1="396" y1="0" x2="416" y2="0" stroke="#929CAB" stroke-width="1.8"/>
+    <line x1="396" y1="236" x2="416" y2="236" stroke="#929CAB" stroke-width="1.8"/>
+    <text x="430" y="126" fill="#D5DCE6" font-family="Consolas, monospace" font-size="19">H</text>
+
+    <text x="188" y="108" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">HR = Area / Perimeter</text>
+    <text x="188" y="148" text-anchor="middle" fill="#B0B8C5" font-family="Segoe UI, sans-serif" font-size="20">Overall regular stope face</text>
+  </g>
+
+  <!-- Vertical Center Divider -->
+  <line x1="640" y1="152" x2="640" y2="512" stroke="#282F3C" stroke-width="1.5" stroke-dasharray="6,6"/>
+
+  <!-- Right Panel: Effective Radius Factor (ERF) — Conceptual Only, No Implied Formula -->
+  <g transform="translate(744, 178)">
+    <text x="0" y="-22" fill="#D5DCE6" font-family="Consolas, monospace" font-size="21" font-weight="700" letter-spacing="1">02 / EFFECTIVE RADIUS (ERF)</text>
+    <polygon points="44,12 368,0 442,102 346,236 108,218 0,132" fill="#171B22" stroke="#929CAB" stroke-width="2.5"/>
+
+    <!-- Radial boundary rays from a local point -->
+    <g stroke="#E8A317" stroke-width="2" stroke-dasharray="7,5" opacity="0.92">
+      <line x1="210" y1="118" x2="44" y2="12"/>
+      <line x1="210" y1="118" x2="206" y2="6"/>
+      <line x1="210" y1="118" x2="368" y2="0"/>
+      <line x1="210" y1="118" x2="442" y2="102"/>
+      <line x1="210" y1="118" x2="346" y2="236"/>
+      <line x1="210" y1="118" x2="108" y2="218"/>
+      <line x1="210" y1="118" x2="0" y2="132"/>
+    </g>
+    <circle cx="210" cy="118" r="9" fill="#E8A317"/>
+    <text x="220" y="274" text-anchor="middle" fill="#D5DCE6" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600">Irregular surface · local point evaluation</text>
+    <text x="220" y="304" text-anchor="middle" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18">RADIAL DISTANCE TO SURROUNDING ABUTMENTS</text>
+  </g>
+
+  <!-- Bottom Caption Bar -->
+  <rect x="32" y="566" width="1216" height="122" fill="#0C0E11" fill-opacity="0.96"/>
+  <line x1="32" y1="566" x2="1248" y2="566" stroke="#2C3341" stroke-width="1.5"/>
+
+  <text x="68" y="614" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="29" font-weight="600">Mining Terms #01 — Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)</text>
+  <text x="68" y="654" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18" letter-spacing="0.6">ZHI (ALEX) YANG · ENGLISH · ~5 MIN · SCHEMATIC — NOT TO SCALE</text>
+
+  <!-- Duration Tag -->
+  <rect x="1102" y="600" width="114" height="46" rx="4" fill="#1B2028" stroke="#3B4354"/>
+  <text x="1159" y="630" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="20" font-weight="700">~05:00</text>
+</svg>

@@ -1,0 +1,8 @@
+# Local review previews & packaging artifacts
+_preview/
+capture-all.mjs
+*.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db

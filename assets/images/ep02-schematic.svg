@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Episode 02 Schematic: Stability Number N prime conceptual factors, not to scale">
+  <defs>
+    <pattern id="grid-ep2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#222731" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#101317"/>
+  <rect width="1280" height="720" fill="url(#grid-ep2)"/>
+  <rect x="32" y="32" width="1216" height="656" fill="none" stroke="#2C3341" stroke-width="1.5"/>
+
+  <!-- Top Left Episode Tag -->
+  <rect x="64" y="58" width="320" height="44" rx="4" fill="#171B22" stroke="#E8A317" stroke-opacity="0.55"/>
+  <text x="84" y="87" fill="#E8A317" font-family="Consolas, monospace" font-size="20" font-weight="700" letter-spacing="1.2">EP 02 · COMING IN 2027</text>
+
+  <!-- Top Right Schematic Note -->
+  <text x="1216" y="87" text-anchor="end" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18" letter-spacing="0.8">SCHEMATIC — NOT TO SCALE</text>
+
+  <!-- Conceptual Input Factors Leading to N' -->
+  <g transform="translate(80, 178)">
+    <!-- Q' -->
+    <rect x="0" y="0" width="246" height="118" rx="6" fill="#171B22" stroke="#363E4D" stroke-width="2"/>
+    <text x="24" y="48" fill="#E8A317" font-family="Consolas, monospace" font-size="28" font-weight="700">Q′</text>
+    <text x="24" y="84" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600">Modified Q′ Quality</text>
+    <text x="24" y="106" fill="#B0B8C5" font-family="Segoe UI, sans-serif" font-size="16">Rock mass structure</text>
+
+    <!-- A -->
+    <rect x="274" y="0" width="246" height="118" rx="6" fill="#171B22" stroke="#363E4D" stroke-width="2"/>
+    <text x="298" y="48" fill="#E8A317" font-family="Consolas, monospace" font-size="28" font-weight="700">A</text>
+    <text x="298" y="84" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600">Rock Stress Factor</text>
+    <text x="298" y="106" fill="#B0B8C5" font-family="Segoe UI, sans-serif" font-size="16">Induced stress context</text>
+
+    <!-- B -->
+    <rect x="0" y="146" width="246" height="118" rx="6" fill="#171B22" stroke="#363E4D" stroke-width="2"/>
+    <text x="24" y="194" fill="#E8A317" font-family="Consolas, monospace" font-size="28" font-weight="700">B</text>
+    <text x="24" y="230" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600">Joint Orientation</text>
+    <text x="24" y="252" fill="#B0B8C5" font-family="Segoe UI, sans-serif" font-size="16">Defect angle to wall</text>
+
+    <!-- C -->
+    <rect x="274" y="146" width="246" height="118" rx="6" fill="#171B22" stroke="#363E4D" stroke-width="2"/>
+    <text x="298" y="194" fill="#E8A317" font-family="Consolas, monospace" font-size="28" font-weight="700">C</text>
+    <text x="298" y="230" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600">Gravity Factor</text>
+    <text x="298" y="252" fill="#B0B8C5" font-family="Segoe UI, sans-serif" font-size="16">Back, wall, or overhang</text>
+  </g>
+
+  <!-- Connector Arrow -->
+  <g stroke="#E8A317" stroke-width="2.5">
+    <line x1="640" y1="310" x2="736" y2="310"/>
+    <polyline points="722,296 738,310 722,324" fill="none"/>
+  </g>
+
+  <!-- Output Block: Stability Number N' -->
+  <g transform="translate(768, 178)">
+    <rect x="0" y="0" width="432" height="264" rx="8" fill="#171B22" stroke="#E8A317" stroke-width="2.5"/>
+    <text x="216" y="54" text-anchor="middle" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18" letter-spacing="1.5">MODIFIED STABILITY NUMBER</text>
+    <text x="216" y="138" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="76" font-weight="700">N′</text>
+    <line x1="64" y1="170" x2="368" y2="170" stroke="#2D3545" stroke-width="1.5"/>
+    <text x="216" y="206" text-anchor="middle" fill="#D5DCE6" font-family="Segoe UI, sans-serif" font-size="21" font-weight="500">Paired with HR / ERF on the</text>
+    <text x="216" y="236" text-anchor="middle" fill="#E8A317" font-family="Segoe UI, sans-serif" font-size="21" font-weight="600">Empirical Stability Graph</text>
+  </g>
+
+  <!-- Bottom Caption Bar -->
+  <rect x="32" y="566" width="1216" height="122" fill="#0C0E11" fill-opacity="0.96"/>
+  <line x1="32" y1="566" x2="1248" y2="566" stroke="#2C3341" stroke-width="1.5"/>
+
+  <text x="68" y="614" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="29" font-weight="600">Mining Terms #02 — Stability Number (N′)</text>
+  <text x="68" y="654" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18" letter-spacing="0.6">ZHI (ALEX) YANG · ENGLISH · ~5 MIN · SCHEMATIC — NOT TO SCALE</text>
+
+  <!-- Duration Tag -->
+  <rect x="1102" y="600" width="114" height="46" rx="4" fill="#1B2028" stroke="#3B4354"/>
+  <text x="1159" y="630" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="20" font-weight="700">~05:00</text>
+</svg>
