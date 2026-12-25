@@ -2,7 +2,7 @@
 
 ## 1. Brand & Aesthetic Direction
 - **Site Brand**: **Zhi (Alex) Yang** (*Mining Terms* is a video series within the site, not the site brand).
-- **Owner**: Zhi (Alex) Yang — Senior Geotechnical Engineer, Australian underground gold mining, based in Perth, Western Australia.
+- **Owner**: Zhi (Alex) Yang — Senior Geotechnical Engineer, Australian open pit & underground gold mining, based in Perth, Western Australia.
 - **Positioning**: *"Making mining terms clear to everyone."* / *“让矿山术语人人听得懂。”*
 - **Tone**: Technical, calm, authoritative, restrained — modeled on an engineering monograph rather than a promotional landing page.
 - **Brand Mark (`assets/images/favicon.svg`)**: Clean geometric host-rock strata layers intersected by an inclined underground stope opening in ore gold (`#E8A317`). Also used as the site SVG favicon.
@@ -57,7 +57,7 @@ All foreground text colors are verified to meet or exceed **WCAG 2.1 AA (≥ 4.5
    - **Chinese Channel — `矿业术语说（中文短视频）`**: Lists YouTube, 小红书, Bilibili (`Coming soon` until URLs are added). Douyin and WeChat Channels are intentionally omitted from the UI and reserved as empty keys in `assets/js/site-config.js`.
 
 4. **About (`about.html`)**
-   - Strictly public background only: Senior Geotechnical Engineer, Australian underground gold mining, based in Perth, Western Australia. Zero company names, mine names, internal details, or personal email.
+   - Strictly public background only: Senior Geotechnical Engineer, Australian open pit and underground gold mining, based in Perth, Western Australia. Zero company names, mine names, internal details, or personal email.
    - Explicit independent educational notice (personal views only).
 
 ---

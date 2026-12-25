@@ -21,9 +21,9 @@
     <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
   </g>
 
-  <text x="166" y="138" fill="#E8A317" font-family="Consolas, monospace" font-size="20" font-weight="700" letter-spacing="2">UNDERGROUND GOLD · GEOTECHNICAL ENGINEERING · PERTH, WA</text>
+  <text x="166" y="138" fill="#E8A317" font-family="Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1.2">OPEN PIT &amp; UNDERGROUND GOLD · GEOTECHNICAL ENGINEERING · PERTH, WA</text>
   <text x="96" y="255" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="68" font-weight="700">Zhi (Alex) Yang</text>
-  <text x="96" y="312" fill="#B0B8C5" font-family="Segoe UI, sans-serif" font-size="28" font-weight="500">Senior Geotechnical Engineer, Australian Underground Gold Mining</text>
+  <text x="96" y="312" fill="#B0B8C5" font-family="Segoe UI, sans-serif" font-size="25" font-weight="500">Senior Geotechnical Engineer · Open Pit &amp; Underground, Western Australia</text>
 
   <rect x="96" y="356" width="5" height="58" fill="#E8A317"/>
   <text x="122" y="396" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="38" font-weight="600">Making mining terms clear to everyone.</text>

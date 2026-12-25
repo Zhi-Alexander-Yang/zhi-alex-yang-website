@@ -11,7 +11,7 @@ window.SITE_CONFIG = {
   links: {
     // Main long-form profiles
     youtubeMain: "",
-    linkedinProfile: "",
+    linkedinProfile: "https://www.linkedin.com/in/zhi-yang/",
 
     // Mining Terms Video Series — Episode links
     ep01Youtube: "",

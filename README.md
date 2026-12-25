@@ -1,6 +1,6 @@
 # Zhi (Alex) Yang 个人频道网站
 
-A pure static, zero-dependency, bilingual (English / 中文) personal channel website for **Zhi (Alex) Yang** — featuring the *Mining Terms Video Series* and *Bilingual Mining Shorts*.
+A pure static, zero-dependency, bilingual (English / 中文) personal channel website for **Zhi (Alex) Yang** (Senior Geotechnical Engineer in Australian open pit and underground gold mining, based in Perth, Western Australia) — featuring the *Mining Terms Video Series* and *Bilingual Mining Shorts*.
 
 Built with plain HTML, CSS, and JavaScript (no frameworks, no build step, no external CDNs) for fast loading and free static hosting on **GitHub Pages** or **Cloudflare Pages**.
 
@@ -146,14 +146,14 @@ Save the file and refresh `mining-terms.html` — search, category filtering, bi
 
 ### Pre- & Post-Deployment Checklist
 - **Exclude `_preview/`**: `.gitignore` already ignores `_preview/`, `capture-all.mjs`, and `*.zip` for Git-based deployments. If using Cloudflare Pages Direct Upload, remove `_preview/` before uploading so preview screenshots are not published publicly.
-- **Upgrade `og:image` & `twitter:image` to absolute URLs**: Social platforms (LinkedIn, X/Twitter, WeChat) require absolute `https://` URLs to display link previews reliably. After deploying and confirming your live URL or custom domain, replace `assets/images/og-cover.png` in `<meta property="og:image">` and `<meta name="twitter:image">` across `index.html`, `mining-terms.html`, `shorts.html`, `about.html`, and `404.html` with `https://<your-live-domain>/assets/images/og-cover.png`.
+- **Absolute `og:image` & `twitter:image` URLs**: All HTML pages currently point `<meta property="og:image">` and `<meta name="twitter:image">` to `https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png`. If you later bind a custom domain, update that base URL across `index.html`, `mining-terms.html`, `shorts.html`, `about.html`, and `404.html`.
 
 ### Option 1: GitHub Pages
 1. Create a new GitHub repository (e.g. `zhi-alex-yang-website`) and push the contents of this folder to the `main` branch.
 2. Open the repository on GitHub → **Settings** → **Pages**.
 3. Under **Build and deployment**, set **Source** to `Deploy from a branch`.
 4. Select branch `main` and folder `/ (root)`, then click **Save**.
-5. Wait ~1 minute for GitHub to publish your site at `https://Zhi-Alexander-Yang.github.io/zhi-alex-yang-website/` (or configure a custom domain in the same panel).
+5. Wait ~1 minute for GitHub to publish your site at `https://<username>.github.io/zhi-alex-yang-website/` (or configure a custom domain in the same panel).
 
 ### Option 2: Cloudflare Pages
 1. Push this folder to a GitHub repository (e.g. `zhi-alex-yang-website`) — or use Cloudflare Pages **Direct Upload** to drag and drop the folder (without `_preview/`).
