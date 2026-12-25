@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_preview/
+
+# Uncomment and update once your production domain is live:
+# Sitemap: https://your-domain.com/sitemap.xml
