@@ -11,7 +11,7 @@ Built with plain HTML, CSS, and JavaScript (no frameworks, no build step, no ext
 ```text
 3_MiningTerms_Website/
 ├── index.html                      # Home page
-├── mining-terms.html               # Mining Terms Series (EP 01, EP 02, EP 03+) + 20-term searchable glossary
+├── mining-terms.html               # Mining Terms Series (EP 01, EP 02, EP 03+) + 60-term searchable glossary
 ├── shorts.html                     # Bilingual Shorts (Mining Terms Shorts (English) / 矿业术语说（中文短视频）)
 ├── about.html                      # Public background & independent educational notice
 ├── 404.html                        # Bilingual custom 404 page
@@ -31,7 +31,7 @@ Built with plain HTML, CSS, and JavaScript (no frameworks, no build step, no ext
     │   └── ep02-schematic.svg      # EP 02 Stability Number N′ schematic (not to scale)
     └── js/
         ├── site-config.js          # Centralized external URLs & YouTube embed URLs
-        ├── glossary-data.js        # 20 bilingual glossary entries (easy to append)
+        ├── glossary-data.js        # 60 bilingual glossary entries (easy to append)
         ├── i18n.js                 # Full-site EN / 中文 translation dictionary
         └── main.js                 # Language toggle, link hydration, glossary search/filter, mobile nav
 ```

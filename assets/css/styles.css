@@ -888,6 +888,10 @@ html[lang="zh-Hans"] .hero-positioning {
 /* ==========================================================================
    Glossary Index (Mining Terms Page)
    ========================================================================== */
+#glossary {
+  scroll-margin-top: calc(var(--nav-height) + 8px);
+}
+
 .disclaimer-banner {
   margin-bottom: 24px;
   padding: 13px 16px;
@@ -931,13 +935,18 @@ html[lang="zh-Hans"] .hero-positioning {
 
 .search-input {
   width: 100%;
-  padding: 11px 14px 11px 42px;
+  padding: 11px 40px 11px 42px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   font-size: 0.94rem;
   color: var(--text-primary);
   transition: border-color var(--ease);
+}
+
+.search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .search-input::placeholder {
@@ -948,10 +957,54 @@ html[lang="zh-Hans"] .hero-positioning {
   border-color: var(--text-muted);
 }
 
+.search-clear-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  transition: color var(--ease), background-color var(--ease);
+}
+
+.search-clear-btn:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-elevated);
+}
+
+.glossary-meta-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .glossary-count {
   font-family: var(--font-mono);
   font-size: 0.82rem;
   color: var(--text-muted);
+}
+
+.glossary-reset-btn {
+  padding: 4px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--gold);
+  background-color: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--ease), border-color var(--ease);
+}
+
+.glossary-reset-btn:hover {
+  background-color: rgba(232, 163, 23, 0.2);
+  border-color: var(--gold);
 }
 
 .filter-row {
@@ -961,6 +1014,9 @@ html[lang="zh-Hans"] .hero-positioning {
 }
 
 .filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   padding: 6px 13px;
   font-size: 0.84rem;
   font-weight: 500;
@@ -981,6 +1037,17 @@ html[lang="zh-Hans"] .hero-positioning {
   border-color: var(--gold);
   color: var(--text-on-gold);
   font-weight: 600;
+}
+
+.chip-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.filter-chip.is-active .chip-count {
+  color: var(--text-on-gold);
+  opacity: 0.82;
 }
 
 .glossary-grid {
@@ -1431,6 +1498,26 @@ a.footer-link:hover {
   .focus-list {
     grid-template-columns: 1fr;
     gap: 16px;
+  }
+
+  .search-wrap {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  .search-input {
+    font-size: 1rem;
+  }
+
+  .glossary-meta-bar {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .filter-chip {
+    padding: 7px 11px;
+    font-size: 0.82rem;
+    min-height: 36px;
   }
 
   .project-card,

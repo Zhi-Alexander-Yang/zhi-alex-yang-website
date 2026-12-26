@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mining Terms Series | Zhi (Alex) Yang</title>
-  <meta name="description" content="5-minute English mining terminology videos (HR &amp; ERF, Stability Number N′) launching on LinkedIn and YouTube in 2027, plus a searchable bilingual glossary of 20 underground mining and geotechnical terms.">
+  <meta name="description" content="5-minute English mining terminology videos (HR &amp; ERF, Stability Number N′) launching on LinkedIn and YouTube in 2027, plus a searchable bilingual glossary of 60 open pit and underground mining and geotechnical terms.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mining Terms Series | Zhi (Alex) Yang">
-  <meta property="og:description" content="Structured 5-minute English mining terms videos launching in 2027 and a searchable 20-term bilingual underground geotechnical glossary.">
+  <meta property="og:description" content="Structured 5-minute English mining terms videos launching in 2027 and a searchable 60-term bilingual mining and geotechnical glossary.">
   <meta property="og:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mining Terms Series | Zhi (Alex) Yang">
-  <meta name="twitter:description" content="Structured 5-minute English mining terms videos launching in 2027 and a searchable 20-term bilingual underground geotechnical glossary.">
+  <meta name="twitter:description" content="Structured 5-minute English mining terms videos launching in 2027 and a searchable 60-term bilingual mining and geotechnical glossary.">
   <meta name="twitter:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -78,7 +78,7 @@
           <div class="section-kicker" data-i18n="terms.intro.kicker">Project 01 · Long-Form Series</div>
           <h1 class="page-title" data-i18n="terms.intro.title">Mining Terms Video Series</h1>
           <p class="page-lead" data-i18n="terms.intro.lead">
-            Structured ~5-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable bilingual glossary of core underground mining and geotechnical concepts.
+            Structured ~5-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable 60-term bilingual glossary of open pit, underground mining, and geotechnical concepts.
           </p>
         </div>
       </div>
@@ -164,7 +164,7 @@
       </div>
     </section>
 
-    <!-- Searchable 20-Term Glossary Section -->
+    <!-- Searchable 60-Term Glossary Section -->
     <section id="glossary" class="section" aria-labelledby="glossary-heading">
       <div class="container">
         <div class="section-header">
@@ -190,21 +190,42 @@
                 id="glossary-search"
                 class="search-input"
                 autocomplete="off"
-                placeholder="Search in English, Chinese, or abbreviation (e.g. HR, N′, 锚索, stope)..."
+                spellcheck="false"
+                placeholder="Search EN / 中文 / RQD / alias..."
                 aria-label="Search mining terms"
                 data-i18n-placeholder="glossary.searchPlaceholder"
                 data-i18n-aria="glossary.searchAria"
               >
+              <button
+                type="button"
+                id="glossary-search-clear"
+                class="search-clear-btn is-hidden"
+                aria-label="Clear search query"
+                data-i18n-aria="glossary.clearSearchAria"
+              >
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3 3L11 11M11 3L3 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </button>
             </div>
-            <div id="glossary-count" class="glossary-count" aria-live="polite">Showing 20 of 20 terms</div>
+            <div class="glossary-meta-bar">
+              <div id="glossary-count" class="glossary-count" aria-live="polite">Showing 60 of 60 terms</div>
+              <button
+                type="button"
+                id="glossary-reset"
+                class="glossary-reset-btn is-hidden"
+                data-i18n="glossary.resetBtn"
+              >Clear</button>
+            </div>
           </div>
 
-          <div class="filter-row" role="group" aria-label="Glossary categories">
-            <button type="button" class="filter-chip is-active" data-filter-cat="all" aria-pressed="true" data-i18n="glossary.cat.all">All Terms</button>
-            <button type="button" class="filter-chip" data-filter-cat="stability" aria-pressed="false" data-i18n="glossary.cat.stability">Stability &amp; Design</button>
-            <button type="button" class="filter-chip" data-filter-cat="rockmass" aria-pressed="false" data-i18n="glossary.cat.rockmass">Rock Mass</button>
-            <button type="button" class="filter-chip" data-filter-cat="support" aria-pressed="false" data-i18n="glossary.cat.support">Support &amp; Backfill</button>
-            <button type="button" class="filter-chip" data-filter-cat="geometry" aria-pressed="false" data-i18n="glossary.cat.geometry">Stope Geometry &amp; Seismicity</button>
+          <div class="filter-row" role="group" aria-label="Filter glossary by category" data-i18n-aria="glossary.filterAria">
+            <button type="button" class="filter-chip is-active" data-filter-cat="all" aria-pressed="true"><span data-i18n="glossary.cat.all">All Terms</span><span class="chip-count" data-cat-count="all">60</span></button>
+            <button type="button" class="filter-chip" data-filter-cat="underground" aria-pressed="false"><span data-i18n="glossary.cat.underground">Underground Mining</span><span class="chip-count" data-cat-count="underground">20</span></button>
+            <button type="button" class="filter-chip" data-filter-cat="rockmass" aria-pressed="false"><span data-i18n="glossary.cat.rockmass">Rock Mass &amp; Support</span><span class="chip-count" data-cat-count="rockmass">19</span></button>
+            <button type="button" class="filter-chip" data-filter-cat="openpit" aria-pressed="false"><span data-i18n="glossary.cat.openpit">Open Pit &amp; Slopes</span><span class="chip-count" data-cat-count="openpit">8</span></button>
+            <button type="button" class="filter-chip" data-filter-cat="geology" aria-pressed="false"><span data-i18n="glossary.cat.geology">Geology &amp; Hydrogeology</span><span class="chip-count" data-cat-count="geology">6</span></button>
+            <button type="button" class="filter-chip" data-filter-cat="production" aria-pressed="false"><span data-i18n="glossary.cat.production">Drill, Blast &amp; Production</span><span class="chip-count" data-cat-count="production">7</span></button>
           </div>
         </div>
 
@@ -212,8 +233,8 @@
 
         <div id="glossary-empty" class="glossary-empty is-hidden" role="status">
           <h3 class="glossary-empty-title" data-i18n="glossary.emptyTitle">No matching terms found</h3>
-          <p class="glossary-empty-desc" data-i18n="glossary.emptyDesc">
-            Try a different English term, Chinese term, abbreviation, or reset the category filter.
+          <p id="glossary-empty-desc" class="glossary-empty-desc" data-i18n="glossary.emptyDesc">
+            Try a different English term, Chinese term, abbreviation, alias, or reset the category filter.
           </p>
           <button type="button" id="glossary-clear" class="btn btn-secondary btn-sm" data-i18n="glossary.clearBtn">Reset search &amp; filters</button>
         </div>

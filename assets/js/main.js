@@ -119,7 +119,84 @@
     return (str || "")
       .toLowerCase()
       .replace(/[’'`′]/g, "'")
+      .replace(/[‐‑‒–—\-/]+/g, " ")
+      .replace(/\s+/g, " ")
       .trim();
+  }
+
+  function updateCategoryCounts() {
+    if (!Array.isArray(window.GLOSSARY_TERMS)) return;
+    var counts = { all: window.GLOSSARY_TERMS.length };
+    for (var i = 0; i < window.GLOSSARY_TERMS.length; i++) {
+      var cat = window.GLOSSARY_TERMS[i].category;
+      counts[cat] = (counts[cat] || 0) + 1;
+    }
+    var badges = document.querySelectorAll("[data-cat-count]");
+    for (var j = 0; j < badges.length; j++) {
+      var key = badges[j].getAttribute("data-cat-count");
+      badges[j].textContent = String(counts[key] || 0);
+    }
+  }
+
+  function matchesGlossaryQuery(item, q, tokens) {
+    var haystack = normalizeSearch([
+      item.en,
+      item.abbr,
+      item.zh,
+      (item.aliases || []).join(" "),
+      item.defEn,
+      item.defZh,
+      item.episode || ""
+    ].join(" "));
+
+    if (haystack.indexOf(q) !== -1) return true;
+
+    if (tokens.length > 1) {
+      for (var i = 0; i < tokens.length; i++) {
+        if (haystack.indexOf(tokens[i]) === -1) return false;
+      }
+      return true;
+    }
+    return false;
+  }
+
+  function scoreGlossaryMatch(item, q) {
+    var abbr = normalizeSearch(item.abbr);
+    var en = normalizeSearch(item.en);
+    var zh = normalizeSearch(item.zh);
+    var aliases = (item.aliases || []).map(normalizeSearch);
+
+    if (abbr === q || en === q || zh === q) return 0;
+    for (var i = 0; i < aliases.length; i++) {
+      if (aliases[i] === q) return 0;
+    }
+
+    if (
+      (abbr && abbr.indexOf(q) === 0) ||
+      en.indexOf(q) === 0 ||
+      zh.indexOf(q) === 0
+    ) {
+      return 1;
+    }
+    for (var j = 0; j < aliases.length; j++) {
+      if (aliases[j].indexOf(q) === 0) return 1;
+    }
+
+    if (
+      en.indexOf(q) !== -1 ||
+      (abbr && abbr.indexOf(q) !== -1) ||
+      zh.indexOf(q) !== -1
+    ) {
+      return 2;
+    }
+    for (var k = 0; k < aliases.length; k++) {
+      if (aliases[k].indexOf(q) !== -1) return 2;
+    }
+
+    var defs = normalizeSearch([item.defEn, item.defZh, item.episode || ""].join(" "));
+    if (defs.indexOf(q) !== -1) return 3;
+
+    return 4;
   }
 
   function renderGlossary() {
@@ -128,39 +205,39 @@
 
     var dict = getDict(currentLang);
     var terms = window.GLOSSARY_TERMS;
+    var rawQuery = (glossaryState.query || "").trim();
     var q = normalizeSearch(glossaryState.query);
+    var tokens = q ? q.split(" ") : [];
     var cat = glossaryState.category;
 
-    var filtered = terms.filter(function (item) {
-      if (cat !== "all" && item.category !== cat) return false;
-      if (!q) return true;
+    // Sync clear/reset control visibility
+    var searchClearBtn = document.getElementById("glossary-search-clear");
+    if (searchClearBtn) {
+      searchClearBtn.classList.toggle("is-hidden", glossaryState.query.length === 0);
+    }
+    var resetBtn = document.getElementById("glossary-reset");
+    if (resetBtn) {
+      resetBtn.classList.toggle("is-hidden", rawQuery.length === 0 && cat === "all");
+    }
 
-      var haystack = [
-        item.en,
-        item.abbr,
-        item.zh,
-        item.defEn,
-        item.defZh,
-        (item.aliases || []).join(" "),
-        item.episode || ""
-      ]
-        .join(" ");
-      return normalizeSearch(haystack).indexOf(q) !== -1;
-    });
+    var indexed = [];
+    for (var idx = 0; idx < terms.length; idx++) {
+      var item = terms[idx];
+      if (cat !== "all" && item.category !== cat) continue;
+      if (q && !matchesGlossaryQuery(item, q, tokens)) continue;
+      indexed.push({ item: item, order: idx });
+    }
 
     if (q) {
-      filtered.sort(function (a, b) {
-        function score(t) {
-          var abbr = normalizeSearch(t.abbr);
-          var en = normalizeSearch(t.en);
-          var zh = normalizeSearch(t.zh);
-          if (abbr === q || en === q || zh === q) return 0;
-          if (en.indexOf(q) !== -1 || abbr.indexOf(q) !== -1 || zh.indexOf(q) !== -1) return 1;
-          return 2;
-        }
-        return score(a) - score(b);
+      indexed.sort(function (a, b) {
+        var diff = scoreGlossaryMatch(a.item, q) - scoreGlossaryMatch(b.item, q);
+        return diff !== 0 ? diff : a.order - b.order;
       });
     }
+
+    var filtered = indexed.map(function (entry) {
+      return entry.item;
+    });
 
     // Update count indicator
     var countEl = document.getElementById("glossary-count");
@@ -173,9 +250,21 @@
     }
 
     var emptyEl = document.getElementById("glossary-empty");
+    var emptyDescEl = document.getElementById("glossary-empty-desc");
     grid.innerHTML = "";
 
     if (filtered.length === 0) {
+      if (emptyDescEl) {
+        if (rawQuery) {
+          if (currentLang === "zh-Hans") {
+            emptyDescEl.textContent = "未找到与“" + rawQuery + "”匹配的术语，请尝试其他英文、中文、缩写或别名，或重置分类筛选。";
+          } else {
+            emptyDescEl.textContent = "No terms matched “" + rawQuery + "”. Try another English term, Chinese term, abbreviation, alias, or reset the category filter.";
+          }
+        } else {
+          emptyDescEl.textContent = dict["glossary.emptyDesc"] || "";
+        }
+      }
       if (emptyEl) emptyEl.classList.remove("is-hidden");
       return;
     }
@@ -250,41 +339,104 @@
 
   function initGlossaryControls() {
     var input = document.getElementById("glossary-search");
+    var searchClearBtn = document.getElementById("glossary-search-clear");
+    var resetBtn = document.getElementById("glossary-reset");
     var chips = document.querySelectorAll("[data-filter-cat]");
     var clearBtn = document.getElementById("glossary-clear");
+
+    updateCategoryCounts();
+
+    function selectCategory(cat) {
+      glossaryState.category = cat || "all";
+      for (var j = 0; j < chips.length; j++) {
+        var isAct = chips[j].getAttribute("data-filter-cat") === glossaryState.category;
+        chips[j].classList.toggle("is-active", isAct);
+        chips[j].setAttribute("aria-pressed", isAct ? "true" : "false");
+      }
+      renderGlossary();
+    }
+
+    function resetAllFilters() {
+      glossaryState.query = "";
+      if (input) input.value = "";
+      selectCategory("all");
+      if (input) input.focus();
+    }
 
     if (input) {
       input.addEventListener("input", function (ev) {
         glossaryState.query = ev.target.value;
         renderGlossary();
       });
+
+      input.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && glossaryState.query.length > 0) {
+          ev.preventDefault();
+          glossaryState.query = "";
+          input.value = "";
+          renderGlossary();
+        }
+      });
     }
 
-    for (var i = 0; i < chips.length; i++) {
-      chips[i].addEventListener("click", function (ev) {
-        var btn = ev.currentTarget;
-        glossaryState.category = btn.getAttribute("data-filter-cat") || "all";
-        for (var j = 0; j < chips.length; j++) {
-          var isAct = chips[j] === btn;
-          chips[j].classList.toggle("is-active", isAct);
-          chips[j].setAttribute("aria-pressed", isAct ? "true" : "false");
+    if (searchClearBtn) {
+      searchClearBtn.addEventListener("click", function () {
+        glossaryState.query = "";
+        if (input) {
+          input.value = "";
+          input.focus();
         }
         renderGlossary();
       });
     }
 
-    if (clearBtn) {
-      clearBtn.addEventListener("click", function () {
-        glossaryState.query = "";
-        glossaryState.category = "all";
-        if (input) input.value = "";
-        for (var j = 0; j < chips.length; j++) {
-          var isAll = chips[j].getAttribute("data-filter-cat") === "all";
-          chips[j].classList.toggle("is-active", isAll);
-          chips[j].setAttribute("aria-pressed", isAll ? "true" : "false");
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].addEventListener("click", function (ev) {
+        selectCategory(ev.currentTarget.getAttribute("data-filter-cat"));
+      });
+
+      chips[i].addEventListener("keydown", function (ev) {
+        var list = Array.prototype.slice.call(chips);
+        var currentIdx = list.indexOf(ev.currentTarget);
+        if (currentIdx === -1) return;
+
+        var nextIdx = -1;
+        if (ev.key === "ArrowRight") {
+          nextIdx = (currentIdx + 1) % list.length;
+        } else if (ev.key === "ArrowLeft") {
+          nextIdx = (currentIdx - 1 + list.length) % list.length;
+        } else if (ev.key === "Home") {
+          nextIdx = 0;
+        } else if (ev.key === "End") {
+          nextIdx = list.length - 1;
         }
-        renderGlossary();
-        if (input) input.focus();
+
+        if (nextIdx !== -1) {
+          ev.preventDefault();
+          list[nextIdx].focus();
+        }
+      });
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener("click", resetAllFilters);
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener("click", resetAllFilters);
+    }
+
+    // Pressing "/" focuses glossary search when not typing in another field
+    if (input) {
+      document.addEventListener("keydown", function (ev) {
+        if (ev.key !== "/" || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+        var active = document.activeElement;
+        var tag = active ? active.tagName.toLowerCase() : "";
+        if (tag === "input" || tag === "textarea" || tag === "select" || (active && active.isContentEditable)) {
+          return;
+        }
+        ev.preventDefault();
+        input.focus();
       });
     }
   }

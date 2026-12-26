@@ -48,9 +48,9 @@ All foreground text colors are verified to meet or exceed **WCAG 2.1 AA (≥ 4.5
      - **EP 01**: *Hydraulic Radius (HR) & Effective Radius Factor (ERF)* — `Launching 7 January 2027`.
      - **EP 02**: *Stability Number (N′)* — `Coming in 2027`.
      - **EP 03+**: Expansion slot (`Coming in 2027`) with commented HTML template for adding future episodes.
-   - Searchable 20-term bilingual Glossary (`assets/js/glossary-data.js`):
-     - Covers the 20 fixed terms (`HR`, `ERF`, `N′`, `Q-System`, `RMR`, `GSI`, `RQD`, `Stope`, `Hangingwall`, `Footwall`, `Dilution`, `ELOS`, `Cable Bolt`, `Friction Bolt`, `Shotcrete`, `Paste Fill`, `Crown Pillar`, `Rib Pillar`, `Mining-induced Seismicity`, `FoS`).
-     - Real-time English / Chinese / abbreviation search, 4 category filters + All, empty-state recovery, linked episode badges, conservative non-prescriptive explanations, and introductory disclaimer (`Introductory explanations for general learning only — does not constitute engineering design guidance.` / `本术语表为入门解释，不构成工程设计指导。`).
+   - Searchable 60-term bilingual Glossary (`assets/js/glossary-data.js`):
+     - Covers 60 terms across 5 categories (Underground Mining, Rock Mass & Support, Open Pit & Slopes, Geology & Hydrogeology, Drill, Blast & Production), including the original 20 core terms (`HR`, `ERF`, `N′`, `Q-System`, `RMR`, `GSI`, `RQD`, `Stope`, `Hangingwall`, `Footwall`, `Dilution`, `ELOS`, `Cable Bolt`, `Friction Bolt`, `Shotcrete`, `Paste Fill`, `Crown Pillar`, `Rib Pillar`, `Mining-induced Seismicity`, `FoS`).
+     - Real-time English / Chinese / abbreviation search, 5 category filters + All, empty-state recovery, linked episode badges, conservative non-prescriptive explanations, and introductory disclaimer (`Introductory explanations for general learning only — does not constitute engineering design guidance.` / `本术语表为入门解释，不构成工程设计指导。`).
 
 3. **Shorts (`shorts.html`)**
    - **English Channel — `Mining Terms Shorts (English)`**: Lists YouTube (`Coming soon` until URL is added).
