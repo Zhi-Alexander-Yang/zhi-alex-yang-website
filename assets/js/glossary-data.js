@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (100 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (220 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -161,7 +161,7 @@ window.GLOSSARY_TERMS = [
     id: "shotcrete",
     en: "Shotcrete",
     abbr: "",
-    aliases: ["sprayed concrete", "fibercrete", "喷浆", "喷砼"],
+    aliases: ["sprayed concrete", "喷浆", "喷砼"],
     zh: "喷射混凝土",
     category: "rockmass",
     defEn: "Pneumatically sprayed concrete applied to excavated rock faces to provide surface retention, seal fractured ground, and support loose rock between bolts.",
@@ -285,7 +285,7 @@ window.GLOSSARY_TERMS = [
     id: "sublevel",
     en: "Sublevel",
     abbr: "",
-    aliases: ["sub-level", "SLOS", "sublevel open stoping", "分段平巷"],
+    aliases: ["sub-level", "分段平巷"],
     zh: "分段",
     category: "underground",
     defEn: "An intermediate horizontal working horizon developed between main mine levels to provide access for production drilling, blasting, and ore loading in methods such as sublevel open stoping.",
@@ -621,7 +621,7 @@ window.GLOSSARY_TERMS = [
     id: "cut-off-grade",
     en: "Cut-off Grade",
     abbr: "COG",
-    aliases: ["cutoff grade", "cut off grade", "最低工业品位", "边界品位"],
+    aliases: ["cutoff grade", "cut off grade"],
     zh: "截止品位",
     category: "production",
     defEn: "The minimum valuable metal or mineral concentration required for rock to be economically classified and processed as ore rather than waste; exact cut-off values depend on commodity price, operating costs, and processing recovery.",
@@ -1214,5 +1214,1951 @@ window.GLOSSARY_TERMS = [
     "category": "underground",
     "defEn": "The unintended collapse or detachment of rock in an underground excavation, most commonly from the roof, but sometimes also from the walls or shoulders, often associated with ground-support failure.",
     "defZh": "地下开挖空间岩体发生非计划垮落或脱落的现象，以顶板冒落为主，有时也发生在两帮或肩部，常与支护失效有关。"
+  },
+
+  // =========================================================================
+  // Batches 2-4 Expansion 2026-12-27 — Geomechanics, Open Pit, Production,
+  // Resources, Processing, Tailings, Environment & Safety (120 terms)
+  // Drafted by Claude Duet, lead-reviewed by Winnie.
+  // =========================================================================
+  {
+    "abbr": "",
+    "aliases": [
+      "strike direction",
+      "strike line",
+      "走向线"
+    ],
+    "category": "geology",
+    "defEn": "The compass direction of a horizontal line drawn on an inclined surface such as a joint, fault, or orebody.",
+    "defZh": "倾斜面（如节理面、断层面或矿体层面）上水平线所指的方位。",
+    "en": "Strike",
+    "id": "strike",
+    "zh": "走向"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "dip angle",
+      "angle of dip",
+      "倾斜角"
+    ],
+    "category": "geology",
+    "defEn": "The steepest angle that a joint, fault, or orebody makes with the horizontal, measured at right angles to strike.",
+    "defZh": "节理、断层或矿体等倾斜面与水平面之间的最大夹角，在垂直于走向的方向上量取。",
+    "en": "Dip",
+    "id": "dip",
+    "zh": "倾角"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "dip azimuth",
+      "direction of dip",
+      "倾斜方向",
+      "倾向方位角"
+    ],
+    "category": "geology",
+    "defEn": "The compass direction in which an inclined surface slopes downward, at right angles to strike.",
+    "defZh": "倾斜面向下倾斜一侧所指的方位，与走向垂直。",
+    "en": "Dip Direction",
+    "id": "dip-direction",
+    "zh": "倾向"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "joint persistence",
+      "discontinuity persistence",
+      "延展性",
+      "贯通性",
+      "连通率",
+      "结构面延续性"
+    ],
+    "category": "rockmass",
+    "defEn": "How far a joint or other discontinuity extends through the rock. The more persistent it is, the less intact rock is left to resist sliding.",
+    "defZh": "节理等结构面在岩体中延伸的范围。延续性越好，能够阻止滑动的完整岩石就越少。",
+    "en": "Persistence",
+    "id": "persistence",
+    "zh": "延展性"
+  },
+  {
+    "abbr": "JRC",
+    "aliases": [
+      "joint roughness",
+      "节理面粗糙度系数",
+      "结构面粗糙度系数",
+      "节理粗糙度"
+    ],
+    "category": "rockmass",
+    "defEn": "An index of how rough and uneven a joint surface is, used when estimating its shear strength. Rougher surfaces generally resist sliding better.",
+    "defZh": "表示节理面粗糙起伏程度的指标，用于估算节理面的抗剪强度。表面越粗糙，一般越不容易滑动。",
+    "en": "Joint Roughness Coefficient",
+    "id": "jrc",
+    "zh": "节理粗糙度系数"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "infill",
+      "joint filling",
+      "joint infilling",
+      "充填物",
+      "节理充填物",
+      "裂隙充填物"
+    ],
+    "category": "rockmass",
+    "defEn": "Material such as clay, crushed rock, or mineral veins that fills the gap between the two faces of a joint or fault. Soft infill can greatly weaken the joint.",
+    "defZh": "填在节理或断层两侧岩壁之间的物质，如黏土、碎石或矿物脉。软弱的充填物会明显降低结构面的强度。",
+    "en": "Joint Infill",
+    "id": "joint-infill",
+    "zh": "结构面充填物"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "foliation plane",
+      "schistosity",
+      "叶理",
+      "片理"
+    ],
+    "category": "geology",
+    "defEn": "A layered fabric in metamorphic or deformed rock, formed where platy minerals line up in parallel. Rock tends to split along it, so its direction matters for drives, stopes, and slopes.",
+    "defZh": "变质或变形岩石中由片状矿物平行排列形成的层状构造。岩石容易沿面理裂开，因此它的方向对巷道、采场和边坡都有影响。",
+    "en": "Foliation",
+    "id": "foliation",
+    "zh": "面理"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "bedding plane",
+      "stratification",
+      "层面",
+      "层理面"
+    ],
+    "category": "geology",
+    "defEn": "The layering formed as sediments are laid down one on top of another. Bedding planes can act as planes of weakness in a slope or excavation.",
+    "defZh": "沉积物逐层堆积形成的成层构造。层理面可能成为边坡或开挖体中的软弱面。",
+    "en": "Bedding",
+    "id": "bedding",
+    "zh": "层理"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "stereographic projection",
+      "stereographic net",
+      "hemispherical projection",
+      "赤平投影",
+      "赤平极射投影",
+      "极射赤面投影"
+    ],
+    "category": "rockmass",
+    "defEn": "A circular diagram that shows the orientation of joints, faults, and slope faces on a flat page. It is used to find joint sets and to check which blocks could slide or topple.",
+    "defZh": "把节理、断层和坡面的空间方位表示在平面上的圆形图，用于划分节理组，并判断哪些岩块可能滑动或倾倒。",
+    "en": "Stereonet",
+    "id": "stereonet",
+    "zh": "赤平投影图"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "geotech domain",
+      "geotechnical zone",
+      "岩土工程分区",
+      "岩土分区"
+    ],
+    "category": "rockmass",
+    "defEn": "A volume of rock with broadly similar geotechnical properties, such as rock type, structure, strength, and weathering, so that it can be assessed and designed as one unit.",
+    "defZh": "岩性、结构、强度和风化程度等工程性质大体相近的岩体区域，可以作为一个单元进行评估和设计。",
+    "en": "Geotechnical Domain",
+    "id": "geotechnical-domain",
+    "zh": "岩土工程分区"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rockmass",
+      "jointed rock mass",
+      "节理岩体",
+      "工程岩体"
+    ],
+    "category": "rockmass",
+    "defEn": "Rock in place, taken as a whole together with its joints, faults, and other planes of weakness. It is normally weaker than a small sample of the same rock.",
+    "defZh": "原地的岩石连同其中的节理、断层等软弱面所构成的整体，强度通常低于同种岩石的小块试件。",
+    "en": "Rock Mass",
+    "id": "rock-mass",
+    "zh": "岩体"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rock material",
+      "intact rock sample",
+      "岩块",
+      "岩石材料"
+    ],
+    "category": "rockmass",
+    "defEn": "Solid rock between the natural fractures, such as an unbroken piece of drill core. Most laboratory strength tests are done on intact rock.",
+    "defZh": "天然裂隙之间没有破裂的实体岩石，例如一段完好的岩芯。多数室内强度试验测的就是完整岩石。",
+    "en": "Intact Rock",
+    "id": "intact-rock",
+    "zh": "完整岩石"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "shear resistance",
+      "joint shear strength",
+      "剪切强度",
+      "岩石抗剪强度"
+    ],
+    "category": "rockmass",
+    "defEn": "The greatest shear stress that rock, soil, or a joint surface can carry before it slides or breaks along a plane.",
+    "defZh": "岩石、土体或节理面在沿某个面滑动或剪断之前所能承受的最大剪应力。",
+    "en": "Shear Strength",
+    "id": "shear-strength",
+    "zh": "抗剪强度"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rock tensile strength",
+      "uniaxial tensile strength",
+      "单轴抗拉强度",
+      "岩石抗拉强度"
+    ],
+    "category": "rockmass",
+    "defEn": "The greatest pulling stress a material can take before it breaks. Rock is much weaker in tension than in compression.",
+    "defZh": "材料在被拉断之前所能承受的最大拉应力。岩石的抗拉能力远低于抗压能力。",
+    "en": "Tensile Strength",
+    "id": "tensile-strength",
+    "zh": "抗拉强度"
+  },
+  {
+    "abbr": "E",
+    "aliases": [
+      "elastic modulus",
+      "modulus of elasticity",
+      "rock stiffness",
+      "杨氏模量",
+      "弹模"
+    ],
+    "category": "rockmass",
+    "defEn": "A measure of stiffness: the ratio of stress to strain while a material deforms elastically. Stiffer rock deforms less under the same load.",
+    "defZh": "衡量材料刚度的指标，即弹性变形阶段应力与应变的比值。在同样的荷载下，弹性模量越大，变形越小。",
+    "en": "Young's Modulus",
+    "id": "youngs-modulus",
+    "zh": "弹性模量"
+  },
+  {
+    "abbr": "ν",
+    "aliases": [
+      "Poisson ratio",
+      "横向变形系数"
+    ],
+    "category": "rockmass",
+    "defEn": "The ratio of sideways strain to lengthwise strain when a material is loaded in one direction. It describes how much rock bulges sideways as it is squeezed.",
+    "defZh": "材料单向受力时横向应变与轴向应变的比值，反映岩石受压时向侧面鼓出的程度。",
+    "en": "Poisson's Ratio",
+    "id": "poissons-ratio",
+    "zh": "泊松比"
+  },
+  {
+    "abbr": "PLT",
+    "aliases": [
+      "point load index",
+      "point load strength index",
+      "点荷载强度指数",
+      "点荷载强度试验"
+    ],
+    "category": "rockmass",
+    "defEn": "A quick field or laboratory test that breaks a piece of rock between two pointed platens. The result is a strength index that can help estimate compressive strength.",
+    "defZh": "用两个锥形压头夹住岩样并加压直至破裂的快速试验，现场和室内都能做。所得强度指数可用于估算岩石的抗压强度。",
+    "en": "Point Load Test",
+    "id": "point-load-test",
+    "zh": "点荷载试验"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "squeezing rock",
+      "squeezing",
+      "squeezing rock conditions",
+      "挤压大变形",
+      "围岩大变形",
+      "挤压变形"
+    ],
+    "category": "rockmass",
+    "defEn": "Weak or foliated rock under high stress that keeps moving into an excavation over time. It can close a drive slowly and overload the ground support.",
+    "defZh": "在高应力作用下持续向开挖空间内变形的软弱或面理发育的围岩，会使巷道断面逐渐缩小，并使支护过载。",
+    "en": "Squeezing Ground",
+    "id": "squeezing-ground",
+    "zh": "挤压性围岩"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rock spalling",
+      "slabbing failure",
+      "板裂化",
+      "板裂破坏",
+      "板状剥落"
+    ],
+    "category": "rockmass",
+    "defEn": "A failure in which rock near an excavation surface splits into thin slabs roughly parallel to that surface, which then bend and break away. High stress or existing foliation can cause it.",
+    "defZh": "开挖面附近的岩石裂成与壁面大致平行的薄板，随后弯曲、折断并脱落的破坏形式。高应力或原有的面理都可能引起板裂。",
+    "en": "Slabbing",
+    "id": "slabbing",
+    "zh": "板裂"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "numerical modeling",
+      "numerical model",
+      "stress modelling",
+      "数值建模",
+      "数值分析"
+    ],
+    "category": "rockmass",
+    "defEn": "Using computer models to calculate stress, movement, or water flow in rock before or during mining. Results depend on the input data and should be checked against what is seen on site.",
+    "defZh": "用计算机模型计算开采前或开采过程中岩体的应力、变形或渗流。结果取决于输入数据，应与现场实际情况对照检验。",
+    "en": "Numerical Modelling",
+    "id": "numerical-modelling",
+    "zh": "数值模拟"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "open pit mining",
+      "open cut",
+      "open cast mine",
+      "surface mine",
+      "露天开采",
+      "露天采场",
+      "露天坑"
+    ],
+    "category": "openpit",
+    "defEn": "A mine worked from the surface downward in a series of benches, open to the sky.",
+    "defZh": "从地表向下、以台阶形式逐层开采的敞开式矿山。",
+    "en": "Open Pit",
+    "id": "open-pit",
+    "zh": "露天矿"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "bench crest",
+      "slope crest",
+      "坡顶线",
+      "台阶坡顶线"
+    ],
+    "category": "openpit",
+    "defEn": "The top edge of a bench face or slope. The ground near a crest can be cracked or undercut, so access is normally restricted.",
+    "defZh": "台阶坡面或边坡的上边缘。坡顶附近的岩土可能已经开裂或下部悬空，通常会限制人员和设备靠近。",
+    "en": "Crest",
+    "id": "crest",
+    "zh": "坡顶"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "bench toe",
+      "slope toe",
+      "坡底",
+      "坡底线",
+      "台阶坡底线"
+    ],
+    "category": "openpit",
+    "defEn": "The bottom edge of a bench face or slope, where it meets the floor below. In drilling, the word can also mean the bottom end of a hole.",
+    "defZh": "台阶坡面或边坡与下方平台相接的下边缘。在凿岩作业中，toe 也可以指钻孔的孔底。",
+    "en": "Toe",
+    "id": "toe",
+    "zh": "坡脚"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "slope instability",
+      "pit wall failure",
+      "wall failure",
+      "滑坡",
+      "边坡破坏",
+      "边坡垮塌"
+    ],
+    "category": "openpit",
+    "defEn": "Movement or collapse of part of a slope when the driving forces exceed the strength of the rock or soil. It can range from a few blocks to a whole pit wall.",
+    "defZh": "下滑力超过岩土强度时，边坡局部或整体发生移动或垮塌的现象，规模可以从几个岩块到整面边帮。",
+    "en": "Slope Failure",
+    "id": "slope-failure",
+    "zh": "边坡失稳"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "plane failure",
+      "planar sliding",
+      "plane sliding",
+      "平面破坏",
+      "平面滑坡",
+      "平面型滑坡"
+    ],
+    "category": "openpit",
+    "defEn": "A slope failure in which a rock block slides on a single plane, such as a joint or bedding surface, that dips out of the slope face.",
+    "defZh": "岩块沿单一滑面滑出的边坡破坏形式，滑面通常是向坡外倾斜的节理面或层理面。",
+    "en": "Planar Failure",
+    "id": "planar-failure",
+    "zh": "平面滑动"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "toppling",
+      "block toppling",
+      "flexural toppling",
+      "倾倒",
+      "倾倒变形"
+    ],
+    "category": "openpit",
+    "defEn": "A slope failure in which columns or slabs of rock tilt forward and fall out of the face. It is typical where steep joints dip back into the slope.",
+    "defZh": "柱状或板状岩体向坡外倾倒、翻落的边坡破坏形式，多见于陡倾结构面倾向坡内的边坡。",
+    "en": "Toppling Failure",
+    "id": "toppling-failure",
+    "zh": "倾倒破坏"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rotational failure",
+      "circular slip",
+      "rotational slide",
+      "圆弧破坏",
+      "圆弧形滑坡",
+      "旋转滑动"
+    ],
+    "category": "openpit",
+    "defEn": "A slope failure along a curved, spoon-shaped surface. It is typical of soil, highly weathered rock, waste dumps, and very closely jointed rock.",
+    "defZh": "沿弧形滑面发生的边坡破坏形式，多见于土体、强风化岩、排土场和节理十分密集的岩体。",
+    "en": "Circular Failure",
+    "id": "circular-failure",
+    "zh": "圆弧滑动"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rock fall",
+      "falling rock",
+      "loose rock fall",
+      "滚石",
+      "岩石坠落"
+    ],
+    "category": "openpit",
+    "defEn": "Individual rocks that come loose from a slope or bench face and fall, bounce, or roll down. Catch berms, scaling, and exclusion zones are common controls.",
+    "defZh": "从边坡或台阶坡面上松脱后坠落、弹跳或滚落的岩块。常见的防护措施有安全平台、清理浮石和设置警戒区。",
+    "en": "Rockfall",
+    "id": "rockfall",
+    "zh": "落石"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "tensile crack",
+      "crest crack",
+      "张裂缝",
+      "拉裂缝",
+      "坡顶裂缝"
+    ],
+    "category": "openpit",
+    "defEn": "An open crack, often near or behind a slope crest, formed as the ground is pulled apart. New or widening cracks can be an early sign of slope movement.",
+    "defZh": "岩土体受拉张开形成的裂缝，常出现在坡顶附近或坡顶后方。新出现或不断变宽的裂缝可能是边坡移动的早期迹象。",
+    "en": "Tension Crack",
+    "id": "tension-crack",
+    "zh": "张拉裂缝"
+  },
+  {
+    "abbr": "PoF",
+    "aliases": [
+      "failure probability",
+      "失稳概率",
+      "失效概率"
+    ],
+    "category": "openpit",
+    "defEn": "The estimated chance that a slope or excavation will fail, allowing for uncertainty in rock strength, structure, and water. It is often considered together with the factor of safety.",
+    "defZh": "考虑岩体强度、结构面和地下水等因素的不确定性后，估算出的边坡或开挖体发生破坏的可能性，常与安全系数一起使用。",
+    "en": "Probability of Failure",
+    "id": "probability-of-failure",
+    "zh": "破坏概率"
+  },
+  {
+    "abbr": "LEM",
+    "aliases": [
+      "limit equilibrium",
+      "limit equilibrium analysis",
+      "极限平衡",
+      "极限平衡分析"
+    ],
+    "category": "openpit",
+    "defEn": "A way of checking slope stability by comparing the forces that resist sliding with the forces that drive it along an assumed failure surface. The result is a factor of safety.",
+    "defZh": "沿假定滑面比较抗滑力与下滑力来判断边坡稳定性的方法，计算结果以安全系数表示。",
+    "en": "Limit Equilibrium Method",
+    "id": "limit-equilibrium",
+    "zh": "极限平衡法"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "slope radar",
+      "slope monitoring radar",
+      "radar monitoring",
+      "边坡稳定性雷达",
+      "边坡监测雷达"
+    ],
+    "category": "openpit",
+    "defEn": "Ground-based radar that repeatedly scans a pit wall and measures small surface movements from a distance. It supports early warning but does not prevent failure.",
+    "defZh": "设在地面、反复扫描边坡并远距离测量表面微小位移的雷达设备。它用于辅助预警，本身不能阻止边坡失稳。",
+    "en": "Slope Stability Radar",
+    "id": "slope-stability-radar",
+    "zh": "边坡稳定性雷达"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "survey prism",
+      "total station monitoring",
+      "slope prism",
+      "监测棱镜",
+      "全站仪监测",
+      "棱镜位移监测"
+    ],
+    "category": "openpit",
+    "defEn": "Repeated survey of reflective prisms fixed to a slope or structure, using a total station, to show how far and in which direction each point has moved.",
+    "defZh": "在边坡或构筑物上固定反射棱镜，用全站仪定期测量其位置，以掌握各测点的位移大小和方向。",
+    "en": "Prism Monitoring",
+    "id": "prism-monitoring",
+    "zh": "棱镜监测"
+  },
+  {
+    "abbr": "TARP",
+    "aliases": [
+      "trigger action response",
+      "TARPs",
+      "触发响应计划",
+      "分级响应计划"
+    ],
+    "category": "rockmass",
+    "defEn": "A plan that sets out, in advance, which signs or monitoring results count as triggers, what must be done at each level, and who is responsible.",
+    "defZh": "事先规定哪些现象或监测结果属于触发条件、每一级应采取什么行动、由谁负责的计划。",
+    "en": "Trigger Action Response Plan",
+    "id": "tarp",
+    "zh": "触发行动响应计划"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "ground water",
+      "subsurface water",
+      "矿区地下水"
+    ],
+    "category": "geology",
+    "defEn": "Water held in the pores and fractures of soil and rock below the surface. It affects ground stability, blasting, and how much pumping a mine needs.",
+    "defZh": "储存在地表以下岩土孔隙和裂隙中的水，会影响岩体稳定、爆破作业和矿山的抽排水量。",
+    "en": "Groundwater",
+    "id": "groundwater",
+    "zh": "地下水"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "water-bearing layer",
+      "fractured rock aquifer",
+      "含水岩层",
+      "裂隙含水层"
+    ],
+    "category": "geology",
+    "defEn": "A layer or zone of rock or soil that stores groundwater and lets it flow through in useful amounts.",
+    "defZh": "能够储存地下水，并能让相当数量的水在其中流动的岩层或土层。",
+    "en": "Aquifer",
+    "id": "aquifer",
+    "zh": "含水层"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "hydraulic conductivity",
+      "rock permeability",
+      "渗透系数",
+      "渗透率",
+      "透水性"
+    ],
+    "category": "geology",
+    "defEn": "How easily water can flow through rock or soil. In mine groundwater work it is usually expressed as hydraulic conductivity.",
+    "defZh": "水通过岩石或土体的难易程度，在矿山地下水工作中通常用渗透系数表示。",
+    "en": "Permeability",
+    "id": "permeability",
+    "zh": "渗透性"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "vibrating wire piezometer",
+      "VWP",
+      "standpipe piezometer",
+      "孔隙水压力计",
+      "测压管",
+      "振弦式渗压计"
+    ],
+    "category": "geology",
+    "defEn": "An instrument installed in the ground to measure groundwater pressure or level at a known depth.",
+    "defZh": "埋设在岩土体中，用于测量某一深度处地下水压力或水位的仪器。",
+    "en": "Piezometer",
+    "id": "piezometer",
+    "zh": "渗压计"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "horizontal drain hole",
+      "drain hole",
+      "depressurisation hole",
+      "仰斜排水孔",
+      "排水孔",
+      "泄水孔"
+    ],
+    "category": "geology",
+    "defEn": "A near-horizontal hole drilled into a slope or excavation wall so that groundwater can flow out by gravity, lowering the water pressure behind the face.",
+    "defZh": "在边坡或开挖壁面上近水平钻进的排水孔，让地下水靠重力自行流出，从而降低壁面后方的水压力。",
+    "en": "Horizontal Drain",
+    "id": "horizontal-drain",
+    "zh": "水平排水孔"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "effective normal stress",
+      "有效正应力",
+      "有效法向应力"
+    ],
+    "category": "rockmass",
+    "defEn": "The part of the total stress carried by the contacts between grains or joint surfaces, equal to total stress minus pore water pressure. When water pressure rises, effective stress and shear strength fall.",
+    "defZh": "总应力中由颗粒或结构面接触承担的部分，等于总应力减去孔隙水压力。水压升高时，有效应力和抗剪强度都会降低。",
+    "en": "Effective Stress",
+    "id": "effective-stress",
+    "zh": "有效应力"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "blast hole",
+      "shot hole",
+      "production hole",
+      "炮眼",
+      "爆破孔"
+    ],
+    "category": "production",
+    "defEn": "A hole drilled into rock to hold explosive. Its diameter, length, and position are set by the blast design.",
+    "defZh": "在岩石中钻凿、用于装填炸药的孔，其直径、长度和位置由爆破设计确定。",
+    "en": "Blasthole",
+    "id": "blasthole",
+    "zh": "炮孔"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "development jumbo",
+      "drill jumbo",
+      "jumbo drill",
+      "掘进台车",
+      "钻车"
+    ],
+    "category": "production",
+    "defEn": "A self-propelled drill rig with one or more booms, used mainly to drill blastholes and bolt holes in underground development headings.",
+    "defZh": "带有一个或多个钻臂的自行式钻机，主要用于在井下掘进工作面钻凿炮孔和锚杆孔。",
+    "en": "Jumbo",
+    "id": "jumbo",
+    "zh": "凿岩台车"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "blasting cap",
+      "electronic detonator",
+      "non-electric detonator",
+      "电子雷管",
+      "导爆管雷管",
+      "数码雷管"
+    ],
+    "category": "production",
+    "defEn": "A small device that sets off the main explosive charge. Detonators with different delays let holes fire in a planned order.",
+    "defZh": "用来引爆主装药的小型起爆器材。采用不同延期时间的雷管，可以让各炮孔按设计顺序起爆。",
+    "en": "Detonator",
+    "id": "detonator",
+    "zh": "雷管"
+  },
+  {
+    "abbr": "ANFO",
+    "aliases": [
+      "ammonium nitrate and fuel oil",
+      "ANFO explosive",
+      "铵油"
+    ],
+    "category": "production",
+    "defEn": "A widely used bulk explosive made of ammonium nitrate mixed with fuel oil. It has poor water resistance, so it suits dry holes.",
+    "defZh": "由硝酸铵与燃料油混合而成的常用散装炸药，抗水性差，适用于干燥的炮孔。",
+    "en": "Ammonium Nitrate Fuel Oil",
+    "id": "anfo",
+    "zh": "铵油炸药"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "emulsion",
+      "bulk emulsion",
+      "packaged emulsion",
+      "散装乳化炸药",
+      "包装乳化炸药"
+    ],
+    "category": "production",
+    "defEn": "An explosive made of tiny droplets of oxidiser solution held in oil. It resists water well and can be pumped into wet holes.",
+    "defZh": "由氧化剂溶液的微小液滴分散在油相中制成的炸药，抗水性好，可泵送装入有水的炮孔。",
+    "en": "Emulsion Explosive",
+    "id": "emulsion-explosive",
+    "zh": "乳化炸药"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "parallel hole cut",
+      "cut holes",
+      "relief hole",
+      "掏槽",
+      "平行空孔掏槽",
+      "密集平行孔掏槽",
+      "空孔"
+    ],
+    "category": "production",
+    "defEn": "A group of closely spaced parallel holes near the middle of a development face, some left empty, that fires first. It opens a void for the rest of the round to break into.",
+    "defZh": "布置在掘进工作面中部的一组密集平行孔，其中部分为不装药的空孔。这组炮孔最先起爆，为后续炮孔的岩石破碎提供空间。",
+    "en": "Burn Cut",
+    "id": "burn-cut",
+    "zh": "直眼掏槽"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "open face",
+      "relief face",
+      "临空面"
+    ],
+    "category": "production",
+    "defEn": "A rock surface next to open space, towards which blasted rock can break and move. Without enough free face, a blast breaks poorly.",
+    "defZh": "岩石与空气接触的表面，爆破时岩石朝这个面破裂和移动。自由面不足时，爆破效果会变差。",
+    "en": "Free Face",
+    "id": "free-face",
+    "zh": "自由面"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "presplitting",
+      "pre-splitting",
+      "presplit",
+      "pre-split",
+      "预裂",
+      "预裂孔爆破"
+    ],
+    "category": "production",
+    "defEn": "Firing a row of closely spaced, lightly charged holes along the final wall before the main blast. The crack it makes helps protect the wall from blast damage.",
+    "defZh": "在主爆孔起爆之前，先起爆沿最终边界布置的一排密集、少装药的炮孔。由此形成的裂缝有助于减轻爆破对保留岩壁的损伤。",
+    "en": "Pre-split Blasting",
+    "id": "pre-split-blasting",
+    "zh": "预裂爆破"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rock fragmentation",
+      "blast fragmentation",
+      "fragment size",
+      "块度",
+      "破碎块度",
+      "岩石破碎"
+    ],
+    "category": "production",
+    "defEn": "The size range of the broken rock after a blast. It affects how easily the rock can be loaded, hauled, and crushed.",
+    "defZh": "爆破后碎石的大小及其分布情况，直接影响装载、运输和破碎的效率。",
+    "en": "Fragmentation",
+    "id": "fragmentation",
+    "zh": "爆破块度"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "misfired hole",
+      "unexploded charge",
+      "undetonated explosive",
+      "拒爆",
+      "哑炮",
+      "瞎炮"
+    ],
+    "category": "production",
+    "defEn": "Explosive that did not detonate as planned and may remain in the hole or the broken rock. It is a serious hazard and must be handled only by authorised people under site procedures.",
+    "defZh": "没有按计划起爆、可能残留在炮孔或爆堆中的炸药。盲炮十分危险，只能由获授权的人员按现场规程处理。",
+    "en": "Misfire",
+    "id": "misfire",
+    "zh": "盲炮"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "fly rock",
+      "blast flyrock",
+      "飞石",
+      "个别飞散物"
+    ],
+    "category": "production",
+    "defEn": "Rock thrown further than intended by a blast. Exclusion zones and good stemming are among the controls.",
+    "defZh": "被爆破抛掷到预定范围以外的岩块。设置警戒区和做好炮孔堵塞都是常见的控制措施。",
+    "en": "Flyrock",
+    "id": "flyrock",
+    "zh": "爆破飞石"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "re-entry",
+      "re-entry period",
+      "blast re-entry",
+      "炮后返回",
+      "爆破后返回",
+      "爆后等待时间"
+    ],
+    "category": "production",
+    "defEn": "The wait after a blast or a significant seismic event before people may go back into an area, so that fumes can clear and the ground can be checked. The site must confirm that conditions are safe first.",
+    "defZh": "爆破或较大微震事件后，到人员获准返回作业区之前的等待时间，用于排除炮烟并检查围岩。返回之前，现场必须先确认条件安全。",
+    "en": "Re-entry Time",
+    "id": "re-entry-time",
+    "zh": "返回时间"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "mucking",
+      "mucking out",
+      "bogging out",
+      "出矿",
+      "装岩",
+      "铲装"
+    ],
+    "category": "production",
+    "defEn": "Loading and removing broken rock from a heading or stope after blasting, usually with a loader. \"Bogging\" is the common word on Australian sites; \"mucking\" is used elsewhere.",
+    "defZh": "爆破后用铲运机等设备把掘进工作面或采场内的碎石装走的作业。澳大利亚现场多称 bogging，其他地区多称 mucking。",
+    "en": "Bogging",
+    "id": "bogging",
+    "zh": "出矿 / 出渣"
+  },
+  {
+    "abbr": "LHD",
+    "aliases": [
+      "bogger",
+      "underground loader",
+      "LHD loader",
+      "load haul dump",
+      "地下铲运机",
+      "井下铲运机"
+    ],
+    "category": "production",
+    "defEn": "A low-profile underground loader that scoops up broken rock, carries it a short distance, and dumps it into an ore pass, stockpile, or truck.",
+    "defZh": "一种低矮的井下装运设备，铲起碎石后短距离运行，再卸入溜矿井、堆矿点或卡车。",
+    "en": "Load-Haul-Dump Loader",
+    "id": "lhd",
+    "zh": "铲运机"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "dump truck",
+      "mine truck",
+      "underground truck",
+      "矿卡",
+      "自卸卡车",
+      "井下卡车"
+    ],
+    "category": "production",
+    "defEn": "A heavy truck that carries ore or waste from the loading point to a stockpile, crusher, or waste dump, in open pits or up underground declines.",
+    "defZh": "把矿石或废石从装载点运到矿堆、破碎站或排土场的重型卡车，用于露天矿，也用于井下斜坡道运输。",
+    "en": "Haul Truck",
+    "id": "haul-truck",
+    "zh": "矿用卡车"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "ore stockpile",
+      "stockpile bay",
+      "矿石堆场",
+      "堆矿点",
+      "堆矿硐室"
+    ],
+    "category": "production",
+    "defEn": "A heap of ore or waste stored for later loading or processing.",
+    "defZh": "暂时堆存、等待装运或处理的矿石或废石堆。",
+    "en": "Stockpile",
+    "id": "stockpile",
+    "zh": "矿堆"
+  },
+  {
+    "abbr": "ROM",
+    "aliases": [
+      "run-of-mine ore",
+      "ROM ore",
+      "ROM pad",
+      "ROM stockpile",
+      "原矿石",
+      "原矿堆场"
+    ],
+    "category": "production",
+    "defEn": "Ore as it comes from the mine, before any crushing or processing. The area where it is tipped and blended ahead of the crusher is often called the ROM pad.",
+    "defZh": "从矿山采出、尚未经过破碎或选别的矿石。破碎站前用于卸矿和配矿的场地，现场常称为 ROM pad。",
+    "en": "Run of Mine",
+    "id": "rom",
+    "zh": "原矿"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "shaft hoisting",
+      "skip hoisting",
+      "winding",
+      "winder",
+      "竖井提升",
+      "箕斗提升",
+      "提升机"
+    ],
+    "category": "production",
+    "defEn": "Lifting ore, waste, people, or materials up a shaft with a winder, ropes, and a skip or cage.",
+    "defZh": "用提升机、钢丝绳和箕斗或罐笼，通过竖井提运矿石、废石、人员或材料。",
+    "en": "Hoisting",
+    "id": "hoisting",
+    "zh": "矿井提升"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "ventilation",
+      "primary ventilation",
+      "主通风",
+      "矿山通风"
+    ],
+    "category": "underground",
+    "defEn": "Moving fresh air through an underground mine to supply people and engines and to carry away dust, blast fumes, diesel exhaust, and heat.",
+    "defZh": "使新鲜空气流经井下，供人员呼吸和设备运转，并带走粉尘、炮烟、柴油尾气和热量。",
+    "en": "Mine Ventilation",
+    "id": "mine-ventilation",
+    "zh": "矿井通风"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "secondary ventilation",
+      "auxiliary fan",
+      "vent duct",
+      "vent bag",
+      "局扇通风",
+      "局部通风机",
+      "风筒"
+    ],
+    "category": "underground",
+    "defEn": "A fan and duct system that carries air from the main airflow into a dead-end heading, where it would not flow by itself.",
+    "defZh": "用局部通风机和风筒，把主风流中的空气送入独头掘进工作面的通风方式，因为空气不会自行流到那里。",
+    "en": "Auxiliary Ventilation",
+    "id": "auxiliary-ventilation",
+    "zh": "局部通风"
+  },
+  {
+    "abbr": "RAW",
+    "aliases": [
+      "return air",
+      "exhaust airway",
+      "return air rise",
+      "回风道",
+      "回风井",
+      "回风巷"
+    ],
+    "category": "underground",
+    "defEn": "An opening that carries used air, with its dust, fumes, and heat, away from the working areas and back to the surface.",
+    "defZh": "把含有粉尘、炮烟和热量的污风从作业区引出并排至地表的通道。",
+    "en": "Return Airway",
+    "id": "return-airway",
+    "zh": "回风巷道"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "gold ore",
+      "economic ore",
+      "金矿石"
+    ],
+    "category": "geology",
+    "defEn": "Rock containing enough valuable metal or mineral to be mined and processed at a profit. What counts as ore can change with prices and costs.",
+    "defZh": "有用金属或矿物含量足够高、开采和加工有利可图的岩石。价格和成本变化时，矿石的界定也会随之改变。",
+    "en": "Ore",
+    "id": "ore",
+    "zh": "矿石"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "waste",
+      "mullock",
+      "barren rock",
+      "无矿岩石"
+    ],
+    "category": "geology",
+    "defEn": "Rock that has to be moved to reach the ore but does not contain enough metal to be worth processing.",
+    "defZh": "为了采到矿石而必须挖除、但金属含量不值得加工的岩石。",
+    "en": "Waste Rock",
+    "id": "waste-rock",
+    "zh": "废石"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "ore body",
+      "lode",
+      "ore lens",
+      "ore zone",
+      "矿脉",
+      "金矿体"
+    ],
+    "category": "geology",
+    "defEn": "A continuous mass of rock containing ore, with a definable shape, size, and position in the ground.",
+    "defZh": "由矿石构成的连续岩体，在地下具有可以圈定的形状、大小和位置。",
+    "en": "Orebody",
+    "id": "orebody",
+    "zh": "矿体"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "ore grade",
+      "gold grade",
+      "grams per tonne",
+      "g/t",
+      "矿石品位",
+      "金品位"
+    ],
+    "category": "production",
+    "defEn": "The amount of valuable metal or mineral in a given mass of rock. Gold grade is usually given in grams per tonne.",
+    "defZh": "单位质量岩石中有用金属或矿物的含量。金的品位通常以克/吨表示。",
+    "en": "Grade",
+    "id": "grade",
+    "zh": "品位"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "dry bulk density",
+      "ore density",
+      "rock density",
+      "体积密度",
+      "体积质量",
+      "体重",
+      "矿石体重"
+    ],
+    "category": "geology",
+    "defEn": "The mass of a unit volume of rock in place, including its pores and cracks. It is used to turn the volume of an orebody into tonnes.",
+    "defZh": "单位体积原地岩石（包括孔隙和裂隙）的质量，用于把矿体体积换算成吨位。",
+    "en": "Bulk Density",
+    "id": "bulk-density",
+    "zh": "体积密度"
+  },
+  {
+    "abbr": "DD",
+    "aliases": [
+      "diamond core drilling",
+      "core drilling",
+      "drill core",
+      "岩芯钻探",
+      "金刚石岩芯钻探",
+      "岩芯"
+    ],
+    "category": "geology",
+    "defEn": "Drilling with a hollow, diamond-tipped bit that recovers a solid core of rock. The core is logged and sampled for geology, grade, and rock strength.",
+    "defZh": "用镶有金刚石的空心钻头钻进并取出岩芯的钻探方法。取出的岩芯用于编录和取样，以了解地质情况、品位和岩石强度。",
+    "en": "Diamond Drilling",
+    "id": "diamond-drilling",
+    "zh": "金刚石钻探"
+  },
+  {
+    "abbr": "GC",
+    "aliases": [
+      "grade control drilling",
+      "ore control",
+      "品位管理",
+      "品位控制钻探"
+    ],
+    "category": "production",
+    "defEn": "Close-spaced sampling, mapping, and modelling done during mining to decide which rock goes to the plant and which goes to waste.",
+    "defZh": "在开采过程中通过加密取样、编录和建模，确定哪些岩石送选矿厂、哪些作为废石处理的工作。",
+    "en": "Grade Control",
+    "id": "grade-control",
+    "zh": "品位控制"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "resource model",
+      "geological block model",
+      "3D block model",
+      "块段模型",
+      "资源模型",
+      "矿块模型"
+    ],
+    "category": "geology",
+    "defEn": "A computer model that divides the ground into small blocks and gives each one an estimated grade, density, and rock type. It is used for resource estimates and mine design.",
+    "defZh": "把地下岩体划分为许多小块，并为每一块赋予品位、密度和岩性等估计值的计算机模型，用于资源量估算和采矿设计。",
+    "en": "Block Model",
+    "id": "block-model",
+    "zh": "块体模型"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "reconciliation",
+      "grade reconciliation",
+      "mine to mill reconciliation",
+      "矿山对账",
+      "矿量品位对账",
+      "采选对账"
+    ],
+    "category": "production",
+    "defEn": "Comparing the tonnes, grade, and metal that were predicted with what was actually mined and processed. The differences are used to improve models and mining practice.",
+    "defZh": "把预测的矿石量、品位和金属量与实际采出和处理的结果进行比较，并利用其中的差异改进模型和采矿作业。",
+    "en": "Mine Reconciliation",
+    "id": "mine-reconciliation",
+    "zh": "生产对账"
+  },
+  {
+    "abbr": "JORC",
+    "aliases": [
+      "Australasian Code for Reporting of Exploration Results, Mineral Resources and Ore Reserves",
+      "JORC规范",
+      "JORC准则",
+      "JORC标准",
+      "澳大拉西亚勘查结果、矿产资源量与矿石储量报告规范"
+    ],
+    "category": "geology",
+    "defEn": "The Australasian code that sets minimum standards for publicly reporting Exploration Results, Mineral Resources, and Ore Reserves. It governs how results are reported, not whether a project is worth investing in.",
+    "defZh": "澳大拉西亚地区的矿业信息报告规范，规定了公开报告勘查结果、矿产资源量和矿石储量的最低标准。它约束的是如何报告，并不评价项目是否值得投资。",
+    "en": "JORC Code",
+    "id": "jorc-code",
+    "zh": "JORC 规范"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "mineral resources",
+      "resource estimate",
+      "JORC resource",
+      "资源量",
+      "矿产资源",
+      "资源量估算"
+    ],
+    "category": "geology",
+    "defEn": "A concentration of material in the ground with reasonable prospects of eventually being mined economically. It is reported as Inferred, Indicated, or Measured, in order of increasing geological confidence.",
+    "defZh": "赋存于地下、具有最终经济开采合理预期的矿产富集体。按地质可靠程度由低到高，分为推断、控制和探明三级。",
+    "en": "Mineral Resource",
+    "id": "mineral-resource",
+    "zh": "矿产资源量"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "inferred resource",
+      "inferred",
+      "推测的矿产资源量",
+      "推断的矿产资源量"
+    ],
+    "category": "geology",
+    "defEn": "The part of a Mineral Resource with the lowest geological confidence, estimated from limited evidence. It cannot be converted directly to an Ore Reserve.",
+    "defZh": "矿产资源量中地质可靠程度最低的部分，依据有限的地质证据估算，不能直接转换为矿石储量。",
+    "en": "Inferred Mineral Resource",
+    "id": "inferred-resource",
+    "zh": "推断资源量"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "indicated resource",
+      "indicated",
+      "标示的矿产资源量",
+      "控制的矿产资源量"
+    ],
+    "category": "geology",
+    "defEn": "The part of a Mineral Resource known well enough to support mine planning and an economic assessment. It has more confidence than Inferred but less than Measured.",
+    "defZh": "矿产资源量中认识程度足以支持矿山规划和经济评价的部分，可靠程度高于推断资源量、低于探明资源量。",
+    "en": "Indicated Mineral Resource",
+    "id": "indicated-resource",
+    "zh": "控制资源量"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "measured resource",
+      "measured",
+      "确定的矿产资源量",
+      "探明的矿产资源量"
+    ],
+    "category": "geology",
+    "defEn": "The part of a Mineral Resource with the highest geological confidence, known well enough to support detailed mine planning.",
+    "defZh": "矿产资源量中地质可靠程度最高的部分，其认识程度足以支持详细的矿山规划。",
+    "en": "Measured Mineral Resource",
+    "id": "measured-resource",
+    "zh": "探明资源量"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "ore reserves",
+      "mineral reserve",
+      "reserves",
+      "储量",
+      "可采储量",
+      "矿产储量"
+    ],
+    "category": "geology",
+    "defEn": "The part of a Measured or Indicated Mineral Resource that studies show can be mined economically, after allowing for dilution and mining losses.",
+    "defZh": "探明或控制资源量中，经研究证明可以经济开采的部分，并已考虑贫化和开采损失。",
+    "en": "Ore Reserve",
+    "id": "ore-reserve",
+    "zh": "矿石储量"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "probable reserve",
+      "probable ore reserves",
+      "可信的矿石储量",
+      "概略储量"
+    ],
+    "category": "geology",
+    "defEn": "The lower-confidence class of Ore Reserve. It normally comes from an Indicated Mineral Resource, and in some cases from a Measured one.",
+    "defZh": "矿石储量中可靠程度较低的一类，通常由控制资源量转换而来，某些情况下也可由探明资源量转换而来。",
+    "en": "Probable Ore Reserve",
+    "id": "probable-reserve",
+    "zh": "可信储量"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "proved reserve",
+      "proven reserve",
+      "proven ore reserve",
+      "证实的矿石储量"
+    ],
+    "category": "geology",
+    "defEn": "The highest-confidence class of Ore Reserve. It can come only from a Measured Mineral Resource.",
+    "defZh": "矿石储量中可靠程度最高的一类，只能由探明资源量转换而来。",
+    "en": "Proved Ore Reserve",
+    "id": "proved-reserve",
+    "zh": "证实储量"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "modifying factor",
+      "修正因素",
+      "可变因素"
+    ],
+    "category": "geology",
+    "defEn": "The practical matters considered when converting a Mineral Resource to an Ore Reserve, such as mining, processing, costs, prices, law, environment, and community.",
+    "defZh": "把矿产资源量转换为矿石储量时需要考虑的各种实际因素，如采矿、选冶、成本、价格、法律、环境和社区等。",
+    "en": "Modifying Factors",
+    "id": "modifying-factors",
+    "zh": "转换因素"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "JORC Competent Person",
+      "合资格人士",
+      "胜任人"
+    ],
+    "category": "geology",
+    "defEn": "Under the JORC Code, a qualified professional with relevant experience who belongs to a recognised professional body and takes responsibility for the reported estimates.",
+    "defZh": "JORC 规范中的专用称谓，指具有相关经验、属于认可的专业团体、并对所报告的估算结果负责的专业人员。",
+    "en": "Competent Person",
+    "id": "competent-person",
+    "zh": "合资格人"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "mill",
+      "concentrator",
+      "treatment plant",
+      "gold plant",
+      "mineral processing",
+      "选厂",
+      "选矿",
+      "选金厂"
+    ],
+    "category": "processing",
+    "defEn": "The facility where ore is crushed, ground, and treated to recover the valuable metal or mineral. On many sites it is simply called the mill.",
+    "defZh": "对矿石进行破碎、磨矿和选别处理，以回收有用金属或矿物的工厂。澳大利亚现场常简称为 mill。",
+    "en": "Processing Plant",
+    "id": "processing-plant",
+    "zh": "选矿厂"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "crusher",
+      "primary crusher",
+      "jaw crusher",
+      "cone crusher",
+      "碎矿",
+      "破碎机",
+      "颚式破碎机"
+    ],
+    "category": "processing",
+    "defEn": "The first stage of size reduction, in which crushers break large rocks into smaller pieces ready for grinding.",
+    "defZh": "减小矿石粒度的第一道工序，用破碎机把大块矿石破成小块，为磨矿做准备。",
+    "en": "Crushing",
+    "id": "crushing",
+    "zh": "破碎"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "milling",
+      "grinding circuit",
+      "comminution",
+      "grinding mill",
+      "磨矿作业",
+      "磨机",
+      "碎磨"
+    ],
+    "category": "processing",
+    "defEn": "Reducing crushed ore to fine particles in rotating mills, usually with water, so that the valuable minerals are exposed for recovery.",
+    "defZh": "在旋转的磨机中（通常加水）把破碎后的矿石磨成细颗粒，使有用矿物暴露出来，便于后续回收。",
+    "en": "Grinding",
+    "id": "grinding",
+    "zh": "磨矿"
+  },
+  {
+    "abbr": "SAG",
+    "aliases": [
+      "semi-autogenous grinding mill",
+      "semi-autogenous mill",
+      "半自磨",
+      "半自磨矿机"
+    ],
+    "category": "processing",
+    "defEn": "A large rotating mill that grinds ore using both the ore's own rocks and some added steel balls.",
+    "defZh": "一种大型旋转磨机，靠矿石自身的块体和加入的部分钢球共同磨碎矿石。",
+    "en": "SAG Mill",
+    "id": "sag-mill",
+    "zh": "半自磨机"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "ball milling",
+      "secondary mill",
+      "球磨",
+      "球磨矿机"
+    ],
+    "category": "processing",
+    "defEn": "A rotating mill partly filled with steel balls that tumble and grind ore to a fine size, often after a SAG mill.",
+    "defZh": "筒体内装有钢球的旋转磨机，靠钢球滚动和跌落把矿石磨细，常布置在半自磨机之后。",
+    "en": "Ball Mill",
+    "id": "ball-mill",
+    "zh": "球磨机"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "cyclone",
+      "cyclone cluster",
+      "classification cyclone",
+      "旋流器",
+      "分级旋流器"
+    ],
+    "category": "processing",
+    "defEn": "A cone-shaped device that spins slurry to separate coarse particles from fine ones. Coarse particles usually go back to the mill for more grinding.",
+    "defZh": "利用矿浆旋转产生的离心作用，把粗、细颗粒分开的锥形设备。粗颗粒通常返回磨机再磨。",
+    "en": "Hydrocyclone",
+    "id": "hydrocyclone",
+    "zh": "水力旋流器"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "pulp",
+      "ore slurry",
+      "mineral slurry",
+      "矿石浆体"
+    ],
+    "category": "processing",
+    "defEn": "A mixture of finely ground ore and water that can be pumped and stirred through the processing plant.",
+    "defZh": "磨细的矿石与水混合而成的浆体，可以在选矿厂内用泵输送和搅拌。",
+    "en": "Slurry",
+    "id": "slurry",
+    "zh": "矿浆"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "gravity recovery",
+      "gravity concentration",
+      "gravity circuit",
+      "gravity gold",
+      "重力选矿",
+      "重力选金"
+    ],
+    "category": "processing",
+    "defEn": "Recovering heavy minerals or coarse free gold by using the difference in density between them and the surrounding rock particles.",
+    "defZh": "利用密度差异，把较重的矿物或粗粒自然金与脉石颗粒分开的选矿方法。",
+    "en": "Gravity Separation",
+    "id": "gravity-separation",
+    "zh": "重选"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "flotation",
+      "flotation cell",
+      "泡沫浮选",
+      "浮选机"
+    ],
+    "category": "processing",
+    "defEn": "A process in which chosen minerals stick to air bubbles in a slurry and rise to the surface as a froth that can be collected.",
+    "defZh": "在矿浆中通入气泡，使目标矿物附着在气泡上并上浮形成泡沫，再加以收集的选矿方法。",
+    "en": "Froth Flotation",
+    "id": "froth-flotation",
+    "zh": "浮选"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "mineral concentrate",
+      "gold concentrate",
+      "flotation concentrate",
+      "精矿粉",
+      "金精矿"
+    ],
+    "category": "processing",
+    "defEn": "The product of processing in which the valuable mineral has been gathered into a much smaller mass of material.",
+    "defZh": "经选别后得到的产品，其中有用矿物被富集到少得多的物料中。",
+    "en": "Concentrate",
+    "id": "concentrate",
+    "zh": "精矿"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "cyanidation",
+      "gold leaching",
+      "cyanide leach",
+      "氰化",
+      "氰化法",
+      "氰化提金"
+    ],
+    "category": "processing",
+    "defEn": "Dissolving gold from ground ore with a dilute cyanide solution. Cyanide is highly toxic, so its use is tightly controlled.",
+    "defZh": "用稀氰化物溶液把磨细矿石中的金溶解出来的方法。氰化物有剧毒，其使用受到严格管控。",
+    "en": "Cyanide Leaching",
+    "id": "cyanide-leaching",
+    "zh": "氰化浸出"
+  },
+  {
+    "abbr": "CIL",
+    "aliases": [
+      "CIL circuit",
+      "CIL tank",
+      "carbon in leach",
+      "炭浸",
+      "炭浸工艺",
+      "碳浸法"
+    ],
+    "category": "processing",
+    "defEn": "A gold process in which leaching and adsorption onto activated carbon take place in the same tanks.",
+    "defZh": "一种提金工艺，金的浸出与活性炭吸附在同一组槽内同时进行。",
+    "en": "Carbon-in-Leach",
+    "id": "carbon-in-leach",
+    "zh": "炭浸法"
+  },
+  {
+    "abbr": "CIP",
+    "aliases": [
+      "CIP circuit",
+      "CIP tank",
+      "carbon in pulp",
+      "炭浆",
+      "炭浆工艺",
+      "碳浆法"
+    ],
+    "category": "processing",
+    "defEn": "A gold process in which the gold is leached first and then adsorbed onto activated carbon in a separate set of tanks.",
+    "defZh": "一种提金工艺，先浸出金，再在另一组槽内用活性炭吸附已溶解的金。",
+    "en": "Carbon-in-Pulp",
+    "id": "carbon-in-pulp",
+    "zh": "炭浆法"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "heap leach",
+      "heap leach pad",
+      "堆浸法",
+      "堆浸场"
+    ],
+    "category": "processing",
+    "defEn": "Trickling a leaching solution through a heap of ore on a lined pad and collecting the metal-bearing solution that drains out.",
+    "defZh": "把矿石堆放在铺有防渗衬层的场地上，喷淋浸出液，再收集流出的含金属溶液的方法。",
+    "en": "Heap Leaching",
+    "id": "heap-leaching",
+    "zh": "堆浸"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "carbon",
+      "loaded carbon",
+      "carbon adsorption",
+      "活性碳",
+      "载金炭",
+      "炭吸附"
+    ],
+    "category": "processing",
+    "defEn": "Very porous carbon granules that attract and hold dissolved gold. Once they carry gold, they are called loaded carbon.",
+    "defZh": "孔隙非常发达的炭粒，能吸附溶液中的金。吸附了金的活性炭称为载金炭。",
+    "en": "Activated Carbon",
+    "id": "activated-carbon",
+    "zh": "活性炭"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "carbon stripping",
+      "stripping circuit",
+      "desorption",
+      "elution circuit",
+      "洗脱",
+      "载金炭解吸",
+      "解吸作业"
+    ],
+    "category": "processing",
+    "defEn": "Washing gold off loaded carbon into a small volume of gold-rich solution, ready for electrowinning.",
+    "defZh": "把金从载金炭上洗脱下来，得到体积较小、含金浓度较高的溶液，供下一步电积使用。",
+    "en": "Elution",
+    "id": "elution",
+    "zh": "解吸"
+  },
+  {
+    "abbr": "EW",
+    "aliases": [
+      "electrowinning cell",
+      "electro-winning",
+      "电解沉积",
+      "电解提取",
+      "电积槽"
+    ],
+    "category": "processing",
+    "defEn": "Using an electric current to deposit dissolved metal from a solution onto metal plates or mesh.",
+    "defZh": "通入电流，使溶液中溶解的金属沉积到金属板或金属网上的过程。",
+    "en": "Electrowinning",
+    "id": "electrowinning",
+    "zh": "电积"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "dore",
+      "dore bar",
+      "doré bar",
+      "dore bullion",
+      "gold pour",
+      "粗金锭",
+      "合质金锭"
+    ],
+    "category": "processing",
+    "defEn": "An impure gold bar, usually containing some silver and other metals, poured at the mine site and sent to a refinery for purification.",
+    "defZh": "在矿山现场浇铸的不纯金锭，通常还含有银和其他金属，需送精炼厂进一步提纯。",
+    "en": "Doré",
+    "id": "dore",
+    "zh": "合质金"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "refractory ore",
+      "refractory gold",
+      "难处理金矿",
+      "难浸金矿石",
+      "难选冶金矿石"
+    ],
+    "category": "processing",
+    "defEn": "Ore from which ordinary cyanide leaching recovers gold poorly, often because the gold is locked inside sulphide minerals. It needs extra treatment first.",
+    "defZh": "用常规氰化浸出难以有效回收金的矿石，常见原因是金被包裹在硫化物矿物中，需要先做预处理。",
+    "en": "Refractory Gold Ore",
+    "id": "refractory-gold-ore",
+    "zh": "难处理金矿石"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "tailings thickener",
+      "thickening",
+      "paste thickener",
+      "浓缩机",
+      "浓密池",
+      "浓缩池"
+    ],
+    "category": "processing",
+    "defEn": "A large tank in which solids settle out of a slurry, leaving a thicker underflow and clearer water that can be reused.",
+    "defZh": "使矿浆中的固体颗粒沉降的大型槽体，底部排出较浓的矿浆，上部得到可回用的清水。",
+    "en": "Thickener",
+    "id": "thickener",
+    "zh": "浓密机"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "gold recovery",
+      "plant recovery",
+      "mill recovery",
+      "process recovery",
+      "选冶回收率",
+      "金回收率",
+      "选金回收率"
+    ],
+    "category": "processing",
+    "defEn": "The share of the metal in the ore fed to the plant that ends up in the final product. The rest is lost, mainly to tailings.",
+    "defZh": "进入选矿厂的矿石所含金属中，最终回收到产品里的比例。其余部分主要随尾矿损失。",
+    "en": "Metallurgical Recovery",
+    "id": "metallurgical-recovery",
+    "zh": "选矿回收率"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "mill head grade",
+      "feed grade",
+      "mill feed grade",
+      "入磨品位",
+      "给矿品位",
+      "入厂品位"
+    ],
+    "category": "processing",
+    "defEn": "The grade of the ore as it enters the processing plant. It reflects any dilution and blending that happened after mining.",
+    "defZh": "矿石进入选矿厂时的品位，其中已包含开采贫化和配矿的影响。",
+    "en": "Head Grade",
+    "id": "head-grade",
+    "zh": "入选品位"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "tails",
+      "mine tailings",
+      "tailings slurry",
+      "尾砂",
+      "尾矿浆"
+    ],
+    "category": "processing",
+    "defEn": "The finely ground rock, water, and leftover process chemicals that remain after the valuable metal has been recovered.",
+    "defZh": "回收有用金属之后剩余的物料，由磨细的岩石、水和残留的选矿药剂组成。",
+    "en": "Tailings",
+    "id": "tailings",
+    "zh": "尾矿"
+  },
+  {
+    "abbr": "TSF",
+    "aliases": [
+      "tailings facility",
+      "tailings impoundment",
+      "tailings pond",
+      "尾矿贮存设施",
+      "尾矿设施",
+      "尾矿池"
+    ],
+    "category": "processing",
+    "defEn": "The engineered area where tailings are stored, including the embankments, drainage, and monitoring that keep them contained.",
+    "defZh": "用于堆存尾矿的工程设施，包括保证尾矿不外泄的坝体、排水和监测系统。",
+    "en": "Tailings Storage Facility",
+    "id": "tailings-storage-facility",
+    "zh": "尾矿库"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "tailings embankment",
+      "TSF embankment",
+      "TSF wall",
+      "尾矿堤坝",
+      "尾矿坝体"
+    ],
+    "category": "processing",
+    "defEn": "The embankment that holds tailings and water inside a tailings storage facility. Its stability is checked and monitored throughout its life.",
+    "defZh": "在尾矿库中拦挡尾矿和水的坝体，在整个使用期内都需要检查和监测其稳定性。",
+    "en": "Tailings Dam",
+    "id": "tailings-dam",
+    "zh": "尾矿坝"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "dam freeboard",
+      "tailings freeboard",
+      "超高",
+      "坝体超高"
+    ],
+    "category": "processing",
+    "defEn": "The height kept clear between the water level in a dam or tailings facility and the lowest point of its crest. It leaves room for storms and waves.",
+    "defZh": "坝或尾矿库中水面与坝顶最低点之间预留的高度，用于应对暴雨和波浪。",
+    "en": "Freeboard",
+    "id": "freeboard",
+    "zh": "安全超高"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "static liquefaction",
+      "tailings liquefaction",
+      "soil liquefaction",
+      "尾矿液化",
+      "静态液化",
+      "砂土液化"
+    ],
+    "category": "processing",
+    "defEn": "A sudden loss of strength in loose, saturated soil or tailings, which makes the material flow like a liquid. It can be triggered by shaking or by a change in load or water pressure.",
+    "defZh": "松散且饱水的土或尾矿突然失去强度、像液体一样流动的现象，可由震动、荷载变化或水压变化引发。",
+    "en": "Liquefaction",
+    "id": "liquefaction",
+    "zh": "液化"
+  },
+  {
+    "abbr": "AMD",
+    "aliases": [
+      "acid and metalliferous drainage",
+      "acid rock drainage",
+      "ARD",
+      "acid drainage",
+      "矿山酸性废水",
+      "酸性废水",
+      "酸性矿井水"
+    ],
+    "category": "geology",
+    "defEn": "Acidic water, often carrying dissolved metals, that forms when sulphide minerals in exposed rock or tailings react with air and water.",
+    "defZh": "岩石或尾矿中的硫化物矿物暴露后，与空气和水反应形成的酸性水，常含有溶解的金属。",
+    "en": "Acid Mine Drainage",
+    "id": "acid-mine-drainage",
+    "zh": "酸性矿山排水"
+  },
+  {
+    "abbr": "PAF",
+    "aliases": [
+      "potentially acid forming",
+      "PAF waste",
+      "PAF rock",
+      "acid forming waste",
+      "潜在产酸",
+      "潜在产酸废石",
+      "产酸废石"
+    ],
+    "category": "geology",
+    "defEn": "Rock or mine waste that contains sulphide minerals and could produce acid once it is exposed to air and water. It is identified by testing and stored separately.",
+    "defZh": "含有硫化物矿物、暴露于空气和水后可能产酸的岩石或矿山废料，需通过试验识别，并分开堆存。",
+    "en": "Potentially Acid Forming Material",
+    "id": "potentially-acid-forming-material",
+    "zh": "潜在产酸岩石"
+  },
+  {
+    "abbr": "WRD",
+    "aliases": [
+      "waste dump",
+      "waste rock landform",
+      "waste landform",
+      "废石场",
+      "废石堆",
+      "废石堆场"
+    ],
+    "category": "openpit",
+    "defEn": "A planned landform where waste rock is placed. It is shaped and drained so that it stays stable and can be rehabilitated.",
+    "defZh": "按设计堆放废石的场地，通过控制外形和排水来保持稳定，并便于后期复垦。",
+    "en": "Waste Rock Dump",
+    "id": "waste-rock-dump",
+    "zh": "排土场"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "rehabilitation",
+      "mine reclamation",
+      "land rehabilitation",
+      "土地复垦",
+      "矿山生态修复",
+      "复垦"
+    ],
+    "category": "openpit",
+    "defEn": "Reshaping disturbed ground, replacing soil, and planting so that the land becomes safe, stable, and suitable for an agreed later use.",
+    "defZh": "对受采矿扰动的土地进行整形、覆土和种植，使其安全、稳定，并适合约定的后续用途。",
+    "en": "Mine Rehabilitation",
+    "id": "mine-rehabilitation",
+    "zh": "矿山复垦"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "closure",
+      "closure planning",
+      "decommissioning",
+      "闭矿",
+      "矿山关闭",
+      "闭坑"
+    ],
+    "category": "openpit",
+    "defEn": "The planned process of ending mining, removing or making safe the site's facilities, and completing rehabilitation. Planning starts well before mining stops.",
+    "defZh": "有计划地结束开采、拆除或安全处置现场设施并完成复垦的过程。相关规划在停采之前很早就要开始。",
+    "en": "Mine Closure",
+    "id": "mine-closure",
+    "zh": "矿山闭坑"
+  },
+  {
+    "abbr": "RCS",
+    "aliases": [
+      "silica dust",
+      "respirable silica",
+      "crystalline silica",
+      "可吸入结晶二氧化硅",
+      "矽尘",
+      "硅尘"
+    ],
+    "category": "production",
+    "defEn": "Silica dust so fine that it can reach deep into the lungs. It is produced when rock containing quartz is drilled, blasted, or crushed.",
+    "defZh": "细到可以深入肺部的二氧化硅粉尘，在对含石英的岩石进行凿岩、爆破或破碎时产生。",
+    "en": "Respirable Crystalline Silica",
+    "id": "respirable-crystalline-silica",
+    "zh": "呼吸性结晶二氧化硅"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "silica lung disease",
+      "硅肺",
+      "硅沉着病"
+    ],
+    "category": "production",
+    "defEn": "A lung disease caused by breathing in respirable crystalline silica, usually over a long period. Preventing exposure to the dust is the main protection.",
+    "defZh": "通常因长期吸入呼吸性结晶二氧化硅粉尘而引起的肺部疾病，防护的关键是避免接触粉尘。",
+    "en": "Silicosis",
+    "id": "silicosis",
+    "zh": "矽肺"
+  },
+  {
+    "abbr": "DPM",
+    "aliases": [
+      "diesel particulates",
+      "diesel exhaust",
+      "diesel fumes",
+      "柴油颗粒",
+      "柴油尾气",
+      "柴油机排放颗粒物"
+    ],
+    "category": "underground",
+    "defEn": "Very fine soot particles in diesel exhaust. Underground mines manage them with ventilation, engine maintenance, and exhaust filters.",
+    "defZh": "柴油尾气中非常细小的炭烟颗粒。井下通常通过通风、发动机维护和尾气过滤来控制。",
+    "en": "Diesel Particulate Matter",
+    "id": "diesel-particulate-matter",
+    "zh": "柴油颗粒物"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "heat load",
+      "heat exposure",
+      "working in heat",
+      "热负荷",
+      "高温作业"
+    ],
+    "category": "underground",
+    "defEn": "The load on the body when it cannot shed heat fast enough in hot, humid work. Deep or poorly ventilated underground areas raise the risk.",
+    "defZh": "在高温高湿环境中作业时，人体散热跟不上而承受的负担。深部或通风不良的井下区域风险更高。",
+    "en": "Heat Stress",
+    "id": "heat-stress",
+    "zh": "热应激"
+  },
+  {
+    "abbr": "PPE",
+    "aliases": [
+      "protective equipment",
+      "safety gear",
+      "个人防护装备",
+      "劳动防护用品",
+      "劳保用品"
+    ],
+    "category": "production",
+    "defEn": "Items a worker wears for protection, such as a hard hat, safety glasses, hearing protection, and a respirator. It is the last line of defence, after other controls.",
+    "defZh": "作业人员佩戴的防护用品，如安全帽、护目镜、护耳器和呼吸防护用品。它是其他控制措施之后的最后一道防线。",
+    "en": "Personal Protective Equipment",
+    "id": "ppe",
+    "zh": "个体防护装备"
+  },
+  {
+    "abbr": "JHA",
+    "aliases": [
+      "job safety analysis",
+      "JSA",
+      "JSEA",
+      "job safety and environmental analysis",
+      "工作危害分析",
+      "工作安全分析",
+      "作业安全分析"
+    ],
+    "category": "production",
+    "defEn": "Breaking a job into steps, finding the hazards in each step, and agreeing on controls before the work starts.",
+    "defZh": "在开工前把一项作业分解成若干步骤，逐步识别危害并确定控制措施的方法。",
+    "en": "Job Hazard Analysis",
+    "id": "job-hazard-analysis",
+    "zh": "作业危害分析"
+  },
+  {
+    "abbr": "",
+    "aliases": [
+      "energy isolation",
+      "lockout tagout",
+      "LOTO",
+      "lock out tag out",
+      "isolation and tagging",
+      "上锁挂牌",
+      "设备隔离",
+      "停电挂牌"
+    ],
+    "category": "production",
+    "defEn": "Cutting off and locking out every energy source, such as electricity, hydraulic pressure, or moving parts, before anyone works on equipment.",
+    "defZh": "在检修设备之前，切断并锁定所有能量来源（如电力、液压和运动部件）的安全措施。",
+    "en": "Isolation",
+    "id": "isolation",
+    "zh": "能量隔离"
+  },
+  {
+    "abbr": "SCSR",
+    "aliases": [
+      "self-rescuer",
+      "self rescuer",
+      "oxygen self-rescuer",
+      "隔绝式自救器",
+      "化学氧自救器",
+      "氧气自救器"
+    ],
+    "category": "underground",
+    "defEn": "A small breathing device carried underground that supplies its own oxygen for a limited time, so the wearer can reach a refuge or safe area through smoke or bad air.",
+    "defZh": "井下人员随身携带的小型呼吸装置，能在有限时间内自行供氧，帮助佩戴者穿过烟雾或有害气体，到达避难硐室或安全区域。",
+    "en": "Self-Contained Self-Rescuer",
+    "id": "self-rescuer",
+    "zh": "自救器"
   }
 ];
