@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (60 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (100 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -636,5 +636,583 @@ window.GLOSSARY_TERMS = [
     category: "production",
     defEn: "The proportion of planned or in-situ ore actually extracted and delivered from a stope or open pit bench during mining, typically tracked alongside dilution during mine reconciliation.",
     defZh: "采矿过程中实际采出并运出的矿石量占计划回采或原地矿石量的比例，常与贫化率一并用于矿山生产对账评估。"
+  },
+
+  // =========================================================================
+  // Batch 1 Expansion 2026-12-27 — Support, Monitoring & Mining Methods (40 terms)
+  // =========================================================================
+  {
+    "id": "ground-support",
+    "en": "Ground Support",
+    "abbr": "",
+    "aliases": [
+      "ground control",
+      "excavation support",
+      "地下支护",
+      "巷道支护"
+    ],
+    "zh": "围岩支护",
+    "category": "rockmass",
+    "defEn": "The system of elements installed in or on excavated rock to help an underground opening remain stable and safe for its intended service life.",
+    "defZh": "为使地下开挖空间在服务期内保持稳定与安全而在围岩中或岩面上设置的支护体系。"
+  },
+  {
+    "id": "ground-reinforcement",
+    "en": "Ground Reinforcement",
+    "abbr": "",
+    "aliases": [
+      "rock reinforcement",
+      "岩体加固",
+      "围岩补强"
+    ],
+    "zh": "围岩加固",
+    "category": "rockmass",
+    "defEn": "Measures, such as bolts and cables anchored within the rock mass, that improve the rock's own ability to carry load rather than merely holding loose rock at the surface.",
+    "defZh": "通过锚杆、锚索等锚固于岩体内部的构件，提高岩体自身承载能力的加固措施，区别于仅托住表面松动岩块的表面支护。"
+  },
+  {
+    "id": "primary-support",
+    "en": "Primary Support",
+    "abbr": "",
+    "aliases": [
+      "initial support",
+      "初期支护",
+      "初次支护"
+    ],
+    "zh": "一次支护",
+    "category": "rockmass",
+    "defEn": "Support installed soon after excavation to control early ground movement and provide immediate stability before any later support is added.",
+    "defZh": "开挖后较早施作的支护，用于控制围岩早期变形并提供即时稳定性，为后续支护创造条件。"
+  },
+  {
+    "id": "secondary-support",
+    "en": "Secondary Support",
+    "abbr": "",
+    "aliases": [
+      "final support",
+      "permanent support",
+      "二期支护",
+      "永久支护"
+    ],
+    "zh": "二次支护",
+    "category": "rockmass",
+    "defEn": "Additional or final support installed after primary support, where required, to provide longer-term stability or meet the excavation's service requirements.",
+    "defZh": "在一次支护之后根据需要增设或施作的最终支护，用于提供长期稳定性或满足开挖空间的服务要求。"
+  },
+  {
+    "id": "dynamic-support",
+    "en": "Dynamic Support",
+    "abbr": "",
+    "aliases": [
+      "dynamic ground support",
+      "动力支护",
+      "抗冲击支护"
+    ],
+    "zh": "抗动载支护",
+    "category": "rockmass",
+    "defEn": "A ground-support system designed to absorb energy and retain rock during rapid loading, such as that associated with seismic events or rockbursts.",
+    "defZh": "能够在微震或岩爆等快速动力加载过程中吸收能量并约束住岩体的支护体系。"
+  },
+  {
+    "id": "yielding-support",
+    "en": "Yielding Support",
+    "abbr": "",
+    "aliases": [
+      "yielding ground support",
+      "可缩性支护",
+      "让压支护系统"
+    ],
+    "zh": "让压支护",
+    "category": "rockmass",
+    "defEn": "Support that allows controlled deformation while continuing to carry load, used where ground movement would otherwise overload a rigid support system.",
+    "defZh": "在持续承载的同时允许围岩发生受控变形的支护形式，适用于刚性支护容易因地压变形而过载的围岩条件。"
+  },
+  {
+    "id": "mechanical-bolt",
+    "en": "Mechanical Bolt",
+    "abbr": "",
+    "aliases": [
+      "expansion-shell bolt",
+      "mechanical anchor bolt",
+      "胀壳式锚杆",
+      "机械锚固锚杆"
+    ],
+    "zh": "机械式锚杆",
+    "category": "rockmass",
+    "defEn": "A rock bolt anchored by a mechanical expansion device at the end of the borehole, allowing tension to be applied soon after installation.",
+    "defZh": "依靠孔底机械胀壳装置锚固的锚杆，安装后可较快施加预紧力。"
+  },
+  {
+    "id": "grouted-bolt",
+    "en": "Grouted Bolt",
+    "abbr": "",
+    "aliases": [
+      "cement-grouted bolt",
+      "fully grouted bolt",
+      "水泥注浆锚杆",
+      "全长注浆锚杆"
+    ],
+    "zh": "注浆锚杆",
+    "category": "rockmass",
+    "defEn": "A rock bolt bonded to the surrounding rock by grout placed in the borehole, transferring load along the bonded length of the bolt.",
+    "defZh": "通过孔内浆液与围岩黏结的锚杆，荷载沿杆体的黏结长度传递至围岩。"
+  },
+  {
+    "id": "yielding-bolt",
+    "en": "Yielding Bolt",
+    "abbr": "",
+    "aliases": [
+      "dynamic bolt",
+      "energy-absorbing bolt",
+      "吸能锚杆",
+      "动力锚杆"
+    ],
+    "zh": "让压锚杆",
+    "category": "rockmass",
+    "defEn": "A rock bolt designed to deform in a controlled way under large or dynamic ground movement while continuing to provide support.",
+    "defZh": "在围岩大变形或动力加载下能够受控变形、同时继续提供支护作用的锚杆。"
+  },
+  {
+    "id": "bearing-plate",
+    "en": "Bearing Plate",
+    "abbr": "",
+    "aliases": [
+      "face plate",
+      "bolt plate",
+      "托盘",
+      "垫板"
+    ],
+    "zh": "锚杆托盘",
+    "category": "rockmass",
+    "defEn": "A steel plate fitted against the rock surface under a bolt nut or head to spread the bolt load over a larger area of rock.",
+    "defZh": "安装在锚杆螺母或杆头下方并紧贴岩面的钢板，用于把锚杆荷载分散到更大范围的岩面上。"
+  },
+  {
+    "id": "fibre-reinforced-shotcrete",
+    "en": "Fibre-Reinforced Shotcrete",
+    "abbr": "",
+    "aliases": [
+      "fiber-reinforced shotcrete",
+      "fibrecrete",
+      "fibercrete",
+      "纤维喷砼",
+      "钢纤维喷射混凝土"
+    ],
+    "zh": "纤维喷射混凝土",
+    "category": "rockmass",
+    "defEn": "Shotcrete containing short fibres distributed through the mix to improve toughness and crack control after the concrete cracks.",
+    "defZh": "掺有短纤维的喷射混凝土，纤维分布于混凝土基体中，可提高开裂后的韧性与裂缝控制能力。"
+  },
+  {
+    "id": "steel-sets",
+    "en": "Steel Sets",
+    "abbr": "",
+    "aliases": [
+      "steel arch sets",
+      "steel support sets",
+      "钢支架",
+      "型钢拱架"
+    ],
+    "zh": "型钢支架",
+    "category": "rockmass",
+    "defEn": "Prefabricated steel frames erected in an excavation to provide immediate structural support, commonly where ground conditions are poor.",
+    "defZh": "在地下开挖空间内架设的预制钢质框架，可提供即时结构支护，常用于围岩条件较差的地段。"
+  },
+  {
+    "id": "lattice-girder",
+    "en": "Lattice Girder",
+    "abbr": "",
+    "aliases": [
+      "lattice arch",
+      "格栅拱架",
+      "钢筋格栅"
+    ],
+    "zh": "格栅钢架",
+    "category": "rockmass",
+    "defEn": "A lightweight steel framework made from bars welded into a lattice, erected against the excavation profile and commonly embedded in shotcrete.",
+    "defZh": "由钢筋焊接成格栅状的轻型钢架，沿开挖轮廓架设，通常与喷射混凝土结合形成支护结构。"
+  },
+  {
+    "id": "support-pattern",
+    "en": "Support Pattern",
+    "abbr": "",
+    "aliases": [
+      "ground support pattern",
+      "support layout",
+      "支护型式",
+      "支护布置型式"
+    ],
+    "zh": "支护布置",
+    "category": "rockmass",
+    "defEn": "The planned arrangement of support elements, such as bolts, mesh, and shotcrete, including their types and spacing for a given excavation and ground condition.",
+    "defZh": "针对特定开挖空间与围岩条件，对锚杆、金属网、喷射混凝土等支护构件的类型与间距所作的组合布置。"
+  },
+  {
+    "id": "invert",
+    "en": "Invert",
+    "abbr": "",
+    "aliases": [
+      "invert arch",
+      "floor arch",
+      "底拱",
+      "反拱"
+    ],
+    "zh": "仰拱",
+    "category": "rockmass",
+    "defEn": "The curved or arched floor structure of a tunnel or excavation, forming the lower part of a closed support ring where one is required.",
+    "defZh": "隧洞或地下开挖空间底部的弧形结构，在需要闭合支护环时构成支护环的下部。"
+  },
+  {
+    "id": "pull-test",
+    "en": "Pull Test",
+    "abbr": "",
+    "aliases": [
+      "bolt pull test",
+      "pull-out test",
+      "拉拔试验",
+      "锚杆拉拔"
+    ],
+    "zh": "锚杆拉拔试验",
+    "category": "rockmass",
+    "defEn": "A field test in which tensile load is applied to an installed bolt or cable to check its anchorage and load-displacement behaviour.",
+    "defZh": "对已安装锚杆或锚索施加拉力，以检验其锚固性能及荷载—位移特性的现场试验。"
+  },
+  {
+    "id": "convergence-monitoring",
+    "en": "Convergence Monitoring",
+    "abbr": "",
+    "aliases": [
+      "convergence measurement",
+      "tunnel convergence",
+      "收敛量测",
+      "巷道收敛监测"
+    ],
+    "zh": "收敛监测",
+    "category": "rockmass",
+    "defEn": "Repeated measurement of the distance between points on opposite sides of an excavation to track how much the opening is closing over time.",
+    "defZh": "反复量测地下开挖空间相对两侧测点之间的距离，以跟踪巷道或硐室随时间发生的收敛变形。"
+  },
+  {
+    "id": "extensometer",
+    "en": "Extensometer",
+    "abbr": "",
+    "aliases": [
+      "borehole extensometer",
+      "MPBX",
+      "多点位移计",
+      "钻孔伸长计"
+    ],
+    "zh": "多点位移计",
+    "category": "rockmass",
+    "defEn": "An instrument installed in a borehole to measure displacement at one or more depths within the rock mass relative to a reference point.",
+    "defZh": "安装在钻孔内、用于量测岩体不同深度处相对于参考点位移的监测仪器。"
+  },
+  {
+    "id": "microseismic-monitoring",
+    "en": "Microseismic Monitoring",
+    "abbr": "",
+    "aliases": [
+      "seismic monitoring",
+      "microseismic system",
+      "微震监测系统",
+      "地震监测"
+    ],
+    "zh": "微震监测",
+    "category": "rockmass",
+    "defEn": "The use of sensors to detect and locate small seismic events in rock, helping identify where and when mining-induced rock fracturing is occurring.",
+    "defZh": "利用传感器探测并定位岩体中的小型地震事件，以识别采矿诱发岩体破裂发生的位置和时间。"
+  },
+  {
+    "id": "stress-measurement",
+    "en": "Stress Measurement",
+    "abbr": "",
+    "aliases": [
+      "in-situ stress measurement",
+      "rock stress measurement",
+      "原岩应力测量",
+      "地应力测试"
+    ],
+    "zh": "地应力测量",
+    "category": "rockmass",
+    "defEn": "Field or laboratory-based methods used to estimate the magnitude and direction of stresses acting in a rock mass before or during mining.",
+    "defZh": "用于估算采矿前或采矿过程中岩体内部应力大小与方向的现场或室内测试方法。"
+  },
+  {
+    "id": "sublevel-open-stoping",
+    "en": "Sublevel Open Stoping",
+    "abbr": "SLOS",
+    "aliases": [
+      "sublevel stoping",
+      "分段空场采矿法"
+    ],
+    "zh": "分段空场法",
+    "category": "underground",
+    "defEn": "An underground method in which ore is drilled and blasted from sublevels into an open stope, then loaded from drawpoints at the stope base.",
+    "defZh": "在分段巷道中凿岩爆破、使矿石落入空场采场，再从采场底部出矿口装运的地下采矿方法。"
+  },
+  {
+    "id": "longhole-open-stoping",
+    "en": "Longhole Open Stoping",
+    "abbr": "",
+    "aliases": [
+      "longhole stoping",
+      "深孔空场采矿法",
+      "中深孔空场法"
+    ],
+    "zh": "深孔空场法",
+    "category": "underground",
+    "defEn": "An open-stoping method using long production drill holes to blast ore into a stope void, commonly with loading from a lower level or drawpoints.",
+    "defZh": "采用深孔凿岩爆破使矿石落入采场空区的空场采矿方法，通常从下部中段或出矿口装运矿石。"
+  },
+  {
+    "id": "cut-and-fill-mining",
+    "en": "Cut-and-Fill Mining",
+    "abbr": "",
+    "aliases": [
+      "cut and fill",
+      "上向分层充填法",
+      "分层充填法"
+    ],
+    "zh": "充填采矿法",
+    "category": "underground",
+    "defEn": "A mining method in which ore is extracted in successive slices and the mined-out space is backfilled, providing both ground support and a working floor for the next slice.",
+    "defZh": "分层回采矿石并将采空区充填的采矿方法，充填体既支撑围岩，也为下一分层作业提供工作平台。"
+  },
+  {
+    "id": "drift-and-fill-mining",
+    "en": "Drift-and-Fill Mining",
+    "abbr": "",
+    "aliases": [
+      "drift and fill",
+      "进路式充填法"
+    ],
+    "zh": "进路充填法",
+    "category": "underground",
+    "defEn": "A cut-and-fill variant in which ore is mined in a series of parallel drifts that are backfilled before adjacent drifts are extracted.",
+    "defZh": "充填采矿法的一种形式，先回采一系列平行进路并充填，再回采相邻进路中的矿石。"
+  },
+  {
+    "id": "room-and-pillar-mining",
+    "en": "Room-and-Pillar Mining",
+    "abbr": "",
+    "aliases": [
+      "room and pillar",
+      "房柱法"
+    ],
+    "zh": "房柱采矿法",
+    "category": "underground",
+    "defEn": "A method for relatively flat-lying orebodies in which rooms are excavated while pillars of ore or rock are left in place to support the roof.",
+    "defZh": "适用于缓倾斜矿体的采矿方法，开挖矿房的同时留设矿柱或岩柱支撑顶板。"
+  },
+  {
+    "id": "block-caving",
+    "en": "Block Caving",
+    "abbr": "",
+    "aliases": [
+      "block cave mining",
+      "块体崩落法",
+      "自然崩落采矿法"
+    ],
+    "zh": "自然崩落法",
+    "category": "underground",
+    "defEn": "A bulk underground method in which a large orebody is undercut so that it progressively fractures and caves under gravity and stress, with broken ore drawn from below.",
+    "defZh": "通过底部拉底使大体积矿体在重力与地应力作用下逐步破裂、崩落，并从下方放出崩落矿石的大规模地下采矿方法。"
+  },
+  {
+    "id": "sublevel-caving",
+    "en": "Sublevel Caving",
+    "abbr": "",
+    "aliases": [
+      "SLC",
+      "分段崩落采矿法"
+    ],
+    "zh": "分段崩落法",
+    "category": "underground",
+    "defEn": "A method in which ore is blasted from sublevels and drawn from below while overlying waste rock caves and follows the ore down.",
+    "defZh": "在分段巷道中爆破矿石并从下方放矿，同时使上覆废石随之崩落的采矿方法。"
+  },
+  {
+    "id": "panel-caving",
+    "en": "Panel Caving",
+    "abbr": "",
+    "aliases": [
+      "panel cave mining",
+      "盘区崩落采矿法"
+    ],
+    "zh": "盘区崩落法",
+    "category": "underground",
+    "defEn": "A caving method in which an orebody is divided into panels that are undercut and caved in sequence rather than as one whole block.",
+    "defZh": "将矿体划分为若干盘区并依次拉底、崩落的采矿方法，而不是将整个矿块一次性崩落。"
+  },
+  {
+    "id": "shrinkage-stoping",
+    "en": "Shrinkage Stoping",
+    "abbr": "",
+    "aliases": [
+      "shrinkage mining",
+      "留矿采矿法"
+    ],
+    "zh": "留矿法",
+    "category": "underground",
+    "defEn": "A method for steeply dipping orebodies in which broken ore is temporarily left in the stope to support the walls and provide a working platform, then drawn off as mining advances.",
+    "defZh": "适用于急倾斜矿体的采矿方法，将爆落矿石暂时留在采场内支撑两帮并作为作业平台，随回采推进再逐步放出。"
+  },
+  {
+    "id": "vertical-crater-retreat",
+    "en": "Vertical Crater Retreat",
+    "abbr": "VCR",
+    "aliases": [
+      "VCR mining",
+      "VCR法"
+    ],
+    "zh": "垂直深孔后退式采矿法",
+    "category": "underground",
+    "defEn": "A longhole stoping method in which large-diameter vertical holes are charged and blasted in stages from the bottom upward as mining retreats.",
+    "defZh": "采用大直径垂直深孔、分段装药并自下而上爆破回采的深孔空场采矿方法。"
+  },
+  {
+    "id": "longwall-mining",
+    "en": "Longwall Mining",
+    "abbr": "",
+    "aliases": [
+      "longwall",
+      "长壁采煤法",
+      "长壁工作面"
+    ],
+    "zh": "长壁开采",
+    "category": "underground",
+    "defEn": "A method, most commonly used in coal mining, in which a long face is advanced through a seam while roof supports move with the face and the area behind is allowed to cave or is filled.",
+    "defZh": "主要用于煤矿开采的方法，沿煤层推进长工作面，支架随工作面移动，采空区顶板随之垮落或充填。"
+  },
+  {
+    "id": "stope-sequencing",
+    "en": "Stope Sequencing",
+    "abbr": "",
+    "aliases": [
+      "mining sequence",
+      "extraction sequence",
+      "回采顺序",
+      "开采顺序"
+    ],
+    "zh": "采场回采顺序",
+    "category": "underground",
+    "defEn": "The planned order in which stopes are mined and backfilled, arranged to manage ground stability, production continuity, and access.",
+    "defZh": "采场回采与充填的计划顺序，其安排需兼顾围岩稳定、生产连续性和作业通道。"
+  },
+  {
+    "id": "primary-stope",
+    "en": "Primary Stope",
+    "abbr": "",
+    "aliases": [
+      "primary extraction stope",
+      "一次采场"
+    ],
+    "zh": "一期采场",
+    "category": "underground",
+    "defEn": "A stope mined in the first stage of an extraction sequence, commonly leaving pillars or unmined blocks between primary stopes for later recovery.",
+    "defZh": "在回采顺序第一阶段开采的采场，通常在一期采场之间留设矿柱或未采矿块供后期回采。"
+  },
+  {
+    "id": "secondary-stope",
+    "en": "Secondary Stope",
+    "abbr": "",
+    "aliases": [
+      "secondary extraction stope",
+      "二次采场"
+    ],
+    "zh": "二期采场",
+    "category": "underground",
+    "defEn": "A stope mined after adjacent primary stopes have been extracted and, where the method requires it, backfilled.",
+    "defZh": "在相邻一期采场回采完成、并在采矿方法要求时完成充填之后再开采的采场。"
+  },
+  {
+    "id": "retreat-mining",
+    "en": "Retreat Mining",
+    "abbr": "",
+    "aliases": [
+      "retreating method",
+      "后退式回采"
+    ],
+    "zh": "后退式开采",
+    "category": "underground",
+    "defEn": "Mining that progresses back toward the main access or shaft, so that worked-out areas are left behind the advancing production front.",
+    "defZh": "回采方向逐步退向主运输通道或井筒的开采方式，采空区留在生产前锋之后。"
+  },
+  {
+    "id": "mine-development",
+    "en": "Mine Development",
+    "abbr": "",
+    "aliases": [
+      "development mining",
+      "underground development",
+      "井巷开拓",
+      "矿山开拓与采准",
+      "采准工程"
+    ],
+    "zh": "矿山开拓",
+    "category": "underground",
+    "defEn": "Excavation of shafts, declines, levels, and other openings needed to access an orebody and prepare it for production.",
+    "defZh": "为进入矿体并为生产做准备而掘进竖井、斜坡道、中段巷道及其他井巷工程的工作。"
+  },
+  {
+    "id": "heading",
+    "en": "Heading",
+    "abbr": "",
+    "aliases": [
+      "development heading",
+      "tunnel heading",
+      "巷道掘进面",
+      "掘进面"
+    ],
+    "zh": "掘进工作面",
+    "category": "underground",
+    "defEn": "The advancing end of an underground tunnel or drift where drilling, blasting, mucking, and support installation take place.",
+    "defZh": "地下巷道向前推进的端部工作面，在此进行凿岩、爆破、出渣和支护安装等作业。"
+  },
+  {
+    "id": "level",
+    "en": "Level",
+    "abbr": "",
+    "aliases": [
+      "mine level",
+      "main level",
+      "开采中段",
+      "水平中段"
+    ],
+    "zh": "中段",
+    "category": "underground",
+    "defEn": "A main horizontal horizon in an underground mine, typically containing access, haulage, ventilation, and service openings at a given elevation.",
+    "defZh": "地下矿山的主要水平开采层位，通常在同一标高布置运输、通风、行人及辅助硐室等巷道。"
+  },
+  {
+    "id": "refuge-chamber",
+    "en": "Refuge Chamber",
+    "abbr": "",
+    "aliases": [
+      "refuge bay",
+      "mine refuge",
+      "避险硐室",
+      "井下避难所"
+    ],
+    "zh": "避难硐室",
+    "category": "underground",
+    "defEn": "A protected underground space where workers can shelter during an emergency while awaiting rescue or safe evacuation.",
+    "defZh": "井下设置的受保护空间，供作业人员在紧急情况下避险并等待救援或安全撤离。"
+  },
+  {
+    "id": "fall-of-ground",
+    "en": "Fall of Ground",
+    "abbr": "",
+    "aliases": [
+      "ground fall",
+      "roof fall",
+      "冒顶",
+      "片帮",
+      "地压冒落"
+    ],
+    "zh": "冒顶片帮",
+    "category": "underground",
+    "defEn": "The unintended collapse or detachment of rock in an underground excavation, most commonly from the roof, but sometimes also from the walls or shoulders, often associated with ground-support failure.",
+    "defZh": "地下开挖空间岩体发生非计划垮落或脱落的现象，以顶板冒落为主，有时也发生在两帮或肩部，常与支护失效有关。"
   }
 ];
