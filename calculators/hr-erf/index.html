@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang</title>
+  <meta name="description" content="Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed stope surface with live 5-degree ray casting and ERF heatmap visualization.">
+  <link rel="canonical" href="https://zhialexyang.com/calculators/hr-erf/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhialexyang.com/calculators/hr-erf/">
+  <meta property="og:title" content="Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang">
+  <meta property="og:description" content="Explore Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed surface with interactive ray casting and heatmap visualization.">
+  <meta property="og:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Explore Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed surface.">
+  <meta name="twitter:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/calculator-hr-erf.css">
+</head>
+<body data-title-key="meta.title.calcHrErf" data-desc-key="meta.desc.calcHrErf">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+          <a class="nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+      <a class="mobile-nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Intro -->
+    <section class="page-intro calc-intro">
+      <div class="container">
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="calc.intro.kicker">Interactive Calculator · Stope Geometry</div>
+          <h1 class="page-title" data-i18n="calc.intro.title">HR / ERF Calculator</h1>
+          <p class="page-lead" data-i18n="calc.intro.lead">
+            Compare Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed surface with live 5° ray casting and spatial ERF mapping.
+          </p>
+        </div>
+
+        <!-- Prominent Educational Disclaimer -->
+        <div class="calc-disclaimer" role="note" aria-label="Educational disclaimer">
+          <svg class="calc-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+          </svg>
+          <p class="calc-disclaimer-text" data-i18n="calc.disclaimer">
+            Schematic educational tool only — not for design.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Interactive Calculator Workspace -->
+    <section class="section calc-workspace-section" aria-labelledby="workspace-heading">
+      <div class="container">
+        <h2 id="workspace-heading" class="sr-only" data-i18n="calc.workspace.heading">Interactive HR and ERF Calculator</h2>
+
+        <div class="calc-grid">
+          <!-- Left Column: Inputs & HR Summary -->
+          <div class="calc-sidebar">
+            <!-- Dimensions Input Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="calc.inputs.header">Exposed Rectangular Surface</span>
+                <span class="spec-status">
+                  <span class="spec-dot" aria-hidden="true"></span>
+                  <span data-i18n="calc.inputs.range">1–200 m</span>
+                </span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Quick Presets -->
+                <div class="preset-bar">
+                  <span class="preset-label" data-i18n="calc.inputs.presets">Examples</span>
+                  <div class="preset-chips" role="group" aria-label="Dimension examples" data-i18n-aria="calc.inputs.presetsAria">
+                    <button type="button" class="preset-chip" data-preset-l="20" data-preset-w="20">20 × 20</button>
+                    <button type="button" class="preset-chip is-active" data-preset-l="30" data-preset-w="20">30 × 20</button>
+                    <button type="button" class="preset-chip" data-preset-l="100" data-preset-w="20">100 × 20</button>
+                    <button type="button" class="preset-chip" data-preset-l="40" data-preset-w="40">40 × 40</button>
+                  </div>
+                </div>
+
+                <!-- Length L -->
+                <div class="control-group" id="group-length">
+                  <div class="control-top">
+                    <label class="control-label" for="input-length" data-i18n="calc.inputs.lengthLabel">Length (L)</label>
+                    <div class="num-input-wrap">
+                      <input
+                        type="text"
+                        id="input-length"
+                        class="num-input"
+                        inputmode="decimal"
+                        autocomplete="off"
+                        spellcheck="false"
+                        value="30"
+                        aria-describedby="error-length"
+                      >
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input
+                    type="range"
+                    id="slider-length"
+                    class="range-slider"
+                    min="1"
+                    max="200"
+                    step="1"
+                    value="30"
+                    aria-label="Length slider in metres"
+                    data-i18n-aria="calc.inputs.lengthSliderAria"
+                  >
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>1 m</span>
+                    <span>100 m</span>
+                    <span>200 m</span>
+                  </div>
+                  <p id="error-length" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Width W -->
+                <div class="control-group" id="group-width">
+                  <div class="control-top">
+                    <label class="control-label" for="input-width" data-i18n="calc.inputs.widthLabel">Width (W)</label>
+                    <div class="num-input-wrap">
+                      <input
+                        type="text"
+                        id="input-width"
+                        class="num-input"
+                        inputmode="decimal"
+                        autocomplete="off"
+                        spellcheck="false"
+                        value="20"
+                        aria-describedby="error-width"
+                      >
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input
+                    type="range"
+                    id="slider-width"
+                    class="range-slider"
+                    min="1"
+                    max="200"
+                    step="1"
+                    value="20"
+                    aria-label="Width slider in metres"
+                    data-i18n-aria="calc.inputs.widthSliderAria"
+                  >
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>1 m</span>
+                    <span>100 m</span>
+                    <span>200 m</span>
+                  </div>
+                  <p id="error-width" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- HR Output Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="calc.hr.header">Hydraulic Radius (HR)</span>
+                <span class="formula-tag">HR = L·W / [2(L+W)]</span>
+              </div>
+
+              <div class="calc-card-body">
+                <div class="hr-primary-row">
+                  <div>
+                    <div class="metric-label" data-i18n="calc.hr.label">Hydraulic Radius (HR)</div>
+                    <div class="metric-sub" data-i18n="calc.hr.sub">Area / Perimeter</div>
+                  </div>
+                  <div class="metric-value metric-value-gold" id="out-hr">6.00 m</div>
+                </div>
+
+                <div class="sub-metrics-grid">
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="calc.metrics.area">Area (A)</span>
+                    <span class="sub-metric-val" id="out-area">600.00 m²</span>
+                  </div>
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="calc.metrics.perimeter">Perimeter (P)</span>
+                    <span class="sub-metric-val" id="out-perimeter">100.00 m</span>
+                  </div>
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="calc.metrics.aspect">Aspect Ratio</span>
+                    <span class="sub-metric-val" id="out-aspect">1.50 : 1</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Plan View Canvas -->
+          <div class="calc-card diagram-card">
+            <div class="diagram-header">
+              <div class="diagram-title-wrap">
+                <span class="diagram-title" id="diagram-mode-title" data-i18n="calc.diagram.titleRays">Plan View — Ray-Casting ERF</span>
+                <span class="diagram-meta-pill" id="diagram-scale-note" hidden></span>
+              </div>
+
+              <div class="diagram-actions">
+                <button
+                  type="button"
+                  id="btn-center-point"
+                  class="tool-btn"
+                  data-i18n="calc.diagram.centerBtn"
+                >Center</button>
+
+                <button
+                  type="button"
+                  id="heatmap-toggle"
+                  class="heatmap-switch"
+                  role="switch"
+                  aria-checked="false"
+                >
+                  <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+                  <span data-i18n="calc.diagram.heatmapLabel">Heatmap</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="canvas-stage">
+              <canvas
+                id="plan-canvas"
+                class="plan-canvas"
+                tabindex="0"
+                role="application"
+                aria-label="Interactive plan view of rectangular exposed surface. Drag the point or use Arrow keys to inspect ERF."
+                data-i18n-aria="calc.diagram.canvasAria"
+              ></canvas>
+            </div>
+
+            <!-- Heatmap Color Legend (Visible when Heatmap is ON) -->
+            <div id="heatmap-legend" class="heatmap-legend is-hidden" aria-live="polite">
+              <div class="legend-top">
+                <span class="legend-title" data-i18n="calc.heatmap.legendTitle">ERF Color Scale (m)</span>
+                <span class="legend-note" data-i18n="calc.heatmap.legendNote">Darkest at boundary · Brightest at center</span>
+              </div>
+              <div class="legend-bar" aria-hidden="true"></div>
+              <div class="legend-ticks">
+                <span id="legend-min">Min: 0.00 m</span>
+                <span id="legend-mid">3.27 m</span>
+                <span id="legend-max">Max: 6.53 m</span>
+              </div>
+            </div>
+
+            <!-- Live Draggable Point HUD -->
+            <div class="probe-hud" aria-live="polite">
+              <div class="probe-item">
+                <div class="probe-label-row">
+                  <span class="probe-label" data-i18n="calc.probe.coords">Coordinates (x, y)</span>
+                  <span class="probe-badge" id="probe-pos-badge" data-i18n="calc.probe.atCenter">Center</span>
+                </div>
+                <div class="probe-val" id="out-coords">x = 15.00 m, y = 10.00 m</div>
+              </div>
+
+              <div class="probe-item probe-item-highlight">
+                <span class="probe-label" data-i18n="calc.probe.erf">Point ERF (n = 72, Δθ = 5°)</span>
+                <div class="probe-val probe-val-gold" id="out-point-erf">6.53 m</div>
+              </div>
+
+              <div class="probe-item probe-item-formula">
+                <span class="probe-label" data-i18n="calc.probe.formulaLabel">Ray-Casting Formula</span>
+                <div class="probe-formula">ERF = 0.5 / [ (1/72) Σ (1 / r<sub>θ</sub>) ]</div>
+              </div>
+            </div>
+
+            <div class="diagram-hint" data-i18n="calc.diagram.hint">
+              Drag the gold point (mouse or touch), tap inside the rectangle, or focus the view and press Arrow keys (hold Shift for fine steps; Home to center).
+            </div>
+          </div>
+        </div>
+
+        <!-- RF vs HR Side-by-Side Comparison Panel -->
+        <div class="calc-card comparison-card" aria-labelledby="compare-heading">
+          <div class="spec-card-header">
+            <span id="compare-heading" data-i18n="calc.compare.header">Radius Factor (RF) vs. Hydraulic Radius (HR)</span>
+            <span class="compare-delta-pill" id="out-diff-pill">RF − HR = +0.53 m (+8.9%)</span>
+          </div>
+
+          <div class="comparison-body">
+            <div class="compare-columns">
+              <div class="compare-metric-box">
+                <div class="compare-box-top">
+                  <span class="compare-code">HR</span>
+                  <span class="compare-name" data-i18n="calc.compare.hrName">Hydraulic Radius</span>
+                </div>
+                <div class="compare-number" id="out-compare-hr">6.00 m</div>
+                <div class="compare-bar-track" aria-hidden="true">
+                  <div class="compare-bar compare-bar-hr" id="bar-hr" style="width: 92%;"></div>
+                </div>
+                <p class="compare-caption" data-i18n="calc.compare.hrDesc">Global surface value: Area / Perimeter</p>
+              </div>
+
+              <div class="compare-metric-box compare-metric-rf">
+                <div class="compare-box-top">
+                  <span class="compare-code compare-code-gold">RF</span>
+                  <span class="compare-name" data-i18n="calc.compare.rfName">Center ERF (Radius Factor)</span>
+                </div>
+                <div class="compare-number compare-number-gold" id="out-compare-rf">6.53 m</div>
+                <div class="compare-bar-track" aria-hidden="true">
+                  <div class="compare-bar compare-bar-rf" id="bar-rf" style="width: 100%;"></div>
+                </div>
+                <p class="compare-caption" data-i18n="calc.compare.rfDesc">Maximum ERF at rectangle center (L/2, W/2)</p>
+              </div>
+            </div>
+
+            <div class="compare-insight">
+              <p class="compare-live-note" id="out-compare-live"></p>
+              <p class="compare-static-note" data-i18n="calc.compare.explanation">
+                Center ERF (Radius Factor, RF) and Hydraulic Radius (HR) are similar in magnitude for compact rectangles, but they are not equal. As aspect ratio increases, the gap becomes more pronounced: for near-square surfaces RF is slightly larger than HR, whereas for long slender surfaces (such as 100 × 20 m) RF becomes smaller than HR because HR approaches W/2 while RF approaches approximately 0.39 W.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bilingual Educational Explanations -->
+    <section class="section" aria-labelledby="concepts-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="calc.guide.kicker">Concept Guide</div>
+            <h2 id="concepts-heading" class="section-title" data-i18n="calc.guide.title">Understanding HR, ERF &amp; RF</h2>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card">
+            <div class="guide-num">01 / HR</div>
+            <h3 class="guide-title" data-i18n="calc.guide.hrTitle">Hydraulic Radius (HR) &amp; Diminishing Returns</h3>
+            <p class="guide-text" data-i18n="calc.guide.hrP1">
+              Hydraulic Radius (HR) measures the overall geometry of a regular exposed surface by dividing its area by its perimeter: HR = L × W / [2(L + W)], expressed in metres.
+            </p>
+            <p class="guide-text" data-i18n="calc.guide.hrP2">
+              If the shorter span W is kept fixed and the longer span L is stretched further and further, HR exhibits clear diminishing returns and asymptotically approaches W / 2 — because the nearby abutments along the short span dominate the exposed wall geometry once L is already much longer than W.
+            </p>
+          </article>
+
+          <article class="guide-card">
+            <div class="guide-num">02 / ERF</div>
+            <h3 class="guide-title" data-i18n="calc.guide.erfTitle">Effective Radius Factor (ERF)</h3>
+            <p class="guide-text" data-i18n="calc.guide.erfP1">
+              Proposed by Milne, Pakalnis &amp; Lunder (1996), Effective Radius Factor (ERF) evaluates local surface geometry at any chosen point by casting rays at fixed angular steps (here every 5°, n = 72) to the surrounding boundaries: ERF = 0.5 / [(1/n) Σ (1/rθ)].
+            </p>
+            <p class="guide-text" data-i18n="calc.guide.erfP2">
+              Because HR condenses an entire face into one Area / Perimeter ratio, it can be misleading on irregular excavations (such as L-shaped walls, cutouts, or faces broken by pillars). Evaluating ERF point by point captures local abutment proximity flexibly across complex shapes. This v1 tool demonstrates the principle on a simple rectangle.
+            </p>
+          </article>
+
+          <article class="guide-card">
+            <div class="guide-num">03 / RF</div>
+            <h3 class="guide-title" data-i18n="calc.guide.rfTitle">Radius Factor (RF) as Peak ERF</h3>
+            <p class="guide-text" data-i18n="calc.guide.rfP1">
+              Radius Factor (RF) is defined as the maximum ERF value across the exposed surface (RF = max ERF), representing the location farthest from surrounding boundary support.
+            </p>
+            <p class="guide-text" data-i18n="calc.guide.rfP2">
+              For an unobstructed rectangular surface, symmetry places this peak at the geometric center (L/2, W/2). Moving the point toward an edge midpoint reduces ERF substantially, and approaching a corner — where two boundaries meet — drives ERF sharply lower toward zero.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom: Episode 1 Link & References -->
+    <section class="section" aria-labelledby="refs-heading">
+      <div class="container">
+        <div class="bottom-grid">
+          <!-- Episode 1 Video Callout -->
+          <aside class="episode-callout" aria-labelledby="ep-callout-heading">
+            <div class="episode-meta">
+              <span class="episode-badge" data-i18n="latest.badge">EP 01</span>
+              <span class="episode-date-pill" data-i18n="latest.date">7 JAN 2027</span>
+            </div>
+            <h2 id="ep-callout-heading" class="episode-callout-title" data-i18n="calc.ep.title">Mining Terms Video Series — Episode 1</h2>
+            <p class="episode-callout-desc" data-i18n="calc.ep.desc">
+              See the companion 5-minute English video walkthrough covering HR and ERF concepts on the Mining Terms Series page.
+            </p>
+            <a class="btn btn-primary btn-sm" href="../../mining-terms.html#ep-01" data-i18n="calc.ep.cta">
+              Watch Episode 1: HR &amp; ERF (launching 7 Jan 2027)
+            </a>
+          </aside>
+
+          <!-- References -->
+          <div class="refs-card">
+            <div class="section-kicker" data-i18n="calc.refs.kicker">References</div>
+            <h2 id="refs-heading" class="refs-title" data-i18n="calc.refs.title">Key Geotechnical Literature</h2>
+            <ol class="refs-list">
+              <li>
+                Mathews, K. E., Hoek, E., Wyllie, D. C., &amp; Stewart, S. B. V. (1981).
+                <em>Prediction of stable excavation spans for mining at depths below 1,000 metres in hard rock</em>.
+                CANMET Report DSS Serial No. OSQ80-00081, Department of Energy, Mines and Resources, Ottawa.
+              </li>
+              <li>
+                Potvin, Y. (1988).
+                <em>Empirical open stope design in Canada</em>.
+                PhD Thesis, Department of Mining and Mineral Process Engineering, University of British Columbia, Vancouver.
+              </li>
+              <li>
+                Milne, D. M., Pakalnis, R., &amp; Lunder, P. (1996).
+                <em>Approach to the quantification of hangingwall behaviour</em>.
+                Transactions of the Institution of Mining and Metallurgy (Section A: Mining Industry), Vol. 105, pp. A69–A74.
+              </li>
+              <li>
+                Andrews, P. G., &amp; Barsanti, B. J. (2008).
+                <em>Results of the Radius Factor Stability Assessment Method for Design and Pillar Extraction at the Conqueror Mine, St Ives Gold Mine</em>.
+                Proceedings of the First Southern Hemisphere International Rock Mechanics Symposium (SHIRMS 2008), Australian Centre for Geomechanics, Perth, pp. 163–177.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Coming soon</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming soon</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site-config.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="../../assets/js/calculator-hr-erf.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

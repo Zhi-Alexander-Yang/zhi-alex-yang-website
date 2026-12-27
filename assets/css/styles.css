@@ -201,7 +201,7 @@ html[lang="zh-Hans"] .hero-name .name-en {
   border-left: 1px solid var(--border-subtle);
 }
 
-@media (min-width: 960px) {
+@media (min-width: 1120px) {
   .brand-sub {
     display: inline-block;
   }
@@ -225,6 +225,7 @@ html[lang="zh-Hans"] .hero-name .name-en {
   font-weight: 500;
   color: var(--text-secondary);
   padding: 6px 2px;
+  white-space: nowrap;
   transition: color var(--ease);
 }
 
