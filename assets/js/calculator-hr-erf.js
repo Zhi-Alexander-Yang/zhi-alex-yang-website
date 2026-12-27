@@ -75,7 +75,7 @@
       "calc.guide.rfP2": "For an unobstructed rectangular surface, symmetry places this peak at the geometric center (L/2, W/2). Moving the point toward an edge midpoint reduces ERF substantially, and approaching a corner — where two boundaries meet — drives ERF sharply lower toward zero.",
 
       "calc.ep.title": "Mining Terms Video Series — Episode 1",
-      "calc.ep.desc": "See the companion 5-minute English video walkthrough covering HR and ERF concepts on the Mining Terms Series page.",
+      "calc.ep.desc": "See the companion ~6-minute English video walkthrough covering HR and ERF concepts on the Mining Terms Series page.",
       "calc.ep.cta": "Watch Episode 1: HR & ERF (launching 7 Jan 2027)",
 
       "calc.refs.kicker": "References",
@@ -145,7 +145,7 @@
       "calc.guide.rfP2": "对于无内部矿柱的规则矩形，由对称性可知最大值恰好位于几何中心 (L/2, W/2)。将测点移向边缘中点附近时，ERF 会显著下降至约中心的一半量级；越靠近角落，相邻两条边界同时逼近，ERF 急剧减小并趋近于 0。",
 
       "calc.ep.title": "Mining Terms 矿山术语系列 — 第 01 集",
-      "calc.ep.desc": "前往站内「矿山术语系列」页面查看配套约 5 分钟英文视频介绍，深入理解 HR 与 ERF 的工程概念。",
+      "calc.ep.desc": "前往站内「矿山术语系列」页面查看配套约 6 分钟英文视频介绍，深入理解 HR 与 ERF 的工程概念。",
       "calc.ep.cta": "观看第 01 集：HR 与 ERF（2027 年 1 月 7 日上线）",
 
       "calc.refs.kicker": "参考文献",
