@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q / Q′ &amp; RMR Rock Mass Classification Calculator | Zhi (Alex) Yang</title>
+  <meta name="description" content="Interactive educational calculator for Barton's Q-System, Modified Q′ (Jw = SRF = 1), and Bieniawski's basic RMR89 rating table with live rock mass classification and cross-system comparison.">
+  <link rel="canonical" href="https://zhialexyang.com/calculators/q-rmr/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhialexyang.com/calculators/q-rmr/">
+  <meta property="og:title" content="Q / Q′ &amp; RMR Rock Mass Classification Calculator | Zhi (Alex) Yang">
+  <meta property="og:description" content="Explore Barton's Q-value, Modified Q′ (Jw = SRF = 1), and Bieniawski's basic RMR89 rating table with live classification scales and textbook tables.">
+  <meta property="og:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Q / Q′ &amp; RMR Rock Mass Classification Calculator | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Explore Barton's Q-value, Modified Q′ (Jw = SRF = 1), and Bieniawski's basic RMR89 rating table interactively.">
+  <meta name="twitter:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="./calculator-q-rmr.css">
+</head>
+<body data-title-key="meta.title.calcQRmr" data-desc-key="meta.desc.calcQRmr">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+          <a class="nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+      <a class="mobile-nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Intro -->
+    <section class="page-intro calc-intro">
+      <div class="container">
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="qrmr.intro.kicker">Interactive Calculator · Rock Mass Classification</div>
+          <h1 class="page-title" data-i18n="qrmr.intro.title">Q / Q′ &amp; RMR Calculator</h1>
+          <p class="page-lead" data-i18n="qrmr.intro.lead">
+            Calculate Barton’s Q-value, Modified Q′ (with Jw = SRF = 1), and Bieniawski’s basic RMR₈₉ rating side by side with live rock mass classification scales and textbook reference tables.
+          </p>
+        </div>
+
+        <!-- Prominent Educational Disclaimer -->
+        <div class="calc-disclaimer" role="note" aria-label="Educational disclaimer">
+          <svg class="calc-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+          </svg>
+          <p class="calc-disclaimer-text" data-i18n="qrmr.disclaimer">
+            Schematic educational tool only — not for engineering design. Formulas and basic rating tables follow published textbooks (Barton et al., 1974 / NGI, 2015; Bieniawski, 1989).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Interactive Calculator Workspace -->
+    <section class="section calc-workspace-section" aria-labelledby="workspace-heading">
+      <div class="container">
+        <h2 id="workspace-heading" class="sr-only" data-i18n="qrmr.workspace.heading">Interactive Q, Q-prime, and RMR Calculator</h2>
+
+        <!-- Typical Rock Mass Scenario Presets -->
+        <div class="scenario-toolbar" role="region" aria-label="Rock mass presets" data-i18n-aria="qrmr.presets.aria">
+          <span class="preset-label" data-i18n="qrmr.presets.label">Typical Rock Mass Scenarios</span>
+          <div class="preset-chips" role="group" aria-label="Scenario examples" data-i18n-aria="qrmr.presets.aria">
+            <button type="button" class="preset-chip" data-scenario="massive" data-i18n="qrmr.presets.massive">Massive Hard Rock</button>
+            <button type="button" class="preset-chip is-active" data-scenario="typical" aria-pressed="true" data-i18n="qrmr.presets.typical">Good Hard-Rock Mine</button>
+            <button type="button" class="preset-chip" data-scenario="jointed" data-i18n="qrmr.presets.jointed">Jointed &amp; Stressed</button>
+            <button type="button" class="preset-chip" data-scenario="shear" data-i18n="qrmr.presets.shear">Fault / Shear Zone</button>
+          </div>
+        </div>
+
+        <!-- Live Results Summary Strip -->
+        <div class="results-strip" aria-live="polite">
+          <!-- Q-Value Summary Card -->
+          <div class="calc-card result-card">
+            <div class="spec-card-header">
+              <span data-i18n="qrmr.out.qHeader">Q-System (Barton)</span>
+              <span class="formula-tag">Q = (RQD/Jn)·(Jr/Ja)·(Jw/SRF)</span>
+            </div>
+            <div class="result-card-body">
+              <div class="result-top-row">
+                <div>
+                  <div class="result-symbol">Q</div>
+                  <div class="result-sub" id="out-q-range">10 ≤ Q &lt; 40</div>
+                </div>
+                <div class="result-val-wrap">
+                  <div class="metric-value" id="out-q">26.0</div>
+                  <span class="class-badge tone-good" id="out-q-class">Good</span>
+                </div>
+              </div>
+              <div class="sub-metrics-grid">
+                <div class="sub-metric">
+                  <span class="sub-metric-label">RQD / Jn</span>
+                  <span class="sub-metric-val" id="out-q-block">13.00</span>
+                </div>
+                <div class="sub-metric">
+                  <span class="sub-metric-label">Jr / Ja</span>
+                  <span class="sub-metric-val" id="out-q-shear">2.00</span>
+                </div>
+                <div class="sub-metric">
+                  <span class="sub-metric-label">Jw / SRF</span>
+                  <span class="sub-metric-val" id="out-q-stress">1.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Modified Q' Summary Card (Gold Highlight) -->
+          <div class="calc-card result-card result-card-gold">
+            <div class="spec-card-header">
+              <span data-i18n="qrmr.out.qpHeader">Modified Q′ (Jw = SRF = 1)</span>
+              <span class="formula-tag">Q′ = (RQD/Jn)·(Jr/Ja)</span>
+            </div>
+            <div class="result-card-body">
+              <div class="result-top-row">
+                <div>
+                  <div class="result-symbol result-symbol-gold">Q′</div>
+                  <div class="result-sub" id="out-qp-range">10 ≤ Q′ &lt; 40</div>
+                </div>
+                <div class="result-val-wrap">
+                  <div class="metric-value metric-value-gold" id="out-qp">26.0</div>
+                  <span class="class-badge tone-good" id="out-qp-class">Good</span>
+                </div>
+              </div>
+              <div class="sub-metrics-grid">
+                <div class="sub-metric">
+                  <span class="sub-metric-label">RQD / Jn</span>
+                  <span class="sub-metric-val" id="out-qp-block">13.00</span>
+                </div>
+                <div class="sub-metric">
+                  <span class="sub-metric-label">Jr / Ja</span>
+                  <span class="sub-metric-val" id="out-qp-shear">2.00</span>
+                </div>
+                <div class="sub-metric">
+                  <span class="sub-metric-label" data-i18n="qrmr.out.ratioLabel">Q / Q′ Ratio</span>
+                  <span class="sub-metric-val" id="out-qp-ratio">1.00×</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Basic RMR89 Summary Card -->
+          <div class="calc-card result-card">
+            <div class="spec-card-header">
+              <span data-i18n="qrmr.out.rmrHeader">Basic RMR₈₉ (Bieniawski)</span>
+              <span class="formula-tag">Σ(A1..A5) · 0–100</span>
+            </div>
+            <div class="result-card-body">
+              <div class="result-top-row">
+                <div>
+                  <div class="result-symbol">RMR<sub class="sym-sub">89</sub></div>
+                  <div class="result-sub" id="out-rmr-range">61 – 80</div>
+                </div>
+                <div class="result-val-wrap">
+                  <div class="metric-value" id="out-rmr">71<span class="metric-denom">/100</span></div>
+                  <span class="class-badge tone-good" id="out-rmr-class">Class II · Good</span>
+                </div>
+              </div>
+
+              <!-- Stacked A1..A5 Contribution Bar -->
+              <div class="rmr-stack-wrap">
+                <div class="rmr-stack-bar" aria-hidden="true">
+                  <span class="rmr-seg rmr-seg-a1" id="seg-a1" style="width: 12%;"></span>
+                  <span class="rmr-seg rmr-seg-a2" id="seg-a2" style="width: 17%;"></span>
+                  <span class="rmr-seg rmr-seg-a3" id="seg-a3" style="width: 10%;"></span>
+                  <span class="rmr-seg rmr-seg-a4" id="seg-a4" style="width: 22%;"></span>
+                  <span class="rmr-seg rmr-seg-a5" id="seg-a5" style="width: 10%;"></span>
+                </div>
+                <div class="rmr-sum-line" id="out-rmr-sum">A1(12) + A2(17) + A3(10) + A4(22) + A5(10) = 71</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two-Column Parameter Input Workspace -->
+        <div class="calc-dual-grid">
+          <!-- LEFT COLUMN: Q / Q' Inputs -->
+          <div class="calc-card">
+            <div class="spec-card-header">
+              <span data-i18n="qrmr.qPanel.header">Q / Q′ System Parameters</span>
+              <span class="spec-status">
+                <span class="spec-dot" aria-hidden="true"></span>
+                <span data-i18n="qrmr.qPanel.badge">6 PARAMETERS</span>
+              </span>
+            </div>
+
+            <div class="calc-card-body">
+              <!-- Factor Group 1: Block Size -->
+              <div class="factor-section">
+                <div class="factor-section-head">
+                  <span class="factor-section-title" data-i18n="qrmr.qPanel.groupBlock">1. Relative Block Size (RQD / Jn)</span>
+                  <span class="factor-quotient" id="badge-q-block">RQD / Jn = 13.00</span>
+                </div>
+
+                <!-- RQD -->
+                <div class="control-group" id="group-q-rqd">
+                  <div class="control-top">
+                    <label class="control-label" for="input-q-rqd">
+                      <span class="param-code">RQD</span>
+                      <span data-i18n="qrmr.q.rqdLabel">Rock Quality Designation</span>
+                    </label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-q-rqd" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="78" aria-describedby="error-q-rqd">
+                      <span class="num-unit" aria-hidden="true">%</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-q-rqd" class="range-slider" min="0" max="100" step="1" value="78" aria-label="Q-system RQD slider in percent" data-i18n-aria="qrmr.q.rqdSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0%</span>
+                    <span>25%</span>
+                    <span>50%</span>
+                    <span>75%</span>
+                    <span>100%</span>
+                  </div>
+                  <div class="param-hint-row">
+                    <span class="param-hint-text" id="hint-q-rqd">Good core quality (75–90%)</span>
+                  </div>
+                  <p id="error-q-rqd" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Jn -->
+                <div class="control-group" id="group-q-jn">
+                  <div class="control-top">
+                    <label class="control-label" for="input-q-jn">
+                      <span class="param-code">Jn</span>
+                      <span data-i18n="qrmr.q.jnLabel">Joint Set Number</span>
+                    </label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-q-jn" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="6" aria-describedby="error-q-jn">
+                    </div>
+                  </div>
+                  <input type="range" id="slider-q-jn" class="range-slider" min="0.5" max="20" step="0.5" value="6" aria-label="Joint set number Jn slider" data-i18n-aria="qrmr.q.jnSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.5</span>
+                    <span>4</span>
+                    <span>9</span>
+                    <span>15</span>
+                    <span>20</span>
+                  </div>
+                  <select id="select-q-jn" class="param-select" aria-label="Jn textbook description" data-i18n-aria="qrmr.q.jnSelectAria"></select>
+                  <p id="error-q-jn" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+
+              <!-- Factor Group 2: Inter-block Shear Strength -->
+              <div class="factor-section">
+                <div class="factor-section-head">
+                  <span class="factor-section-title" data-i18n="qrmr.qPanel.groupShear">2. Joint Shear Strength (Jr / Ja)</span>
+                  <span class="factor-quotient" id="badge-q-shear">Jr / Ja = 2.00</span>
+                </div>
+
+                <!-- Jr -->
+                <div class="control-group" id="group-q-jr">
+                  <div class="control-top">
+                    <label class="control-label" for="input-q-jr">
+                      <span class="param-code">Jr</span>
+                      <span data-i18n="qrmr.q.jrLabel">Joint Roughness Number</span>
+                    </label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-q-jr" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="2" aria-describedby="error-q-jr">
+                    </div>
+                  </div>
+                  <input type="range" id="slider-q-jr" class="range-slider" min="0.5" max="4" step="0.5" value="2" aria-label="Joint roughness number Jr slider" data-i18n-aria="qrmr.q.jrSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.5</span>
+                    <span>1.5</span>
+                    <span>2.0</span>
+                    <span>3.0</span>
+                    <span>4.0</span>
+                  </div>
+                  <select id="select-q-jr" class="param-select" aria-label="Jr textbook description" data-i18n-aria="qrmr.q.jrSelectAria"></select>
+                  <p id="error-q-jr" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Ja -->
+                <div class="control-group" id="group-q-ja">
+                  <div class="control-top">
+                    <label class="control-label" for="input-q-ja">
+                      <span class="param-code">Ja</span>
+                      <span data-i18n="qrmr.q.jaLabel">Joint Alteration Number</span>
+                    </label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-q-ja" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="1" aria-describedby="error-q-ja">
+                    </div>
+                  </div>
+                  <input type="range" id="slider-q-ja" class="range-slider" min="0.75" max="20" step="0.25" value="1" aria-label="Joint alteration number Ja slider" data-i18n-aria="qrmr.q.jaSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.75</span>
+                    <span>2</span>
+                    <span>4</span>
+                    <span>12</span>
+                    <span>20</span>
+                  </div>
+                  <select id="select-q-ja" class="param-select" aria-label="Ja textbook description" data-i18n-aria="qrmr.q.jaSelectAria"></select>
+                  <p id="error-q-ja" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+
+              <!-- Factor Group 3: Active Stress & Water -->
+              <div class="factor-section">
+                <div class="factor-section-head">
+                  <span class="factor-section-title" data-i18n="qrmr.qPanel.groupStress">3. Active Stress &amp; Water (Jw / SRF)</span>
+                  <span class="factor-quotient" id="badge-q-stress">Jw / SRF = 1.00</span>
+                </div>
+                <p class="factor-qprime-note" data-i18n="qrmr.qPanel.qpExclusionNote">
+                  Applies to Q only. Modified Q′ fixes Jw = 1.0 and SRF = 1.0.
+                </p>
+
+                <!-- Jw -->
+                <div class="control-group" id="group-q-jw">
+                  <div class="control-top">
+                    <label class="control-label" for="input-q-jw">
+                      <span class="param-code">Jw</span>
+                      <span data-i18n="qrmr.q.jwLabel">Joint Water Reduction</span>
+                    </label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-q-jw" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="1" aria-describedby="error-q-jw">
+                    </div>
+                  </div>
+                  <input type="range" id="slider-q-jw" class="range-slider" min="0.05" max="1" step="0.01" value="1" aria-label="Joint water reduction factor Jw slider" data-i18n-aria="qrmr.q.jwSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.05</span>
+                    <span>0.33</span>
+                    <span>0.50</span>
+                    <span>0.66</span>
+                    <span>1.00</span>
+                  </div>
+                  <select id="select-q-jw" class="param-select" aria-label="Jw textbook description" data-i18n-aria="qrmr.q.jwSelectAria"></select>
+                  <p id="error-q-jw" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- SRF -->
+                <div class="control-group" id="group-q-srf">
+                  <div class="control-top">
+                    <label class="control-label" for="input-q-srf">
+                      <span class="param-code">SRF</span>
+                      <span data-i18n="qrmr.q.srfLabel">Stress Reduction Factor</span>
+                    </label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-q-srf" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="1" aria-describedby="error-q-srf">
+                    </div>
+                  </div>
+                  <input type="range" id="slider-q-srf" class="range-slider" min="0.5" max="20" step="0.5" value="1" aria-label="Stress reduction factor SRF slider" data-i18n-aria="qrmr.q.srfSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.5</span>
+                    <span>2.5</span>
+                    <span>5</span>
+                    <span>10</span>
+                    <span>20</span>
+                  </div>
+                  <select id="select-q-srf" class="param-select" aria-label="SRF textbook description" data-i18n-aria="qrmr.q.srfSelectAria"></select>
+                  <p id="error-q-srf" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Basic RMR89 Inputs -->
+          <div class="calc-card">
+            <div class="diagram-header">
+              <div class="diagram-title-wrap">
+                <span class="diagram-title" data-i18n="qrmr.rmrPanel.header">RMR₈₉ Basic Rating Parameters</span>
+              </div>
+
+              <div class="diagram-actions">
+                <button
+                  type="button"
+                  id="sync-rqd-toggle"
+                  class="heatmap-switch"
+                  role="switch"
+                  aria-checked="true"
+                >
+                  <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+                  <span data-i18n="qrmr.rmrPanel.syncRqd">Link RQD</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-card-body">
+              <!-- A1: UCS -->
+              <div class="control-group rmr-control-group" id="group-rmr-ucs">
+                <div class="control-top">
+                  <label class="control-label" for="input-rmr-ucs">
+                    <span class="param-code">A1</span>
+                    <span data-i18n="qrmr.rmr.a1Label">Intact Rock Strength (UCS)</span>
+                  </label>
+                  <div class="rmr-right-controls">
+                    <span class="pts-pill" id="pts-a1">12 / 15</span>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-rmr-ucs" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="120" aria-describedby="error-rmr-ucs">
+                      <span class="num-unit" aria-hidden="true">MPa</span>
+                    </div>
+                  </div>
+                </div>
+                <input type="range" id="slider-rmr-ucs" class="range-slider" min="0" max="300" step="1" value="120" aria-label="Intact rock UCS slider in MPa" data-i18n-aria="qrmr.rmr.a1SliderAria">
+                <div class="slider-ticks" aria-hidden="true">
+                  <span>0</span>
+                  <span>50</span>
+                  <span>100</span>
+                  <span>250</span>
+                  <span>300 MPa</span>
+                </div>
+                <div class="param-hint-row">
+                  <span class="param-hint-text" id="hint-rmr-a1">100–250 MPa → 12 pts</span>
+                </div>
+                <p id="error-rmr-ucs" class="input-error is-hidden" role="alert"></p>
+              </div>
+
+              <!-- A2: RQD -->
+              <div class="control-group rmr-control-group" id="group-rmr-rqd">
+                <div class="control-top">
+                  <label class="control-label" for="input-rmr-rqd">
+                    <span class="param-code">A2</span>
+                    <span data-i18n="qrmr.rmr.a2Label">Drill Core Quality (RQD)</span>
+                  </label>
+                  <div class="rmr-right-controls">
+                    <span class="pts-pill" id="pts-a2">17 / 20</span>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-rmr-rqd" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="78" aria-describedby="error-rmr-rqd">
+                      <span class="num-unit" aria-hidden="true">%</span>
+                    </div>
+                  </div>
+                </div>
+                <input type="range" id="slider-rmr-rqd" class="range-slider" min="0" max="100" step="1" value="78" aria-label="RMR RQD slider in percent" data-i18n-aria="qrmr.rmr.a2SliderAria">
+                <div class="slider-ticks" aria-hidden="true">
+                  <span>0%</span>
+                  <span>25%</span>
+                  <span>50%</span>
+                  <span>75%</span>
+                  <span>100%</span>
+                </div>
+                <div class="param-hint-row">
+                  <span class="param-hint-text" id="hint-rmr-a2">75–90% → 17 pts · Synced with Q RQD</span>
+                </div>
+                <p id="error-rmr-rqd" class="input-error is-hidden" role="alert"></p>
+              </div>
+
+              <!-- A3: Discontinuity Spacing -->
+              <div class="control-group rmr-control-group" id="group-rmr-spacing">
+                <div class="control-top">
+                  <label class="control-label" for="input-rmr-spacing">
+                    <span class="param-code">A3</span>
+                    <span data-i18n="qrmr.rmr.a3Label">Spacing of Discontinuities</span>
+                  </label>
+                  <div class="rmr-right-controls">
+                    <span class="pts-pill" id="pts-a3">10 / 20</span>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-rmr-spacing" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="0.50" aria-describedby="error-rmr-spacing">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                </div>
+                <input type="range" id="slider-rmr-spacing" class="range-slider" min="0.01" max="2.50" step="0.01" value="0.50" aria-label="Discontinuity spacing slider in metres" data-i18n-aria="qrmr.rmr.a3SliderAria">
+                <div class="slider-ticks" aria-hidden="true">
+                  <span>0.01 m</span>
+                  <span>0.20 m</span>
+                  <span>0.60 m</span>
+                  <span>2.00 m</span>
+                  <span>2.50 m</span>
+                </div>
+                <div class="param-hint-row">
+                  <span class="param-hint-text" id="hint-rmr-a3">200–600 mm (500 mm) → 10 pts</span>
+                </div>
+                <p id="error-rmr-spacing" class="input-error is-hidden" role="alert"></p>
+              </div>
+
+              <!-- A4: Condition of Discontinuities -->
+              <div class="control-group rmr-control-group" id="group-rmr-cond">
+                <div class="control-top">
+                  <label class="control-label" for="input-rmr-cond">
+                    <span class="param-code">A4</span>
+                    <span data-i18n="qrmr.rmr.a4Label">Condition of Discontinuities</span>
+                  </label>
+                  <div class="rmr-right-controls">
+                    <span class="pts-pill" id="pts-a4">22 / 30</span>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-rmr-cond" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="22" aria-describedby="error-rmr-cond">
+                      <span class="num-unit" aria-hidden="true" data-i18n="qrmr.unitPts">pts</span>
+                    </div>
+                  </div>
+                </div>
+                <input type="range" id="slider-rmr-cond" class="range-slider" min="0" max="30" step="1" value="22" aria-label="Condition of discontinuities rating slider" data-i18n-aria="qrmr.rmr.a4SliderAria">
+                <div class="slider-ticks" aria-hidden="true">
+                  <span>0</span>
+                  <span>10</span>
+                  <span>20</span>
+                  <span>25</span>
+                  <span>30</span>
+                </div>
+                <select id="select-rmr-cond" class="param-select" aria-label="A4 discontinuity condition description" data-i18n-aria="qrmr.rmr.a4SelectAria"></select>
+                <p id="error-rmr-cond" class="input-error is-hidden" role="alert"></p>
+              </div>
+
+              <!-- A5: Groundwater -->
+              <div class="control-group rmr-control-group" id="group-rmr-water">
+                <div class="control-top">
+                  <label class="control-label" for="input-rmr-water">
+                    <span class="param-code">A5</span>
+                    <span data-i18n="qrmr.rmr.a5Label">Groundwater Conditions</span>
+                  </label>
+                  <div class="rmr-right-controls">
+                    <span class="pts-pill" id="pts-a5">10 / 15</span>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-rmr-water" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="error-rmr-water">
+                      <span class="num-unit" aria-hidden="true" data-i18n="qrmr.unitPts">pts</span>
+                    </div>
+                  </div>
+                </div>
+                <input type="range" id="slider-rmr-water" class="range-slider" min="0" max="15" step="1" value="10" aria-label="Groundwater rating slider" data-i18n-aria="qrmr.rmr.a5SliderAria">
+                <div class="slider-ticks" aria-hidden="true">
+                  <span>0</span>
+                  <span>4</span>
+                  <span>7</span>
+                  <span>10</span>
+                  <span>15</span>
+                </div>
+                <select id="select-rmr-water" class="param-select" aria-label="A5 groundwater condition description" data-i18n-aria="qrmr.rmr.a5SelectAria"></select>
+                <p id="error-rmr-water" class="input-error is-hidden" role="alert"></p>
+              </div>
+
+              <p class="rmr-footnote" data-i18n="qrmr.rmrPanel.footnote">
+                Basic RMR₈₉ sums parameters A1–A5 (maximum 100) before excavation-specific discontinuity orientation adjustment (A6).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Classification Scale Visualization & Cross-System Comparison -->
+        <div class="calc-card comparison-card" aria-labelledby="scale-heading">
+          <div class="spec-card-header">
+            <span id="scale-heading" data-i18n="qrmr.scale.header">Classification Scales &amp; Cross-System Comparison</span>
+            <span class="compare-delta-pill" id="out-corr-pill">Direct RMR = 71 · Empirical 9 ln(Q)+44 ≈ 73</span>
+          </div>
+
+          <div class="canvas-stage">
+            <canvas
+              id="scale-canvas"
+              class="scale-canvas"
+              role="img"
+              aria-label="Logarithmic Q and Q-prime rock mass classification scale compared with linear basic RMR89 scale"
+              data-i18n-aria="qrmr.scale.canvasAria"
+            ></canvas>
+          </div>
+
+          <div class="comparison-body">
+            <div class="compare-columns compare-columns-3">
+              <div class="compare-metric-box compare-metric-rf">
+                <div class="compare-box-top">
+                  <span class="compare-code compare-code-gold">RMR₈₉</span>
+                  <span class="compare-name" data-i18n="qrmr.compare.directName">Direct Basic RMR</span>
+                </div>
+                <div class="compare-number compare-number-gold" id="out-cmp-rmr">71</div>
+                <p class="compare-caption" data-i18n="qrmr.compare.directDesc">Sum of A1–A5 from Bieniawski (1989) table</p>
+              </div>
+
+              <div class="compare-metric-box">
+                <div class="compare-box-top">
+                  <span class="compare-code">B76</span>
+                  <span class="compare-name" data-i18n="qrmr.compare.b76Name">Bieniawski (1976)</span>
+                </div>
+                <div class="compare-number" id="out-cmp-b76">73.3</div>
+                <p class="compare-caption">RMR ≈ 9 ln(Q) + 44</p>
+              </div>
+
+              <div class="compare-metric-box">
+                <div class="compare-box-top">
+                  <span class="compare-code">B95</span>
+                  <span class="compare-name" data-i18n="qrmr.compare.b95Name">Barton (1995)</span>
+                </div>
+                <div class="compare-number" id="out-cmp-b95">71.2</div>
+                <p class="compare-caption">RMR ≈ 15 log₁₀(Q) + 50</p>
+              </div>
+            </div>
+
+            <div class="compare-insight">
+              <p class="compare-live-note" id="out-compare-live"></p>
+              <p class="compare-static-note" data-i18n="qrmr.compare.explanation">
+                Empirical Q–RMR correlations carry wide scatter because Q and RMR weight different geological features: RMR explicitly scores intact rock UCS and joint spacing, whereas Q uses block size (RQD/Jn) and active stress (SRF). Always rate each system independently from field logging rather than substituting a correlation for design.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Highlighted Textbook Reference Tables -->
+    <section class="section" aria-labelledby="tables-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="qrmr.tables.kicker">Textbook Reference</div>
+            <h2 id="tables-heading" class="section-title" data-i18n="qrmr.tables.title">Live Rating &amp; Classification Tables</h2>
+          </div>
+          <span class="table-tip" data-i18n="qrmr.tables.tip">Active ratings highlight in gold · Click any RMR band to apply</span>
+        </div>
+
+        <div class="tables-grid">
+          <!-- Bieniawski (1989) Basic RMR Rating Table -->
+          <div class="calc-card">
+            <div class="spec-card-header">
+              <span data-i18n="qrmr.tables.rmrTitle">Bieniawski (1989) Basic RMR₈₉ Rating Table</span>
+              <span class="formula-tag">A1–A5</span>
+            </div>
+            <div class="table-scroll">
+              <table class="ref-table" id="table-rmr-basic">
+                <caption class="sr-only" data-i18n="qrmr.tables.rmrCaption">Bieniawski 1989 basic RMR parameter rating bands</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" data-i18n="qrmr.tables.colParam">Parameter</th>
+                    <th scope="col" data-i18n="qrmr.tables.colBands">Rating Bands (Click to Set)</th>
+                    <th scope="col" class="col-score" data-i18n="qrmr.tables.colScore">Active</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-rmr-basic"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Q-System & RMR Rock Mass Class Reference -->
+          <div class="calc-card">
+            <div class="spec-card-header">
+              <span data-i18n="qrmr.tables.classTitle">Rock Mass Quality Classes</span>
+              <span class="formula-tag">Q · Q′ · RMR₈₉</span>
+            </div>
+            <div class="class-tables-stack">
+              <div class="table-scroll">
+                <table class="ref-table ref-table-compact" id="table-q-classes">
+                  <caption class="sr-only" data-i18n="qrmr.tables.qCaption">Barton Q-system nine rock mass quality classes</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" data-i18n="qrmr.tables.colQRange">Q / Q′ Range</th>
+                      <th scope="col" data-i18n="qrmr.tables.colClass">Rock Mass Quality</th>
+                      <th scope="col" class="col-marker" data-i18n="qrmr.tables.colActive">Live</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-q-classes"></tbody>
+                </table>
+              </div>
+
+              <div class="table-divider" data-i18n="qrmr.tables.rmrClassSub">Bieniawski (1989) RMR₈₉ Classes</div>
+
+              <div class="table-scroll">
+                <table class="ref-table ref-table-compact" id="table-rmr-classes">
+                  <caption class="sr-only" data-i18n="qrmr.tables.rmrClassCaption">Bieniawski 1989 five rock mass classes</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" data-i18n="qrmr.tables.colRmrRange">RMR Score</th>
+                      <th scope="col" data-i18n="qrmr.tables.colClass">Rock Mass Class</th>
+                      <th scope="col" class="col-marker" data-i18n="qrmr.tables.colActive">Live</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-rmr-classes"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bilingual Educational Explanations -->
+    <section class="section" aria-labelledby="concepts-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="qrmr.guide.kicker">Concept Guide</div>
+            <h2 id="concepts-heading" class="section-title" data-i18n="qrmr.guide.title">Understanding Q, Q′ &amp; RMR</h2>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card">
+            <div class="guide-num">01 / Q-SYSTEM</div>
+            <h3 class="guide-title" data-i18n="qrmr.guide.qTitle">Barton’s Q-Value &amp; Three Physical Ratios</h3>
+            <p class="guide-text" data-i18n="qrmr.guide.qP1">
+              Developed at the Norwegian Geotechnical Institute (Barton, Lien &amp; Lunde, 1974), the Q-system multiplies three physical ratios across a logarithmic scale from 0.001 to 1000: block size (RQD / Jn), inter-block shear strength (Jr / Ja), and active stress &amp; water (Jw / SRF).
+            </p>
+            <p class="guide-text" data-i18n="qrmr.guide.qP2">
+              Per NGI convention, when drill-core RQD is below 10% (including 0%), a nominal value of 10 is substituted so Q does not collapse to zero. Note also that NGI (1993/2015) extends SRF above 20 (up to 200–400) for severe rockbursting ground beyond this schematic range.
+            </p>
+          </article>
+
+          <article class="guide-card">
+            <div class="guide-num">02 / Q′</div>
+            <h3 class="guide-title" data-i18n="qrmr.guide.qpTitle">Modified Q′ &amp; Open Stope Stability</h3>
+            <p class="guide-text" data-i18n="qrmr.guide.qpP1">
+              In the Mathews / Potvin Stability Graph Method for underground open stopes, Modified Q′ drops the third quotient by fixing Jw = 1.0 and SRF = 1.0, leaving Q′ = (RQD / Jn) × (Jr / Ja).
+            </p>
+            <p class="guide-text" data-i18n="qrmr.guide.qpP2">
+              Why remove SRF? Because induced stope wall stresses are accounted for separately through the rock stress factor A inside the Modified Stability Number N′ = Q′ × A × B × C — preventing stress from being double-counted.
+            </p>
+          </article>
+
+          <article class="guide-card">
+            <div class="guide-num">03 / RMR₈₉</div>
+            <h3 class="guide-title" data-i18n="qrmr.guide.rmrTitle">Bieniawski’s Basic RMR₈₉ vs. Q</h3>
+            <p class="guide-text" data-i18n="qrmr.guide.rmrP1">
+              Bieniawski’s Rock Mass Rating (RMR₈₉) adds five basic field parameters on a linear 0–100 scale: intact rock UCS (0–15), RQD (3–20), discontinuity spacing (5–20), discontinuity condition (0–30), and groundwater (0–15).
+            </p>
+            <p class="guide-text" data-i18n="qrmr.guide.rmrP2">
+              Unlike Q, basic RMR₈₉ directly scores intact rock strength and joint spacing while omitting stress (SRF). Excavation-specific joint orientation adjustment (A6) is applied separately for tunnels, slopes, or foundations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom: Episode 5 Link & References -->
+    <section class="section" aria-labelledby="refs-heading">
+      <div class="container">
+        <div class="bottom-grid">
+          <!-- Episode 5 Video Callout -->
+          <aside class="episode-callout" aria-labelledby="ep-callout-heading">
+            <div class="episode-meta">
+              <span class="episode-badge" data-i18n="qrmr.ep.badge">EP 05</span>
+              <span class="episode-date-pill" data-i18n="qrmr.ep.status">COMING IN 2027</span>
+            </div>
+            <h2 id="ep-callout-heading" class="episode-callout-title" data-i18n="qrmr.ep.title">Mining Terms Video Series — Episode 5</h2>
+            <p class="episode-callout-desc" data-i18n="qrmr.ep.desc">
+              Companion interactive tool for Episode 5 covering rock mass classification — how Q, Q′, and RMR turn core logging and mapping observations into comparable rock mass ratings.
+            </p>
+            <a class="btn btn-primary btn-sm" href="../../mining-terms.html" data-i18n="qrmr.ep.cta">
+              Explore Mining Terms Series &amp; Glossary
+            </a>
+          </aside>
+
+          <!-- References -->
+          <div class="refs-card">
+            <div class="section-kicker" data-i18n="qrmr.refs.kicker">References</div>
+            <h2 id="refs-heading" class="refs-title" data-i18n="qrmr.refs.title">Key Geotechnical Literature</h2>
+            <ol class="refs-list">
+              <li>
+                Barton, N., Lien, R., &amp; Lunde, J. (1974).
+                <em>Engineering classification of rock masses for the design of tunnel support</em>.
+                Rock Mechanics, Vol. 6, No. 4, pp. 189–236.
+              </li>
+              <li>
+                Bieniawski, Z. T. (1976).
+                <em>Rock mass classification in rock engineering</em>.
+                Proceedings of the Symposium on Exploration for Rock Engineering, Johannesburg, Vol. 1, pp. 97–106.
+              </li>
+              <li>
+                Mathews, K. E., Hoek, E., Wyllie, D. C., &amp; Stewart, S. B. V. (1981).
+                <em>Prediction of stable excavation spans for mining at depths below 1,000 metres in hard rock</em>.
+                CANMET Report DSS Serial No. OSQ80-00081; and Potvin, Y. (1988), <em>Empirical open stope design in Canada</em>, PhD Thesis, UBC.
+              </li>
+              <li>
+                Bieniawski, Z. T. (1989).
+                <em>Engineering Rock Mass Classifications: A Complete Manual for Engineers and Geologists in Mining, Civil, and Petroleum Engineering</em>.
+                John Wiley &amp; Sons, New York.
+              </li>
+              <li>
+                NGI (2015).
+                <em>Using the Q-system: Rock mass classification and support design</em>.
+                Norwegian Geotechnical Institute Handbook, Oslo.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Coming soon</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming soon</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site-config.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="./calculator-q-rmr.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>
