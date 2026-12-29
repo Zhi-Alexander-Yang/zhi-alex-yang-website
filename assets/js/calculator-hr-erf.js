@@ -14,7 +14,7 @@
   var CALC_I18N = {
     en: {
       "meta.title.calcHrErf": "Hydraulic Radius (HR) & Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang",
-      "meta.desc.calcHrErf": "Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed stope surface with live 5-degree ray casting and ERF heatmap visualization.",
+      "meta.desc.calcHrErf": "Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.",
 
       "calc.intro.kicker": "Interactive Calculator · Stope Geometry",
       "calc.intro.title": "HR / ERF Calculator",
@@ -608,12 +608,6 @@
       legendMid.textContent = (rf * 0.5).toFixed(2) + " m";
       legendMax.textContent = (isZh() ? "最大：" : "Max: ") + rf.toFixed(2) + " m (RF)";
 
-      // Accessible live value description on canvas
-      canvas.setAttribute(
-        "aria-valuetext",
-        "x " + pt.x.toFixed(2) + " m, y " + pt.y.toFixed(2) + " m, ERF " + pointErf.toFixed(2) + " m"
-      );
-
       updateModeText();
       updatePresetHighlight();
       renderErrors();
@@ -908,11 +902,12 @@
 
       // 3. Top-right Plan View label + Origin (0,0) tick
       ctx.font = "600 10px Consolas, 'Cascadia Mono', monospace";
-      ctx.fillStyle = "#7D8898";
+      ctx.fillStyle = "#949EAD";
       ctx.textAlign = "right";
       ctx.textBaseline = "top";
       ctx.fillText(isZh() ? "俯视图 · PLAN VIEW" : "PLAN VIEW", cssW - 14, 11);
 
+      ctx.fillStyle = state.heatmap ? "#D5DCE6" : "#949EAD";
       ctx.textAlign = "left";
       ctx.textBaseline = "bottom";
       ctx.fillText("(0, 0)", rectLeft + 4, rectBottom - 4);

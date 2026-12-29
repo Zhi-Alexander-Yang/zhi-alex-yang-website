@@ -24,10 +24,140 @@
     return DEFAULT_LANG;
   }
 
+  function pickLocalized(val, lang) {
+    if (typeof val === "string") return val;
+    if (val && typeof val === "object") {
+      if (Object.prototype.hasOwnProperty.call(val, lang) && val[lang]) return val[lang];
+      if (Object.prototype.hasOwnProperty.call(val, "en") && val.en) return val.en;
+      if (Object.prototype.hasOwnProperty.call(val, "zh-Hans") && val["zh-Hans"]) return val["zh-Hans"];
+    }
+    return "";
+  }
+
+  /**
+   * Extract a validated 11-character YouTube video ID from either a bare ID
+   * or any common YouTube URL (watch, youtu.be, embed, shorts, live).
+   */
+  function parseYouTubeId(input) {
+    if (typeof input !== "string") return "";
+    var raw = input.trim();
+    if (!raw) return "";
+
+    if (/^[A-Za-z0-9_-]{11}$/.test(raw)) {
+      return raw;
+    }
+
+    var candidate = /^https?:\/\//i.test(raw) ? raw : "https://" + raw.replace(/^\/\//, "");
+    try {
+      var parsed = new URL(candidate);
+      var host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+
+      if (host === "youtu.be") {
+        var shortId = parsed.pathname.replace(/^\/+/, "").split("/")[0];
+        return /^[A-Za-z0-9_-]{11}$/.test(shortId) ? shortId : "";
+      }
+
+      if (
+        host === "youtube.com" ||
+        host === "m.youtube.com" ||
+        host === "music.youtube.com" ||
+        host === "youtube-nocookie.com"
+      ) {
+        var vParam = parsed.searchParams.get("v");
+        if (vParam && /^[A-Za-z0-9_-]{11}$/.test(vParam)) {
+          return vParam;
+        }
+        var match = parsed.pathname.match(/^\/(?:embed|shorts|live|v)\/([A-Za-z0-9_-]{11})(?:[/?#]|$)/);
+        if (match) {
+          return match[1];
+        }
+      }
+    } catch (e) {
+      return "";
+    }
+
+    return "";
+  }
+
+  function getYouTubeWatchUrl(videoId) {
+    return videoId ? "https://www.youtube.com/watch?v=" + encodeURIComponent(videoId) : "";
+  }
+
+  function getYouTubeEmbedUrl(videoId) {
+    return videoId
+      ? "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(videoId) + "?autoplay=1&rel=0"
+      : "";
+  }
+
+  function resolveEpisodeEmbedId(epKey, episode) {
+    var embeds = (window.SITE_CONFIG && window.SITE_CONFIG.embeds) || {};
+    var fromEmbeds = epKey && typeof embeds[epKey] === "string" ? embeds[epKey] : "";
+    var fromEpisode = episode && typeof episode.embed === "string" ? episode.embed : "";
+    return parseYouTubeId(fromEmbeds || fromEpisode);
+  }
+
+  function resolveEpisodeLinkUrl(ep, platform, videoId) {
+    var links = (window.SITE_CONFIG && window.SITE_CONFIG.links) || {};
+    if (platform === "youtube") {
+      var ytKey = (ep && ep.youtubeLinkKey) || (ep && ep.key ? ep.key + "Youtube" : "");
+      var fromLinks = ytKey && typeof links[ytKey] === "string" ? links[ytKey].trim() : "";
+      var fromEp = ep && typeof ep.youtubeUrl === "string" ? ep.youtubeUrl.trim() : "";
+      return fromLinks || fromEp || getYouTubeWatchUrl(videoId);
+    }
+    var liKey = (ep && ep.linkedinLinkKey) || (ep && ep.key ? ep.key + "Linkedin" : "");
+    var liFromLinks = liKey && typeof links[liKey] === "string" ? links[liKey].trim() : "";
+    var liFromEp = ep && typeof ep.linkedinUrl === "string" ? ep.linkedinUrl.trim() : "";
+    return liFromLinks || liFromEp || "";
+  }
+
+  function applyLinkButtonState(el, url, activeText, soonText, emptyMode) {
+    var platformStatusEl = el.querySelector("[data-platform-status]");
+    if (url) {
+      el.classList.remove("is-hidden", "is-coming-soon");
+      el.removeAttribute("aria-disabled");
+
+      if (el.tagName.toLowerCase() === "a") {
+        el.setAttribute("href", url);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+        el.removeAttribute("tabindex");
+      }
+
+      if (platformStatusEl) {
+        platformStatusEl.textContent = activeText;
+      } else if (activeText) {
+        el.textContent = activeText;
+      }
+    } else {
+      if (emptyMode === "hide") {
+        el.classList.add("is-hidden");
+      } else {
+        el.classList.remove("is-hidden");
+        el.classList.add("is-coming-soon");
+        el.setAttribute("aria-disabled", "true");
+
+        if (el.tagName.toLowerCase() === "a") {
+          el.removeAttribute("href");
+          el.removeAttribute("target");
+          el.removeAttribute("rel");
+          el.setAttribute("tabindex", "-1");
+        }
+
+        if (platformStatusEl) {
+          platformStatusEl.textContent = soonText;
+        } else if (soonText) {
+          el.textContent = soonText;
+        }
+      }
+    }
+  }
+
   /**
    * Hydrate external link elements from SITE_CONFIG.links.
    * Empty URL ("") -> either hides element (data-empty-mode="hide")
-   * or renders as non-clickable "Coming soon" with zero dead links.
+   * or renders as non-clickable launch notice with zero dead links.
+   * For epXXYoutube keys, automatically falls back to YouTube watch URL
+   * when SITE_CONFIG.embeds[epXX] is populated.
    */
   function hydrateLinks(lang) {
     var dict = getDict(lang);
@@ -38,72 +168,507 @@
       var el = nodes[i];
       var key = el.getAttribute("data-link-key");
       var url = typeof links[key] === "string" ? links[key].trim() : "";
-      var emptyMode = el.getAttribute("data-empty-mode") || "coming-soon";
-      var labelActiveKey = el.getAttribute("data-label-active");
-      var labelSoonKey = el.getAttribute("data-label-soon");
-      var platformStatusEl = el.querySelector("[data-platform-status]");
 
-      if (url) {
-        el.classList.remove("is-hidden", "is-coming-soon");
-        el.removeAttribute("aria-disabled");
-
-        if (el.tagName.toLowerCase() === "a") {
-          el.setAttribute("href", url);
-          el.setAttribute("target", "_blank");
-          el.setAttribute("rel", "noopener noreferrer");
-          el.removeAttribute("tabindex");
-        }
-
-        if (platformStatusEl) {
-          platformStatusEl.textContent = dict["status.watch"] || "Open link →";
-        } else if (labelActiveKey && dict[labelActiveKey]) {
-          el.textContent = dict[labelActiveKey];
-        }
-      } else {
-        if (emptyMode === "hide") {
-          el.classList.add("is-hidden");
-        } else {
-          el.classList.remove("is-hidden");
-          el.classList.add("is-coming-soon");
-          el.setAttribute("aria-disabled", "true");
-
-          if (el.tagName.toLowerCase() === "a") {
-            el.removeAttribute("href");
-            el.removeAttribute("target");
-            el.removeAttribute("rel");
-            el.setAttribute("tabindex", "-1");
-          }
-
-          if (platformStatusEl) {
-            platformStatusEl.textContent = dict["status.comingSoon"] || "Coming soon";
-          } else if (labelSoonKey && dict[labelSoonKey]) {
-            el.textContent = dict[labelSoonKey];
+      if (!url && key) {
+        var ytMatch = key.match(/^(ep\d+)Youtube$/i);
+        if (ytMatch) {
+          var embedId = resolveEpisodeEmbedId(ytMatch[1].toLowerCase(), null);
+          if (embedId) {
+            url = getYouTubeWatchUrl(embedId);
           }
         }
       }
+
+      var emptyMode = el.getAttribute("data-empty-mode") || "coming-soon";
+      var labelActiveKey = el.getAttribute("data-label-active");
+      var labelSoonKey = el.getAttribute("data-label-soon");
+      var hasPlatformStatus = !!el.querySelector("[data-platform-status]");
+
+      var activeText = hasPlatformStatus
+        ? (dict["status.watch"] || "Open link →")
+        : (labelActiveKey && dict[labelActiveKey] ? dict[labelActiveKey] : "");
+      var platformSoonKey = el.getAttribute("data-status-soon") || "status.comingSoon";
+      var soonText = hasPlatformStatus
+        ? (dict[platformSoonKey] || dict["status.comingSoon"] || "Launching 7 Jan 2027")
+        : (labelSoonKey && dict[labelSoonKey] ? dict[labelSoonKey] : "");
+
+      applyLinkButtonState(el, url, activeText, soonText, emptyMode);
+    }
+  }
+
+  /* ========================================================================
+     Click-to-Load Lazy YouTube Embed Player & Config-Driven Episode Cards
+     ======================================================================== */
+  var renderedEpisodeRefs = [];
+
+  function createPlayIconSvg() {
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "currentColor");
+    svg.setAttribute("aria-hidden", "true");
+    var poly = document.createElementNS(ns, "polygon");
+    poly.setAttribute("points", "8,5 20,12 8,19");
+    svg.appendChild(poly);
+    return svg;
+  }
+
+  function updateFacadeText(frame, opts, lang) {
+    var dict = getDict(lang);
+    var titleText = opts.getTitle(lang);
+    var durationText = opts.getDuration ? opts.getDuration(lang) : "";
+    var codeText = opts.getCode ? opts.getCode(lang) : "";
+
+    var activeIframe = frame.querySelector("iframe.yt-embed-iframe");
+    if (activeIframe) {
+      activeIframe.title = titleText;
+      return;
+    }
+
+    var btn = frame.querySelector("button.yt-facade");
+    if (!btn) return;
+
+    var ariaPrefix = dict["embed.playAriaPrefix"] || "Play YouTube video: ";
+    btn.setAttribute("aria-label", ariaPrefix + titleText);
+
+    var badgeEl = btn.querySelector("[data-facade-badge]");
+    if (badgeEl) {
+      var ytBadge = dict["embed.youtubeBadge"] || "YOUTUBE · 16:9";
+      badgeEl.textContent = codeText ? codeText + " · " + ytBadge : ytBadge;
+    }
+
+    var durationEl = btn.querySelector("[data-facade-duration]");
+    if (durationEl) {
+      durationEl.textContent = durationText;
+      durationEl.classList.toggle("is-hidden", !durationText);
+    }
+
+    var actionEl = btn.querySelector("[data-facade-action]");
+    if (actionEl) {
+      actionEl.textContent = dict["embed.clickToPlay"] || "Click to play video";
+    }
+  }
+
+  function mountLazyYouTubeFacade(frame, videoId, opts, lang) {
+    if (!videoId) return;
+
+    // Never destroy an already-loaded iframe on language toggle
+    if (frame.querySelector("iframe.yt-embed-iframe")) {
+      updateFacadeText(frame, opts, lang);
+      return;
+    }
+
+    // Update existing facade in-place if already mounted for this video ID
+    var existingBtn = frame.querySelector("button.yt-facade");
+    if (existingBtn && existingBtn.getAttribute("data-video-id") === videoId) {
+      updateFacadeText(frame, opts, lang);
+      return;
+    }
+
+    frame.innerHTML = "";
+    frame.classList.remove("is-embed-active");
+    frame.classList.add("is-embed-ready");
+    frame.setAttribute("data-youtube-id", videoId);
+
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "yt-facade";
+    btn.setAttribute("data-video-id", videoId);
+
+    // Lazy YouTube poster thumbnail with graceful fallback (maxres -> hq -> local schematic)
+    var poster = document.createElement("img");
+    poster.className = "yt-facade-poster";
+    poster.alt = "";
+    poster.loading = "lazy";
+    poster.decoding = "async";
+    var fallbackSchematic = opts.fallbackSchematic || "";
+    var posterStage = 0;
+
+    poster.addEventListener("load", function () {
+      if (posterStage === 0 && poster.naturalWidth > 0 && poster.naturalWidth <= 120) {
+        posterStage = 1;
+        poster.src = "https://i.ytimg.com/vi/" + encodeURIComponent(videoId) + "/hqdefault.jpg";
+      }
+    });
+
+    poster.addEventListener("error", function () {
+      if (posterStage === 0) {
+        posterStage = 1;
+        poster.src = "https://i.ytimg.com/vi/" + encodeURIComponent(videoId) + "/hqdefault.jpg";
+      } else if (posterStage === 1 && fallbackSchematic) {
+        posterStage = 2;
+        poster.src = fallbackSchematic;
+      } else {
+        poster.classList.add("is-hidden");
+      }
+    });
+
+    poster.src = "https://i.ytimg.com/vi/" + encodeURIComponent(videoId) + "/maxresdefault.jpg";
+    btn.appendChild(poster);
+
+    var scrim = document.createElement("span");
+    scrim.className = "yt-facade-scrim";
+    scrim.setAttribute("aria-hidden", "true");
+    btn.appendChild(scrim);
+
+    var topBar = document.createElement("span");
+    topBar.className = "yt-facade-top";
+    topBar.setAttribute("aria-hidden", "true");
+
+    var chip = document.createElement("span");
+    chip.className = "yt-facade-chip";
+    var dot = document.createElement("span");
+    dot.className = "yt-facade-dot";
+    var badgeText = document.createElement("span");
+    badgeText.setAttribute("data-facade-badge", "");
+    chip.appendChild(dot);
+    chip.appendChild(badgeText);
+    topBar.appendChild(chip);
+
+    var durationChip = document.createElement("span");
+    durationChip.className = "yt-facade-duration";
+    durationChip.setAttribute("data-facade-duration", "");
+    topBar.appendChild(durationChip);
+    btn.appendChild(topBar);
+
+    var playBtn = document.createElement("span");
+    playBtn.className = "yt-facade-play";
+    playBtn.setAttribute("aria-hidden", "true");
+    playBtn.appendChild(createPlayIconSvg());
+    btn.appendChild(playBtn);
+
+    var bottomBar = document.createElement("span");
+    bottomBar.className = "yt-facade-bar";
+    bottomBar.setAttribute("aria-hidden", "true");
+
+    var actionText = document.createElement("span");
+    actionText.className = "yt-facade-action";
+    actionText.setAttribute("data-facade-action", "");
+    var hostTag = document.createElement("span");
+    hostTag.className = "yt-facade-host";
+    hostTag.textContent = "YouTube";
+    bottomBar.appendChild(actionText);
+    bottomBar.appendChild(hostTag);
+    btn.appendChild(bottomBar);
+
+    btn.addEventListener("click", function () {
+      var iframe = document.createElement("iframe");
+      iframe.className = "yt-embed-iframe";
+      iframe.src = getYouTubeEmbedUrl(videoId);
+      iframe.title = opts.getTitle(currentLang);
+      iframe.setAttribute(
+        "allow",
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      );
+      iframe.setAttribute("allowfullscreen", "");
+      iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+
+      frame.innerHTML = "";
+      frame.classList.remove("is-embed-ready");
+      frame.classList.add("is-embed-active");
+      frame.appendChild(iframe);
+    });
+
+    frame.appendChild(btn);
+    updateFacadeText(frame, opts, lang);
+  }
+
+  function buildUpcomingVisual() {
+    var wrap = document.createElement("div");
+    wrap.className = "episode-upcoming-visual";
+
+    var top = document.createElement("div");
+    top.className = "episode-upcoming-top";
+    var tag = document.createElement("span");
+    tag.className = "episode-upcoming-tag";
+    var dur = document.createElement("span");
+    dur.className = "episode-upcoming-dur";
+    top.appendChild(tag);
+    top.appendChild(dur);
+
+    var center = document.createElement("div");
+    center.className = "episode-upcoming-center";
+    var titleEl = document.createElement("div");
+    titleEl.className = "episode-upcoming-title";
+    var topicEl = document.createElement("div");
+    topicEl.className = "episode-upcoming-topic";
+    center.appendChild(titleEl);
+    center.appendChild(topicEl);
+
+    var footer = document.createElement("div");
+    footer.className = "episode-upcoming-footer";
+
+    wrap.appendChild(top);
+    wrap.appendChild(center);
+    wrap.appendChild(footer);
+
+    return {
+      root: wrap,
+      tag: tag,
+      dur: dur,
+      title: titleEl,
+      topic: topicEl,
+      footer: footer
+    };
+  }
+
+  function formatEpisodeMeta(ep, lang) {
+    var parts = [];
+    var duration = pickLocalized(ep.duration, lang);
+    var language = pickLocalized(ep.language, lang);
+    var topic = pickLocalized(ep.topic, lang);
+    if (duration) parts.push(duration);
+    if (language) parts.push(language);
+    if (topic) parts.push(topic);
+    return parts.join(" · ");
+  }
+
+  /**
+   * Build config-driven episode cards inside #episode-list (mining-terms.html).
+   * Adding EP03+ only requires adding an entry in SITE_CONFIG.episodes.
+   */
+  function initEpisodes(lang) {
+    var container = document.getElementById("episode-list");
+    var episodes = window.SITE_CONFIG && window.SITE_CONFIG.episodes;
+    if (!container || !Array.isArray(episodes) || episodes.length === 0) return;
+
+    renderedEpisodeRefs = [];
+    container.innerHTML = "";
+    var frag = document.createDocumentFragment();
+
+    for (var i = 0; i < episodes.length; i++) {
+      var ep = episodes[i];
+      var videoId = resolveEpisodeEmbedId(ep.key, ep);
+      var article = document.createElement("article");
+      article.className = "featured-episode";
+      article.id = ep.anchor || (ep.key ? ep.key.replace(/^ep/i, "ep-") : "ep-" + (i + 1));
+
+      var media = document.createElement("div");
+      media.className = "episode-media";
+      media.setAttribute("data-embed-key", ep.key || "");
+      media.setAttribute("data-episode-managed", "true");
+
+      var schematicImg = null;
+      var upcomingVisual = null;
+      var facadeOpts = null;
+
+      if (videoId) {
+        (function (episodeObj) {
+          facadeOpts = {
+            fallbackSchematic: episodeObj.schematic || "",
+            getTitle: function (l) {
+              var code = pickLocalized(episodeObj.code, l);
+              var title = pickLocalized(episodeObj.title, l);
+              return code ? code + ": " + title : title;
+            },
+            getDuration: function (l) {
+              return pickLocalized(episodeObj.duration, l);
+            },
+            getCode: function (l) {
+              return pickLocalized(episodeObj.code, l);
+            }
+          };
+        })(ep);
+        mountLazyYouTubeFacade(media, videoId, facadeOpts, lang);
+      } else if (ep.schematic) {
+        schematicImg = document.createElement("img");
+        schematicImg.src = ep.schematic;
+        schematicImg.alt = pickLocalized(ep.schematicAlt, lang) || pickLocalized(ep.title, lang);
+        media.appendChild(schematicImg);
+      } else {
+        upcomingVisual = buildUpcomingVisual();
+        media.appendChild(upcomingVisual.root);
+      }
+
+      var body = document.createElement("div");
+      body.className = "episode-body";
+
+      var meta = document.createElement("div");
+      meta.className = "episode-meta";
+
+      var badge = document.createElement("span");
+      badge.className = "episode-badge";
+
+      var statusPill = document.createElement("span");
+      statusPill.className = "episode-date-pill" + (videoId ? " is-live" : "");
+
+      var metaDetail = document.createElement("span");
+      metaDetail.className = "episode-meta-detail";
+
+      meta.appendChild(badge);
+      meta.appendChild(statusPill);
+      meta.appendChild(metaDetail);
+
+      var titleEl = document.createElement("h3");
+      titleEl.className = "episode-title";
+
+      var summaryEl = document.createElement("p");
+      summaryEl.className = "episode-summary";
+
+      var linksRow = document.createElement("div");
+      linksRow.className = "episode-links";
+
+      var ytBtn = document.createElement("a");
+      ytBtn.className = "btn btn-primary btn-sm";
+
+      var liBtn = document.createElement("a");
+      liBtn.className = "btn btn-secondary btn-sm";
+
+      linksRow.appendChild(ytBtn);
+      linksRow.appendChild(liBtn);
+
+      body.appendChild(meta);
+      body.appendChild(titleEl);
+      body.appendChild(summaryEl);
+      body.appendChild(linksRow);
+
+      article.appendChild(media);
+      article.appendChild(body);
+      frag.appendChild(article);
+
+      renderedEpisodeRefs.push({
+        episode: ep,
+        videoId: videoId,
+        media: media,
+        facadeOpts: facadeOpts,
+        schematicImg: schematicImg,
+        upcomingVisual: upcomingVisual,
+        badge: badge,
+        statusPill: statusPill,
+        metaDetail: metaDetail,
+        titleEl: titleEl,
+        summaryEl: summaryEl,
+        ytBtn: ytBtn,
+        liBtn: liBtn
+      });
+    }
+
+    container.appendChild(frag);
+    syncEpisodesLanguage(lang);
+  }
+
+  function syncEpisodesLanguage(lang) {
+    var dict = getDict(lang);
+
+    for (var i = 0; i < renderedEpisodeRefs.length; i++) {
+      var ref = renderedEpisodeRefs[i];
+      var ep = ref.episode;
+      var codeText = pickLocalized(ep.code, lang);
+      var statusText = ref.videoId
+        ? (pickLocalized(ep.statusLive, lang) || dict["embed.statusLive"] || "Available now")
+        : pickLocalized(ep.status, lang);
+
+      ref.badge.textContent = codeText;
+      ref.statusPill.textContent = statusText;
+      ref.metaDetail.textContent = formatEpisodeMeta(ep, lang);
+      ref.titleEl.textContent = pickLocalized(ep.title, lang);
+      ref.summaryEl.textContent = pickLocalized(ep.summary, lang);
+
+      if (ref.schematicImg) {
+        ref.schematicImg.alt = pickLocalized(ep.schematicAlt, lang) || pickLocalized(ep.title, lang);
+      }
+
+      if (ref.upcomingVisual) {
+        var durText = pickLocalized(ep.duration, lang);
+        ref.upcomingVisual.tag.textContent = codeText + (statusText ? " · " + statusText : "");
+        ref.upcomingVisual.dur.textContent = durText;
+        ref.upcomingVisual.dur.classList.toggle("is-hidden", !durText);
+        ref.upcomingVisual.title.textContent = pickLocalized(ep.title, lang);
+        ref.upcomingVisual.topic.textContent = pickLocalized(ep.topic, lang);
+        ref.upcomingVisual.footer.textContent = dict["embed.upcomingFooter"] || "MINING TERMS SERIES · ZHI (ALEX) YANG";
+      }
+
+      if (ref.videoId && ref.facadeOpts) {
+        updateFacadeText(ref.media, ref.facadeOpts, lang);
+      }
+
+      var ytUrl = resolveEpisodeLinkUrl(ep, "youtube", ref.videoId);
+      var liUrl = resolveEpisodeLinkUrl(ep, "linkedin", ref.videoId);
+      var ytSoonCustom = ep.soonLabel && ep.soonLabel.youtube ? pickLocalized(ep.soonLabel.youtube, lang) : "";
+      var liSoonCustom = ep.soonLabel && ep.soonLabel.linkedin ? pickLocalized(ep.soonLabel.linkedin, lang) : "";
+
+      applyLinkButtonState(
+        ref.ytBtn,
+        ytUrl,
+        dict["btn.youtube"] || "Watch on YouTube",
+        ytSoonCustom || dict["btn.youtubeSoon"] || "YouTube · Launching 7 Jan 2027",
+        "coming-soon"
+      );
+
+      applyLinkButtonState(
+        ref.liBtn,
+        liUrl,
+        dict["btn.linkedin"] || "View on LinkedIn",
+        liSoonCustom || dict["btn.linkedinSoon"] || "LinkedIn · Launching 7 Jan 2027",
+        "coming-soon"
+      );
+    }
+
+    // Automatically advance EP 03+ badge if additional episodes are added to SITE_CONFIG.episodes
+    var expBadge = document.getElementById("episode-expansion-badge");
+    if (expBadge && renderedEpisodeRefs.length > 0) {
+      var nextNum = renderedEpisodeRefs.length + 1;
+      var padded = nextNum < 10 ? "0" + nextNum : String(nextNum);
+      expBadge.textContent = lang === "zh-Hans"
+        ? "第 " + padded + " 集及后续"
+        : "EP " + padded + "+";
     }
   }
 
   /**
-   * Optional YouTube embed mounting when SITE_CONFIG.embeds[key] is populated.
+   * Optional click-to-load YouTube embed mounting for standalone [data-embed-key]
+   * frames outside #episode-list (e.g. Episode 01 feature card on index.html).
    */
-  function hydrateEmbeds() {
-    var embeds = (window.SITE_CONFIG && window.SITE_CONFIG.embeds) || {};
+  function hydrateEmbeds(lang) {
     var frames = document.querySelectorAll("[data-embed-key]");
     for (var i = 0; i < frames.length; i++) {
       var frame = frames[i];
+      if (frame.getAttribute("data-episode-managed") === "true") continue;
+
       var key = frame.getAttribute("data-embed-key");
-      var src = typeof embeds[key] === "string" ? embeds[key].trim() : "";
-      if (src && !frame.querySelector("iframe")) {
-        var iframe = document.createElement("iframe");
-        iframe.src = src;
-        iframe.title = frame.getAttribute("data-embed-title") || "Embedded video";
-        iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");
-        iframe.setAttribute("allowfullscreen", "");
-        iframe.loading = "lazy";
-        frame.innerHTML = "";
-        frame.appendChild(iframe);
+      var videoId = resolveEpisodeEmbedId(key, null);
+      if (!videoId) continue;
+
+      var fallbackImg = frame.querySelector("img:not(.yt-facade-poster)");
+      var fallbackSrc = frame.getAttribute("data-fallback-schematic") || (fallbackImg ? fallbackImg.getAttribute("src") : "");
+      if (fallbackSrc) {
+        frame.setAttribute("data-fallback-schematic", fallbackSrc);
       }
+
+      var baseTitle = frame.getAttribute("data-embed-title") || "Mining Terms Video";
+      var matchedEp = null;
+      var episodes = (window.SITE_CONFIG && window.SITE_CONFIG.episodes) || [];
+      for (var e = 0; e < episodes.length; e++) {
+        if (episodes[e].key === key) {
+          matchedEp = episodes[e];
+          break;
+        }
+      }
+
+      (function (episodeObj, staticTitle, schematicSrc) {
+        mountLazyYouTubeFacade(
+          frame,
+          videoId,
+          {
+            fallbackSchematic: schematicSrc,
+            getTitle: function (l) {
+              if (episodeObj) {
+                var code = pickLocalized(episodeObj.code, l);
+                var title = pickLocalized(episodeObj.title, l);
+                return code ? code + ": " + title : title;
+              }
+              return staticTitle;
+            },
+            getDuration: function (l) {
+              return episodeObj ? pickLocalized(episodeObj.duration, l) : "";
+            },
+            getCode: function (l) {
+              return episodeObj ? pickLocalized(episodeObj.code, l) : "";
+            }
+          },
+          lang
+        );
+      })(matchedEp, baseTitle, fallbackSrc);
     }
   }
 
@@ -309,7 +874,10 @@
         epLink.className = "term-ep-link";
         epLink.href = t.episodeAnchor;
         epLink.textContent = t.episode;
-        epLink.setAttribute("aria-label", t.en + " — " + t.episode);
+        epLink.setAttribute(
+          "aria-label",
+          (currentLang === "zh-Hans" ? t.zh : t.en) + " — " + t.episode
+        );
         top.appendChild(epLink);
       }
 
@@ -426,10 +994,11 @@
       clearBtn.addEventListener("click", resetAllFilters);
     }
 
-    // Pressing "/" focuses glossary search when not typing in another field
+    // Pressing "/" focuses glossary search when not typing in another field or using mobile menu
     if (input) {
       document.addEventListener("keydown", function (ev) {
         if (ev.key !== "/" || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+        if (document.body.classList.contains("is-drawer-open")) return;
         var active = document.activeElement;
         var tag = active ? active.tagName.toLowerCase() : "";
         if (tag === "input" || tag === "textarea" || tag === "select" || (active && active.isContentEditable)) {
@@ -441,9 +1010,418 @@
     }
   }
 
+  function syncMenuToggleLabel(lang) {
+    var toggle = document.getElementById("menu-toggle");
+    if (!toggle) return;
+    var dict = getDict(lang || currentLang);
+    var expanded = toggle.getAttribute("aria-expanded") === "true";
+    var label = expanded
+      ? (dict["a11y.menuClose"] || "Close navigation menu")
+      : (dict["a11y.menuOpen"] || "Open navigation menu");
+    toggle.setAttribute("aria-label", label);
+  }
+
+  /* ========================================================================
+     Language Application (Text, Placeholders, Alt, Aria, Title, Meta, Links)
+     ======================================================================== */
+  /* ========================================================================
+     Bilingual Shorts Schedule (Shorts Page)
+     ======================================================================== */
+  var shortsState = {
+    page: "1", // "1" (Day 01-07) | "2" (Day 08-14) | "all" (Day 01-14)
+    launchCollapsed: false,
+    reserveCollapsed: false
+  };
+
+  function isValidHttpUrl(value) {
+    return typeof value === "string" && /^https?:\/\//i.test(value.trim());
+  }
+
+  function formatDayCode(dayNum) {
+    return "Day " + (dayNum < 10 ? "0" + dayNum : String(dayNum));
+  }
+
+  function collectValidShortLinks(item, lang) {
+    var result = [];
+    var links = item && item.links && typeof item.links === "object" ? item.links : {};
+    var isZh = lang === "zh-Hans";
+
+    var orderedDefs = isZh
+      ? [
+          { key: "zhYoutube", label: "YouTube (中文)" },
+          { key: "zhXiaohongshu", label: "小红书" },
+          { key: "zhBilibili", label: "Bilibili" },
+          { key: "zh", label: "矿业术语说" },
+          { key: "enYoutube", label: "YouTube (EN)" },
+          { key: "en", label: "Mining Terms" }
+        ]
+      : [
+          { key: "enYoutube", label: "YouTube (EN)" },
+          { key: "en", label: "Mining Terms" },
+          { key: "zhYoutube", label: "YouTube (中文)" },
+          { key: "zhXiaohongshu", label: "小红书" },
+          { key: "zhBilibili", label: "Bilibili" },
+          { key: "zh", label: "矿业术语说" }
+        ];
+
+    for (var i = 0; i < orderedDefs.length; i++) {
+      var def = orderedDefs[i];
+      var candidate = links[def.key];
+      if (isValidHttpUrl(candidate)) {
+        result.push({ label: def.label, href: candidate.trim() });
+      }
+    }
+
+    if (result.length === 0 && item && isValidHttpUrl(item.url)) {
+      result.push({
+        label: isZh ? "前往观看" : "Watch",
+        href: item.url.trim()
+      });
+    }
+
+    return result;
+  }
+
+  function syncCollapseButton(toggleId, bodyId, isCollapsed, dict) {
+    var btn = document.getElementById(toggleId);
+    var body = document.getElementById(bodyId);
+    if (!btn || !body) return;
+
+    var panel = btn.closest ? btn.closest(".schedule-panel") : null;
+    btn.setAttribute("aria-expanded", isCollapsed ? "false" : "true");
+    body.classList.toggle("is-hidden", isCollapsed);
+    if (panel) {
+      panel.classList.toggle("is-collapsed", isCollapsed);
+    }
+
+    var labelEl = btn.querySelector("[data-collapse-label]");
+    if (labelEl) {
+      labelEl.textContent = isCollapsed
+        ? dict["shorts.schedule.expand"] || "Expand"
+        : dict["shorts.schedule.collapse"] || "Collapse";
+    }
+  }
+
+  function renderShortsSchedule() {
+    var launchListEl = document.getElementById("shorts-launch-list");
+    var reserveGridEl = document.getElementById("shorts-reserve-grid");
+    var data = window.SHORTS_SCHEDULE;
+    if (!data || (!launchListEl && !reserveGridEl)) return;
+
+    var dict = getDict(currentLang);
+    var isZh = currentLang === "zh-Hans";
+    var meta = data.meta || {};
+    var launchItems = Array.isArray(data.launchBatch) ? data.launchBatch : [];
+    var reserveItems = Array.isArray(data.reserveBatches) ? data.reserveBatches : [];
+    var totalShorts = meta.totalShorts || 267;
+
+    // Sync top summary metrics from data
+    var totalEl = document.getElementById("stat-total-shorts");
+    if (totalEl) totalEl.textContent = String(totalShorts);
+    var launchCountEl = document.getElementById("stat-launch-count");
+    if (launchCountEl) launchCountEl.textContent = String(launchItems.length || meta.launchBatchCount || 14);
+    var reserveCountEl = document.getElementById("stat-reserve-count");
+    if (reserveCountEl) {
+      var reserveSum = 0;
+      for (var r = 0; r < reserveItems.length; r++) {
+        reserveSum += Number(reserveItems[r].count) || 0;
+      }
+      reserveCountEl.textContent = String(reserveSum || meta.reserveCount || 253);
+    }
+
+    // Sync collapsible panel states and button labels in active language
+    syncCollapseButton("launch-batch-toggle", "launch-batch-body", shortsState.launchCollapsed, dict);
+    syncCollapseButton("reserve-batch-toggle", "reserve-batch-body", shortsState.reserveCollapsed, dict);
+
+    // Sync desktop column headers (primary language follows EN/中文 toggle)
+    var primaryColEl = document.getElementById("schedule-col-primary");
+    var secondaryColEl = document.getElementById("schedule-col-secondary");
+    if (primaryColEl && secondaryColEl) {
+      primaryColEl.textContent = isZh
+        ? dict["shorts.col.zh"] || "中文标题"
+        : dict["shorts.col.en"] || "ENGLISH TITLE";
+      secondaryColEl.textContent = isZh
+        ? dict["shorts.col.en"] || "英文标题"
+        : dict["shorts.col.zh"] || "中文标题";
+    }
+
+    // Render Launch Batch (Day 01-14) with pagination
+    if (launchListEl) {
+      var pageSize = 7;
+      var visibleItems = launchItems;
+      var startIdx = 0;
+      var endIdx = launchItems.length;
+
+      if (shortsState.page === "1") {
+        startIdx = 0;
+        endIdx = Math.min(pageSize, launchItems.length);
+        visibleItems = launchItems.slice(startIdx, endIdx);
+      } else if (shortsState.page === "2") {
+        startIdx = pageSize;
+        endIdx = Math.min(pageSize * 2, launchItems.length);
+        visibleItems = launchItems.slice(startIdx, endIdx);
+      }
+
+      // Sync pagination tabs and prev/next buttons
+      var pageTabs = document.querySelectorAll("[data-schedule-page]");
+      for (var t = 0; t < pageTabs.length; t++) {
+        var isActiveTab = pageTabs[t].getAttribute("data-schedule-page") === shortsState.page;
+        pageTabs[t].classList.toggle("is-active", isActiveTab);
+        pageTabs[t].setAttribute("aria-pressed", isActiveTab ? "true" : "false");
+      }
+
+      var prevBtn = document.getElementById("schedule-prev");
+      var nextBtn = document.getElementById("schedule-next");
+      if (prevBtn) prevBtn.disabled = shortsState.page !== "2";
+      if (nextBtn) nextBtn.disabled = shortsState.page !== "1";
+
+      var rangeEl = document.getElementById("schedule-range-label");
+      if (rangeEl && launchItems.length > 0) {
+        var firstDay = visibleItems.length ? visibleItems[0].day : 1;
+        var lastDay = visibleItems.length ? visibleItems[visibleItems.length - 1].day : launchItems.length;
+        var padFirst = firstDay < 10 ? "0" + firstDay : String(firstDay);
+        var padLast = lastDay < 10 ? "0" + lastDay : String(lastDay);
+        rangeEl.textContent = isZh
+          ? "显示第 " + padFirst + "–" + padLast + " 条（共 " + launchItems.length + " 条）"
+          : "Showing Day " + padFirst + "–" + padLast + " of " + launchItems.length;
+      }
+
+      launchListEl.innerHTML = "";
+      var launchFrag = document.createDocumentFragment();
+
+      for (var i = 0; i < visibleItems.length; i++) {
+        var item = visibleItems[i];
+        var dayCode = formatDayCode(item.day);
+        var activeLinks = collectValidShortLinks(item, currentLang);
+        var hasLinks = activeLinks.length > 0;
+
+        var row = document.createElement("article");
+        row.className = "schedule-row" + (hasLinks || item.status === "published" ? " is-published" : "");
+        row.setAttribute("role", "listitem");
+
+        // Day badge
+        var dayWrap = document.createElement("div");
+        dayWrap.className = "schedule-day-wrap";
+        var dayBadge = document.createElement("span");
+        dayBadge.className = "schedule-day-badge";
+        dayBadge.textContent = dayCode;
+        dayWrap.appendChild(dayBadge);
+
+        // Side-by-side bilingual titles (primary language tracks active EN/中文 mode)
+        var titlesWrap = document.createElement("div");
+        titlesWrap.className = "schedule-titles";
+
+        var primaryCell = document.createElement("div");
+        primaryCell.className = "schedule-title-cell is-primary";
+        var primaryTag = document.createElement("span");
+        primaryTag.className = "schedule-lang-tag";
+        primaryTag.textContent = isZh ? "中文" : "EN";
+        var primaryText = document.createElement("span");
+        primaryText.className = "schedule-title-text";
+        primaryText.textContent = isZh ? (item.titleZh || dayCode) : (item.titleEn || dayCode);
+        primaryCell.appendChild(primaryTag);
+        primaryCell.appendChild(primaryText);
+
+        var secondaryCell = document.createElement("div");
+        secondaryCell.className = "schedule-title-cell is-secondary";
+        var secondaryTag = document.createElement("span");
+        secondaryTag.className = "schedule-lang-tag";
+        secondaryTag.textContent = isZh ? "EN" : "中文";
+        var secondaryText = document.createElement("span");
+        secondaryText.className = "schedule-title-text";
+        secondaryText.textContent = isZh ? (item.titleEn || dayCode) : (item.titleZh || dayCode);
+        secondaryCell.appendChild(secondaryTag);
+        secondaryCell.appendChild(secondaryText);
+
+        titlesWrap.appendChild(primaryCell);
+        titlesWrap.appendChild(secondaryCell);
+
+        // Status / clickable links (zero dead links when empty)
+        var actionWrap = document.createElement("div");
+        actionWrap.className = "schedule-action";
+
+        if (hasLinks) {
+          for (var l = 0; l < activeLinks.length; l++) {
+            var a = document.createElement("a");
+            a.className = "schedule-link-btn";
+            a.href = activeLinks[l].href;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.textContent = activeLinks[l].label + " ↗";
+            actionWrap.appendChild(a);
+          }
+        } else {
+          var statusPill = document.createElement("span");
+          statusPill.className = "schedule-status is-launch";
+          statusPill.textContent = dict["shorts.status.launchDate"] || "Launching 7 Jan 2027";
+          actionWrap.appendChild(statusPill);
+        }
+
+        row.appendChild(dayWrap);
+        row.appendChild(titlesWrap);
+        row.appendChild(actionWrap);
+        launchFrag.appendChild(row);
+      }
+
+      launchListEl.appendChild(launchFrag);
+    }
+
+    // Render Reserve Batches Overview (Day 15-267)
+    if (reserveGridEl) {
+      reserveGridEl.innerHTML = "";
+      var reserveFrag = document.createDocumentFragment();
+
+      for (var b = 0; b < reserveItems.length; b++) {
+        var batch = reserveItems[b];
+        var batchLinks = collectValidShortLinks(batch, currentLang);
+        var pct = Math.max(5, Math.min(100, Math.round(((Number(batch.count) || 0) / totalShorts) * 100)));
+
+        var card = document.createElement("article");
+        card.className = "reserve-card";
+
+        var bodyDiv = document.createElement("div");
+
+        var topRow = document.createElement("div");
+        topRow.className = "reserve-top";
+
+        var rangeSpan = document.createElement("span");
+        rangeSpan.className = "reserve-range";
+        rangeSpan.textContent = isZh ? (batch.codeZh || batch.codeEn) : batch.codeEn;
+
+        var countSpan = document.createElement("span");
+        countSpan.className = "reserve-count";
+        countSpan.textContent = isZh
+          ? String(batch.count) + " 条"
+          : String(batch.count) + " shorts";
+
+        topRow.appendChild(rangeSpan);
+        topRow.appendChild(countSpan);
+
+        var labelH4 = document.createElement("h4");
+        labelH4.className = "reserve-batch-label";
+        labelH4.textContent = isZh ? batch.batchLabelZh : batch.batchLabelEn;
+
+        var barTrack = document.createElement("div");
+        barTrack.className = "reserve-bar-track";
+        barTrack.setAttribute("aria-hidden", "true");
+        var barFill = document.createElement("div");
+        barFill.className = "reserve-bar-fill";
+        barFill.style.width = pct + "%";
+        barTrack.appendChild(barFill);
+
+        var topicP = document.createElement("p");
+        topicP.className = "reserve-topic";
+        topicP.textContent = isZh ? batch.topicZh : batch.topicEn;
+
+        var tags = isZh ? batch.tagsZh : batch.tagsEn;
+        var tagRow = document.createElement("div");
+        tagRow.className = "tag-row reserve-tags";
+        if (Array.isArray(tags)) {
+          for (var g = 0; g < tags.length; g++) {
+            var tagEl = document.createElement("span");
+            tagEl.className = "tag";
+            tagEl.textContent = tags[g];
+            tagRow.appendChild(tagEl);
+          }
+        }
+
+        bodyDiv.appendChild(topRow);
+        bodyDiv.appendChild(labelH4);
+        bodyDiv.appendChild(barTrack);
+        bodyDiv.appendChild(topicP);
+        bodyDiv.appendChild(tagRow);
+
+        var footer = document.createElement("div");
+        footer.className = "reserve-footer";
+
+        var cadenceSpan = document.createElement("span");
+        cadenceSpan.className = "reserve-cadence";
+        cadenceSpan.textContent = isZh ? batch.cadenceZh : batch.cadenceEn;
+        footer.appendChild(cadenceSpan);
+
+        if (batchLinks.length > 0) {
+          var linksWrap = document.createElement("div");
+          linksWrap.className = "schedule-action";
+          for (var bl = 0; bl < batchLinks.length; bl++) {
+            var ba = document.createElement("a");
+            ba.className = "schedule-link-btn";
+            ba.href = batchLinks[bl].href;
+            ba.target = "_blank";
+            ba.rel = "noopener noreferrer";
+            ba.textContent = batchLinks[bl].label + " ↗";
+            linksWrap.appendChild(ba);
+          }
+          footer.appendChild(linksWrap);
+        } else {
+          var soonSpan = document.createElement("span");
+          soonSpan.className = "schedule-status";
+          soonSpan.textContent = dict["shorts.status.comingSoon"] || "Coming soon";
+          footer.appendChild(soonSpan);
+        }
+
+        card.appendChild(bodyDiv);
+        card.appendChild(footer);
+        reserveFrag.appendChild(card);
+      }
+
+      reserveGridEl.appendChild(reserveFrag);
+    }
+  }
+
+  function initShortsScheduleControls() {
+    var launchListEl = document.getElementById("shorts-launch-list");
+    var reserveGridEl = document.getElementById("shorts-reserve-grid");
+    if (!launchListEl && !reserveGridEl) return;
+
+    var pageTabs = document.querySelectorAll("[data-schedule-page]");
+    for (var i = 0; i < pageTabs.length; i++) {
+      pageTabs[i].addEventListener("click", function (ev) {
+        shortsState.page = ev.currentTarget.getAttribute("data-schedule-page") || "1";
+        renderShortsSchedule();
+      });
+    }
+
+    var prevBtn = document.getElementById("schedule-prev");
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        if (shortsState.page === "2") {
+          shortsState.page = "1";
+          renderShortsSchedule();
+        }
+      });
+    }
+
+    var nextBtn = document.getElementById("schedule-next");
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        if (shortsState.page === "1") {
+          shortsState.page = "2";
+          renderShortsSchedule();
+        }
+      });
+    }
+
+    var launchToggle = document.getElementById("launch-batch-toggle");
+    if (launchToggle) {
+      launchToggle.addEventListener("click", function () {
+        shortsState.launchCollapsed = !shortsState.launchCollapsed;
+        renderShortsSchedule();
+      });
+    }
+
+    var reserveToggle = document.getElementById("reserve-batch-toggle");
+    if (reserveToggle) {
+      reserveToggle.addEventListener("click", function () {
+        shortsState.reserveCollapsed = !shortsState.reserveCollapsed;
+        renderShortsSchedule();
+      });
+    }
+  }
+
   /* ========================================================================
      Language Application (Text, Placeholders, Title, Meta Description, Links)
      ======================================================================== */
+
   function applyLanguage(lang) {
     currentLang = lang;
     var dict = getDict(lang);
@@ -468,6 +1446,15 @@
       }
     }
 
+    // Image alt attributes
+    var altNodes = document.querySelectorAll("[data-i18n-alt]");
+    for (var m = 0; m < altNodes.length; m++) {
+      var altKey = altNodes[m].getAttribute("data-i18n-alt");
+      if (Object.prototype.hasOwnProperty.call(dict, altKey)) {
+        altNodes[m].setAttribute("alt", dict[altKey]);
+      }
+    }
+
     // Aria labels
     var ariaNodes = document.querySelectorAll("[data-i18n-aria]");
     for (var a = 0; a < ariaNodes.length; a++) {
@@ -477,15 +1464,40 @@
       }
     }
 
+    // Image alt text
+    var altNodes = document.querySelectorAll("[data-i18n-alt]");
+    for (var m = 0; m < altNodes.length; m++) {
+      var altKey = altNodes[m].getAttribute("data-i18n-alt");
+      if (Object.prototype.hasOwnProperty.call(dict, altKey)) {
+        altNodes[m].setAttribute("alt", dict[altKey]);
+      }
+    }
+
+    // Sync document <title>, <meta name="description">, and Open Graph / Twitter tags
+    // Sync menu toggle open/close label in active language
+    syncMenuToggleLabel(lang);
+
     // Sync document <title> and <meta name="description">
     var titleKey = document.body.getAttribute("data-title-key");
     if (titleKey && dict[titleKey]) {
       document.title = dict[titleKey];
+      var ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute("content", dict[titleKey]);
+      var twTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twTitle) twTitle.setAttribute("content", dict[titleKey]);
     }
     var descKey = document.body.getAttribute("data-desc-key");
-    var metaDesc = document.querySelector('meta[name="description"]');
-    if (descKey && dict[descKey] && metaDesc) {
-      metaDesc.setAttribute("content", dict[descKey]);
+    if (descKey && dict[descKey]) {
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", dict[descKey]);
+      var ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", dict[descKey]);
+      var twDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twDesc) twDesc.setAttribute("content", dict[descKey]);
+    }
+    var ogLocale = document.querySelector('meta[property="og:locale"]');
+    if (ogLocale) {
+      ogLocale.setAttribute("content", lang === "zh-Hans" ? "zh_CN" : "en_AU");
     }
 
     // Update switcher button state
@@ -497,8 +1509,10 @@
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     }
 
-    // Re-hydrate dynamic link labels & glossary cards in active language
+    // Re-hydrate dynamic link labels, episode cards, embeds & glossary cards in active language
     hydrateLinks(lang);
+    syncEpisodesLanguage(lang);
+    hydrateEmbeds(lang);
     renderGlossary();
 
     try {
@@ -513,11 +1527,128 @@
     var drawer = document.getElementById("mobile-drawer");
     if (!toggle || !drawer) return;
 
-    toggle.addEventListener("click", function () {
-      var expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", expanded ? "false" : "true");
-      drawer.classList.toggle("is-open", !expanded);
+    var header = document.querySelector(".site-header");
+    var links = Array.prototype.slice.call(drawer.querySelectorAll("a[href]"));
+
+    // Create translucent backdrop behind the fixed drawer for tap-outside dismissal
+    var backdrop = document.createElement("div");
+    backdrop.className = "mobile-drawer-backdrop";
+    backdrop.hidden = true;
+    backdrop.setAttribute("aria-hidden", "true");
+    if (drawer.parentNode) {
+      drawer.parentNode.insertBefore(backdrop, drawer);
+    }
+
+    // Ensure initial closed state is explicit in DOM
+    drawer.hidden = true;
+    drawer.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+
+    function isOpen() {
+      return drawer.classList.contains("is-open");
+    }
+
+    function setOpen(open, options) {
+      var opts = options || {};
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      drawer.classList.toggle("is-open", open);
+      drawer.hidden = !open;
+      backdrop.hidden = !open;
+      document.body.classList.toggle("is-drawer-open", open);
+      syncMenuToggleLabel(currentLang);
+
+      if (open && opts.focusFirst && links.length > 0) {
+        links[0].focus();
+      } else if (!open && opts.returnFocus) {
+        toggle.focus();
+      }
+    }
+
+    toggle.addEventListener("click", function (ev) {
+      var opening = !isOpen();
+      var fromKeyboard = ev.detail === 0;
+      setOpen(opening, { focusFirst: opening && fromKeyboard });
     });
+
+    backdrop.addEventListener("click", function () {
+      if (isOpen()) setOpen(false);
+    });
+
+    // Close drawer when selecting a navigation link
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener("click", function () {
+        if (isOpen()) setOpen(false);
+      });
+    }
+
+    // Close drawer when clicking outside header and drawer
+    document.addEventListener("click", function (ev) {
+      if (!isOpen()) return;
+      var target = ev.target;
+      if (drawer.contains(target) || (header && header.contains(target))) return;
+      setOpen(false);
+    });
+
+    // Keyboard navigation: Escape closes, Tab/Shift+Tab loops across toggle + links, Arrow keys step links
+    document.addEventListener("keydown", function (ev) {
+      if (!isOpen()) return;
+
+      if (ev.key === "Escape") {
+        ev.preventDefault();
+        setOpen(false, { returnFocus: true });
+        return;
+      }
+
+      if (ev.key === "Tab" && links.length > 0) {
+        var focusables = [toggle].concat(links);
+        var idx = focusables.indexOf(document.activeElement);
+        if (ev.shiftKey) {
+          if (idx <= 0) {
+            ev.preventDefault();
+            focusables[focusables.length - 1].focus();
+          }
+        } else {
+          if (idx === -1 || idx === focusables.length - 1) {
+            ev.preventDefault();
+            focusables[0].focus();
+          }
+        }
+        return;
+      }
+
+      var linkIdx = links.indexOf(document.activeElement);
+      if (linkIdx !== -1 && links.length > 0) {
+        var nextIdx = -1;
+        if (ev.key === "ArrowDown") {
+          nextIdx = (linkIdx + 1) % links.length;
+        } else if (ev.key === "ArrowUp") {
+          nextIdx = (linkIdx - 1 + links.length) % links.length;
+        } else if (ev.key === "Home") {
+          nextIdx = 0;
+        } else if (ev.key === "End") {
+          nextIdx = links.length - 1;
+        }
+        if (nextIdx !== -1) {
+          ev.preventDefault();
+          links[nextIdx].focus();
+        }
+      }
+    });
+
+    // Automatically close drawer if viewport expands past mobile breakpoint
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(min-width: 769px)");
+      var handleMqChange = function (e) {
+        if (e.matches && isOpen()) {
+          setOpen(false);
+        }
+      };
+      if (typeof mq.addEventListener === "function") {
+        mq.addEventListener("change", handleMqChange);
+      } else if (typeof mq.addListener === "function") {
+        mq.addListener(handleMqChange);
+      }
+    }
   }
 
   function initLangSwitcher() {
@@ -531,10 +1662,13 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    hydrateEmbeds();
+    var initialLang = resolveInitialLang();
+    initEpisodes(initialLang);
+    hydrateEmbeds(initialLang);
     initMobileMenu();
     initLangSwitcher();
     initGlossaryControls();
-    applyLanguage(resolveInitialLang());
+    initShortsScheduleControls();
+    applyLanguage(initialLang);
   });
 })();

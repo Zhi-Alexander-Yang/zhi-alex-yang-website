@@ -48,12 +48,12 @@ All foreground text colors are verified to meet or exceed **WCAG 2.1 AA (≥ 4.5
      - **EP 01**: *Hydraulic Radius (HR) & Effective Radius Factor (ERF)* — `Launching 7 January 2027`.
      - **EP 02**: *Stability Number (N′)* — `Coming in 2027`.
      - **EP 03+**: Expansion slot (`Coming in 2027`) with commented HTML template for adding future episodes.
-   - Searchable 220-term bilingual Glossary (`assets/js/glossary-data.js`):
-     - Covers 220 terms across 6 categories (Underground Mining, Rock Mass & Support, Open Pit & Slopes, Geology & Hydrogeology, Drill, Blast & Production), including the original 20 core terms (`HR`, `ERF`, `N′`, `Q-System`, `RMR`, `GSI`, `RQD`, `Stope`, `Hangingwall`, `Footwall`, `Dilution`, `ELOS`, `Cable Bolt`, `Friction Bolt`, `Shotcrete`, `Paste Fill`, `Crown Pillar`, `Rib Pillar`, `Mining-induced Seismicity`, `FoS`).
-     - Real-time English / Chinese / abbreviation search, 5 category filters + All, empty-state recovery, linked episode badges, conservative non-prescriptive explanations, and introductory disclaimer (`Introductory explanations for general learning only — does not constitute engineering design guidance.` / `本术语表为入门解释，不构成工程设计指导。`).
+   - Searchable 380-term bilingual Glossary (`assets/js/glossary-data.js`):
+     - Covers 380 terms across 6 categories (Underground Mining, Rock Mass & Support, Open Pit & Slopes, Geology & Hydrogeology, Drill, Blast & Production, Processing & Tailings), including the original 20 core terms (`HR`, `ERF`, `N′`, `Q-System`, `RMR`, `GSI`, `RQD`, `Stope`, `Hangingwall`, `Footwall`, `Dilution`, `ELOS`, `Cable Bolt`, `Friction Bolt`, `Shotcrete`, `Paste Fill`, `Crown Pillar`, `Rib Pillar`, `Mining-induced Seismicity`, `FoS`).
+     - Real-time English / Chinese / abbreviation search, 6 category filters + All, empty-state recovery, linked episode badges, conservative non-prescriptive explanations, and introductory disclaimer (`Introductory explanations for general learning only — does not constitute engineering design guidance.` / `本术语表为入门解释，不构成工程设计指导。`).
 
 3. **Shorts (`shorts.html`)**
-   - **English Channel — `Mining Terms Shorts (English)`**: Lists YouTube (`Coming soon` until URL is added).
+   - **English Channel — `Mining Terms (English)`**: Lists YouTube (`Coming soon` until URL is added).
    - **Chinese Channel — `矿业术语说（中文短视频）`**: Lists YouTube, 小红书, Bilibili (`Coming soon` until URLs are added). Douyin and WeChat Channels are intentionally omitted from the UI and reserved as empty keys in `assets/js/site-config.js`.
 
 4. **About (`about.html`)**

@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELOS &amp; Dilution Calculator — Equivalent Linear Overbreak Slough | Zhi (Alex) Yang</title>
+  <meta name="description" content="Interactive educational calculator for Equivalent Linear Overbreak Slough (ELOS), planned vs. unplanned dilution denominators, grade dilution and metal conservation, and orebody width sensitivity — companion to Mining Terms Episode 3.">
+  <link rel="canonical" href="https://zhialexyang.com/calculators/elos-dilution/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhialexyang.com/calculators/elos-dilution/">
+  <meta property="og:title" content="ELOS &amp; Dilution Calculator — Equivalent Linear Overbreak Slough | Zhi (Alex) Yang">
+  <meta property="og:description" content="Explore ELOS (Equivalent Linear Overbreak Slough), the dilution denominator trap, grade dilution with metal conservation, and why ELOS separates wall performance from orebody width.">
+  <meta property="og:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ELOS &amp; Dilution Calculator — Equivalent Linear Overbreak Slough | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Interactive ELOS, dilution denominators, grade impact, and orebody width calculator for Mining Terms Episode 3.">
+  <meta name="twitter:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="./calculator-elos-dilution.css">
+</head>
+<body data-title-key="meta.title.calcElos" data-desc-key="meta.desc.calcElos">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+          <a class="nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+      <a class="mobile-nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Intro -->
+    <section class="page-intro calc-intro">
+      <div class="container">
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="elos.intro.kicker">Interactive Calculator · Mining Terms Episode 3</div>
+          <h1 class="page-title" data-i18n="elos.intro.title">ELOS &amp; Dilution Calculator</h1>
+          <p class="page-lead" data-i18n="elos.intro.lead">
+            Explore Equivalent Linear Overbreak Slough (ELOS), compare dilution denominator conventions side by side, trace grade dilution under metal conservation, and see why identical wall overbreak hits narrow stopes far harder than wide ones.
+          </p>
+        </div>
+
+        <!-- Prominent Educational & Safety Disclaimer -->
+        <div class="calc-disclaimer" role="note" aria-label="Educational and safety disclaimer">
+          <svg class="calc-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+          </svg>
+          <div class="calc-disclaimer-body">
+            <p class="calc-disclaimer-text" data-i18n="elos.disclaimer.primary">
+              Schematic educational tool only — not for design.
+            </p>
+            <p class="calc-disclaimer-sub" data-i18n="elos.disclaimer.safety">
+              ELOS is a wall-performance metric, not a safety clearance. Non-entry zones, barricades, and site procedures always take precedence.
+            </p>
+          </div>
+        </div>
+
+        <!-- Module Navigation & Reset Bar -->
+        <div class="module-nav-bar">
+          <nav class="module-jump-nav" aria-label="Calculator modules" data-i18n-aria="elos.nav.aria">
+            <a class="module-pill" href="#module-elos"><span class="pill-num">01</span> <span data-i18n="elos.nav.m1">ELOS</span></a>
+            <a class="module-pill" href="#module-dilution"><span class="pill-num">02</span> <span data-i18n="elos.nav.m2">Dilution</span></a>
+            <a class="module-pill" href="#module-grade"><span class="pill-num">03</span> <span data-i18n="elos.nav.m3">Grade Impact</span></a>
+            <a class="module-pill" href="#module-width"><span class="pill-num">04</span> <span data-i18n="elos.nav.m4">Width Sensitivity</span></a>
+          </nav>
+          <button type="button" id="btn-reset-all" class="tool-btn" data-i18n="elos.nav.reset">Reset Ep 3 Defaults</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 1 — ELOS (Equivalent Linear Overbreak Slough)
+         ==================================================================== -->
+    <section id="module-elos" class="section calc-module-section" aria-labelledby="m1-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="elos.m1.kicker">Module 01 · Wall Overbreak Thickness</div>
+            <h2 id="m1-heading" class="section-title" data-i18n="elos.m1.title">ELOS — Equivalent Linear Overbreak Slough</h2>
+          </div>
+
+          <div class="mode-toggle" role="group" aria-label="ELOS calculation mode" data-i18n-aria="elos.m1.modeAria">
+            <button type="button" id="mode-forward" class="mode-btn is-active" data-elos-mode="forward" aria-pressed="true" data-i18n="elos.m1.modeForward">Forward: V &amp; A → ELOS</button>
+            <button type="button" id="mode-reverse" class="mode-btn" data-elos-mode="reverse" aria-pressed="false" data-i18n="elos.m1.modeReverse">Reverse: ELOS &amp; A → V</button>
+          </div>
+        </div>
+
+        <p class="module-takeaway" data-i18n="elos.m1.takeaway">
+          ELOS (Equivalent Linear Overbreak Slough) spreads the overbreak volume evenly across the entire exposed wall as an equivalent average thickness — calculated one wall at a time (hangingwall, footwall, and back separately).
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Inputs & Primary Result -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="elos.m1.inputsHeader">Wall A Parameters</span>
+                <span class="formula-tag" id="m1-header-formula">ELOS = V ÷ A</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Overbreak Volume V (Forward Mode) -->
+                <div class="control-group" id="group-m1-vol">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-vol" data-i18n="elos.m1.volLabel">Overbreak Volume (V)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-vol" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="120" aria-describedby="error-m1-vol">
+                      <span class="num-unit" aria-hidden="true">m³</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-vol" class="range-slider" min="0" max="1000" step="5" value="120" aria-label="Overbreak volume slider in cubic metres" data-i18n-aria="elos.m1.volSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0 m³</span>
+                    <span>500 m³</span>
+                    <span>1,000 m³</span>
+                  </div>
+                  <p id="error-m1-vol" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Target ELOS (Reverse Mode) -->
+                <div class="control-group is-hidden" id="group-m1-elos">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-elos" data-i18n="elos.m1.elosInputLabel">ELOS Thickness</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-elos" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="0.20" aria-describedby="error-m1-elos">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-elos" class="range-slider" min="0" max="3" step="0.05" value="0.20" aria-label="ELOS slider in metres" data-i18n-aria="elos.m1.elosSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.00 m</span>
+                    <span>1.50 m</span>
+                    <span>3.00 m</span>
+                  </div>
+                  <p id="error-m1-elos" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Strike Length -->
+                <div class="control-group" id="group-m1-strike">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-strike" data-i18n="elos.m1.strikeLabel">Strike Length (L)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-strike" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="20" aria-describedby="error-m1-strike">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-strike" class="range-slider" min="5" max="80" step="1" value="20" aria-label="Strike length slider in metres" data-i18n-aria="elos.m1.strikeSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>5 m</span>
+                    <span>40 m</span>
+                    <span>80 m</span>
+                  </div>
+                  <p id="error-m1-strike" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Height Up Dip -->
+                <div class="control-group" id="group-m1-height">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-height" data-i18n="elos.m1.heightLabel">Height Up Dip (H)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-height" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="30" aria-describedby="error-m1-height">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-height" class="range-slider" min="5" max="80" step="1" value="30" aria-label="Height up dip slider in metres" data-i18n-aria="elos.m1.heightSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>5 m</span>
+                    <span>40 m</span>
+                    <span>80 m</span>
+                  </div>
+                  <p id="error-m1-height" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Wall Area (Auto or Direct Override) -->
+                <div class="control-group" id="group-m1-area">
+                  <div class="control-top">
+                    <div class="label-with-badge">
+                      <label class="control-label" for="input-m1-area" data-i18n="elos.m1.areaLabel">Wall Area (A)</label>
+                      <span class="source-pill" id="m1-area-source">L × H</span>
+                      <button type="button" id="btn-sync-area" class="link-mini-btn is-hidden" data-i18n="elos.m1.syncArea">Sync L × H</button>
+                    </div>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-area" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="600" aria-describedby="error-m1-area">
+                      <span class="num-unit" aria-hidden="true">m²</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-area" class="range-slider" min="25" max="4000" step="10" value="600" aria-label="Wall area slider in square metres" data-i18n-aria="elos.m1.areaSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>25 m²</span>
+                    <span>2,000 m²</span>
+                    <span>4,000 m²</span>
+                  </div>
+                  <p id="error-m1-area" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <p class="inline-note" data-i18n="elos.m1.singleWallNote">
+                  One number per wall: evaluate hangingwall, footwall, and back separately rather than summing faces together.
+                </p>
+              </div>
+            </div>
+
+            <!-- Wall A Result & Formula Box -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span id="m1-result-header" data-i18n="elos.m1.resultHeaderFwd">Wall A Result — ELOS</span>
+                <span class="spec-status">
+                  <span class="spec-dot" aria-hidden="true"></span>
+                  <span id="m1-result-badge" data-i18n="elos.m1.wallABadge">WALL A</span>
+                </span>
+              </div>
+
+              <div class="calc-card-body">
+                <div class="primary-metric-row">
+                  <div>
+                    <div class="metric-label" id="m1-primary-label" data-i18n="elos.m1.primaryLabelFwd">Wall A ELOS</div>
+                    <div class="metric-sub" id="m1-primary-sub" data-i18n="elos.m1.primarySubFwd">Overbreak Volume ÷ Wall Area</div>
+                  </div>
+                  <div class="metric-value metric-value-gold" id="out-m1-primary">0.20 m</div>
+                </div>
+
+                <div class="formula-box" aria-live="polite">
+                  <div class="formula-symbolic" id="out-m1-formula-sym">ELOS (m) = Overbreak Volume (m³) ÷ Wall Area (m²)</div>
+                  <div class="formula-live" id="out-m1-formula-live">120 m³ ÷ 600 m² = 0.20 m</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: True-Scale Long-Section Wall A vs Wall B + Localised Trap -->
+          <div class="calc-main-col">
+            <div class="calc-card diagram-card">
+              <div class="diagram-header">
+                <div class="diagram-title-wrap">
+                  <span class="diagram-title" data-i18n="elos.m1.diagTitle">Long-Section (Face-On) · Wall A vs. Wall B</span>
+                  <span class="diagram-meta-pill" data-i18n="elos.m1.diagScale">True Scale</span>
+                </div>
+              </div>
+
+              <div class="svg-stage">
+                <svg id="svg-long-section" class="diagram-svg" viewBox="0 0 680 330" role="img" aria-label="True-scale face-on long-section comparing Wall A and Wall B" data-i18n-aria="elos.m1.svgAria"></svg>
+              </div>
+
+              <!-- Side-by-Side Comparison Wall A vs Wall B -->
+              <div class="wall-compare-wrap">
+                <div class="wall-compare-grid">
+                  <div class="wall-box wall-box-a">
+                    <div class="wall-box-top">
+                      <span class="compare-code compare-code-gold">A</span>
+                      <span class="wall-box-name" id="out-m1-walla-dim">Wall A · 20 m × 30 m (600 m²)</span>
+                    </div>
+                    <div class="wall-box-val wall-box-val-gold" id="out-m1-walla-elos">0.20 m</div>
+                    <div class="wall-box-sub" id="out-m1-walla-sub">V = 120 m³</div>
+                  </div>
+
+                  <div class="wall-box wall-box-b">
+                    <div class="wall-box-top">
+                      <span class="compare-code">B</span>
+                      <span class="wall-box-name" data-i18n="elos.m1.wallBDim">Wall B · 20 m × 15 m (300 m²)</span>
+                    </div>
+                    <div class="wall-box-val" id="out-m1-wallb-elos">0.40 m</div>
+                    <div class="wall-box-sub" id="out-m1-wallb-sub">Same V = 120 m³</div>
+                  </div>
+                </div>
+
+                <p class="live-callout" id="out-m1-compare-note" aria-live="polite">
+                  Same 120 m³ overbreak volume: halving the wall area (300 vs. 600 m²) doubles ELOS from 0.20 m to 0.40 m.
+                </p>
+              </div>
+            </div>
+
+            <!-- Localised Failure Trap Mini-Tool -->
+            <div class="calc-card trap-card">
+              <div class="spec-card-header">
+                <span data-i18n="elos.m1.trapHeader">Localised-Failure Trap Check</span>
+                <span class="formula-tag formula-tag-warn">Depth = V ÷ Local Area</span>
+              </div>
+
+              <div class="calc-card-body">
+                <div class="trap-grid">
+                  <div class="control-group" id="group-m1-local">
+                    <div class="control-top">
+                      <label class="control-label" for="input-m1-local" data-i18n="elos.m1.localLabel">Localised Failure Area</label>
+                      <div class="num-input-wrap">
+                        <input type="text" id="input-m1-local" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="100" aria-describedby="error-m1-local">
+                        <span class="num-unit" aria-hidden="true">m²</span>
+                      </div>
+                    </div>
+                    <input type="range" id="slider-m1-local" class="range-slider" min="10" max="600" step="5" value="100" aria-label="Localised failure area slider in square metres" data-i18n-aria="elos.m1.localSliderAria">
+                    <div class="slider-ticks" aria-hidden="true">
+                      <span>10 m²</span>
+                      <span>300 m²</span>
+                      <span>600 m²</span>
+                    </div>
+                    <p id="error-m1-local" class="input-error is-hidden" role="alert"></p>
+                  </div>
+
+                  <div class="trap-output-box">
+                    <div class="trap-output-label" data-i18n="elos.m1.localOutLabel">Local Avg Depth (if all V comes from patch)</div>
+                    <div class="trap-output-val" id="out-m1-local-depth">1.20 m</div>
+                    <div class="trap-output-meta" id="out-m1-local-meta">120 m³ ÷ 100 m² · 6.0× wall ELOS</div>
+                  </div>
+                </div>
+
+                <div class="safety-inline-alert" role="note">
+                  <p id="out-m1-trap-warn" data-i18n="elos.m1.trapWarn">
+                    ELOS is an average across the full wall. A low ELOS does not prove there is no deep localised failure — and is never a safety clearance to approach a stope brow.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 2 — Dilution & The Denominator Trap
+         ==================================================================== -->
+    <section id="module-dilution" class="section calc-module-section" aria-labelledby="m2-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="elos.m2.kicker">Module 02 · Planned vs. Unplanned &amp; Denominator Choice</div>
+            <h2 id="m2-heading" class="section-title" data-i18n="elos.m2.title">Dilution &amp; The Denominator Trap</h2>
+          </div>
+          <span class="context-pill" data-i18n="elos.m2.poorStopeBadge">Default Example: Poor-Performing Stope (Not Typical)</span>
+        </div>
+
+        <p class="module-takeaway" data-i18n="elos.m2.takeaway">
+          A dilution percentage without its denominator is meaningless. Many Australian mines report waste ÷ ore — always verify the convention before comparing. Planned dilution is not free: planned and unplanned waste lower grade in the exact same way.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Tonnage Inputs -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="elos.m2.inputsHeader">Stope Tonnage Breakdown</span>
+                <span class="formula-tag" data-i18n="elos.m2.inputsNote">Linked to Module 3</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Planned Ore Tonnes -->
+                <div class="control-group" id="group-m2-ore">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m2-ore" data-i18n="elos.m2.oreLabel">Ore Tonnes</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m2-ore" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="8000" aria-describedby="error-m2-ore">
+                      <span class="num-unit" aria-hidden="true">t</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m2-ore" class="range-slider" min="1000" max="30000" step="500" value="8000" aria-label="Ore tonnes slider" data-i18n-aria="elos.m2.oreSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>1,000 t</span>
+                    <span>15,000 t</span>
+                    <span>30,000 t</span>
+                  </div>
+                  <p id="error-m2-ore" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Planned Dilution Waste -->
+                <div class="control-group" id="group-m2-planned">
+                  <div class="control-top">
+                    <div>
+                      <label class="control-label" for="input-m2-planned" data-i18n="elos.m2.plannedLabel">Planned Dilution Waste</label>
+                      <span class="control-hint" data-i18n="elos.m2.plannedHint">Inside designed stope shape</span>
+                    </div>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m2-planned" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="1000" aria-describedby="error-m2-planned">
+                      <span class="num-unit" aria-hidden="true">t</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m2-planned" class="range-slider" min="0" max="10000" step="100" value="1000" aria-label="Planned dilution waste slider in tonnes" data-i18n-aria="elos.m2.plannedSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0 t</span>
+                    <span>5,000 t</span>
+                    <span>10,000 t</span>
+                  </div>
+                  <p id="error-m2-planned" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Unplanned Dilution Waste -->
+                <div class="control-group" id="group-m2-unplanned">
+                  <div class="control-top">
+                    <div>
+                      <label class="control-label" for="input-m2-unplanned" data-i18n="elos.m2.unplannedLabel">Unplanned Dilution Waste</label>
+                      <span class="control-hint" data-i18n="elos.m2.unplannedHint">Outside design (e.g., hangingwall slough)</span>
+                    </div>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m2-unplanned" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="1500" aria-describedby="error-m2-unplanned">
+                      <span class="num-unit" aria-hidden="true">t</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m2-unplanned" class="range-slider" min="0" max="10000" step="100" value="1500" aria-label="Unplanned dilution waste slider in tonnes" data-i18n-aria="elos.m2.unplannedSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0 t</span>
+                    <span>5,000 t</span>
+                    <span>10,000 t</span>
+                  </div>
+                  <p id="error-m2-unplanned" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <p class="inline-note inline-note-amber" data-i18n="elos.m2.poorStopeNote">
+                  Illustrative note: the default 8,000 t + 1,000 t + 1,500 t example depicts a poor-performing stope, not a typical site benchmark.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Cross-Section Schematic + CMS Source Note -->
+          <div class="calc-main-col">
+            <div class="calc-card diagram-card">
+              <div class="diagram-header">
+                <div class="diagram-title-wrap">
+                  <span class="diagram-title" data-i18n="elos.m2.diagTitle">Cross-Section Looking Along Strike</span>
+                  <span class="diagram-meta-pill" data-i18n="elos.m2.diagNotToScale">Schematic · Not to scale</span>
+                </div>
+              </div>
+
+              <div class="svg-stage svg-stage-cross">
+                <svg id="svg-cross-section" class="diagram-svg" viewBox="0 0 680 430" role="img" aria-label="Schematic cross-section looking along strike showing left-dipping orebody, upper-left hangingwall, lower-right footwall, gold dashed designed stope shape, planned dilution inside design, red unplanned overbreak outside hangingwall, and cyan underbreak on footwall" data-i18n-aria="elos.m2.svgAria"></svg>
+              </div>
+
+              <!-- CMS Volume Source & Net-Volume Trap -->
+              <div class="cms-note-box">
+                <div class="cms-note-title" data-i18n="elos.m2.cmsTitle">Where Volumes Come From — CMS Laser Scan &amp; The Net-Volume Trap</div>
+                <p class="cms-note-text" data-i18n="elos.m2.cmsBody">
+                  Stope overbreak and underbreak volumes come from overlaying a CMS (Cavity Monitoring System) laser scan onto the designed stope wireframe: scan extending outside the design is overbreak; scan falling short of the design is underbreak.
+                </p>
+                <p class="cms-note-warn" data-i18n="elos.m2.cmsWarn">
+                  Net volume (scan − design) cancels overbreak against underbreak and masks true overbreak — never use net volume to calculate ELOS.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-Width Dual Denominator Comparison Panel (Always Both Side-by-Side) -->
+        <div class="calc-card comparison-card">
+          <div class="spec-card-header">
+            <span data-i18n="elos.m2.dualHeader">Both Dilution Conventions (Side-by-Side)</span>
+            <span class="compare-delta-pill" id="out-m2-spread">Spread: 7.4 pp</span>
+          </div>
+
+          <div class="comparison-body-m2">
+            <div class="dual-denom-grid">
+              <div class="denom-box denom-box-gold">
+                <div class="denom-tag" data-i18n="elos.m2.denom1Tag">Waste ÷ Ore</div>
+                <div class="denom-val denom-val-gold" id="out-m2-dil-ore">31.3%</div>
+                <div class="denom-formula" id="out-m2-dil-ore-f">2,500 ÷ 8,000</div>
+                <div class="denom-split" id="out-m2-dil-ore-split">Planned 12.5% + Unplanned 18.8%</div>
+              </div>
+
+              <div class="denom-box">
+                <div class="denom-tag" data-i18n="elos.m2.denom2Tag">Waste ÷ Total Mined</div>
+                <div class="denom-val" id="out-m2-dil-total">23.8%</div>
+                <div class="denom-formula" id="out-m2-dil-total-f">2,500 ÷ 10,500</div>
+                <div class="denom-split" id="out-m2-dil-total-split">Planned 9.5% + Unplanned 14.3%</div>
+              </div>
+            </div>
+
+            <div class="m2-breakdown-col">
+              <!-- Stacked Composition Bar -->
+              <div class="comp-bar-wrap comp-bar-wrap-top">
+                <div class="comp-bar-track" aria-hidden="true">
+                  <div class="comp-seg comp-seg-ore" id="bar-m2-ore" style="width: 76.2%;"></div>
+                  <div class="comp-seg comp-seg-planned" id="bar-m2-planned" style="width: 9.5%;"></div>
+                  <div class="comp-seg comp-seg-unplanned" id="bar-m2-unplanned" style="width: 14.3%;"></div>
+                </div>
+                <div class="comp-legend" id="out-m2-comp-legend">
+                  <span class="comp-leg-item"><i class="swatch swatch-ore"></i><span id="leg-m2-ore">Ore 76.2%</span></span>
+                  <span class="comp-leg-item"><i class="swatch swatch-planned"></i><span id="leg-m2-planned">Planned 9.5%</span></span>
+                  <span class="comp-leg-item"><i class="swatch swatch-unplanned"></i><span id="leg-m2-unplanned">Unplanned 14.3%</span></span>
+                </div>
+              </div>
+
+              <!-- 4 Key Tonnage & Share Metrics -->
+              <div class="sub-metrics-grid-2x2">
+                <div class="sub-metric">
+                  <span class="sub-metric-label" data-i18n="elos.m2.totWasteLabel">Total Waste</span>
+                  <span class="sub-metric-val" id="out-m2-tot-waste">2,500 t</span>
+                </div>
+                <div class="sub-metric">
+                  <span class="sub-metric-label" data-i18n="elos.m2.totMinedLabel">Total Mined</span>
+                  <span class="sub-metric-val" id="out-m2-tot-mined">10,500 t</span>
+                </div>
+                <div class="sub-metric">
+                  <span class="sub-metric-label" data-i18n="elos.m2.planShareLabel">Planned Share of Waste</span>
+                  <span class="sub-metric-val" id="out-m2-plan-share">40.0% (1,000 t)</span>
+                </div>
+                <div class="sub-metric">
+                  <span class="sub-metric-label" data-i18n="elos.m2.unplanShareLabel">Unplanned Share of Waste</span>
+                  <span class="sub-metric-val" id="out-m2-unplan-share">60.0% (1,500 t)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 3 — Grade Impact & Metal Conservation
+         ==================================================================== -->
+    <section id="module-grade" class="section calc-module-section" aria-labelledby="m3-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="elos.m3.kicker">Module 03 · Head Grade &amp; Metal Conservation</div>
+            <h2 id="m3-heading" class="section-title" data-i18n="elos.m3.title">Grade Impact of Dilution</h2>
+          </div>
+          <a href="#module-dilution" class="linked-strip" id="m3-linked-summary">
+            Linked to Module 2: 8,000 t ore · 1,000 t planned · 1,500 t unplanned
+          </a>
+        </div>
+
+        <p class="module-takeaway" id="out-m3-takeaway" data-i18n="elos.m3.takeaway">
+          The contained gold has not changed — dilution simply forces the mine to bog, haul, and mill extra waste rock to recover the exact same metal.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Grade Inputs & Formula -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="elos.m3.inputsHeader">Grade Inputs</span>
+                <span class="formula-tag">g/t (Au)</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Ore Grade -->
+                <div class="control-group" id="group-m3-ore-grade">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m3-ore-grade" data-i18n="elos.m3.oreGradeLabel">Undiluted Ore Grade</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m3-ore-grade" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="5.00" aria-describedby="error-m3-ore-grade">
+                      <span class="num-unit" aria-hidden="true">g/t</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m3-ore-grade" class="range-slider" min="0.5" max="20" step="0.1" value="5.00" aria-label="Ore grade slider in grams per tonne" data-i18n-aria="elos.m3.oreGradeSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.5 g/t</span>
+                    <span>10.0 g/t</span>
+                    <span>20.0 g/t</span>
+                  </div>
+                  <p id="error-m3-ore-grade" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Waste Grade -->
+                <div class="control-group" id="group-m3-waste-grade">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m3-waste-grade" data-i18n="elos.m3.wasteGradeLabel">Waste Dilution Grade</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m3-waste-grade" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="0.00" aria-describedby="error-m3-waste-grade">
+                      <span class="num-unit" aria-hidden="true">g/t</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m3-waste-grade" class="range-slider" min="0" max="3" step="0.05" value="0.00" aria-label="Waste grade slider in grams per tonne" data-i18n-aria="elos.m3.wasteGradeSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.00 g/t</span>
+                    <span>1.50 g/t</span>
+                    <span>3.00 g/t</span>
+                  </div>
+                  <p id="error-m3-waste-grade" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <div class="formula-box" aria-live="polite">
+                  <div class="formula-symbolic" data-i18n="elos.m3.formulaSym">Diluted Grade = (Ore t × Ore Grade + Waste t × Waste Grade) ÷ (Ore t + Waste t)</div>
+                  <div class="formula-live" id="out-m3-formula-live">(8,000 × 5.00 + 2,500 × 0.00) ÷ 10,500 = 3.81 g/t</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 3-Stage Grade Cascade + Metal Conservation -->
+          <div class="calc-main-col">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="elos.m3.stagesHeader">Three-Stage Grade Progression</span>
+                <span class="compare-delta-pill" id="out-m3-drop-pill">Total drop: −1.19 g/t (−23.8%)</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- 3-Step Cards -->
+                <div class="grade-stages-grid">
+                  <div class="stage-box stage-box-1">
+                    <div class="stage-step" data-i18n="elos.m3.s1Step">01 · In-Situ Ore</div>
+                    <div class="stage-val stage-val-gold" id="out-m3-g1">5.00 g/t</div>
+                    <div class="stage-tonnes" id="out-m3-t1">8,000 t</div>
+                    <div class="stage-bar-track" aria-hidden="true">
+                      <div class="stage-bar stage-bar-1" id="bar-m3-g1" style="width: 100%;"></div>
+                    </div>
+                  </div>
+
+                  <div class="stage-box stage-box-2">
+                    <div class="stage-step" data-i18n="elos.m3.s2Step">02 · + Planned Waste</div>
+                    <div class="stage-val" id="out-m3-g2">4.44 g/t</div>
+                    <div class="stage-tonnes" id="out-m3-t2">9,000 t (−0.56 g/t)</div>
+                    <div class="stage-bar-track" aria-hidden="true">
+                      <div class="stage-bar stage-bar-2" id="bar-m3-g2" style="width: 88.9%;"></div>
+                    </div>
+                  </div>
+
+                  <div class="stage-box stage-box-3">
+                    <div class="stage-step" data-i18n="elos.m3.s3Step">03 · + All Waste</div>
+                    <div class="stage-val stage-val-warn" id="out-m3-g3">3.81 g/t</div>
+                    <div class="stage-tonnes" id="out-m3-t3">10,500 t (−1.19 g/t)</div>
+                    <div class="stage-bar-track" aria-hidden="true">
+                      <div class="stage-bar stage-bar-3" id="bar-m3-g3" style="width: 76.2%;"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Metal Conservation & Extra Waste Box -->
+                <div class="metal-grid">
+                  <div class="metal-box">
+                    <span class="sub-metric-label" data-i18n="elos.m3.metalOreLabel">Contained Metal (Ore)</span>
+                    <span class="metal-val metal-val-gold" id="out-m3-metal-ore">40,000 g</span>
+                    <span class="metal-sub" id="out-m3-metal-ore-f">8,000 t × 5.00 g/t</span>
+                  </div>
+
+                  <div class="metal-box">
+                    <span class="sub-metric-label" data-i18n="elos.m3.metalTotLabel">Total Mined Metal</span>
+                    <span class="metal-val" id="out-m3-metal-tot">40,000 g</span>
+                    <span class="metal-sub" id="out-m3-metal-tot-sub">Unchanged (0 g in waste)</span>
+                  </div>
+
+                  <div class="metal-box metal-box-warn">
+                    <span class="sub-metric-label" data-i18n="elos.m3.extraWasteLabel">Extra Waste Handled</span>
+                    <span class="metal-val metal-val-warn" id="out-m3-extra-waste">+2,500 t</span>
+                    <span class="metal-sub" id="out-m3-extra-sub">Bogged, hauled &amp; milled</span>
+                  </div>
+                </div>
+
+                <p class="live-callout" id="out-m3-live-summary" aria-live="polite">
+                  Same 40,000 g of gold — 2,500 extra tonnes of waste moved and milled, cutting head grade from 5.00 g/t down to 3.81 g/t.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 4 — Same ELOS, Different Orebody Width
+         ==================================================================== -->
+    <section id="module-width" class="section calc-module-section" aria-labelledby="m4-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="elos.m4.kicker">Module 04 · Why Geotech Prefers ELOS Over % Dilution</div>
+            <h2 id="m4-heading" class="section-title" data-i18n="elos.m4.title">Same ELOS, Different Orebody Width</h2>
+          </div>
+        </div>
+
+        <p class="module-takeaway" data-i18n="elos.m4.takeaway">
+          ELOS describes wall performance alone, whereas dilution % also depends heavily on orebody width — which is why geotechnical engineers prefer ELOS to evaluate stope wall stability.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Inputs & Formula -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="elos.m4.inputsHeader">ELOS &amp; Orebody Widths</span>
+                <span class="formula-tag">waste/ore ≈ ELOS ÷ W</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- ELOS Input -->
+                <div class="control-group" id="group-m4-elos">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m4-elos" data-i18n="elos.m4.elosLabel">Wall ELOS</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m4-elos" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="0.50" aria-describedby="error-m4-elos">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m4-elos" class="range-slider" min="0.05" max="3" step="0.05" value="0.50" aria-label="Wall ELOS slider in metres" data-i18n-aria="elos.m4.elosSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0.05 m</span>
+                    <span>1.50 m</span>
+                    <span>3.00 m</span>
+                  </div>
+                  <p id="error-m4-elos" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Narrow Orebody Width -->
+                <div class="control-group" id="group-m4-narrow">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m4-narrow" data-i18n="elos.m4.narrowLabel">Narrow Orebody Width (W₁)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m4-narrow" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="3" aria-describedby="error-m4-narrow">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m4-narrow" class="range-slider" min="1" max="20" step="0.5" value="3" aria-label="Narrow orebody width slider in metres" data-i18n-aria="elos.m4.narrowSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>1 m</span>
+                    <span>10 m</span>
+                    <span>20 m</span>
+                  </div>
+                  <p id="error-m4-narrow" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Wide Orebody Width -->
+                <div class="control-group" id="group-m4-wide">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m4-wide" data-i18n="elos.m4.wideLabel">Wide Orebody Width (W₂)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m4-wide" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="error-m4-wide">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m4-wide" class="range-slider" min="1" max="30" step="0.5" value="10" aria-label="Wide orebody width slider in metres" data-i18n-aria="elos.m4.wideSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>1 m</span>
+                    <span>15 m</span>
+                    <span>30 m</span>
+                  </div>
+                  <p id="error-m4-wide" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <div class="formula-box" aria-live="polite">
+                  <div class="formula-symbolic" data-i18n="elos.m4.formulaSym">Waste ÷ Ore (%) ≈ (ELOS ÷ Orebody Width) × 100%</div>
+                  <div class="formula-live" id="out-m4-formula-live">0.50 ÷ 3 = 16.7% · 0.50 ÷ 10 = 5.0%</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Width Comparison Results + Proportional Graphic + Explicit Assumptions -->
+          <div class="calc-main-col">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="elos.m4.resultsHeader">Dilution Impact Comparison (Waste ÷ Ore)</span>
+                <span class="compare-delta-pill" id="out-m4-ratio-pill">3.3× higher in narrow stope</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Results + Always-Visible Assumptions Side by Side -->
+                <div class="width-results-layout">
+                  <div class="width-cards-col">
+                    <div class="width-metric-box width-metric-narrow">
+                      <div class="width-box-top">
+                        <span class="compare-code compare-code-warn">W₁</span>
+                        <span class="width-box-name" id="out-m4-narrow-title">Narrow Stope (3 m)</span>
+                      </div>
+                      <div class="width-val width-val-warn" id="out-m4-narrow-pct">16.7%</div>
+                      <div class="width-sub" id="out-m4-narrow-sub">ELOS 0.50 m ÷ 3 m (waste/ore)</div>
+                    </div>
+
+                    <div class="width-metric-box width-metric-wide">
+                      <div class="width-box-top">
+                        <span class="compare-code compare-code-gold">W₂</span>
+                        <span class="width-box-name" id="out-m4-wide-title">Wide Stope (10 m)</span>
+                      </div>
+                      <div class="width-val width-val-gold" id="out-m4-wide-pct">5.0%</div>
+                      <div class="width-sub" id="out-m4-wide-sub">ELOS 0.50 m ÷ 10 m (waste/ore)</div>
+                    </div>
+                  </div>
+
+                  <!-- Explicit Assumptions Box (Always Visible Next to Results) -->
+                  <aside class="assumptions-box" aria-labelledby="assumptions-title">
+                    <div id="assumptions-title" class="assumptions-title" data-i18n="elos.m4.assumpTitle">Explicit Assumptions</div>
+                    <ul class="assumptions-list">
+                      <li data-i18n="elos.m4.assump1">Single-wall overbreak only (e.g., hangingwall)</li>
+                      <li data-i18n="elos.m4.assump2">Equal ore and waste rock density</li>
+                      <li data-i18n="elos.m4.assump3">Planned ore volume = orebody width × wall area</li>
+                    </ul>
+                    <p class="assumptions-foot" data-i18n="elos.m4.assumpFoot">
+                      If both walls slough or rock densities differ, actual dilution % will diverge from ELOS ÷ Width.
+                    </p>
+                  </aside>
+                </div>
+
+                <!-- Proportional Width Comparison SVG -->
+                <div class="width-svg-wrap">
+                  <svg id="svg-width-compare" class="diagram-svg" viewBox="0 0 640 185" role="img" aria-label="Proportional comparison of identical ELOS overbreak thickness against narrow and wide orebodies" data-i18n-aria="elos.m4.svgAria"></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BOTTOM: Safety Notice, Companion Episode 3, Related Calculators & Refs
+         ==================================================================== -->
+    <section class="section" aria-labelledby="refs-heading">
+      <div class="container">
+        <!-- Dedicated Safety & Scope Reminder -->
+        <div class="safety-banner" role="note" aria-labelledby="safety-heading">
+          <div class="section-kicker" data-i18n="elos.safety.kicker">Safety &amp; Engineering Scope</div>
+          <h2 id="safety-heading" class="safety-banner-title" data-i18n="elos.safety.title">Educational Schematic Only — Never a Safety Clearance</h2>
+          <div class="safety-banner-grid">
+            <p class="safety-banner-text" data-i18n="elos.safety.p1">
+              Schematic educational tool only — not for design. All calculations use standard public textbook definitions only and contain no site-specific or proprietary mine parameters.
+            </p>
+            <p class="safety-banner-text" data-i18n="elos.safety.p2">
+              ELOS is a post-mining or empirical wall-performance metric, never a safety clearance. Non-entry zones, barricades, ground support standards, and site procedures always take precedence.
+            </p>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <!-- Left: Episode 3 Callout + Related Calculators -->
+          <div class="bottom-left-col">
+            <aside class="episode-callout" aria-labelledby="ep-callout-heading">
+              <div class="episode-meta">
+                <span class="episode-badge" data-i18n="elos.ep.badge">EP 03</span>
+                <span class="episode-date-pill" data-i18n="elos.ep.series">MINING TERMS SERIES</span>
+              </div>
+              <h2 id="ep-callout-heading" class="episode-callout-title" data-i18n="elos.ep.title">Mining Terms Video Series — Episode 3</h2>
+              <p class="episode-callout-desc" data-i18n="elos.ep.desc">
+                Explore the companion Episode 3 walkthrough on the Mining Terms Series page covering ELOS, planned vs. unplanned dilution, CMS scanning, and grade impact.
+              </p>
+              <a class="btn btn-primary btn-sm" href="../../mining-terms.html#ep-03" data-i18n="elos.ep.cta">
+                Watch Episode 3: ELOS &amp; Dilution
+              </a>
+            </aside>
+
+            <!-- Related Interactive Calculators -->
+            <div class="related-calcs-card">
+              <div class="section-kicker" data-i18n="elos.related.kicker">Related Calculators</div>
+              <div class="related-calcs-list">
+                <a class="related-calc-link" href="../hr-erf/">
+                  <div>
+                    <div class="related-calc-name" data-i18n="elos.related.hrTitle">HR / ERF Calculator</div>
+                    <div class="related-calc-desc" data-i18n="elos.related.hrDesc">Episode 1 · Hydraulic Radius &amp; Effective Radius Factor</div>
+                  </div>
+                  <span class="related-calc-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="related-calc-link" href="/calculators/stability-number/">
+                  <div>
+                    <div class="related-calc-name" data-i18n="elos.related.nTitle">Stability Number (N′) Calculator</div>
+                    <div class="related-calc-desc" data-i18n="elos.related.nDesc">Episode 2 · Modified Stability Number (Q′ × A × B × C)</div>
+                  </div>
+                  <span class="related-calc-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Geotechnical Literature References -->
+          <div class="refs-card">
+            <div class="section-kicker" data-i18n="elos.refs.kicker">References</div>
+            <h2 id="refs-heading" class="refs-title" data-i18n="elos.refs.title">Key Geotechnical &amp; Dilution Literature</h2>
+            <ol class="refs-list">
+              <li>
+                Clark, L. M., &amp; Pakalnis, R. C. (1997).
+                <em>An empirical design approach for estimating unplanned dilution (ELOS)</em>.
+                99th Annual General Meeting of the Canadian Institute of Mining, Metallurgy and Petroleum (CIM), Vancouver.
+              </li>
+              <li>
+                Capes, G. W., &amp; Milne, D. M. (2008).
+                <em>A back analysis of the link between dilution, N′ and HR</em>.
+                Proceedings of the First Southern Hemisphere International Rock Mechanics Symposium (SHIRMS 2008), Australian Centre for Geomechanics (ACG), Perth.
+              </li>
+              <li>
+                Pakalnis, R. C., Poulin, R., &amp; Hadjigeorgiou, J. (1995).
+                <em>Quantifying the cost of dilution in underground mines</em>.
+                Mining Engineering (SME), Vol. 47, No. 12, pp. 1136–1141.
+              </li>
+              <li>
+                Potvin, Y., Woodward, K. R., McFadyen, B., Thin, I., &amp; Grant, D. (2020).
+                <em>ACG benchmarking of stope dilution and overbreak practice</em> (Benchmarking of stope design and reconciliation practices).
+                Australian Centre for Geomechanics (ACG), Perth.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Coming soon</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming soon</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site-config.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="./calculator-elos-dilution.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

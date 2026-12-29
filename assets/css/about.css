@@ -1,0 +1,696 @@
+/* ==========================================================================
+   About Page — LinkedIn Landing Layout & Components
+   Extends assets/css/styles.css using the exact Subsurface Precision tokens
+   (#0E1012 / #14171C / #1B1F26 + Ore Gold #E8A317 · WCAG AA · Restrained motion)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Hero Section (LinkedIn Landing Banner)
+   -------------------------------------------------------------------------- */
+.about-hero {
+  padding: 64px 0 56px;
+}
+
+.about-hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.9fr);
+  gap: 44px;
+  align-items: start;
+}
+
+.about-hero-main {
+  max-width: 64ch;
+}
+
+.about-hero-name {
+  margin: 0 0 10px;
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: var(--text-primary);
+}
+
+html[lang="zh-Hans"] .about-hero-name {
+  letter-spacing: 0;
+}
+
+html[lang="zh-Hans"] .about-hero-name .name-en {
+  font-size: 0.68em;
+  font-weight: 600;
+  color: #D5DCE6;
+  letter-spacing: -0.02em;
+}
+
+.about-hero-role {
+  margin: 0 0 20px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.about-hero-summary {
+  margin: 0 0 28px;
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  max-width: 58ch;
+}
+
+.about-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Public Profile Spec Card enhancements */
+.about-profile-card {
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+}
+
+.about-spec-row {
+  grid-template-columns: 102px 1fr;
+}
+
+.about-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--gold);
+  transition: color var(--ease);
+  white-space: nowrap;
+}
+
+.about-inline-link:hover {
+  color: var(--gold-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.about-profile-foot {
+  padding: 13px 18px;
+  background-color: var(--bg-subtle);
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   2. At-a-Glance Metrics Strip
+   -------------------------------------------------------------------------- */
+.about-metrics-wrap {
+  position: relative;
+  z-index: 1;
+  margin-top: 44px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.about-metrics {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.about-metric-item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+
+.about-metric-val {
+  font-family: var(--font-mono);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+
+.about-metric-label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+
+.about-metric-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+/* --------------------------------------------------------------------------
+   3. Professional Background + Editable Credentials Placeholders
+   -------------------------------------------------------------------------- */
+.about-bg-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(300px, 0.92fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.about-focus-heading {
+  margin: 26px 0 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.about-focus-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.about-focus-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+
+/* Editable Credentials Card (Placeholders Clearly Annotated) */
+.credentials-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.credentials-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--gold);
+  background-color: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.credentials-body {
+  padding: 20px;
+}
+
+.credentials-note {
+  margin: 0 0 18px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.58;
+}
+
+.placeholder-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.placeholder-item {
+  padding: 13px 15px;
+  background-color: var(--bg-base);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.placeholder-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+
+.placeholder-key {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.placeholder-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background-color: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  padding: 2px 7px;
+  border-radius: 3px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  line-height: 1.4;
+}
+
+.placeholder-text {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+/* --------------------------------------------------------------------------
+   4. Glossary Entry Banner + 4 Interactive Calculators Grid
+   -------------------------------------------------------------------------- */
+.glossary-feature-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 28px;
+  align-items: center;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  margin-bottom: 36px;
+}
+
+.glossary-feature-top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.glossary-feature-title {
+  margin: 0 0 10px;
+  font-size: 1.32rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+}
+
+html[lang="zh-Hans"] .glossary-feature-title {
+  letter-spacing: 0;
+}
+
+.glossary-feature-desc {
+  margin: 0 0 18px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  max-width: 68ch;
+}
+
+.glossary-feature-tags {
+  margin-bottom: 0;
+}
+
+.glossary-feature-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.glossary-feature-meta {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* Calculators Subheader */
+.about-subbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.about-subbar-title {
+  margin: 0;
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.about-calc-note {
+  margin: 0 0 20px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+/* 4-Calculator 2x2 Grid (aligned with calculators/index.html) */
+.about-calc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-calc-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--ease), background-color var(--ease);
+}
+
+.about-calc-card:hover {
+  border-color: var(--gold-border);
+  background-color: #171B21;
+}
+
+.about-calc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 20px;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
+}
+
+.about-calc-ep {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-on-gold);
+  background-color: var(--gold);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.about-calc-domain {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.about-calc-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 20px 18px;
+}
+
+.about-calc-title {
+  margin: 0 0 10px;
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.32;
+  color: var(--text-primary);
+}
+
+html[lang="zh-Hans"] .about-calc-title {
+  letter-spacing: 0;
+}
+
+.about-calc-formula {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 3px 9px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--gold);
+  background-color: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-sm);
+}
+
+.about-calc-desc {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--text-secondary);
+}
+
+.about-calc-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 20px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.about-calc-card:hover .project-cta-arrow {
+  transform: translateX(3px);
+}
+
+/* --------------------------------------------------------------------------
+   5. LinkedIn Connect Hub (Primary Conversion Panel)
+   -------------------------------------------------------------------------- */
+.linkedin-hub {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(290px, 0.85fr);
+  gap: 32px;
+  align-items: stretch;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 32px;
+}
+
+.linkedin-hub-title {
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+html[lang="zh-Hans"] .linkedin-hub-title {
+  letter-spacing: 0;
+}
+
+.linkedin-hub-desc {
+  margin: 0 0 20px;
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  max-width: 60ch;
+}
+
+.linkedin-points {
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.linkedin-points li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.linkedin-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 7px;
+  height: 2px;
+  background-color: var(--gold);
+}
+
+.placeholder-inline-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  background-color: var(--bg-base);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.linkedin-action-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.linkedin-card-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.linkedin-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.linkedin-badge-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background-color: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.linkedin-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.linkedin-handle {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.linkedin-action-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.linkedin-cta-btn {
+  width: 100%;
+  padding: 13px 18px;
+  font-size: 0.95rem;
+}
+
+.linkedin-action-stack .platform-item.is-coming-soon .platform-status {
+  color: var(--text-muted);
+}
+
+.linkedin-privacy-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   6. Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+  .about-hero-grid,
+  .about-bg-grid,
+  .glossary-feature-card,
+  .linkedin-hub {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .about-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .glossary-feature-cta {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 40px 0 42px;
+  }
+
+  html[lang="zh-Hans"] .about-hero-name {
+    font-size: clamp(1.9rem, 7vw, 2.3rem);
+  }
+
+  html[lang="zh-Hans"] .about-hero-name .name-en {
+    font-size: 0.64em;
+  }
+
+  .about-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .about-hero-actions .btn {
+    width: 100%;
+  }
+
+  .about-metrics-wrap {
+    margin-top: 32px;
+    padding-top: 22px;
+  }
+
+  .about-metrics,
+  .about-calc-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .about-spec-row {
+    grid-template-columns: 74px 1fr;
+    gap: 10px;
+  }
+
+  .about-inline-link {
+    font-size: 0.78rem;
+  }
+
+  .glossary-feature-card,
+  .linkedin-hub {
+    padding: 22px;
+  }
+
+  .glossary-feature-cta .btn {
+    width: 100%;
+  }
+
+  .linkedin-action-card {
+    padding: 20px;
+  }
+}

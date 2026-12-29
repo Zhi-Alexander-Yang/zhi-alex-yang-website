@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Episode 01 Schematic: Hydraulic Radius (HR) and Effective Radius Factor (ERF), not to scale">
+  <title>Episode 01 Schematic: Hydraulic Radius (HR) and Effective Radius Factor (ERF), not to scale</title>
   <defs>
     <pattern id="grid-ep1" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#222731" stroke-width="1"/>
@@ -66,9 +67,9 @@
   <line x1="32" y1="566" x2="1248" y2="566" stroke="#2C3341" stroke-width="1.5"/>
 
   <text x="68" y="614" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="29" font-weight="600">Mining Terms #01 — Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)</text>
-  <text x="68" y="654" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18" letter-spacing="0.6">ZHI (ALEX) YANG · ENGLISH · ~5 MIN · SCHEMATIC — NOT TO SCALE</text>
+  <text x="68" y="654" fill="#B0B8C5" font-family="Consolas, monospace" font-size="18" letter-spacing="0.6">ZHI (ALEX) YANG · ENGLISH · 6.5 MIN · SCHEMATIC — NOT TO SCALE</text>
 
   <!-- Duration Tag -->
   <rect x="1102" y="600" width="114" height="46" rx="4" fill="#1B2028" stroke="#3B4354"/>
-  <text x="1159" y="630" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="20" font-weight="700">~05:00</text>
+  <text x="1159" y="630" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="20" font-weight="700">06:30</text>
 </svg>
