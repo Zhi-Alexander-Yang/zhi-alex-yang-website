@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (260 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (300 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -3834,5 +3834,707 @@ window.GLOSSARY_TERMS = [
     "category": "openpit",
     "defEn": "An inclined roadway built along an open pit wall or between surface benches so haul trucks and mobile equipment can travel safely between working levels and the pit rim. Ramp width, gradient, and safety berms depend on truck fleet size and site design standards.",
     "defZh": "沿露天采场边帮或在台阶之间修建的倾斜行车通道，供矿用卡车和移动设备在各工作台阶与坑口之间安全往返。坡道宽度、坡度及路缘安全挡墙均取决于卡车车型与矿山设计标准。"
+  },
+
+  // =========================================================================
+  // Batch 6 Expansion — Mining Geology & Exploration, Grade & Resource
+  // Estimation, Mining Economics & Costs, Equipment & Mobile Machinery,
+  // Digitalization & Mine Automation (40 terms)
+  // =========================================================================
+  {
+    "id": "reverse-circulation-drilling",
+    "en": "Reverse Circulation Drilling",
+    "abbr": "RC",
+    "aliases": [
+      "RC drilling",
+      "RC rig",
+      "RC chips",
+      "air reverse circulation",
+      "反循环钻进",
+      "RC钻探",
+      "空气反循环钻探"
+    ],
+    "zh": "反循环钻探",
+    "category": "geology",
+    "defEn": "A percussion drilling method that uses dual-wall drill rods and compressed air to blow crushed rock chips up the inner tube to the surface for rapid, relatively uncontaminated sampling. It is widely used in exploration and open-pit grade control, with hole depth and suitability depending on local ground and groundwater conditions.",
+    "defZh": "采用双壁钻杆和压缩空气将破碎岩屑沿内管吹返地表的冲击钻探方法，取样速度快且相对不易受孔壁污染。它广泛用于矿产勘查和露天品位控制，具体适用性与钻孔深度取决于现场地层和地下水条件。"
+  },
+  {
+    "id": "core-logging",
+    "en": "Core Logging",
+    "abbr": "",
+    "aliases": [
+      "drill core logging",
+      "geological logging",
+      "geotechnical logging",
+      "core shed",
+      "岩芯编录",
+      "地质编录",
+      "钻孔编录"
+    ],
+    "zh": "岩心编录",
+    "category": "geology",
+    "defEn": "The systematic examination and recording of geological and geotechnical features from recovered drill core — such as rock type, mineralisation, alteration, weathering, and fracture spacing. Logged attributes and intervals follow project-specific logging procedures.",
+    "defZh": "对钻探取出的岩心开展系统观察与记录的工作，内容通常包括岩性、矿化、蚀变、风化及裂隙发育等地质与岩土特征。具体编录指标与分段要求按各项目规程执行。"
+  },
+  {
+    "id": "lithology",
+    "en": "Lithology",
+    "abbr": "",
+    "aliases": [
+      "rock type",
+      "lithological unit",
+      "litho",
+      "岩石类型",
+      "岩性单元"
+    ],
+    "zh": "岩性",
+    "category": "geology",
+    "defEn": "The physical and mineralogical character of a rock unit — including its composition, grain size, colour, and texture — used to group rocks into distinct mappable units. Lithology is a primary control on both ore distribution and rock mass strength.",
+    "defZh": "岩石单元的物理与矿物学特征（包括矿物成分、粒度、颜色与结构构造），用于将岩石划分为可填图的不同单元。岩性既是控制矿化分布的基础因素，也直接影响岩体强度。"
+  },
+  {
+    "id": "mineralisation",
+    "en": "Mineralisation",
+    "abbr": "",
+    "aliases": [
+      "mineralization",
+      "mineralised zone",
+      "mineralized zone",
+      "矿化作用",
+      "矿化带"
+    ],
+    "zh": "矿化",
+    "category": "geology",
+    "defEn": "The natural geological process by which valuable or target minerals are concentrated in rock, as well as the resulting mineral-bearing zone itself. Not all mineralisation qualifies as ore, since economic viability depends on grade, continuity, metallurgy, and site-specific costs.",
+    "defZh": "有用或目标矿物在自然地质作用中于岩石内富集的过程，也指由此形成的含矿岩石带。并非所有矿化都构成矿石，是否具备经济可采性取决于品位、连续性、选冶特性及具体矿山成本。"
+  },
+  {
+    "id": "alteration",
+    "en": "Alteration",
+    "abbr": "",
+    "aliases": [
+      "hydrothermal alteration",
+      "wall-rock alteration",
+      "rock alteration",
+      "热液蚀变",
+      "围岩蚀变",
+      "蚀变作用"
+    ],
+    "zh": "蚀变",
+    "category": "geology",
+    "defEn": "Changes in the mineral composition and texture of rock caused by interaction with hydrothermal fluids, heat, or pressure. Geologists map alteration halos as guides to ore, while geotechnical engineers track them because alteration can either harden or substantially weaken the rock mass.",
+    "defZh": "岩石在热液流体、温度或压力作用下发生的矿物成分与结构变化。地质师常将蚀变晕作为找矿标志，岩土工程师也会重点关注蚀变，因为它可能使岩体变硬，也可能显著降低岩体强度。"
+  },
+  {
+    "id": "host-rock",
+    "en": "Host Rock",
+    "abbr": "",
+    "aliases": [
+      "country rock",
+      "wall rock",
+      "host lithology",
+      "围岩",
+      "主岩",
+      "容矿岩石"
+    ],
+    "zh": "赋矿围岩",
+    "category": "geology",
+    "defEn": "The surrounding or enclosing rock mass that contains an orebody, mineral vein, or mineralised zone. Its geological and mechanical properties influence both how mineralisation formed and how excavation walls behave during mining.",
+    "defZh": "包裹或赋存矿体、矿脉或矿化带的周边岩石。赋矿围岩的地质与力学性质不仅影响成矿过程，也直接关系到开采期间采场与巷道壁面的稳定性。"
+  },
+  {
+    "id": "outcrop",
+    "en": "Outcrop",
+    "abbr": "",
+    "aliases": [
+      "rock outcrop",
+      "surface outcrop",
+      "bedrock exposure",
+      "岩石露头",
+      "地表露头"
+    ],
+    "zh": "露头",
+    "category": "geology",
+    "defEn": "Bedrock or a mineralised structure naturally exposed at the Earth's surface without being covered by soil or loose overburden. Mapping and sampling outcrops is a foundational first step in surface geological exploration.",
+    "defZh": "未被土壤或松散覆盖层遮盖、自然出露于地表的基岩或矿化构造。对露头进行地质填图和取样，是地表地质勘查的基础工作之一。"
+  },
+  {
+    "id": "geophysical-survey",
+    "en": "Geophysical Survey",
+    "abbr": "",
+    "aliases": [
+      "geophysics",
+      "aeromagnetic survey",
+      "gravity survey",
+      "IP survey",
+      "物探",
+      "地球物理勘探",
+      "物探测量"
+    ],
+    "zh": "地球物理勘查",
+    "category": "geology",
+    "defEn": "Surface, airborne, or downhole measurements of physical rock properties — such as magnetism, density, electrical conductivity, or seismic velocity — used to map hidden structures and target potential mineralisation before drilling. Survey selection and interpretation depend on local geology and deposit style.",
+    "defZh": "通过地面、航空或井中观测岩石的磁性、密度、电性或地震波速等物理性质差异，在钻探前圈定隐伏构造与潜在矿化靶区的勘查方法。物探方法的选择与解译取决于当地地质条件与矿床类型。"
+  },
+  {
+    "id": "assay",
+    "en": "Assay",
+    "abbr": "",
+    "aliases": [
+      "fire assay",
+      "lab assay",
+      "assay result",
+      "grade assay",
+      "sample assay",
+      "化验",
+      "火试金",
+      "品位化验",
+      "样品化验"
+    ],
+    "zh": "分析化验",
+    "category": "geology",
+    "defEn": "The laboratory chemical or analytical test performed on a prepared rock, core, chip, or plant sample to determine the concentration of target metals or elements. The analytical method chosen — such as fire assay for gold — depends on the commodity, expected grade range, and sample characteristics.",
+    "defZh": "对制样后的岩石、岩心、岩屑或选厂样品进行室内化学或仪器测试，以测定目标金属或元素含量的工作。所选分析方法（如金矿常用的火试金法）取决于矿种、预期品位范围和样品性质。"
+  },
+  {
+    "id": "qa-qc",
+    "en": "Quality Assurance and Quality Control",
+    "abbr": "QA/QC",
+    "aliases": [
+      "QAQC",
+      "assay QA/QC",
+      "certified reference material",
+      "CRM",
+      "blank sample",
+      "duplicate sample",
+      "质保质控",
+      "分析质量控制",
+      "标准样"
+    ],
+    "zh": "质量保证与质量控制",
+    "category": "geology",
+    "defEn": "The system of procedures and control samples — typically certified reference materials (standards), blanks, and duplicates — used to verify the accuracy, precision, and contamination control of sampling and laboratory assays. Insertion frequencies and acceptance limits are defined by project-specific protocols.",
+    "defZh": "通过在取样和化验流程中执行规范操作并插入标准样、空白样与重复样等控制样品，以检验数据准确度、精密度及防污染效果的质量管理体系。控制样插入比例与合格判据由各项目规程确定。"
+  },
+  {
+    "id": "kriging",
+    "en": "Kriging",
+    "abbr": "",
+    "aliases": [
+      "ordinary kriging",
+      "kriging interpolation",
+      "geostatistical estimation",
+      "克里格法",
+      "普通克里金",
+      "克里金插值"
+    ],
+    "zh": "克里金法",
+    "category": "geology",
+    "defEn": "A family of geostatistical interpolation methods that estimate unknown block grades from surrounding drillhole samples by weighting each sample according to both distance and modelled spatial continuity. The specific variant and search parameters are tailored to the deposit's geology and sampling geometry.",
+    "defZh": "一类地质统计学插值方法，结合周边钻孔样品的距离与空间连续性模型为各样品分配权重，从而估算未知块体的品位。具体方法变体与搜索参数需依据矿床地质特征和取样网度确定。"
+  },
+  {
+    "id": "variogram",
+    "en": "Variogram",
+    "abbr": "",
+    "aliases": [
+      "semivariogram",
+      "semi-variogram",
+      "experimental variogram",
+      "spatial continuity",
+      "半变异函数",
+      "变差函数",
+      "半变差函数"
+    ],
+    "zh": "变异函数",
+    "category": "geology",
+    "defEn": "A geostatistical graph and mathematical model describing how the average difference in grade between pairs of samples changes with separation distance and direction. It captures spatial continuity and anisotropy and provides key inputs to kriging.",
+    "defZh": "描述成对样品品位平均差异随间距与方向变化规律的地质统计曲线及数学模型。它用于刻画矿化空间连续性与各向异性，是克里金估值的重要基础输入。"
+  },
+  {
+    "id": "nugget-effect",
+    "en": "Nugget Effect",
+    "abbr": "",
+    "aliases": [
+      "nugget",
+      "nugget variance",
+      "coarse gold effect",
+      "块金值",
+      "块金方差"
+    ],
+    "zh": "块金效应",
+    "category": "geology",
+    "defEn": "The apparent discontinuity at very short sample spacing on a variogram, reflecting both real micro-scale grade variability (such as coarse, irregularly distributed gold grains) and sampling, preparation, or assay error. A high nugget effect increases local grade uncertainty and demands careful sampling protocols.",
+    "defZh": "变异函数在极短样品间距处表现出的不连续跃变，综合反映了微尺度真实品位变化（如粗粒自然金的不均匀分布）以及取样、制样和化验误差。块金效应较高会增大局部品位不确定性，对取样规范要求更高。"
+  },
+  {
+    "id": "top-cut",
+    "en": "Top-Cut",
+    "abbr": "",
+    "aliases": [
+      "topcut",
+      "top-cutting",
+      "grade capping",
+      "capping",
+      "outlier capping",
+      "特高品位截断",
+      "特高品位处理",
+      "高品位上限"
+    ],
+    "zh": "高品位截断",
+    "category": "geology",
+    "defEn": "An upper grade limit applied to extreme high-grade outlier assays before block estimation so a few unusually rich samples do not over-inflate the estimated metal across surrounding blocks. Whether and where a top-cut is set is deposit- and domain-specific, based on statistical review and geological judgement.",
+    "defZh": "在块体品位估值前对极少数特高品位异常样品设定的上限值，以防个别极富样品过度拉高周边块体的估算金属量。是否截断及截断值的选取因矿床和地质分区而异，需结合统计分析与地质判断确定。"
+  },
+  {
+    "id": "selective-mining-unit",
+    "en": "Selective Mining Unit",
+    "abbr": "SMU",
+    "aliases": [
+      "SMU block",
+      "minimum mining unit",
+      "selective mining block",
+      "最小可采单元",
+      "选择性采矿单元",
+      "最小开采单元"
+    ],
+    "zh": "选择性开采单元",
+    "category": "production",
+    "defEn": "The smallest practical volume of rock that a mining operation can reliably separate into ore or waste given its mining method, equipment size, and grade-control practice. SMU dimensions are site-specific and directly affect the degree of internal dilution and ore loss modelled in reserve estimates.",
+    "defZh": "在既定采矿方法、设备尺寸和品位控制条件下，矿山能够实际区分并分别按矿石或废石采出的最小岩体单元。其尺寸因矿山条件而异，直接影响储量估算中考虑的贫化与矿石损失程度。"
+  },
+  {
+    "id": "grade-tonnage-curve",
+    "en": "Grade-Tonnage Curve",
+    "abbr": "",
+    "aliases": [
+      "tonnage-grade curve",
+      "grade-tonnage table",
+      "cut-off grade curve",
+      "品位吨位曲线",
+      "储量品位曲线"
+    ],
+    "zh": "品位—吨位曲线",
+    "category": "geology",
+    "defEn": "A plot showing how the total mineralised tonnage above cut-off and its average grade change across a range of cut-off grades. Raising the cut-off grade reduces tonnes while raising average grade, helping engineers and planners evaluate how sensitive a deposit is to economic changes.",
+    "defZh": "反映高于截止品位的矿石总吨位及其平均品位随截止品位变化关系的曲线图。提高截止品位会减少矿石吨位并提高平均品位，常用于评估矿床对经济条件变化的敏感性。"
+  },
+  {
+    "id": "capex",
+    "en": "Capital Expenditure",
+    "abbr": "CAPEX",
+    "aliases": [
+      "capital cost",
+      "sustaining capital",
+      "growth capital",
+      "资本支出",
+      "基建投资",
+      "资本开支"
+    ],
+    "zh": "资本性支出",
+    "category": "production",
+    "defEn": "Major upfront or ongoing investments in long-lived mining assets — such as plant construction, shaft or decline development, tailings lifts, and major equipment purchases — often separated into initial, growth, and sustaining capital. Exact accounting classification follows company policy and accounting standards.",
+    "defZh": "用于矿山长期资产的重大前期或持续投入，如选矿厂建设、井筒或斜坡道开拓、尾矿坝加高及大型设备购置，常细分为初期、扩产与维持性资本支出。具体归类遵循企业财务政策与会计准则。"
+  },
+  {
+    "id": "opex",
+    "en": "Operating Expenditure",
+    "abbr": "OPEX",
+    "aliases": [
+      "operating cost",
+      "unit operating cost",
+      "营运支出",
+      "经营成本",
+      "生产成本"
+    ],
+    "zh": "运营成本",
+    "category": "production",
+    "defEn": "The ongoing day-to-day costs required to run a mine and processing plant, including labour, consumables, power, fuel, explosives, maintenance, and site administration. Operating costs are commonly tracked per tonne mined, per tonne milled, or per unit of metal produced, and vary widely between operations.",
+    "defZh": "维持矿山与选矿厂日常运行所需的持续性费用，包括人工、材料药剂、电力、燃油、炸药、维修及矿区管理等。运营成本常按单位采矿吨、入选吨或单位金属产量统计，各矿山差异较大。"
+  },
+  {
+    "id": "aisc",
+    "en": "All-In Sustaining Cost",
+    "abbr": "AISC",
+    "aliases": [
+      "AISC per ounce",
+      "sustaining cost",
+      "全部维持成本",
+      "全口径维持成本"
+    ],
+    "zh": "全维持成本",
+    "category": "production",
+    "defEn": "A widely used industry cost metric, especially in gold mining, that extends direct operating cash costs to also include royalties, sustaining capital, ongoing exploration, rehabilitation accretion, and corporate general and administrative expenses needed to sustain current production. Exact inclusions follow reporting guidance and company disclosure notes.",
+    "defZh": "在矿业尤其是黄金行业广泛使用的综合成本指标，在直接生产现金成本之外，进一步计入维持当前产能所需的特许权使用费、维持性资本支出、持续勘探、复垦摊销及总部管理费用等。具体口径遵循行业披露指引与公司财务附注。"
+  },
+  {
+    "id": "npv",
+    "en": "Net Present Value",
+    "abbr": "NPV",
+    "aliases": [
+      "discounted cash flow",
+      "DCF",
+      "project NPV",
+      "折现现金流",
+      "净现值法"
+    ],
+    "zh": "净现值",
+    "category": "production",
+    "defEn": "The sum of a mining project's projected future cash inflows and outflows discounted back to today's value using a chosen discount rate to account for the time value of money and project risk. Discount rates, commodity price decks, and tax assumptions are project-specific.",
+    "defZh": "按选定折现率将矿山项目未来各期预计现金流入与流出折算到当前时点后的净值总和，用于体现资金时间价值与项目风险。折现率、金属价格假设和税费参数均因项目而异。"
+  },
+  {
+    "id": "irr",
+    "en": "Internal Rate of Return",
+    "abbr": "IRR",
+    "aliases": [
+      "project IRR",
+      "rate of return",
+      "内部回报率"
+    ],
+    "zh": "内部收益率",
+    "category": "production",
+    "defEn": "The discount rate at which a project's projected net present value equals zero, representing the implied annualised rate of return on invested capital. Decision-makers compare IRR alongside NPV against company-specific hurdle rates and risk profiles.",
+    "defZh": "使矿山项目预计净现值等于零时的折现率，反映项目投入资本所隐含的年化回报水平。决策时通常将内部收益率与净现值结合，并对照各企业自身的基准收益率与风险偏好进行评估。"
+  },
+  {
+    "id": "nsr",
+    "en": "Net Smelter Return",
+    "abbr": "NSR",
+    "aliases": [
+      "NSR value",
+      "NSR cut-off",
+      "payable metal value",
+      "净冶炼收益",
+      "净冶炼收入",
+      "矿石净冶炼价值"
+    ],
+    "zh": "净冶炼回报",
+    "category": "processing",
+    "defEn": "The net revenue a mine receives from selling concentrate or metal product after deducting smelting, refining, freight, penalty, and marketing charges from the gross value of payable metals. In polymetallic mines, NSR per tonne is often used as a common value basis for setting cut-off criteria, depending on site metallurgy and commercial contracts.",
+    "defZh": "矿山销售精矿或金属产品时，从计价金属总价值中扣除冶炼费、精炼费、运费、杂质扣款及销售费用后实际获得的净收入。多金属矿山常以每吨矿石的净冶炼回报作为统一价值口径来确定截止标准，具体取决于选冶回收率与商业合同条款。"
+  },
+  {
+    "id": "feasibility-study",
+    "en": "Feasibility Study",
+    "abbr": "",
+    "aliases": [
+      "definitive feasibility study",
+      "DFS",
+      "bankable feasibility study",
+      "BFS",
+      "pre-feasibility study",
+      "PFS",
+      "scoping study",
+      "可研",
+      "预可研",
+      "最终可行性研究"
+    ],
+    "zh": "可行性研究",
+    "category": "production",
+    "defEn": "A comprehensive technical, environmental, and economic evaluation assessing whether a mineral deposit can be mined and processed viably, typically progressing from a scoping study through pre-feasibility (PFS) to a definitive or bankable feasibility study (DFS/BFS). Required engineering detail and reporting standards vary by project stage and jurisdiction.",
+    "defZh": "综合评估矿床在技术、环保与经济上是否具备可采可建价值的系统研究，通常按概念研究、预可行性研究（PFS）到最终或银行级可行性研究（DFS/BFS）逐步深化。各阶段所需的工程深度与报告要求因项目和监管地区而异。"
+  },
+  {
+    "id": "mining-royalty",
+    "en": "Mining Royalty",
+    "abbr": "",
+    "aliases": [
+      "royalty",
+      "mineral royalty",
+      "state royalty",
+      "NSR royalty",
+      "权利金",
+      "矿产权利金",
+      "特许权使用费",
+      "资源税费"
+    ],
+    "zh": "矿产特许权使用费",
+    "category": "production",
+    "defEn": "A payment made by a mining operator to a government or private rights holder for the right to extract and sell minerals, commonly calculated as a percentage of revenue, net smelter return, profit, or production volume. Royalty structures and rates depend on the jurisdiction, commodity, and commercial agreements.",
+    "defZh": "矿山运营方因开采和销售矿产资源而向政府或私人权益方支付的费用，常按销售收入、净冶炼回报、利润或产量的一定比例计取。具体计费方式与费率取决于所在司法管辖区、矿种及商业协议。"
+  },
+  {
+    "id": "hydraulic-excavator",
+    "en": "Hydraulic Excavator",
+    "abbr": "",
+    "aliases": [
+      "excavator",
+      "digger",
+      "face shovel",
+      "backhoe excavator",
+      "mining shovel",
+      "挖掘机",
+      "挖机",
+      "反铲挖掘机",
+      "正铲挖掘机"
+    ],
+    "zh": "液压挖掘机",
+    "category": "openpit",
+    "defEn": "A heavy tracked loading machine powered by hydraulic cylinders — configured as either a backhoe or a front face shovel — used to dig blasted ore or waste and load haul trucks in open-pit mines. Machine class and bucket sizing are matched to bench geometry, material density, and truck fleet capacity on site.",
+    "defZh": "依靠液压系统驱动的重型履带式采装设备，可配置为反铲或正铲型式，在露天矿中用于挖掘爆破后的矿石或废石并装入矿用卡车。设备吨级与铲斗规格需结合现场台阶几何、物料密度与卡车车队匹配选择。"
+  },
+  {
+    "id": "wheel-loader",
+    "en": "Wheel Loader",
+    "abbr": "",
+    "aliases": [
+      "front-end loader",
+      "FEL",
+      "surface loader",
+      "ROM loader",
+      "装载机",
+      "铲车",
+      "前装机"
+    ],
+    "zh": "轮式装载机",
+    "category": "openpit",
+    "defEn": "A rubber-tyred mobile loading machine with a front-mounted bucket, prized for mobility between work areas such as ROM pads, stockpiles, crusher hoppers, and open-pit benches. Compared with tracked excavators, wheel loaders relocate quickly across site while relying on well-prepared floors and good blast fragmentation.",
+    "defZh": "前部装配铲斗的胶轮式移动装载机械，机动性强，广泛用于原矿堆场、矿堆倒运、破碎站给矿及露天工作面装车。与履带式挖掘机相比，轮式装载机转场迅速，但更依赖平整底板和良好的爆破块度。"
+  },
+  {
+    "id": "bulldozer",
+    "en": "Bulldozer",
+    "abbr": "",
+    "aliases": [
+      "dozer",
+      "tracked dozer",
+      "wheel dozer",
+      "crawler dozer",
+      "履带推土机",
+      "轮式推土机"
+    ],
+    "zh": "推土机",
+    "category": "openpit",
+    "defEn": "A heavy tractor equipped with a large front blade (and often a rear ripper) used for pushing waste dumps, preparing drill benches, cleaning loading floors, ripping softer rock, and shaping landforms for rehabilitation. Both tracked and wheeled dozers are used depending on traction and mobility needs on site.",
+    "defZh": "配备大型前置推土铲（并常配后置松土器）的重型机械，用于排土场推排、钻孔平台整平、装车工作面清理、较软岩层松土以及复垦地形整形。现场可根据牵引力与机动性需求选用履带式或轮式推土机。"
+  },
+  {
+    "id": "motor-grader",
+    "en": "Motor Grader",
+    "abbr": "",
+    "aliases": [
+      "grader",
+      "road grader",
+      "haul road grader",
+      "矿用平地机",
+      "道路平地机"
+    ],
+    "zh": "平地机",
+    "category": "openpit",
+    "defEn": "A wheeled earthmoving machine fitted with an adjustable central blade used to maintain smooth, properly crowned, and well-drained mine haul roads and ramps. Regular grading helps protect haul-truck tyres, improve cycle efficiency, and support safer vehicle travel.",
+    "defZh": "配备可调中置刮刀的轮式工程机械，用于维护矿山运输道路和坡道的平整度、路拱及排水条件。定期平路有助于减少矿卡轮胎损耗、提升运输循环效率并保障行车安全。"
+  },
+  {
+    "id": "longhole-drill-rig",
+    "en": "Longhole Drill Rig",
+    "abbr": "",
+    "aliases": [
+      "production drill",
+      "production drill rig",
+      "longhole rig",
+      "uphole drill",
+      "中深孔凿岩台车",
+      "深孔钻车",
+      "采场钻机"
+    ],
+    "zh": "深孔凿岩台车",
+    "category": "underground",
+    "defEn": "A specialised underground drill rig designed to drill long, accurately aligned rings or fans of production blastholes upward or downward into stopes from sublevel drives. Hole diameter, length, and drilling method depend on stope design and site rock conditions.",
+    "defZh": "专门用于在地下分段巷道内向采场向上或向下钻凿扇形或排状生产深孔的井下凿岩设备。钻孔孔径、长度和凿岩方式取决于采场设计与现场围岩条件。"
+  },
+  {
+    "id": "bolting-rig",
+    "en": "Bolting Rig",
+    "abbr": "",
+    "aliases": [
+      "rockbolter",
+      "bolter",
+      "mechanised bolter",
+      "mechanized bolter",
+      "roof bolter",
+      "cable bolter",
+      "锚杆钻车",
+      "机械化锚杆台车",
+      "锚索台车"
+    ],
+    "zh": "锚杆台车",
+    "category": "rockmass",
+    "defEn": "A mechanised underground rig that drills boreholes and installs rock bolts, mesh, or cable bolts from a protected operator station. Mechanised bolting keeps personnel away from freshly exposed, unsupported ground and improves support installation consistency.",
+    "defZh": "可在受保护操作位置完成钻孔并安装锚杆、金属网或锚索的机械化井下支护设备。采用锚杆台车可减少人员暴露于新开挖未支护岩面下的风险，并提高支护施工质量的一致性。"
+  },
+  {
+    "id": "raise-boring-machine",
+    "en": "Raise Boring Machine",
+    "abbr": "RBM",
+    "aliases": [
+      "raise borer",
+      "raisebore",
+      "raise boring",
+      "天井钻机",
+      "反井钻进"
+    ],
+    "zh": "反井钻机",
+    "category": "underground",
+    "defEn": "A mechanical rock-boring machine that drills a small pilot hole between two mine horizons and then pulls a larger rotating reamer head back upward to excavate a smooth, circular vertical or inclined raise without blasting. Raise diameter and rock-mass suitability are site-specific.",
+    "defZh": "先在两个水平之间钻出小直径导孔，再将大直径旋转扩孔钻头自下而上拉扩，从而无需爆破即可形成光滑圆形竖直或倾斜天井的机械掘进设备。具体扩孔直径与适用岩体条件因矿而异。"
+  },
+  {
+    "id": "light-vehicle",
+    "en": "Light Vehicle",
+    "abbr": "LV",
+    "aliases": [
+      "mine LV",
+      "site vehicle",
+      "pit vehicle",
+      "LV interaction",
+      "轻型作业车",
+      "矿区轻型车",
+      "矿区皮卡"
+    ],
+    "zh": "矿用轻型车",
+    "category": "production",
+    "defEn": "A standard utility vehicle, four-wheel drive, or small personnel carrier fitted with site-required safety gear — such as radios, flashing beacons, roll protection, and high-visibility flags — for transporting personnel and tools around surface or underground mine areas. Traffic segregation and interaction rules between light vehicles and heavy mobile equipment are strictly site-specific.",
+    "defZh": "配备对讲机、警示灯、防滚架和高可视警示旗等矿山安全设施的四驱皮卡或小型通勤工具车，用于露天或井下矿区运送人员与工具。轻型车与重型矿山设备之间的分流与交互规则须严格按各矿山现场交通制度执行。"
+  },
+  {
+    "id": "fleet-management-system",
+    "en": "Fleet Management System",
+    "abbr": "FMS",
+    "aliases": [
+      "mine dispatch",
+      "dispatch system",
+      "haulage dispatch",
+      "矿山调度系统",
+      "卡车调度系统",
+      "智能调度系统"
+    ],
+    "zh": "车队管理系统",
+    "category": "production",
+    "defEn": "A computerised tracking and dispatch platform that monitors mobile equipment locations, payloads, cycle times, and delays in real time to coordinate loading, haulage, and dumping across a mine. Specific software features and dispatch rules are configured to match each operation's fleet and layout.",
+    "defZh": "实时监测矿山移动设备位置、载重、循环时间及停机延误的计算机追踪与调度平台，用于统筹采场装运、排土与配矿作业。具体功能模块与调度策略依据各矿山的车队配置和现场布置设定。"
+  },
+  {
+    "id": "autonomous-haulage-system",
+    "en": "Autonomous Haulage System",
+    "abbr": "AHS",
+    "aliases": [
+      "autonomous haulage",
+      "autonomous haul truck",
+      "driverless truck",
+      "无人矿卡",
+      "矿卡无人驾驶",
+      "自动驾驶运输系统"
+    ],
+    "zh": "无人驾驶运输系统",
+    "category": "openpit",
+    "defEn": "An integrated system of driverless haul trucks, onboard perception sensors, positioning networks, and central supervisory control that moves ore and waste along defined open-pit haul routes without an in-cab operator. Operating zones, manned-vehicle interaction protocols, and safety procedures are strictly site-specific.",
+    "defZh": "由无人驾驶矿用卡车、车载感知传感器、高精度定位网络及中央监控系统组成的露天运输体系，无需驾驶室内司机即可沿规划路线运送矿石与废石。自动驾驶作业区划分、有人车辆交互规程与安全管理要求均由各矿山专门制定。"
+  },
+  {
+    "id": "tele-remote-operation",
+    "en": "Tele-Remote Operation",
+    "abbr": "",
+    "aliases": [
+      "teleremote",
+      "tele-remote bogging",
+      "line-of-sight remote",
+      "remote-controlled LHD",
+      "井下遥控出矿",
+      "远程遥控铲运",
+      "遥控操作"
+    ],
+    "zh": "远程遥控作业",
+    "category": "underground",
+    "defEn": "Controlling underground mobile equipment — most commonly LHD loaders bogging from open stopes — remotely from a protected underground station or surface control room using cameras, sensors, and communication links. It keeps operators out of unsupported voids, with exclusion zones and interlocks governed by site procedures.",
+    "defZh": "借助视频监控、传感器与通信链路，在井下安全操作站或地表控制室远程操控井下移动设备（最常见为在空场采场内遥控铲运出矿）的作业方式。它可避免操作工进入未支护空区，相关警戒区与联锁保护按现场规程执行。"
+  },
+  {
+    "id": "collision-avoidance-system",
+    "en": "Collision Avoidance System",
+    "abbr": "CAS",
+    "aliases": [
+      "proximity detection",
+      "proximity detection system",
+      "PDS",
+      "collision warning",
+      "接近预警系统",
+      "防撞预警系统",
+      "人员设备接近预警"
+    ],
+    "zh": "防碰撞系统",
+    "category": "production",
+    "defEn": "Onboard sensing and communication technology — using radar, GPS/GNSS, radio, or cameras — that detects nearby vehicles, people, or fixed hazards and alerts operators (and in some configurations initiates slowdown or intervention). It supports situational awareness and does not replace safe driving or site traffic controls.",
+    "defZh": "利用雷达、卫星定位、无线通信或摄像头等技术探测周边车辆、人员或固定障碍物，并向操作员发出预警（部分配置可联动减速或干预）的车载安全系统。它用于辅助态势感知，不能替代安全驾驶与矿山交通管控措施。"
+  },
+  {
+    "id": "scada",
+    "en": "Supervisory Control and Data Acquisition",
+    "abbr": "SCADA",
+    "aliases": [
+      "SCADA system",
+      "process control",
+      "plant control system",
+      "监控与数据采集系统",
+      "过程控制系统"
+    ],
+    "zh": "数据采集与监控系统",
+    "category": "processing",
+    "defEn": "An industrial control and monitoring architecture that collects live readings from field instruments — such as flow meters, level sensors, pumps, mills, and fans — and lets control-room operators supervise and adjust equipment remotely. Alarm limits and automated interlocks are configured specifically for each plant or mine facility.",
+    "defZh": "采集现场仪表与设备（如流量计、液位计、泵站、磨机和风机）实时运行数据，并支持中控室人员远程监控与调节的工业控制系统。各类报警阈值与自动联锁逻辑均针对具体选厂或矿山设施专门配置。"
+  },
+  {
+    "id": "lidar",
+    "en": "Light Detection and Ranging",
+    "abbr": "LiDAR",
+    "aliases": [
+      "laser scanning",
+      "3D laser scanning",
+      "drone LiDAR",
+      "point cloud",
+      "三维激光扫描",
+      "点云扫描",
+      "无人机激光雷达"
+    ],
+    "zh": "激光雷达",
+    "category": "openpit",
+    "defEn": "A remote-sensing method that fires rapid laser pulses and measures return times to build detailed 3D point clouds of terrain, pit walls, stockpiles, or underground excavations. Deployed on tripods, vehicles, handheld units, or drones, LiDAR supports surveying, volume reconciliation, and structural rock mapping.",
+    "defZh": "通过发射高频激光脉冲并测量反射回波时间，生成地表地形、露天边坡、矿堆或井下巷道高精度三维点云的遥感测量技术。激光雷达可搭载于三脚架、车辆、手持设备或无人机，广泛用于矿山测量、方量核对和岩体结构面填图。"
+  },
+  {
+    "id": "ventilation-on-demand",
+    "en": "Ventilation on Demand",
+    "abbr": "VOD",
+    "aliases": [
+      "smart ventilation",
+      "automated mine ventilation",
+      "智能通风",
+      "井下按需通风",
+      "动态通风控制"
+    ],
+    "zh": "按需通风",
+    "category": "underground",
+    "defEn": "An automated underground ventilation strategy that uses real-time equipment tracking, air-quality sensors, variable-speed fans, and automated regulators to direct airflow to active areas as needed rather than running every fan at constant full output. Control rules and minimum airflow requirements are set by local regulations and each mine's ventilation plan.",
+    "defZh": "结合井下设备实时定位、空气质量传感器、变频风机与自动风量调节设施，按各作业面实际需求动态分配风流的自动化通风方式，而非所有风机长期恒定满负荷运行。具体控制逻辑与最低风量标准须遵守当地法规和矿井通风设计。"
+  },
+  {
+    "id": "integrated-operations-centre",
+    "en": "Integrated Operations Centre",
+    "abbr": "IOC",
+    "aliases": [
+      "integrated operations center",
+      "remote operations centre",
+      "remote operations center",
+      "ROC",
+      "mine control",
+      "远程运营中心",
+      "一体化运营中心",
+      "矿山集控中心"
+    ],
+    "zh": "综合运营中心",
+    "category": "production",
+    "defEn": "A centralised control and coordination hub — located either on site or remotely in a city — that brings together live data from mining, processing, maintenance, and logistics teams to monitor and coordinate operations across one or more mines. Exact scope and decision authority vary by company and operation.",
+    "defZh": "设在矿区现场或远程城市的集中监控与协调中心，汇聚采矿、选矿、维修和物流等各环节的实时数据，对单座或多座矿山的运行进行协同调度。具体职责范围与控制权限因企业和矿山运营模式而异。"
   }
 ];
