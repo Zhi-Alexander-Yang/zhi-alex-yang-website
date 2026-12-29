@@ -19,10 +19,10 @@ window.SITE_CONFIG = {
     ep02Youtube: "",
     ep02Linkedin: "",
 
-    // Shorts — Mining Terms Shorts (English)
+    // Shorts — Mining Terms (English, YouTube)
     shortsEnYoutube: "",
 
-    // Shorts — 矿业术语说（中文短视频）
+    // Shorts — 矿业术语说 (Chinese, YouTube + 小红书 + Bilibili)
     shortsZhYoutube: "",
     shortsZhXiaohongshu: "",
     shortsZhBilibili: "",

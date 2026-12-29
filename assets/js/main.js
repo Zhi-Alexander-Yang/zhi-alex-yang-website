@@ -42,6 +42,7 @@
       var labelActiveKey = el.getAttribute("data-label-active");
       var labelSoonKey = el.getAttribute("data-label-soon");
       var platformStatusEl = el.querySelector("[data-platform-status]");
+      var platformSoonKey = el.getAttribute("data-status-soon") || "status.comingSoon";
 
       if (url) {
         el.classList.remove("is-hidden", "is-coming-soon");
@@ -75,7 +76,7 @@
           }
 
           if (platformStatusEl) {
-            platformStatusEl.textContent = dict["status.comingSoon"] || "Coming soon";
+            platformStatusEl.textContent = dict[platformSoonKey] || dict["status.comingSoon"] || "Coming soon";
           } else if (labelSoonKey && dict[labelSoonKey]) {
             el.textContent = dict[labelSoonKey];
           }
@@ -442,6 +443,400 @@
   }
 
   /* ========================================================================
+     Bilingual Shorts Schedule (Shorts Page)
+     ======================================================================== */
+  var shortsState = {
+    page: "1", // "1" (Day 01-07) | "2" (Day 08-14) | "all" (Day 01-14)
+    launchCollapsed: false,
+    reserveCollapsed: false
+  };
+
+  function isValidHttpUrl(value) {
+    return typeof value === "string" && /^https?:\/\//i.test(value.trim());
+  }
+
+  function formatDayCode(dayNum) {
+    return "Day " + (dayNum < 10 ? "0" + dayNum : String(dayNum));
+  }
+
+  function collectValidShortLinks(item, lang) {
+    var result = [];
+    var links = item && item.links && typeof item.links === "object" ? item.links : {};
+    var isZh = lang === "zh-Hans";
+
+    var orderedDefs = isZh
+      ? [
+          { key: "zhYoutube", label: "YouTube (中文)" },
+          { key: "zhXiaohongshu", label: "小红书" },
+          { key: "zhBilibili", label: "Bilibili" },
+          { key: "zh", label: "矿业术语说" },
+          { key: "enYoutube", label: "YouTube (EN)" },
+          { key: "en", label: "Mining Terms" }
+        ]
+      : [
+          { key: "enYoutube", label: "YouTube (EN)" },
+          { key: "en", label: "Mining Terms" },
+          { key: "zhYoutube", label: "YouTube (中文)" },
+          { key: "zhXiaohongshu", label: "小红书" },
+          { key: "zhBilibili", label: "Bilibili" },
+          { key: "zh", label: "矿业术语说" }
+        ];
+
+    for (var i = 0; i < orderedDefs.length; i++) {
+      var def = orderedDefs[i];
+      var candidate = links[def.key];
+      if (isValidHttpUrl(candidate)) {
+        result.push({ label: def.label, href: candidate.trim() });
+      }
+    }
+
+    if (result.length === 0 && item && isValidHttpUrl(item.url)) {
+      result.push({
+        label: isZh ? "前往观看" : "Watch",
+        href: item.url.trim()
+      });
+    }
+
+    return result;
+  }
+
+  function syncCollapseButton(toggleId, bodyId, isCollapsed, dict) {
+    var btn = document.getElementById(toggleId);
+    var body = document.getElementById(bodyId);
+    if (!btn || !body) return;
+
+    var panel = btn.closest ? btn.closest(".schedule-panel") : null;
+    btn.setAttribute("aria-expanded", isCollapsed ? "false" : "true");
+    body.classList.toggle("is-hidden", isCollapsed);
+    if (panel) {
+      panel.classList.toggle("is-collapsed", isCollapsed);
+    }
+
+    var labelEl = btn.querySelector("[data-collapse-label]");
+    if (labelEl) {
+      labelEl.textContent = isCollapsed
+        ? dict["shorts.schedule.expand"] || "Expand"
+        : dict["shorts.schedule.collapse"] || "Collapse";
+    }
+  }
+
+  function renderShortsSchedule() {
+    var launchListEl = document.getElementById("shorts-launch-list");
+    var reserveGridEl = document.getElementById("shorts-reserve-grid");
+    var data = window.SHORTS_SCHEDULE;
+    if (!data || (!launchListEl && !reserveGridEl)) return;
+
+    var dict = getDict(currentLang);
+    var isZh = currentLang === "zh-Hans";
+    var meta = data.meta || {};
+    var launchItems = Array.isArray(data.launchBatch) ? data.launchBatch : [];
+    var reserveItems = Array.isArray(data.reserveBatches) ? data.reserveBatches : [];
+    var totalShorts = meta.totalShorts || 267;
+
+    // Sync top summary metrics from data
+    var totalEl = document.getElementById("stat-total-shorts");
+    if (totalEl) totalEl.textContent = String(totalShorts);
+    var launchCountEl = document.getElementById("stat-launch-count");
+    if (launchCountEl) launchCountEl.textContent = String(launchItems.length || meta.launchBatchCount || 14);
+    var reserveCountEl = document.getElementById("stat-reserve-count");
+    if (reserveCountEl) {
+      var reserveSum = 0;
+      for (var r = 0; r < reserveItems.length; r++) {
+        reserveSum += Number(reserveItems[r].count) || 0;
+      }
+      reserveCountEl.textContent = String(reserveSum || meta.reserveCount || 253);
+    }
+
+    // Sync collapsible panel states and button labels in active language
+    syncCollapseButton("launch-batch-toggle", "launch-batch-body", shortsState.launchCollapsed, dict);
+    syncCollapseButton("reserve-batch-toggle", "reserve-batch-body", shortsState.reserveCollapsed, dict);
+
+    // Sync desktop column headers (primary language follows EN/中文 toggle)
+    var primaryColEl = document.getElementById("schedule-col-primary");
+    var secondaryColEl = document.getElementById("schedule-col-secondary");
+    if (primaryColEl && secondaryColEl) {
+      primaryColEl.textContent = isZh
+        ? dict["shorts.col.zh"] || "中文标题"
+        : dict["shorts.col.en"] || "ENGLISH TITLE";
+      secondaryColEl.textContent = isZh
+        ? dict["shorts.col.en"] || "英文标题"
+        : dict["shorts.col.zh"] || "中文标题";
+    }
+
+    // Render Launch Batch (Day 01-14) with pagination
+    if (launchListEl) {
+      var pageSize = 7;
+      var visibleItems = launchItems;
+      var startIdx = 0;
+      var endIdx = launchItems.length;
+
+      if (shortsState.page === "1") {
+        startIdx = 0;
+        endIdx = Math.min(pageSize, launchItems.length);
+        visibleItems = launchItems.slice(startIdx, endIdx);
+      } else if (shortsState.page === "2") {
+        startIdx = pageSize;
+        endIdx = Math.min(pageSize * 2, launchItems.length);
+        visibleItems = launchItems.slice(startIdx, endIdx);
+      }
+
+      // Sync pagination tabs and prev/next buttons
+      var pageTabs = document.querySelectorAll("[data-schedule-page]");
+      for (var t = 0; t < pageTabs.length; t++) {
+        var isActiveTab = pageTabs[t].getAttribute("data-schedule-page") === shortsState.page;
+        pageTabs[t].classList.toggle("is-active", isActiveTab);
+        pageTabs[t].setAttribute("aria-pressed", isActiveTab ? "true" : "false");
+      }
+
+      var prevBtn = document.getElementById("schedule-prev");
+      var nextBtn = document.getElementById("schedule-next");
+      if (prevBtn) prevBtn.disabled = shortsState.page !== "2";
+      if (nextBtn) nextBtn.disabled = shortsState.page !== "1";
+
+      var rangeEl = document.getElementById("schedule-range-label");
+      if (rangeEl && launchItems.length > 0) {
+        var firstDay = visibleItems.length ? visibleItems[0].day : 1;
+        var lastDay = visibleItems.length ? visibleItems[visibleItems.length - 1].day : launchItems.length;
+        var padFirst = firstDay < 10 ? "0" + firstDay : String(firstDay);
+        var padLast = lastDay < 10 ? "0" + lastDay : String(lastDay);
+        rangeEl.textContent = isZh
+          ? "显示第 " + padFirst + "–" + padLast + " 条（共 " + launchItems.length + " 条）"
+          : "Showing Day " + padFirst + "–" + padLast + " of " + launchItems.length;
+      }
+
+      launchListEl.innerHTML = "";
+      var launchFrag = document.createDocumentFragment();
+
+      for (var i = 0; i < visibleItems.length; i++) {
+        var item = visibleItems[i];
+        var dayCode = formatDayCode(item.day);
+        var activeLinks = collectValidShortLinks(item, currentLang);
+        var hasLinks = activeLinks.length > 0;
+
+        var row = document.createElement("article");
+        row.className = "schedule-row" + (hasLinks || item.status === "published" ? " is-published" : "");
+        row.setAttribute("role", "listitem");
+
+        // Day badge
+        var dayWrap = document.createElement("div");
+        dayWrap.className = "schedule-day-wrap";
+        var dayBadge = document.createElement("span");
+        dayBadge.className = "schedule-day-badge";
+        dayBadge.textContent = dayCode;
+        dayWrap.appendChild(dayBadge);
+
+        // Side-by-side bilingual titles (primary language tracks active EN/中文 mode)
+        var titlesWrap = document.createElement("div");
+        titlesWrap.className = "schedule-titles";
+
+        var primaryCell = document.createElement("div");
+        primaryCell.className = "schedule-title-cell is-primary";
+        var primaryTag = document.createElement("span");
+        primaryTag.className = "schedule-lang-tag";
+        primaryTag.textContent = isZh ? "中文" : "EN";
+        var primaryText = document.createElement("span");
+        primaryText.className = "schedule-title-text";
+        primaryText.textContent = isZh ? (item.titleZh || dayCode) : (item.titleEn || dayCode);
+        primaryCell.appendChild(primaryTag);
+        primaryCell.appendChild(primaryText);
+
+        var secondaryCell = document.createElement("div");
+        secondaryCell.className = "schedule-title-cell is-secondary";
+        var secondaryTag = document.createElement("span");
+        secondaryTag.className = "schedule-lang-tag";
+        secondaryTag.textContent = isZh ? "EN" : "中文";
+        var secondaryText = document.createElement("span");
+        secondaryText.className = "schedule-title-text";
+        secondaryText.textContent = isZh ? (item.titleEn || dayCode) : (item.titleZh || dayCode);
+        secondaryCell.appendChild(secondaryTag);
+        secondaryCell.appendChild(secondaryText);
+
+        titlesWrap.appendChild(primaryCell);
+        titlesWrap.appendChild(secondaryCell);
+
+        // Status / clickable links (zero dead links when empty)
+        var actionWrap = document.createElement("div");
+        actionWrap.className = "schedule-action";
+
+        if (hasLinks) {
+          for (var l = 0; l < activeLinks.length; l++) {
+            var a = document.createElement("a");
+            a.className = "schedule-link-btn";
+            a.href = activeLinks[l].href;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.textContent = activeLinks[l].label + " ↗";
+            actionWrap.appendChild(a);
+          }
+        } else {
+          var statusPill = document.createElement("span");
+          statusPill.className = "schedule-status is-launch";
+          statusPill.textContent = dict["shorts.status.launchDate"] || "Launching 7 Jan 2027";
+          actionWrap.appendChild(statusPill);
+        }
+
+        row.appendChild(dayWrap);
+        row.appendChild(titlesWrap);
+        row.appendChild(actionWrap);
+        launchFrag.appendChild(row);
+      }
+
+      launchListEl.appendChild(launchFrag);
+    }
+
+    // Render Reserve Batches Overview (Day 15-267)
+    if (reserveGridEl) {
+      reserveGridEl.innerHTML = "";
+      var reserveFrag = document.createDocumentFragment();
+
+      for (var b = 0; b < reserveItems.length; b++) {
+        var batch = reserveItems[b];
+        var batchLinks = collectValidShortLinks(batch, currentLang);
+        var pct = Math.max(5, Math.min(100, Math.round(((Number(batch.count) || 0) / totalShorts) * 100)));
+
+        var card = document.createElement("article");
+        card.className = "reserve-card";
+
+        var bodyDiv = document.createElement("div");
+
+        var topRow = document.createElement("div");
+        topRow.className = "reserve-top";
+
+        var rangeSpan = document.createElement("span");
+        rangeSpan.className = "reserve-range";
+        rangeSpan.textContent = isZh ? (batch.codeZh || batch.codeEn) : batch.codeEn;
+
+        var countSpan = document.createElement("span");
+        countSpan.className = "reserve-count";
+        countSpan.textContent = isZh
+          ? String(batch.count) + " 条"
+          : String(batch.count) + " shorts";
+
+        topRow.appendChild(rangeSpan);
+        topRow.appendChild(countSpan);
+
+        var labelH4 = document.createElement("h4");
+        labelH4.className = "reserve-batch-label";
+        labelH4.textContent = isZh ? batch.batchLabelZh : batch.batchLabelEn;
+
+        var barTrack = document.createElement("div");
+        barTrack.className = "reserve-bar-track";
+        barTrack.setAttribute("aria-hidden", "true");
+        var barFill = document.createElement("div");
+        barFill.className = "reserve-bar-fill";
+        barFill.style.width = pct + "%";
+        barTrack.appendChild(barFill);
+
+        var topicP = document.createElement("p");
+        topicP.className = "reserve-topic";
+        topicP.textContent = isZh ? batch.topicZh : batch.topicEn;
+
+        var tags = isZh ? batch.tagsZh : batch.tagsEn;
+        var tagRow = document.createElement("div");
+        tagRow.className = "tag-row reserve-tags";
+        if (Array.isArray(tags)) {
+          for (var g = 0; g < tags.length; g++) {
+            var tagEl = document.createElement("span");
+            tagEl.className = "tag";
+            tagEl.textContent = tags[g];
+            tagRow.appendChild(tagEl);
+          }
+        }
+
+        bodyDiv.appendChild(topRow);
+        bodyDiv.appendChild(labelH4);
+        bodyDiv.appendChild(barTrack);
+        bodyDiv.appendChild(topicP);
+        bodyDiv.appendChild(tagRow);
+
+        var footer = document.createElement("div");
+        footer.className = "reserve-footer";
+
+        var cadenceSpan = document.createElement("span");
+        cadenceSpan.className = "reserve-cadence";
+        cadenceSpan.textContent = isZh ? batch.cadenceZh : batch.cadenceEn;
+        footer.appendChild(cadenceSpan);
+
+        if (batchLinks.length > 0) {
+          var linksWrap = document.createElement("div");
+          linksWrap.className = "schedule-action";
+          for (var bl = 0; bl < batchLinks.length; bl++) {
+            var ba = document.createElement("a");
+            ba.className = "schedule-link-btn";
+            ba.href = batchLinks[bl].href;
+            ba.target = "_blank";
+            ba.rel = "noopener noreferrer";
+            ba.textContent = batchLinks[bl].label + " ↗";
+            linksWrap.appendChild(ba);
+          }
+          footer.appendChild(linksWrap);
+        } else {
+          var soonSpan = document.createElement("span");
+          soonSpan.className = "schedule-status";
+          soonSpan.textContent = dict["shorts.status.comingSoon"] || "Coming soon";
+          footer.appendChild(soonSpan);
+        }
+
+        card.appendChild(bodyDiv);
+        card.appendChild(footer);
+        reserveFrag.appendChild(card);
+      }
+
+      reserveGridEl.appendChild(reserveFrag);
+    }
+  }
+
+  function initShortsScheduleControls() {
+    var launchListEl = document.getElementById("shorts-launch-list");
+    var reserveGridEl = document.getElementById("shorts-reserve-grid");
+    if (!launchListEl && !reserveGridEl) return;
+
+    var pageTabs = document.querySelectorAll("[data-schedule-page]");
+    for (var i = 0; i < pageTabs.length; i++) {
+      pageTabs[i].addEventListener("click", function (ev) {
+        shortsState.page = ev.currentTarget.getAttribute("data-schedule-page") || "1";
+        renderShortsSchedule();
+      });
+    }
+
+    var prevBtn = document.getElementById("schedule-prev");
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        if (shortsState.page === "2") {
+          shortsState.page = "1";
+          renderShortsSchedule();
+        }
+      });
+    }
+
+    var nextBtn = document.getElementById("schedule-next");
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        if (shortsState.page === "1") {
+          shortsState.page = "2";
+          renderShortsSchedule();
+        }
+      });
+    }
+
+    var launchToggle = document.getElementById("launch-batch-toggle");
+    if (launchToggle) {
+      launchToggle.addEventListener("click", function () {
+        shortsState.launchCollapsed = !shortsState.launchCollapsed;
+        renderShortsSchedule();
+      });
+    }
+
+    var reserveToggle = document.getElementById("reserve-batch-toggle");
+    if (reserveToggle) {
+      reserveToggle.addEventListener("click", function () {
+        shortsState.reserveCollapsed = !shortsState.reserveCollapsed;
+        renderShortsSchedule();
+      });
+    }
+  }
+
+  /* ========================================================================
      Language Application (Text, Placeholders, Title, Meta Description, Links)
      ======================================================================== */
   function applyLanguage(lang) {
@@ -497,9 +892,10 @@
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     }
 
-    // Re-hydrate dynamic link labels & glossary cards in active language
+    // Re-hydrate dynamic link labels, glossary cards, and Shorts schedule in active language
     hydrateLinks(lang);
     renderGlossary();
+    renderShortsSchedule();
 
     try {
       localStorage.setItem(STORAGE_KEY, lang);
@@ -535,6 +931,7 @@
     initMobileMenu();
     initLangSwitcher();
     initGlossaryControls();
+    initShortsScheduleControls();
     applyLanguage(resolveInitialLang());
   });
 })();
