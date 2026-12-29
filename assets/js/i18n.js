@@ -20,6 +20,7 @@ window.I18N = {
     "nav.home": "Home",
     "nav.terms": "Mining Terms Series",
     "nav.shorts": "Shorts",
+    "nav.calculators": "Calculators",
     "nav.about": "About",
     "nav.tagline": "GEOTECHNICAL CHANNEL",
     "status.comingSoon": "Coming soon",
@@ -107,6 +108,20 @@ window.I18N = {
     "ep03.status": "Coming in 2027",
     "ep03.title": "Upcoming Episodes in Development",
     "ep03.desc": "Future 5-minute breakdowns will cover rock mass classification, ground support principles, dilution metrics (ELOS), backfill, and underground mining seismicity.",
+
+    // Mining Terms — Companion Calculators
+    "terms.calc.kicker": "Companion Tools",
+    "terms.calc.title": "Interactive Geotechnical Calculators",
+    "terms.calc.allLink": "All calculators →",
+    "terms.calc.code": "4 CALCULATORS",
+    "terms.calc.format": "EP01 · EP02 · EP03 · EP05",
+    "terms.calc.cardTitle": "Explore Episode Companion Calculators",
+    "terms.calc.desc": "Try hands-on educational calculators paired with the series — covering Hydraulic Radius & ERF (Ep01), Stability Number N′ (Ep02), ELOS & Dilution (Ep03), and Q / Q′ & RMR (Ep05).",
+    "terms.calc.tag1": "Ep01 · HR / ERF",
+    "terms.calc.tag2": "Ep02 · Stability Number N′",
+    "terms.calc.tag3": "Ep03 · ELOS & Dilution",
+    "terms.calc.tag4": "Ep05 · Q / Q′ & RMR",
+    "terms.calc.cta": "Open Calculators Hub",
 
     // Glossary
     "glossary.kicker": "Reference Index",
@@ -226,6 +241,7 @@ window.I18N = {
     "nav.home": "首页",
     "nav.terms": "矿山术语系列",
     "nav.shorts": "双语 Shorts",
+    "nav.calculators": "计算器",
     "nav.about": "关于",
     "nav.tagline": "岩土工程频道",
     "status.comingSoon": "即将上线",
@@ -313,6 +329,20 @@ window.I18N = {
     "ep03.status": "2027 年持续更新",
     "ep03.title": "后续集数筹备中",
     "ep03.desc": "后续约 5 分钟英文长视频将陆续涵盖岩体分级体系、锚杆锚索支护原理、超挖贫化指标（ELOS）、膏体充填与采矿诱发微震等主题。",
+
+    // Mining Terms — Companion Calculators
+    "terms.calc.kicker": "配套工具",
+    "terms.calc.title": "矿山与岩土互动计算器",
+    "terms.calc.allLink": "查看全部计算器 →",
+    "terms.calc.code": "四款计算器",
+    "terms.calc.format": "EP01 · EP02 · EP03 · EP05",
+    "terms.calc.cardTitle": "进入系列配套互动计算器",
+    "terms.calc.desc": "动手体验与各集视频配套的岩土教学计算器——涵盖水力半径与 ERF（Ep01）、稳定数 N′（Ep02）、ELOS 与贫化率（Ep03）及 Q / Q′ 与 RMR 岩体分级（Ep05）。",
+    "terms.calc.tag1": "Ep01 · HR / ERF",
+    "terms.calc.tag2": "Ep02 · 稳定数 N′",
+    "terms.calc.tag3": "Ep03 · ELOS 与贫化",
+    "terms.calc.tag4": "Ep05 · Q / Q′ 与 RMR",
+    "terms.calc.cta": "打开计算器入口页",
 
     // Glossary
     "glossary.kicker": "术语索引",
