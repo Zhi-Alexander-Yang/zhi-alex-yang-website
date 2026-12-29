@@ -5366,7 +5366,7 @@ window.GLOSSARY_TERMS = [
       "重叠式局部通风",
       "混合式通风"
     ],
-    "zh": "混合式局部通风",
+    "zh": "混合式通风",
     "category": "underground",
     "defEn": "An auxiliary ventilation layout combining a primary exhaust duct with a shorter overlapping forcing fan and duct positioned near the heading face. It provides strong air movement across the active face while capturing dust and fumes into the exhaust line so contaminated air does not travel back along the heading.",
     "defZh": "在掘进巷道中将主抽出式风筒与靠近工作面的短段压入式局扇风筒重叠布置的局部通风方式。该布置既能以压入风流有效吹扫工作面，又能通过抽出风筒及时捕集粉尘与炮烟，避免污风沿巷道全长返流。"
