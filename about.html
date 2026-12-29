@@ -23,8 +23,8 @@
   <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Zhi (Alex) Yang Home">
-        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <a class="brand" href="index.html" aria-label="Zhi (Alex) Yang Home" data-i18n-aria="a11y.brandHome">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
           <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
           <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
           <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
@@ -40,7 +40,7 @@
       </a>
 
       <div class="header-right">
-        <nav class="main-nav" aria-label="Primary Navigation">
+        <nav class="main-nav" aria-label="Primary Navigation" data-i18n-aria="a11y.primaryNav">
           <a class="nav-link" href="index.html" data-i18n="nav.home">Home</a>
           <a class="nav-link" href="mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
           <a class="nav-link" href="shorts.html" data-i18n="nav.shorts">Shorts</a>
@@ -48,22 +48,25 @@
           <a class="nav-link is-active" href="about.html" aria-current="page" data-i18n="nav.about">About</a>
         </nav>
 
-        <div class="lang-switch" role="group" aria-label="Language switcher">
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.langSwitch">
           <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
         </div>
 
-        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
             <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
           </svg>
         </button>
       </div>
     </div>
   </header>
 
-  <div id="mobile-drawer" class="mobile-drawer">
-    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation" data-i18n-aria="a11y.mobileNav">
       <a class="mobile-nav-link" href="index.html" data-i18n="nav.home">Home</a>
       <a class="mobile-nav-link" href="mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
       <a class="mobile-nav-link" href="shorts.html" data-i18n="nav.shorts">Shorts</a>
@@ -72,7 +75,7 @@
     </nav>
   </div>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
     <!-- Page Intro -->
     <section class="page-intro">
       <div class="container">

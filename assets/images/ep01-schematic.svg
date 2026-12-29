@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Episode 01 Schematic: Hydraulic Radius (HR) and Effective Radius Factor (ERF), not to scale">
+  <title>Episode 01 Schematic: Hydraulic Radius (HR) and Effective Radius Factor (ERF), not to scale</title>
   <defs>
     <pattern id="grid-ep1" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#222731" stroke-width="1"/>

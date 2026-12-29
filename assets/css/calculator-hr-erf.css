@@ -99,29 +99,34 @@
 .preset-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 
 .preset-chip {
-  padding: 4px 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 11px;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   font-weight: 500;
   color: var(--text-secondary);
   background-color: var(--bg-base);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--border-control);
   border-radius: var(--radius-sm);
   transition: border-color var(--ease), color var(--ease), background-color var(--ease);
 }
 
 .preset-chip:hover {
-  border-color: var(--border-strong);
+  border-color: var(--gold-border);
   color: var(--text-primary);
 }
 
 .preset-chip.is-active {
   background-color: var(--gold-dim);
-  border-color: var(--gold-border);
+  border-color: var(--gold);
   color: var(--gold);
   font-weight: 600;
 }
@@ -139,8 +144,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 10px;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+  margin-bottom: 6px;
 }
 
 .control-label {
@@ -153,7 +159,7 @@
   display: inline-flex;
   align-items: center;
   background-color: var(--bg-base);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border-control);
   border-radius: var(--radius-sm);
   overflow: hidden;
   transition: border-color var(--ease);
@@ -161,6 +167,8 @@
 
 .num-input-wrap:focus-within {
   border-color: var(--gold);
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 
 .control-group.has-error .num-input-wrap {
@@ -169,7 +177,8 @@
 
 .num-input {
   width: 82px;
-  padding: 6px 8px 6px 10px;
+  min-height: 44px;
+  padding: 8px 8px 8px 10px;
   background: transparent;
   border: 0;
   font-family: var(--font-mono);
@@ -192,24 +201,38 @@
   user-select: none;
 }
 
-/* Range Slider */
+/* Range Slider — 44px touch target height with crisp 6px track */
 .range-slider {
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
+  height: 44px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+}
+
+.range-slider:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.range-slider::-webkit-slider-runnable-track {
   height: 6px;
   border-radius: 3px;
   background: var(--bg-base);
-  border: 1px solid var(--border-subtle);
-  cursor: pointer;
-  margin: 4px 0 6px;
+  border: 1px solid var(--border-control);
 }
 
 .range-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
+  margin-top: -9px;
   border-radius: 50%;
   background-color: var(--gold);
   border: 2px solid var(--bg-base);
@@ -223,8 +246,8 @@
 }
 
 .range-slider::-moz-range-thumb {
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
   background-color: var(--gold);
   border: 2px solid var(--bg-base);
@@ -237,7 +260,7 @@
   height: 6px;
   border-radius: 3px;
   background: var(--bg-base);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--border-control);
 }
 
 .slider-ticks {
@@ -378,23 +401,29 @@
 .diagram-actions {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 10px;
 }
 
 .tool-btn {
-  padding: 5px 11px;
-  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 14px;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--text-secondary);
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border-control);
   border-radius: var(--radius-sm);
   transition: border-color var(--ease), color var(--ease), background-color var(--ease);
 }
 
 .tool-btn:hover {
   color: var(--text-primary);
-  border-color: var(--gold-border);
+  border-color: var(--gold);
   background-color: var(--bg-base);
 }
 
@@ -402,25 +431,28 @@
 .heatmap-switch {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
   gap: 8px;
-  padding: 5px 11px 5px 8px;
-  font-size: 0.78rem;
+  padding: 8px 12px 8px 10px;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--text-secondary);
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border-control);
   border-radius: var(--radius-sm);
   transition: border-color var(--ease), color var(--ease), background-color var(--ease);
 }
 
 .heatmap-switch:hover {
   color: var(--text-primary);
-  border-color: var(--gold-border);
+  border-color: var(--gold);
 }
 
 .heatmap-switch[aria-checked="true"] {
   color: var(--gold);
-  border-color: var(--gold-border);
+  border-color: var(--gold);
   background-color: var(--gold-dim);
 }
 
@@ -430,7 +462,7 @@
   height: 16px;
   border-radius: 999px;
   background-color: var(--bg-base);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border-control);
   display: inline-flex;
   align-items: center;
   padding: 1px;
@@ -868,6 +900,7 @@
   gap: 12px;
   font-size: 0.88rem;
   color: var(--text-secondary);
+  overflow-wrap: break-word;
 }
 
 .refs-list li {
@@ -879,6 +912,20 @@
   font-style: italic;
 }
 
+.calc-sidebar,
+.calc-card,
+.compare-metric-box,
+.probe-item {
+  min-width: 0;
+}
+
+.probe-val,
+.probe-formula,
+.compare-delta-pill,
+.formula-tag {
+  overflow-wrap: break-word;
+}
+
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
@@ -887,7 +934,7 @@
   .comparison-body,
   .guide-grid,
   .bottom-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .compare-insight {
@@ -937,7 +984,7 @@
   }
 
   .compare-columns {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
   }
 
@@ -947,7 +994,7 @@
   }
 
   .probe-hud {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     padding: 14px 16px;
   }
 
@@ -969,7 +1016,12 @@
 
 @media (max-width: 420px) {
   .sub-metrics-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .metric-value,
+  .sub-metric-val {
+    white-space: normal;
   }
 
   .hr-primary-row {

@@ -309,7 +309,10 @@
         epLink.className = "term-ep-link";
         epLink.href = t.episodeAnchor;
         epLink.textContent = t.episode;
-        epLink.setAttribute("aria-label", t.en + " — " + t.episode);
+        epLink.setAttribute(
+          "aria-label",
+          (currentLang === "zh-Hans" ? t.zh : t.en) + " — " + t.episode
+        );
         top.appendChild(epLink);
       }
 
@@ -426,10 +429,11 @@
       clearBtn.addEventListener("click", resetAllFilters);
     }
 
-    // Pressing "/" focuses glossary search when not typing in another field
+    // Pressing "/" focuses glossary search when not typing in another field or using mobile menu
     if (input) {
       document.addEventListener("keydown", function (ev) {
         if (ev.key !== "/" || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+        if (document.body.classList.contains("is-drawer-open")) return;
         var active = document.activeElement;
         var tag = active ? active.tagName.toLowerCase() : "";
         if (tag === "input" || tag === "textarea" || tag === "select" || (active && active.isContentEditable)) {
@@ -441,8 +445,19 @@
     }
   }
 
+  function syncMenuToggleLabel(lang) {
+    var toggle = document.getElementById("menu-toggle");
+    if (!toggle) return;
+    var dict = getDict(lang || currentLang);
+    var expanded = toggle.getAttribute("aria-expanded") === "true";
+    var label = expanded
+      ? (dict["a11y.menuClose"] || "Close navigation menu")
+      : (dict["a11y.menuOpen"] || "Open navigation menu");
+    toggle.setAttribute("aria-label", label);
+  }
+
   /* ========================================================================
-     Language Application (Text, Placeholders, Title, Meta Description, Links)
+     Language Application (Text, Placeholders, Alt, Aria, Title, Meta, Links)
      ======================================================================== */
   function applyLanguage(lang) {
     currentLang = lang;
@@ -468,6 +483,15 @@
       }
     }
 
+    // Image alt attributes
+    var altNodes = document.querySelectorAll("[data-i18n-alt]");
+    for (var m = 0; m < altNodes.length; m++) {
+      var altKey = altNodes[m].getAttribute("data-i18n-alt");
+      if (Object.prototype.hasOwnProperty.call(dict, altKey)) {
+        altNodes[m].setAttribute("alt", dict[altKey]);
+      }
+    }
+
     // Aria labels
     var ariaNodes = document.querySelectorAll("[data-i18n-aria]");
     for (var a = 0; a < ariaNodes.length; a++) {
@@ -476,6 +500,9 @@
         ariaNodes[a].setAttribute("aria-label", dict[ariaKey]);
       }
     }
+
+    // Sync menu toggle open/close label in active language
+    syncMenuToggleLabel(lang);
 
     // Sync document <title> and <meta name="description">
     var titleKey = document.body.getAttribute("data-title-key");
@@ -513,11 +540,128 @@
     var drawer = document.getElementById("mobile-drawer");
     if (!toggle || !drawer) return;
 
-    toggle.addEventListener("click", function () {
-      var expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", expanded ? "false" : "true");
-      drawer.classList.toggle("is-open", !expanded);
+    var header = document.querySelector(".site-header");
+    var links = Array.prototype.slice.call(drawer.querySelectorAll("a[href]"));
+
+    // Create translucent backdrop behind the fixed drawer for tap-outside dismissal
+    var backdrop = document.createElement("div");
+    backdrop.className = "mobile-drawer-backdrop";
+    backdrop.hidden = true;
+    backdrop.setAttribute("aria-hidden", "true");
+    if (drawer.parentNode) {
+      drawer.parentNode.insertBefore(backdrop, drawer);
+    }
+
+    // Ensure initial closed state is explicit in DOM
+    drawer.hidden = true;
+    drawer.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+
+    function isOpen() {
+      return drawer.classList.contains("is-open");
+    }
+
+    function setOpen(open, options) {
+      var opts = options || {};
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      drawer.classList.toggle("is-open", open);
+      drawer.hidden = !open;
+      backdrop.hidden = !open;
+      document.body.classList.toggle("is-drawer-open", open);
+      syncMenuToggleLabel(currentLang);
+
+      if (open && opts.focusFirst && links.length > 0) {
+        links[0].focus();
+      } else if (!open && opts.returnFocus) {
+        toggle.focus();
+      }
+    }
+
+    toggle.addEventListener("click", function (ev) {
+      var opening = !isOpen();
+      var fromKeyboard = ev.detail === 0;
+      setOpen(opening, { focusFirst: opening && fromKeyboard });
     });
+
+    backdrop.addEventListener("click", function () {
+      if (isOpen()) setOpen(false);
+    });
+
+    // Close drawer when selecting a navigation link
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener("click", function () {
+        if (isOpen()) setOpen(false);
+      });
+    }
+
+    // Close drawer when clicking outside header and drawer
+    document.addEventListener("click", function (ev) {
+      if (!isOpen()) return;
+      var target = ev.target;
+      if (drawer.contains(target) || (header && header.contains(target))) return;
+      setOpen(false);
+    });
+
+    // Keyboard navigation: Escape closes, Tab/Shift+Tab loops across toggle + links, Arrow keys step links
+    document.addEventListener("keydown", function (ev) {
+      if (!isOpen()) return;
+
+      if (ev.key === "Escape") {
+        ev.preventDefault();
+        setOpen(false, { returnFocus: true });
+        return;
+      }
+
+      if (ev.key === "Tab" && links.length > 0) {
+        var focusables = [toggle].concat(links);
+        var idx = focusables.indexOf(document.activeElement);
+        if (ev.shiftKey) {
+          if (idx <= 0) {
+            ev.preventDefault();
+            focusables[focusables.length - 1].focus();
+          }
+        } else {
+          if (idx === -1 || idx === focusables.length - 1) {
+            ev.preventDefault();
+            focusables[0].focus();
+          }
+        }
+        return;
+      }
+
+      var linkIdx = links.indexOf(document.activeElement);
+      if (linkIdx !== -1 && links.length > 0) {
+        var nextIdx = -1;
+        if (ev.key === "ArrowDown") {
+          nextIdx = (linkIdx + 1) % links.length;
+        } else if (ev.key === "ArrowUp") {
+          nextIdx = (linkIdx - 1 + links.length) % links.length;
+        } else if (ev.key === "Home") {
+          nextIdx = 0;
+        } else if (ev.key === "End") {
+          nextIdx = links.length - 1;
+        }
+        if (nextIdx !== -1) {
+          ev.preventDefault();
+          links[nextIdx].focus();
+        }
+      }
+    });
+
+    // Automatically close drawer if viewport expands past mobile breakpoint
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(min-width: 769px)");
+      var handleMqChange = function (e) {
+        if (e.matches && isOpen()) {
+          setOpen(false);
+        }
+      };
+      if (typeof mq.addEventListener === "function") {
+        mq.addEventListener("change", handleMqChange);
+      } else if (typeof mq.addListener === "function") {
+        mq.addListener(handleMqChange);
+      }
+    }
   }
 
   function initLangSwitcher() {
