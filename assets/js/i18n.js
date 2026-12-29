@@ -8,7 +8,7 @@ window.I18N = {
     "meta.title.home": "Zhi (Alex) Yang | Open Pit & Underground Geotechnical Engineering",
     "meta.desc.home": "Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone through the Mining Terms Video Series and Bilingual Mining Shorts.",
     "meta.title.terms": "Mining Terms Series | Zhi (Alex) Yang",
-    "meta.desc.terms": "5-minute English mining terminology videos (HR & ERF, Stability Number N′) launching on LinkedIn and YouTube in 2027, plus a searchable bilingual glossary of 300 open pit and underground mining and geotechnical terms.",
+    "meta.desc.terms": "5-minute English mining terminology videos (HR & ERF, Stability Number N′) launching on LinkedIn and YouTube in 2027, plus a searchable bilingual glossary of 340 open pit and underground mining and geotechnical terms.",
     "meta.title.shorts": "Bilingual Mining Shorts | Zhi (Alex) Yang",
     "meta.desc.shorts": "Short-form mining and geotechnical videos across Mining Terms Shorts (English) and 矿业术语说（中文短视频）. Launching in 2027.",
     "meta.title.about": "About | Zhi (Alex) Yang",
@@ -57,7 +57,7 @@ window.I18N = {
     "proj1.tag1": "English",
     "proj1.tag2": "YouTube",
     "proj1.tag3": "LinkedIn",
-    "proj1.tag4": "300-Term Glossary",
+    "proj1.tag4": "340-Term Glossary",
     "proj1.cta": "View Episodes & Glossary",
 
     "proj2.code": "PROJECT 02",
@@ -87,7 +87,7 @@ window.I18N = {
     // Mining Terms page
     "terms.intro.kicker": "Project 01 · Long-Form Series",
     "terms.intro.title": "Mining Terms Video Series",
-    "terms.intro.lead": "Structured ~5-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable 300-term bilingual glossary of open pit, underground mining, and geotechnical concepts.",
+    "terms.intro.lead": "Structured ~5-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable 340-term bilingual glossary of open pit, underground mining, and geotechnical concepts.",
     "terms.ep.kicker": "Episode Lineup",
     "terms.ep.title": "2027 Episodes",
     "terms.ep.jumpGlossary": "Jump to glossary ↓",
@@ -214,7 +214,7 @@ window.I18N = {
     "meta.title.home": "杨志 Zhi (Alex) Yang | 露天与地下岩土工程频道",
     "meta.desc.home": "杨志 Zhi (Alex) Yang，澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。通过 Mining Terms 视频系列与双语矿山 Shorts，让矿山术语人人听得懂。",
     "meta.title.terms": "矿山术语系列 | 杨志 Zhi (Alex) Yang",
-    "meta.desc.terms": "杨志 Zhi (Alex) Yang 打造的约 5 分钟英文矿山术语系列视频（HR & ERF、稳定数 N′），将于 2027 年在 LinkedIn 与 YouTube 上线，附 300 条可搜索中英双语矿山与岩土术语表。",
+    "meta.desc.terms": "杨志 Zhi (Alex) Yang 打造的约 5 分钟英文矿山术语系列视频（HR & ERF、稳定数 N′），将于 2027 年在 LinkedIn 与 YouTube 上线，附 340 条可搜索中英双语矿山与岩土术语表。",
     "meta.title.shorts": "双语 Shorts | 杨志 Zhi (Alex) Yang",
     "meta.desc.shorts": "杨志 Zhi (Alex) Yang 的 Mining Terms Shorts (English) 与「矿业术语说（中文短视频）」双语频道介绍，2027 年上线。",
     "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
@@ -263,7 +263,7 @@ window.I18N = {
     "proj1.tag1": "英文讲解",
     "proj1.tag2": "YouTube",
     "proj1.tag3": "LinkedIn",
-    "proj1.tag4": "300 词术语表",
+    "proj1.tag4": "340 词术语表",
     "proj1.cta": "查看集数与术语表",
 
     "proj2.code": "项目 02",
@@ -293,7 +293,7 @@ window.I18N = {
     // Mining Terms page
     "terms.intro.kicker": "项目 01 · 英文长视频系列",
     "terms.intro.title": "Mining Terms 矿山术语系列",
-    "terms.intro.lead": "每集约 5 分钟的英文结构化术语解析，2027 年起在 LinkedIn 与 YouTube 上线；下方附可实时搜索的 300 条中英双语矿山与岩土术语表。",
+    "terms.intro.lead": "每集约 5 分钟的英文结构化术语解析，2027 年起在 LinkedIn 与 YouTube 上线；下方附可实时搜索的 340 条中英双语矿山与岩土术语表。",
     "terms.ep.kicker": "集数列表",
     "terms.ep.title": "2027 年集数规划",
     "terms.ep.jumpGlossary": "直达术语表 ↓",

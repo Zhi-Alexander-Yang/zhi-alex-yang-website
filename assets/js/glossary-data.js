@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (300 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (340 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -4536,5 +4536,695 @@ window.GLOSSARY_TERMS = [
     "category": "production",
     "defEn": "A centralised control and coordination hub — located either on site or remotely in a city — that brings together live data from mining, processing, maintenance, and logistics teams to monitor and coordinate operations across one or more mines. Exact scope and decision authority vary by company and operation.",
     "defZh": "设在矿区现场或远程城市的集中监控与协调中心，汇聚采矿、选矿、维修和物流等各环节的实时数据，对单座或多座矿山的运行进行协同调度。具体职责范围与控制权限因企业和矿山运营模式而异。"
+  },
+
+  // =========================================================================
+  // Batch 7 Expansion — Underground Ground Support & Reinforcement,
+  // Underground Mine Ventilation & Thermal Environment,
+  // and Underground Mine Backfill (40 terms)
+  // =========================================================================
+  {
+    "id": "surface-support",
+    "en": "Surface Support",
+    "abbr": "",
+    "aliases": [
+      "areal support",
+      "surface retention",
+      "面支护",
+      "表层支护",
+      "岩面支护"
+    ],
+    "zh": "表面支护",
+    "category": "rockmass",
+    "defEn": "Support elements applied to the exposed rock face — such as wire mesh, shotcrete, steel straps, or thin spray-on liners — to retain loose fragments and limit unravelling between rock bolts. It works alongside internal ground reinforcement to form an integrated ground support system.",
+    "defZh": "施作于开挖暴露岩面上的支护构件（如金属网、喷射混凝土、钢带或薄喷支护材料），用于兜住松散岩块并抑制锚杆之间的围岩剥落。它与锚杆、锚索等内部围岩加固构件协同组成完整的围岩支护体系。"
+  },
+  {
+    "id": "active-support",
+    "en": "Active Support",
+    "abbr": "",
+    "aliases": [
+      "active ground support",
+      "pre-tensioned support",
+      "pretensioned support",
+      "主动支护体系",
+      "预应力支护"
+    ],
+    "zh": "主动支护",
+    "category": "rockmass",
+    "defEn": "A ground support element that applies an immediate confining load to the excavation boundary upon installation, such as a pre-tensioned rock bolt or pressurised hydraulic prop. Active support helps clamp rock blocks together before significant ground movement occurs.",
+    "defZh": "安装后即对开挖边界施加初始支护反力或预紧力的支护形式，如预应力锚杆或液压支柱。主动支护可在围岩发生明显变形前夹紧岩块，提高节理岩体的自稳能力。"
+  },
+  {
+    "id": "passive-support",
+    "en": "Passive Support",
+    "abbr": "",
+    "aliases": [
+      "passive ground support",
+      "被动支护体系"
+    ],
+    "zh": "被动支护",
+    "category": "rockmass",
+    "defEn": "A ground support element that exerts little or no load at the time of installation and instead mobilises resistance as the surrounding rock mass deforms against it. Common underground examples include untensioned fully grouted dowels, friction bolts, and steel sets.",
+    "defZh": "安装时几乎不对岩体施加初始荷载、而是在围岩向开挖空间变形挤压时才逐步发挥承载作用的支护形式。地下矿山常见的无预紧全长注浆锚杆、摩擦锚杆和型钢支架均属于被动支护。"
+  },
+  {
+    "id": "stand-up-time",
+    "en": "Stand-Up Time",
+    "abbr": "",
+    "aliases": [
+      "standup time",
+      "unsupported stand-up time",
+      "围岩自稳时间",
+      "无支护自稳时间"
+    ],
+    "zh": "自稳时间",
+    "category": "rockmass",
+    "defEn": "The duration an active underground excavation span can remain open without collapsing before ground support is installed. Stand-up time depends strongly on rock mass quality, excavation span, stress regime, and groundwater conditions.",
+    "defZh": "地下开挖空间在不施加支护的情况下能够保持不发生冒落或失稳的时间。自稳时间主要受岩体质量、开挖跨度、地应力状态及地下水条件控制。"
+  },
+  {
+    "id": "ground-reaction-curve",
+    "en": "Ground Reaction Curve",
+    "abbr": "GRC",
+    "aliases": [
+      "ground response curve",
+      "characteristic curve",
+      "convergence-confinement curve",
+      "围岩响应曲线",
+      "收敛约束曲线",
+      "围岩特性曲线"
+    ],
+    "zh": "围岩特征曲线",
+    "category": "rockmass",
+    "defEn": "A conceptual and analytical curve plotting inward radial displacement of an excavation wall against the internal support pressure required to maintain equilibrium. Paired with a support characteristic curve, it illustrates how support stiffness and installation timing interact with rock mass deformation.",
+    "defZh": "表征地下开挖壁面径向收敛变形与维持平衡所需内部支护反力之间关系的力学曲线。它常与支护特征曲线配合使用，用于说明支护刚度及施作时机与围岩变形的相互作用。"
+  },
+  {
+    "id": "rock-mass-bulking",
+    "en": "Rock Mass Bulking",
+    "abbr": "",
+    "aliases": [
+      "bulking",
+      "bulking factor",
+      "rock bulking",
+      "fracture bulking",
+      "岩体碎胀",
+      "碎胀变形",
+      "碎胀系数"
+    ],
+    "zh": "围岩碎胀",
+    "category": "rockmass",
+    "defEn": "The volume expansion that occurs as stressed rock around an underground opening fractures, dilates, and pushes inward into the excavation. Managing rock mass bulking is a central consideration when selecting surface support and yielding reinforcement in high-stress or seismically active ground.",
+    "defZh": "高应力或动载作用下开挖周边岩体破裂、剪胀并向巷道内部鼓出所引起的体积膨胀现象。控制围岩碎胀是高地压及微震活跃矿区选择表面支护与让压加固体系的核心考量。"
+  },
+  {
+    "id": "steel-strap",
+    "en": "Steel Strap",
+    "abbr": "",
+    "aliases": [
+      "W-strap",
+      "mine strap",
+      "roof strap",
+      "osro strap",
+      "mesh strap",
+      "W型钢带",
+      "锚杆钢带",
+      "护帮钢带"
+    ],
+    "zh": "钢带",
+    "category": "rockmass",
+    "defEn": "A flat or profiled steel strip pinned tightly against an excavated rock surface between rock bolts to distribute support loads across fractured zones and hold wire mesh firmly against the rock. Steel straps are widely used in jointed backs, walls, and wide intersections.",
+    "defZh": "通过锚杆紧贴岩面敷设在相邻锚杆之间的扁平或异形钢条，用于在破碎岩段传递支护荷载并将金属网压紧于围岩表面。钢带广泛应用于节理发育的顶板、两帮及大跨度交叉口。"
+  },
+  {
+    "id": "thin-spray-on-liner",
+    "en": "Thin Spray-on Liner",
+    "abbr": "TSL",
+    "aliases": [
+      "spray-on liner",
+      "polymer liner",
+      "TSL membrane",
+      "薄层喷涂衬砌",
+      "薄喷衬砌",
+      "高分子薄喷衬砌",
+      "薄喷膜"
+    ],
+    "zh": "薄喷支护材料",
+    "category": "rockmass",
+    "defEn": "A thin, fast-curing polymeric or cementitious coating sprayed onto excavated rock surfaces to seal fractures, limit air slaking and weathering, and help interlock loose surface blocks between bolts. Performance depends heavily on surface preparation, rock moisture, and product formulation.",
+    "defZh": "喷涂于开挖岩面的薄层快凝高分子或水泥基涂层，用于封闭裂隙、减轻围岩风化崩解并粘结锚杆之间的松散表层岩块。其支护效果很大程度上取决于岩面清理、潮湿程度及材料配方。"
+  },
+  {
+    "id": "spiling",
+    "en": "Spiling",
+    "abbr": "",
+    "aliases": [
+      "forepoling",
+      "spile",
+      "spile bar",
+      "pre-support",
+      "超前管棚",
+      "超前小导管",
+      "超前支护",
+      "超前锚杆"
+    ],
+    "zh": "超前插杆支护",
+    "category": "rockmass",
+    "defEn": "A pre-support method in which steel bars, pipes, or self-drilling anchors are installed at a shallow angle ahead of an advancing tunnel face around the arch before excavation. Spiling creates a protective canopy that helps prevent ravelling or collapse in very poor or faulted ground.",
+    "defZh": "在掘进工作面前方沿拱部外插角预先打入或注浆安设钢棒、钢管或自钻式锚杆的超前支护工艺。超前插杆支护在开挖前形成保护棚盖，有助于防止极破碎或断层带围岩发生坍塌冒落。"
+  },
+  {
+    "id": "bulbed-cable-bolt",
+    "en": "Bulbed Cable Bolt",
+    "abbr": "",
+    "aliases": [
+      "birdcage cable bolt",
+      "modified geometry cable bolt",
+      "bulbed cable",
+      "garford bulb cable",
+      "鸟笼式锚索",
+      "鸟笼锚索",
+      "变径锚索",
+      "鼓包锚索"
+    ],
+    "zh": "球节锚索",
+    "category": "rockmass",
+    "defEn": "A steel-strand cable bolt whose wires are mechanically opened at intervals to form enlarged bulbs that interlock positively with cement grout inside the borehole. Compared with plain-strand cable bolts, bulbed geometry increases bond stiffness and load transfer in jointed rock masses.",
+    "defZh": "沿长度方向每隔一定间距将钢绞线机械撑开形成鼓包或球节的变形锚索，可与孔内水泥浆形成更强的机械咬合。与光面钢绞线锚索相比，球节锚索在节理岩体中具有更高的黏结刚度与荷载传递能力。"
+  },
+  {
+    "id": "resin-capsule",
+    "en": "Resin Capsule",
+    "abbr": "",
+    "aliases": [
+      "resin cartridge",
+      "polyester resin cartridge",
+      "epoxy capsule",
+      "树脂锚固剂",
+      "锚固剂",
+      "快凝树脂药卷"
+    ],
+    "zh": "树脂药卷",
+    "category": "rockmass",
+    "defEn": "A sealed cylindrical cartridge containing resin mastic and a segregated catalyst inserted into a drilled borehole ahead of a rock bolt. Spinning the bolt shreds the film and mixes the components so the resin cures rapidly to bond the bolt to the surrounding rock.",
+    "defZh": "内置树脂胶泥与隔离固化剂的密封柱状药卷，安装锚杆前先送入钻孔内。旋转插入锚杆时打破包装膜并充分搅拌两组分，使树脂快速固化并将锚杆与围岩牢固黏结。"
+  },
+  {
+    "id": "grouting",
+    "en": "Grouting",
+    "abbr": "",
+    "aliases": [
+      "rock grouting",
+      "pre-grouting",
+      "cement grouting",
+      "permeation grouting",
+      "围岩注浆",
+      "预注浆",
+      "固结注浆",
+      "堵水注浆"
+    ],
+    "zh": "注浆",
+    "category": "rockmass",
+    "defEn": "The pressurised injection of fluid cementitious or chemical mixtures into rock fractures or boreholes to seal groundwater inflows, consolidate weak ground, or encapsulate rock bolts and cable bolts. Grout mix design, injection pressure, and hole patterns depend on local geology and hydrogeology.",
+    "defZh": "在压力作用下将流动的水泥浆或化学浆液注入岩体裂隙或钻孔中的工程措施，可用于封堵地下水涌水、加固破碎围岩或包裹锚固锚杆与锚索。浆液配比、注浆压力及孔网布置取决于现场地质与水文地质条件。"
+  },
+  {
+    "id": "shotcrete-rebound",
+    "en": "Shotcrete Rebound",
+    "abbr": "",
+    "aliases": [
+      "rebound",
+      "rebound loss",
+      "喷浆回弹",
+      "回弹率",
+      "喷砼回弹"
+    ],
+    "zh": "喷射混凝土回弹",
+    "category": "rockmass",
+    "defEn": "The fraction of pneumatically sprayed shotcrete — predominantly coarser aggregate particles — that bounces off the rock face rather than adhering during application. High rebound increases material waste and alters the in-place concrete mix, making nozzle distance, angle, and mix quality key operational controls.",
+    "defZh": "喷射混凝土施工过程中未能附着在岩面而弹落的部分物料，其中以粗骨料为主。回弹过高不仅造成材料浪费，还会改变实喷混凝土的配合比，因此喷嘴距离、角度与拌合料质量都是关键控制环节。"
+  },
+  {
+    "id": "ground-support-rehabilitation",
+    "en": "Ground Support Rehabilitation",
+    "abbr": "",
+    "aliases": [
+      "ground rehab",
+      "heading rehabilitation",
+      "re-bolting",
+      "rehabilitation of ground support",
+      "巷道返修",
+      "巷道翻修",
+      "支护翻修",
+      "补强支护"
+    ],
+    "zh": "支护修复",
+    "category": "rockmass",
+    "defEn": "The process of installing replacement or additional ground support in an existing underground excavation whose original support has corroded, been damaged by blasting or squeezing, or no longer suits current ground conditions. Rehabilitation work follows strict scaling and entry procedures to keep crews protected.",
+    "defZh": "对既有井下巷道中因锈蚀、爆破损伤、围岩大变形或地压条件变化而失效的原有支护进行更换或补强的作业。支护修复通常配合严格的撬毛与准入规程，以保障作业人员安全。"
+  },
+  {
+    "id": "booster-fan",
+    "en": "Booster Fan",
+    "abbr": "",
+    "aliases": [
+      "underground booster fan",
+      "secondary main fan",
+      "辅助扇风机",
+      "辅扇",
+      "井下增压风机"
+    ],
+    "zh": "辅助通风机",
+    "category": "underground",
+    "defEn": "An underground fan installed in series within a branch of the main ventilation network to boost air pressure and maintain airflow to distant or high-resistance mine sections. Its location and capacity are engineered carefully to avoid unintended recirculation into intake airways.",
+    "defZh": "串联安装在矿井主通风网络某一分支中的井下风机，用于提高该风路风压并保障远距离或高阻力采区的风量供应。辅助通风机的安设位置与风压参数须严格设计，以防引发风流循环。"
+  },
+  {
+    "id": "ventilation-regulator",
+    "en": "Ventilation Regulator",
+    "abbr": "",
+    "aliases": [
+      "air regulator",
+      "drop-board regulator",
+      "louvered regulator",
+      "louvred regulator",
+      "风窗",
+      "风量调节窗",
+      "风量调节器"
+    ],
+    "zh": "调节风窗",
+    "category": "underground",
+    "defEn": "An adjustable opening or louvred assembly built into a ventilation wall to add controlled airflow resistance to a low-resistance branch. By throttling excess air in that branch, the regulator redirects airflow toward higher-resistance working areas.",
+    "defZh": "安设在通风墙体上、开度可调的窗口或百叶装置，用于向阻力较小的风路人为增加局部风阻。通过限制该分支的过量风流，调节风窗可将更多风量分配至阻力较大的作业区域。"
+  },
+  {
+    "id": "ventilation-stopping",
+    "en": "Ventilation Stopping",
+    "abbr": "",
+    "aliases": [
+      "stopping",
+      "ventilation wall",
+      "air stopping",
+      "ventilation bulkhead",
+      "密闭墙",
+      "风墙",
+      "通风隔墙"
+    ],
+    "zh": "通风密闭墙",
+    "category": "underground",
+    "defEn": "A permanent or temporary airtight barrier constructed across a disused heading or connecting crosscut to seal off airflow paths. Stoppings prevent air leakage and short-circuiting between fresh intake airways and return airways.",
+    "defZh": "砌筑或架设在废弃巷道或联络穿脉中的永久或临时密闭构筑物，用于隔断风路。通风密闭墙可有效减少漏风，防止进风流与回风流之间发生短路。"
+  },
+  {
+    "id": "brattice",
+    "en": "Brattice",
+    "abbr": "",
+    "aliases": [
+      "brattice cloth",
+      "brattice curtain",
+      "ventilation curtain",
+      "风帘",
+      "风幛",
+      "导风布"
+    ],
+    "zh": "导风帘",
+    "category": "underground",
+    "defEn": "A heavy, fire-resistant fabric curtain hung across or along an underground airway to temporarily deflect, partition, or guide airflow toward a working area. Brattice curtains are commonly used for short-term ventilation control where rigid walls are impractical or vehicles must occasionally pass.",
+    "defZh": "悬挂在井下巷道中、采用厚重阻燃织物制成的柔性风障，用于临时导流、分隔或引导风流进入作业区。导风帘常用于不宜砌筑刚性风墙或需兼顾车辆通行的短期通风控制场所。"
+  },
+  {
+    "id": "overcast",
+    "en": "Overcast",
+    "abbr": "",
+    "aliases": [
+      "air crossing",
+      "undercast",
+      "ventilation overcast",
+      "cross-over",
+      "立体风桥",
+      "交叉风桥"
+    ],
+    "zh": "风桥",
+    "category": "underground",
+    "defEn": "An enclosed air-crossing structure that carries one underground airstream over another so intake and return airways can cross at the same horizon without mixing. An undercast serves the same function by routing one airstream beneath the other.",
+    "defZh": "用于使两条井下风流在同一水平立体交叉而不相混合的密闭通风构筑物，通常使一条风流从另一条上方跨过。若采用下方穿行的方式实现同样隔离功能，则称为下穿风桥。"
+  },
+  {
+    "id": "forcing-ventilation",
+    "en": "Forcing Ventilation",
+    "abbr": "",
+    "aliases": [
+      "blowing ventilation",
+      "positive-pressure ventilation",
+      "push ventilation",
+      "正压通风",
+      "压入式局部通风"
+    ],
+    "zh": "压入式通风",
+    "category": "underground",
+    "defEn": "A ventilation mode in which a fan pushes fresh air under positive pressure through an airway or ventilation duct directly to a working face, with stale air returning along the open heading. It is widely used in auxiliary development heading ventilation because flexible lay-flat ducting can be used.",
+    "defZh": "由风机在正压状态下将新鲜空气经巷道或风筒直接压送至工作面、污风沿敞开巷道排出的通风方式。压入式通风因可使用柔性风筒，在独头掘进工作面的局部通风中应用最为广泛。"
+  },
+  {
+    "id": "exhaust-ventilation",
+    "en": "Exhaust Ventilation",
+    "abbr": "",
+    "aliases": [
+      "exhausting ventilation",
+      "negative-pressure ventilation",
+      "pull ventilation",
+      "负压通风",
+      "吸出式通风"
+    ],
+    "zh": "抽出式通风",
+    "category": "underground",
+    "defEn": "A ventilation mode in which a fan draws contaminated air out of a mine or working area under negative pressure, inducing fresh intake air to flow inward through the airways. Primary exhaust fans are common in underground mines because surface intake portals and shafts can remain unobstructed by airlocks.",
+    "defZh": "由风机在负压状态下将污风抽出矿井或作业区、从而促使新鲜风流沿进风通道自行流入的通风方式。主通风系统采用抽出式时，地表进风斜坡道与进风井口无需设置复杂风门，便于人员与车辆通行。"
+  },
+  {
+    "id": "airway-resistance",
+    "en": "Airway Resistance",
+    "abbr": "",
+    "aliases": [
+      "Atkinson resistance",
+      "ventilation resistance",
+      "friction factor",
+      "风阻",
+      "井巷风阻",
+      "通风阻力"
+    ],
+    "zh": "巷道风阻",
+    "category": "underground",
+    "defEn": "A measure of how strongly an underground airway opposes airflow, governed by airway length, cross-sectional area, perimeter, and wall roughness. Higher airway resistance demands a greater pressure drop and fan power to move the same volume of air.",
+    "defZh": "表征井下巷道对风流阻碍程度的参数，由巷道长度、断面积、周长及壁面粗糙度等因素共同决定。巷道风阻越大，输送相同风量所需的风压损失和风机能耗就越高。"
+  },
+  {
+    "id": "shock-loss",
+    "en": "Shock Loss",
+    "abbr": "",
+    "aliases": [
+      "shock pressure loss",
+      "local pressure loss",
+      "turbulence loss",
+      "局部风阻损失",
+      "局部阻力",
+      "冲击损失"
+    ],
+    "zh": "局部阻力损失",
+    "category": "underground",
+    "defEn": "Additional ventilation pressure loss generated by airflow turbulence wherever air abruptly changes velocity or direction, such as at sharp bends, airway junctions, sudden expansions or contractions, and shaft entries. Streamlining major junctions and collars helps reduce shock losses and fan power consumption.",
+    "defZh": "风流在经过急转弯、巷道交岔点、断面突变或井口等位置时，因流速或流向剧烈变化产生涡流而引起的额外风压损失。对主要风路交岔口和井口进行流线化修整，有助于降低局部阻力损失和风机能耗。"
+  },
+  {
+    "id": "natural-ventilation-pressure",
+    "en": "Natural Ventilation Pressure",
+    "abbr": "NVP",
+    "aliases": [
+      "natural ventilation",
+      "thermal draught",
+      "natural draft",
+      "自然通风压力",
+      "自然通风"
+    ],
+    "zh": "自然风压",
+    "category": "underground",
+    "defEn": "A pressure differential created naturally across a mine ventilation circuit by air-density differences between intake and return air columns, driven by elevation changes, surface weather, and underground heat sources. Depending on season and diurnal temperature swings, natural ventilation pressure can either assist or oppose mechanical fans.",
+    "defZh": "由于高差、地表气候及井下热源引起进风侧与回风侧空气密度不同，而在矿井通风回路中自然产生的风压差。随季节和昼夜气温变化，自然风压既可能辅助主通风机，也可能对其产生阻碍。"
+  },
+  {
+    "id": "auto-compression",
+    "en": "Auto-Compression",
+    "abbr": "",
+    "aliases": [
+      "autocompression",
+      "adiabatic compression",
+      "air auto-compression",
+      "自压缩升温",
+      "绝热压缩升温"
+    ],
+    "zh": "空气自压缩",
+    "category": "underground",
+    "defEn": "The natural temperature rise of intake air as it descends a deep shaft or decline and is compressed by the increasing weight of the air column above it. Auto-compression is an unavoidable heat source in deep underground mines even before air absorbs heat from rock or machinery.",
+    "defZh": "新鲜风流沿深竖井或斜坡道向下流动时，因受上方空气柱自重压缩而发生的自然升温现象。即使风流尚未吸收围岩和设备散热，空气自压缩也是深部地下矿山不可避免的主要热源之一。"
+  },
+  {
+    "id": "virgin-rock-temperature",
+    "en": "Virgin Rock Temperature",
+    "abbr": "VRT",
+    "aliases": [
+      "geothermal gradient",
+      "undisturbed rock temperature",
+      "原岩温度",
+      "地温",
+      "原始岩石温度"
+    ],
+    "zh": "原始岩温",
+    "category": "underground",
+    "defEn": "The natural, undisturbed temperature of rock at depth prior to mining, which increases with depth according to the local geothermal gradient. Virgin rock temperature is a key input when modelling underground heat loads and designing ventilation or cooling systems.",
+    "defZh": "采矿扰动前深部岩体所处的自然未受干扰温度，随埋深增加按当地地温梯度升高。原始岩温是预测井下热负荷以及设计通风与降温系统的基础参数。"
+  },
+  {
+    "id": "mine-refrigeration",
+    "en": "Mine Refrigeration",
+    "abbr": "",
+    "aliases": [
+      "mine cooling",
+      "bulk air cooler",
+      "BAC",
+      "chilled water plant",
+      "矿井空调",
+      "井下降温",
+      "空气冷却系统",
+      "制冷站"
+    ],
+    "zh": "矿井制冷降温",
+    "category": "underground",
+    "defEn": "Mechanical cooling systems — such as surface bulk air coolers or underground chilled-water heat exchangers — used to lower intake air temperature and moisture content in deep or hot mines. Refrigeration is typically added when increased airflow alone can no longer maintain safe thermal conditions.",
+    "defZh": "在深部或高温矿井中，采用地表集中空气冷却器或井下冷水换热器等机械制冷设施降低进风温度与湿度的降温系统。当仅靠加大风量已难以维持安全的热环境条件时，通常需要引入矿井制冷降温。"
+  },
+  {
+    "id": "ventilation-survey",
+    "en": "Ventilation Survey",
+    "abbr": "",
+    "aliases": [
+      "pressure-quantity survey",
+      "PQ survey",
+      "airflow survey",
+      "通风阻力测定",
+      "风量风压测定",
+      "矿井通风调查"
+    ],
+    "zh": "通风测定",
+    "category": "underground",
+    "defEn": "A systematic underground field measurement campaign recording airflow quantities, velocities, barometric pressures, and wet- and dry-bulb temperatures across mine airways. Survey data are used to verify circuit performance, pinpoint leakage, and calibrate mine ventilation network models.",
+    "defZh": "在井下各主要风路系统开展风量、风速、气压及干湿球温度等参数的现场实测工作。通风测定数据用于核验通风回路运行效果、查找漏风通道并校准矿井通风网络模型。"
+  },
+  {
+    "id": "hydraulic-fill",
+    "en": "Hydraulic Fill",
+    "abbr": "HF",
+    "aliases": [
+      "cemented hydraulic fill",
+      "CHF",
+      "slurry fill",
+      "classified tailings fill",
+      "水力充填",
+      "胶结水砂充填",
+      "分级尾砂充填"
+    ],
+    "zh": "水砂充填",
+    "category": "underground",
+    "defEn": "Underground backfill prepared from classified (deslimed) mill tailings or sand mixed with water — and optionally a cementitious binder — and piped into mined-out stopes as a slurry. Unlike paste fill, hydraulic fill carries excess transport water that must drain safely through permeable fill barricades.",
+    "defZh": "将分级脱泥后的选厂尾砂或河砂与水（可按需掺加胶凝材料）配制成料浆，经管道输送至采空区的地下充填方式。与膏体充填不同，水砂充填含有较多输送余水，须通过透水充填挡墙安全滤排。"
+  },
+  {
+    "id": "cemented-rock-fill",
+    "en": "Cemented Rock Fill",
+    "abbr": "CRF",
+    "aliases": [
+      "cemented rockfill",
+      "rockfill",
+      "胶结块石充填",
+      "废石胶结充填",
+      "CRF充填"
+    ],
+    "zh": "胶结废石充填",
+    "category": "underground",
+    "defEn": "Engineered underground backfill made by blending development or quarried waste rock with cement slurry before placing it into open stopes by haul truck, loader, or fill pass. Once cured, it develops higher stiffness and free-standing strength than loose rock fill so adjacent stopes can be extracted safely.",
+    "defZh": "将井下掘进废石或采石场碎石与水泥浆拌合后，通过卡车、铲运机或充填溜井填入采空区的工程充填方式。胶结废石充填养护硬化后比松散废石具有更高的刚度和自稳强度，有利于邻近采场安全回采。"
+  },
+  {
+    "id": "cemented-aggregate-fill",
+    "en": "Cemented Aggregate Fill",
+    "abbr": "CAF",
+    "aliases": [
+      "cemented aggregate backfill",
+      "aggregate fill",
+      "胶结碎石充填",
+      "骨料胶结充填",
+      "CAF充填"
+    ],
+    "zh": "胶结骨料充填",
+    "category": "underground",
+    "defEn": "High-strength underground backfill produced by mixing graded crushed rock aggregate, sand, water, and cementitious binder to achieve predictable strength and low compressibility. It is commonly used in demanding applications such as underhand cut-and-fill mining or high-stress pillar recovery.",
+    "defZh": "由级配碎石骨料、砂、水与胶凝材料配制而成的高强度地下充填料，具有强度均匀、压缩性低的特点。胶结骨料充填常用于下向进路充填采矿或高应力矿柱回采等对充填体强度要求较高的工况。"
+  },
+  {
+    "id": "uncemented-rock-fill",
+    "en": "Uncemented Rock Fill",
+    "abbr": "URF",
+    "aliases": [
+      "dry rock fill",
+      "loose rock fill",
+      "waste rock fill",
+      "干式废石充填",
+      "干式充填",
+      "松散废石充填"
+    ],
+    "zh": "非胶结废石充填",
+    "category": "underground",
+    "defEn": "Loose development or quarried waste rock placed into mined-out stopes without added binder to provide wall confinement, a working floor, and underground waste disposal. Because it lacks cohesion, uncemented rock fill cannot stand vertically if exposed by an adjacent excavation.",
+    "defZh": "不掺加胶凝材料、直接将掘进废石或块石填入采空区的充填方式，可用于约束围岩、铺设作业底板并减少地表排废。由于缺乏黏聚力，非胶结废石充填体在邻近采场揭露时不能自行直立。"
+  },
+  {
+    "id": "fill-barricade",
+    "en": "Fill Barricade",
+    "abbr": "",
+    "aliases": [
+      "paste barricade",
+      "backfill bulkhead",
+      "stope bulkhead",
+      "bulkhead",
+      "充填密闭墙",
+      "滤水挡墙",
+      "采场挡墙"
+    ],
+    "zh": "充填挡墙",
+    "category": "underground",
+    "defEn": "An engineered retaining structure — built from shotcrete, concrete blocks, rockfill, or drainage media — constructed across drawpoints and access drives at the base of a stope to contain wet backfill during pouring and curing. Because barricade failure can cause hazardous fill inrushes, design, construction quality, and pressure monitoring are critical.",
+    "defZh": "构筑在采场底部出矿口及联络巷道中的工程挡墙（常采用喷射混凝土、砌块、废石坝或滤水结构），用于在充填浇筑和养护期间拦挡湿充填料。挡墙失稳可能引发危险的充填料溃泄事故，因此其设计、施工质量与压力监测至关重要。"
+  },
+  {
+    "id": "plug-pour",
+    "en": "Plug Pour",
+    "abbr": "",
+    "aliases": [
+      "paste plug",
+      "stope plug",
+      "initial pour",
+      "底部堵口充填",
+      "底塞充填",
+      "封底段充填"
+    ],
+    "zh": "封底充填",
+    "category": "underground",
+    "defEn": "The initial, typically higher-binder lift of paste or cemented backfill placed at the bottom of a stope to cover the drawpoint brow and allowed to cure before continuous main pouring begins. Letting the plug gain early strength helps isolate the fill barricade from high hydrostatic pressures generated by the overlying fill column.",
+    "defZh": "在采场底部先行浇筑的一段通常胶凝材料掺量更高的膏体或胶结充填层，覆盖出矿口眉线并经初步养护后再进行上部主采场连续充填。封底充填获得早期强度后，可有效降低上部充填料柱对充填挡墙产生的静水压力。"
+  },
+  {
+    "id": "backfill-binder",
+    "en": "Backfill Binder",
+    "abbr": "",
+    "aliases": [
+      "cementitious binder",
+      "binder content",
+      "slag cement",
+      "pozzolan",
+      "胶凝材料",
+      "充填胶结剂",
+      "灰砂比"
+    ],
+    "zh": "充填胶凝材料",
+    "category": "underground",
+    "defEn": "The cementing agent — such as ordinary Portland cement, ground granulated blast-furnace slag, or fly ash — blended with tailings, sand, or waste rock so placed backfill hydrates and develops cohesive strength. Binder selection and dosage balance required fill strength, tailings chemistry, curing rate, and cost.",
+    "defZh": "掺入尾矿、砂或废石中使其通过水化反应产生黏聚强度的胶结物质，常见包括普通硅酸盐水泥、矿渣粉和粉煤灰等。胶凝材料品种与掺量需综合平衡充填体目标强度、尾矿化学性质、养护速度与成本。"
+  },
+  {
+    "id": "backfill-curing",
+    "en": "Backfill Curing",
+    "abbr": "",
+    "aliases": [
+      "curing time",
+      "fill curing",
+      "hydration",
+      "养护期",
+      "充填养护时间",
+      "充填体龄期"
+    ],
+    "zh": "充填体养护",
+    "category": "underground",
+    "defEn": "The period after cemented backfill is placed during which hydration reactions progress and the fill develops the strength required before adjacent stoping or undercut exposure. Curing rate and strength gain depend on binder chemistry, water content, temperature, and drainage conditions.",
+    "defZh": "胶结充填料填入采空区后，胶凝材料持续发生水化反应并逐步增长至满足邻近回采或揭露要求强度的过程与时间。养护速率及强度增长取决于胶凝材料体系、含水率、环境温度及排水条件。"
+  },
+  {
+    "id": "fill-arching",
+    "en": "Fill Arching",
+    "abbr": "",
+    "aliases": [
+      "arching effect",
+      "backfill arching",
+      "stope arching",
+      "土拱效应",
+      "采场拱效应",
+      "充填体成拱"
+    ],
+    "zh": "充填体拱效应",
+    "category": "underground",
+    "defEn": "A load-transfer mechanism in which shear friction along rough stope walls supports part of the backfill's self-weight, reducing vertical stress near the stope base and lateral loads on barricades below full overburden pressure. Arching effectiveness depends on stope aspect ratio, wall roughness, and fill shear strength.",
+    "defZh": "充填体自重在沉降过程中通过与粗糙采场壁面之间的剪摩擦向两侧围岩传递的力学机制，使采场底部的竖向应力及充填挡墙侧向压力低于全自重上覆压力。拱效应的显著程度取决于采场高宽比、壁面粗糙度及充填体抗剪特性。"
+  },
+  {
+    "id": "slump-test",
+    "en": "Slump Test",
+    "abbr": "",
+    "aliases": [
+      "cone slump",
+      "paste slump",
+      "slump cone",
+      "坍落度测试",
+      "膏体坍落度",
+      "稠度试验"
+    ],
+    "zh": "坍落度试验",
+    "category": "underground",
+    "defEn": "A simple consistency test in which fresh paste fill or concrete is filled into a standard conical mould and lifted vertically to measure how far the sample subsides under gravity. In paste backfill plants, slump is routinely checked to balance pipeline transportability against water content and cured strength.",
+    "defZh": "将新拌膏体充填料或混凝土装入标准截锥形坍落度筒并垂直提起后，量测料体在自重下塌落高度的稠度检测方法。在膏体充填站中，常通过坍落度试验在管道可泵性与含水率、养护强度之间取得平衡。"
+  },
+  {
+    "id": "backfill-reticulation",
+    "en": "Backfill Reticulation",
+    "abbr": "",
+    "aliases": [
+      "paste reticulation",
+      "fill distribution system",
+      "fill borehole",
+      "backfill pipeline",
+      "充填管道系统",
+      "充填钻孔",
+      "膏体输送管网"
+    ],
+    "zh": "充填管网系统",
+    "category": "underground",
+    "defEn": "The network of surface-to-underground boreholes, steel distribution pipes, valves, and flush lines that delivers paste or hydraulic backfill from the fill plant to individual stopes by gravity or pumping. Reliable routing, pressure monitoring, and post-pour flushing help prevent pipe blockages and excessive wear.",
+    "defZh": "由地表至井下的充填钻孔、井下输料钢管、阀门及冲洗管路组成的输送管网，依靠自流或泵送将膏体或水砂充填料从充填站送至各采场。合理的管路布置、压力监测与充后冲洗有助于防止堵管和管壁过度磨损。"
+  },
+  {
+    "id": "fill-exposure",
+    "en": "Fill Exposure",
+    "abbr": "",
+    "aliases": [
+      "exposed backfill",
+      "free-standing fill face",
+      "fill wall exposure",
+      "fill dilution",
+      "充填体揭露",
+      "充填体自稳面",
+      "充填墙面"
+    ],
+    "zh": "充填体暴露面",
+    "category": "underground",
+    "defEn": "The vertical side wall or undercut roof face of cured cemented backfill left standing unsupported when an adjacent secondary stope or underlying cut is mined. Evaluating fill exposure stability governs binder requirements and helps limit backfill failure and ore dilution.",
+    "defZh": "当邻近二期采场或下向分层回采后，已养护胶结充填体在无支护状态下暴露出来的直立侧帮或悬露顶面。评估充填体暴露面的稳定性决定了胶凝材料掺量要求，并有助于控制充填体垮落和矿石贫化。"
   }
 ];
