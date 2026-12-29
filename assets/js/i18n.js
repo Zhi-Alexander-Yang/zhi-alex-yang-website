@@ -6,15 +6,17 @@ window.I18N = {
   en: {
     // Page titles & descriptions
     "meta.title.home": "Zhi (Alex) Yang | Open Pit & Underground Geotechnical Engineering",
-    "meta.desc.home": "Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone through the Mining Terms Video Series and Bilingual Mining Shorts.",
+    "meta.desc.home": "Zhi (Alex) Yang, Senior Geotechnical Engineer in Australian open pit & underground gold mining. Mining Terms Video Series, Bilingual Shorts & 220-term glossary.",
     "meta.title.terms": "Mining Terms Series | Zhi (Alex) Yang",
-    "meta.desc.terms": "5-minute English mining terminology videos (HR & ERF, Stability Number N′) launching on LinkedIn and YouTube in 2027, plus a searchable bilingual glossary of 60 open pit and underground mining and geotechnical terms.",
+    "meta.desc.terms": "Structured 5-minute English mining terms videos (HR & ERF, Stability Number N′) launching in 2027, plus a searchable 220-term bilingual geotechnical glossary.",
     "meta.title.shorts": "Bilingual Mining Shorts | Zhi (Alex) Yang",
-    "meta.desc.shorts": "Short-form mining and geotechnical videos across Mining Terms Shorts (English) and 矿业术语说（中文短视频）. Launching in 2027.",
+    "meta.desc.shorts": "Under-60-second mining and geotechnical videos across Mining Terms Shorts (English) and 矿业术语说（中文短视频）— concepts, FIFO life, and field facts. Launching 2027.",
     "meta.title.about": "About | Zhi (Alex) Yang",
-    "meta.desc.about": "Background of Zhi (Alex) Yang, Senior Geotechnical Engineer in Australian open pit and underground gold mining, based in Perth, Western Australia.",
+    "meta.desc.about": "About Zhi (Alex) Yang, Senior Geotechnical Engineer in Australian open pit and underground gold mining, based in Perth, WA. Independent educational channel.",
     "meta.title.404": "404 — Page Not Found | Zhi (Alex) Yang",
     "meta.desc.404": "The requested page could not be found on Zhi (Alex) Yang's personal channel website.",
+    "ep01.imgAlt": "Episode 01 schematic (not to scale) comparing Hydraulic Radius (HR = Area / Perimeter) on a rectangular stope face with Effective Radius Factor (ERF) radial boundary distances on an irregular surface",
+    "ep02.imgAlt": "Episode 02 schematic (not to scale) showing Modified Q′ rock mass quality, rock stress factor A, joint orientation factor B, and gravity factor C combining into Modified Stability Number N′",
 
     // Global nav & status
     "nav.home": "Home",
@@ -221,6 +223,8 @@ window.I18N = {
     "meta.desc.about": "杨志 Zhi (Alex) Yang 专业背景简介：澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。独立教育科普，仅代表个人观点。",
     "meta.title.404": "404 — 页面未找到 | 杨志 Zhi (Alex) Yang",
     "meta.desc.404": "未找到您访问的页面，请返回杨志 Zhi (Alex) Yang 个人频道首页。",
+    "ep01.imgAlt": "第 01 集非等比例示意图：对比规则矩形采场水力半径 HR（面积/周长）与不规则暴露面有效半径系数 ERF 的局部边界射线距离",
+    "ep02.imgAlt": "第 02 集非等比例示意图：展示修正岩体质量 Q′、地应力系数 A、节理产状系数 B 与重力系数 C 共同构成修正稳定数 N′",
 
     // Global nav & status
     "nav.home": "首页",

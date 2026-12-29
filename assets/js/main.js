@@ -477,15 +477,36 @@
       }
     }
 
-    // Sync document <title> and <meta name="description">
+    // Image alt text
+    var altNodes = document.querySelectorAll("[data-i18n-alt]");
+    for (var m = 0; m < altNodes.length; m++) {
+      var altKey = altNodes[m].getAttribute("data-i18n-alt");
+      if (Object.prototype.hasOwnProperty.call(dict, altKey)) {
+        altNodes[m].setAttribute("alt", dict[altKey]);
+      }
+    }
+
+    // Sync document <title>, <meta name="description">, and Open Graph / Twitter tags
     var titleKey = document.body.getAttribute("data-title-key");
     if (titleKey && dict[titleKey]) {
       document.title = dict[titleKey];
+      var ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute("content", dict[titleKey]);
+      var twTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twTitle) twTitle.setAttribute("content", dict[titleKey]);
     }
     var descKey = document.body.getAttribute("data-desc-key");
-    var metaDesc = document.querySelector('meta[name="description"]');
-    if (descKey && dict[descKey] && metaDesc) {
-      metaDesc.setAttribute("content", dict[descKey]);
+    if (descKey && dict[descKey]) {
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", dict[descKey]);
+      var ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", dict[descKey]);
+      var twDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twDesc) twDesc.setAttribute("content", dict[descKey]);
+    }
+    var ogLocale = document.querySelector('meta[property="og:locale"]');
+    if (ogLocale) {
+      ogLocale.setAttribute("content", lang === "zh-Hans" ? "zh_CN" : "en_AU");
     }
 
     // Update switcher button state

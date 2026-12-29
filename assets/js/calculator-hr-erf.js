@@ -14,7 +14,7 @@
   var CALC_I18N = {
     en: {
       "meta.title.calcHrErf": "Hydraulic Radius (HR) & Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang",
-      "meta.desc.calcHrErf": "Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed stope surface with live 5-degree ray casting and ERF heatmap visualization.",
+      "meta.desc.calcHrErf": "Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.",
 
       "calc.intro.kicker": "Interactive Calculator · Stope Geometry",
       "calc.intro.title": "HR / ERF Calculator",

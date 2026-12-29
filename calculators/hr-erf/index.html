@@ -4,21 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang</title>
-  <meta name="description" content="Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed stope surface with live 5-degree ray casting and ERF heatmap visualization.">
+  <meta name="description" content="Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.">
+  <meta name="author" content="Zhi (Alex) Yang">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0E1012">
   <link rel="canonical" href="https://zhialexyang.com/calculators/hr-erf/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zhi (Alex) Yang">
   <meta property="og:url" content="https://zhialexyang.com/calculators/hr-erf/">
   <meta property="og:title" content="Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang">
-  <meta property="og:description" content="Explore Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed surface with interactive ray casting and heatmap visualization.">
-  <meta property="og:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <meta property="og:description" content="Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.">
+  <meta property="og:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
   <meta property="og:locale" content="en_AU">
+  <meta property="og:locale:alternate" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://zhialexyang.com/calculators/hr-erf/">
   <meta name="twitter:title" content="Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF) Calculator | Zhi (Alex) Yang">
-  <meta name="twitter:description" content="Explore Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular exposed surface.">
-  <meta name="twitter:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
+  <meta name="twitter:description" content="Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.">
+  <meta name="twitter:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
   <link rel="stylesheet" href="../../assets/css/styles.css">
   <link rel="stylesheet" href="../../assets/css/calculator-hr-erf.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "@id": "https://zhialexyang.com/calculators/hr-erf/#app",
+      "name": "Hydraulic Radius (HR) & Effective Radius Factor (ERF) Calculator",
+      "url": "https://zhialexyang.com/calculators/hr-erf/",
+      "description": "Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en-AU", "zh-Hans"],
+      "author": {
+        "@type": "Person",
+        "@id": "https://zhialexyang.com/#person",
+        "name": "Zhi (Alex) Yang"
+      },
+      "isPartOf": {
+        "@id": "https://zhialexyang.com/#website"
+      }
+    }
+  </script>
 </head>
 <body data-title-key="meta.title.calcHrErf" data-desc-key="meta.desc.calcHrErf">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -323,7 +356,7 @@
         </div>
 
         <!-- RF vs HR Side-by-Side Comparison Panel -->
-        <div class="calc-card comparison-card" aria-labelledby="compare-heading">
+        <div class="calc-card comparison-card" role="region" aria-labelledby="compare-heading">
           <div class="spec-card-header">
             <span id="compare-heading" data-i18n="calc.compare.header">Radius Factor (RF) vs. Hydraulic Radius (HR)</span>
             <span class="compare-delta-pill" id="out-diff-pill">RF − HR = +0.53 m (+8.9%)</span>
