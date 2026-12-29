@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (220 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (260 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -7,6 +7,7 @@
  *   - "openpit"     : Open Pit & Slopes / 露天与边坡
  *   - "geology"     : Geology & Hydrogeology / 地质与水文
  *   - "production"  : Drill, Blast & Production / 钻爆与生产
+ *   - "processing"  : Processing & Tailings / 选矿与尾矿
  *
  * Note: Introductory explanations only — no site-specific design rules or
  * fabricated classification thresholds.
@@ -3160,5 +3161,678 @@ window.GLOSSARY_TERMS = [
     "en": "Self-Contained Self-Rescuer",
     "id": "self-rescuer",
     "zh": "自救器"
+  },
+
+  // =========================================================================
+  // Batch 5 Expansion — Processing & Tailings, Environment & Rehabilitation,
+  // Safety & Occupational Health, Ventilation & Dewatering, Surveying &
+  // Mine Planning (40 terms)
+  // =========================================================================
+  {
+    "id": "gangue",
+    "en": "Gangue",
+    "abbr": "",
+    "aliases": [
+      "gangue mineral",
+      "gangue minerals",
+      "脉石矿物",
+      "无用矿物"
+    ],
+    "zh": "脉石",
+    "category": "processing",
+    "defEn": "The commercially valueless minerals or rock mixed with valuable ore minerals in a deposit. Mineral processing aims to separate the ore minerals from the gangue.",
+    "defZh": "矿床中与有用矿石矿物伴生、没有经济价值的矿物或岩石。选矿的目的就是把有用矿物与脉石分离开。"
+  },
+  {
+    "id": "screening",
+    "en": "Screening",
+    "abbr": "",
+    "aliases": [
+      "vibrating screen",
+      "scalping screen",
+      "mineral screening",
+      "振动筛",
+      "筛分作业"
+    ],
+    "zh": "筛分",
+    "category": "processing",
+    "defEn": "Separating crushed or broken rock into different size fractions by passing it over perforated plates or wire mesh. Screens are commonly used between crushing stages so undersize rock does not get crushed again.",
+    "defZh": "使破碎后的矿石通过多孔筛板或金属筛网，按粒度大小分成不同粒级的作业。筛分常设在各段破碎之间，避免已达标的细粒矿石重复破碎。"
+  },
+  {
+    "id": "grind-size",
+    "en": "Grind Size",
+    "abbr": "",
+    "aliases": [
+      "P80",
+      "particle size",
+      "grind size distribution",
+      "磨矿粒度",
+      "80%通过粒度"
+    ],
+    "zh": "磨矿细度",
+    "category": "processing",
+    "defEn": "How finely ore is ground before metal recovery, commonly expressed as P80 — the particle size through which 80% of the ground material passes. The target grind size is site-specific and balances mineral liberation against grinding energy and throughput.",
+    "defZh": "矿石在进入选别回收前被磨细的程度，常用 P80（即 80% 物料能够通过的筛孔尺寸）表示。目标磨矿细度因矿石性质和矿山条件而异，需在矿物单体解离与磨矿能耗、处理量之间权衡。"
+  },
+  {
+    "id": "flocculant",
+    "en": "Flocculant",
+    "abbr": "",
+    "aliases": [
+      "floc",
+      "flocculation",
+      "polymer flocculant",
+      "絮凝",
+      "沉降剂"
+    ],
+    "zh": "絮凝剂",
+    "category": "processing",
+    "defEn": "A chemical added to slurry or process water to bind fine suspended particles together into larger clusters called flocs so they settle faster in thickeners or water-treatment ponds. Reagent choice and dosage depend on the ore and water chemistry on site.",
+    "defZh": "加入矿浆或工艺水中、使细小悬浮颗粒聚集成较大絮团的药剂，可加快颗粒在浓密机或水处理池中的沉降。药剂种类与用量取决于现场矿石和水质条件。"
+  },
+  {
+    "id": "reagent",
+    "en": "Reagent",
+    "abbr": "",
+    "aliases": [
+      "processing reagent",
+      "flotation reagent",
+      "chemical reagent",
+      "浮选药剂",
+      "选冶药剂"
+    ],
+    "zh": "选矿药剂",
+    "category": "processing",
+    "defEn": "A chemical substance added during mineral processing — such as in flotation, leaching, pH adjustment, or thickening — to help separate or recover valuable minerals. Safe handling, storage, and dosing follow site procedures and chemical safety rules.",
+    "defZh": "在浮选、浸出、调浆或浓缩等选矿工序中加入的化学物质，用于帮助分离或回收有用矿物。药剂的储存、使用和投加须遵守现场安全规程与化学品管理规定。"
+  },
+  {
+    "id": "tailings-beach",
+    "en": "Tailings Beach",
+    "abbr": "",
+    "aliases": [
+      "beach length",
+      "deposition beach",
+      "tailings deposition beach",
+      "干滩",
+      "沉积滩",
+      "尾矿沉积滩",
+      "干滩长度"
+    ],
+    "zh": "尾矿干滩",
+    "category": "processing",
+    "defEn": "The gently sloping surface of deposited tailings extending from a tailings dam crest down toward the decant pond. Keeping an adequate beach helps push stored water away from the embankment wall, with minimum beach requirements set by the site's TSF design.",
+    "defZh": "从尾矿坝坝顶向库内澄清水区平缓延伸的尾矿沉积面。保持足够的干滩有助于使库内积水远离坝体，具体干滩长度要求由各尾矿库的工程设计确定。"
+  },
+  {
+    "id": "decant-pond",
+    "en": "Decant Pond",
+    "abbr": "",
+    "aliases": [
+      "decant water",
+      "supernatant pond",
+      "decant system",
+      "澄清区",
+      "回水池",
+      "澄清池",
+      "库内回水区",
+      "库内积水区"
+    ],
+    "zh": "澄清水池",
+    "category": "processing",
+    "defEn": "The pool of clearer surface water that collects inside a tailings storage facility as solid tailings settle out, allowing water to be pumped or drained back to the processing plant for reuse. Its location and size are actively managed under site TSF operating rules.",
+    "defZh": "尾矿库内固体尾矿沉降后在表层汇集形成的较澄清水域，通常经回水设施抽回选矿厂循环利用。其位置与水面规模按各矿山尾矿库运行规程进行管控。"
+  },
+  {
+    "id": "dry-stack-tailings",
+    "en": "Dry-Stack Tailings",
+    "abbr": "",
+    "aliases": [
+      "filtered tailings",
+      "dry stacking",
+      "tailings dry stacking",
+      "尾矿干排",
+      "过滤尾矿",
+      "压滤尾矿",
+      "干堆尾矿"
+    ],
+    "zh": "干排尾矿",
+    "category": "processing",
+    "defEn": "Tailings that have been mechanically dewatered, typically by filtration, into a moist, unsaturated cake that can be transported, placed, and compacted in a landform rather than stored as wet slurry behind a conventional dam. Suitability depends on ore properties, climate, throughput, and site conditions.",
+    "defZh": "经压滤等机械脱水工艺处理成含水率较低、非饱和滤饼状的尾矿，可运至堆场分层摊铺压实，而无需以液态尾矿浆形式筑坝贮存。是否适用取决于矿石性质、气候、处理规模和现场条件。"
+  },
+  {
+    "id": "non-acid-forming-material",
+    "en": "Non-Acid Forming Material",
+    "abbr": "NAF",
+    "aliases": [
+      "non-acid forming",
+      "NAF waste",
+      "NAF rock",
+      "非产酸",
+      "非产酸废石",
+      "非产酸物料"
+    ],
+    "zh": "非产酸岩石",
+    "category": "geology",
+    "defEn": "Rock or mine waste tested and classified as unlikely to generate acid when exposed to air and water, often used for constructing covers, encapsulating PAF waste, or general landform work. Classification criteria depend on site geochemical testing.",
+    "defZh": "经地球化学试验判定在暴露于空气和水后不易产酸的岩石或矿山废料，常用于构筑覆盖层、包裹潜在产酸废石（PAF）或一般排土场整形。具体判定标准取决于现场地球化学测试结果。"
+  },
+  {
+    "id": "topsoil",
+    "en": "Topsoil",
+    "abbr": "",
+    "aliases": [
+      "topsoil stripping",
+      "topsoil stockpile",
+      "表层土",
+      "表土剥离",
+      "表土堆场"
+    ],
+    "zh": "表土",
+    "category": "openpit",
+    "defEn": "The fertile upper layer of natural soil containing organic matter, microbes, and native seeds. It is usually stripped before mining, stored in dedicated stockpiles, and respread during rehabilitation to support plant growth, with stripping depths varying by local soil profile.",
+    "defZh": "富含腐殖质、微生物和原生植物种子的天然表层土壤。采矿前通常先剥离并单独堆存，待复垦时再回铺以促进植被生长；具体剥离厚度因当地土壤剖面条件而异。"
+  },
+  {
+    "id": "progressive-rehabilitation",
+    "en": "Progressive Rehabilitation",
+    "abbr": "",
+    "aliases": [
+      "progressive reclamation",
+      "concurrent reclamation",
+      "边采边复垦",
+      "同步复垦",
+      "分期复垦"
+    ],
+    "zh": "渐进式复垦",
+    "category": "openpit",
+    "defEn": "Reshaping, topsoiling, and revegetating completed areas of a mine — such as finished waste rock dump slopes — while mining continues elsewhere on site, rather than waiting until closure. It helps reduce erosion, dust, and final closure liability.",
+    "defZh": "在矿山其他区域继续开采的同时，对已完成作业的区域（如终了排土场边坡）及时开展整形、覆土和植被恢复，而不是等到闭坑后再集中治理。这种做法有助于减少水土流失、扬尘和后期闭坑负担。"
+  },
+  {
+    "id": "pit-lake",
+    "en": "Pit Lake",
+    "abbr": "",
+    "aliases": [
+      "mine pit lake",
+      "final void lake",
+      "void lake",
+      "采坑湖",
+      "闭坑湖",
+      "露天矿坑湖"
+    ],
+    "zh": "矿坑湖",
+    "category": "openpit",
+    "defEn": "A body of water that forms in an open pit after mining and dewatering stop and groundwater inflow and rainfall gradually fill the void. Its final water level, wall stability, and water quality are site-specific and assessed as part of mine closure planning.",
+    "defZh": "露天采矿和疏干排水停止后，地下水涌入与大气降水逐渐汇集在采坑内形成的水体。其最终水位、边坡稳定性及水质具有显著的场地差异性，需在矿山闭坑规划中专门评估。"
+  },
+  {
+    "id": "water-balance",
+    "en": "Water Balance",
+    "abbr": "",
+    "aliases": [
+      "site water balance",
+      "mine water balance",
+      "矿区水平衡",
+      "水均衡",
+      "水量平衡"
+    ],
+    "zh": "水平衡",
+    "category": "geology",
+    "defEn": "An accounting of all water entering, stored on, reused within, lost from (such as through evaporation or seepage), and leaving a mine site over time. Sites use water balance models to plan water supply, stormwater storage, and environmental compliance.",
+    "defZh": "对一定时期内进入矿区、在矿区储存和循环利用、因蒸发或渗漏损失以及外排的全部水量进行系统核算的方法。矿山借助水平衡模型统筹供水保障、雨水调蓄与环保合规管理。"
+  },
+  {
+    "id": "sediment-pond",
+    "en": "Sediment Pond",
+    "abbr": "",
+    "aliases": [
+      "sediment basin",
+      "settling pond",
+      "silt trap",
+      "沉砂池",
+      "沉泥池"
+    ],
+    "zh": "沉淀池",
+    "category": "geology",
+    "defEn": "An engineered basin that slows down surface runoff or mine drainage so suspended soil and silt settle to the bottom before water is reused or released. Pond sizing and discharge water-quality limits are determined by site hydrology and environmental approvals.",
+    "defZh": "通过减缓地表径流或矿山排水流速，使水中悬浮泥沙沉降到底部的工程水池，以便澄清后的水回用或合规排放。池体容积与排放水质标准取决于矿区水文条件和环保审批要求。"
+  },
+  {
+    "id": "dust-suppression",
+    "en": "Dust Suppression",
+    "abbr": "",
+    "aliases": [
+      "dust control",
+      "dust abatement",
+      "water cart",
+      "降尘",
+      "防尘",
+      "粉尘控制"
+    ],
+    "zh": "抑尘",
+    "category": "production",
+    "defEn": "Operational and environmental measures used to stop dust from becoming airborne on haul roads, stockpiles, crushers, and underground headings — such as water carts, sprays, road binders, and enclosures. Specific methods depend on local climate, material type, and site conditions.",
+    "defZh": "在运输道路、矿堆、破碎站及井下工作面采取的防止粉尘扬起的作业与环保措施，如洒水车洒水、喷雾、道路抑尘剂和密闭罩等。具体做法因气候、物料性质和现场条件而异。"
+  },
+  {
+    "id": "environmental-impact-assessment",
+    "en": "Environmental Impact Assessment",
+    "abbr": "EIA",
+    "aliases": [
+      "environmental assessment",
+      "环评",
+      "环境影响评估"
+    ],
+    "zh": "环境影响评价",
+    "category": "openpit",
+    "defEn": "A formal process that evaluates the likely environmental and social effects of a proposed mining project or major expansion before approvals are granted, and sets out how impacts will be avoided or managed. Exact steps and legal requirements vary by jurisdiction.",
+    "defZh": "在矿山项目立项或重大扩建获批前，系统评估其可能产生的环境与社会影响，并提出规避和减缓措施的法定程序。具体流程与法规要求因所在国家和地区而异。"
+  },
+  {
+    "id": "hierarchy-of-controls",
+    "en": "Hierarchy of Controls",
+    "abbr": "",
+    "aliases": [
+      "control hierarchy",
+      "hierarchy of hazard controls",
+      "危害控制层级",
+      "控制层级",
+      "风险管控层级"
+    ],
+    "zh": "风险控制层级",
+    "category": "production",
+    "defEn": "A standard safety framework that ranks hazard controls from most effective to least effective: elimination, substitution, engineering controls, administrative controls, and PPE. It guides teams to remove or engineer out hazards rather than relying first on protective gear.",
+    "defZh": "将危害控制措施按有效性从高到低排序的通用安全框架，依次为消除、替代、工程控制、管理控制和个体防护装备（PPE）。它强调优先从源头消除或通过工程手段控制风险，而不是先依赖个人防护用品。"
+  },
+  {
+    "id": "take-5",
+    "en": "Take 5",
+    "abbr": "",
+    "aliases": [
+      "Take Five",
+      "pre-task risk assessment",
+      "personal risk assessment",
+      "五步安全检查",
+      "作业前风险自查",
+      "Take 5 安全自查"
+    ],
+    "zh": "作业前五步安全检查",
+    "category": "production",
+    "defEn": "A brief, five-step personal risk check completed by a worker right before starting a task — pausing to observe the work area, spot hazards, think through risks, put controls in place, and proceed only when safe. Exact prompts and formats are site-specific.",
+    "defZh": "作业人员在开工前自行开展的简短五步安全自查，通常包括停下观察周边环境、识别危害、评估风险、落实控制措施并在确认安全后再作业。具体表单与步骤措辞因矿山而异。"
+  },
+  {
+    "id": "permit-to-work",
+    "en": "Permit to Work",
+    "abbr": "PTW",
+    "aliases": [
+      "work permit",
+      "hot work permit",
+      "permit system",
+      "工作许可证",
+      "安全作业许可",
+      "作业票"
+    ],
+    "zh": "作业许可证",
+    "category": "production",
+    "defEn": "A formal written authorisation required before higher-risk or non-routine tasks — such as hot work, confined-space entry, or ground disturbance — can begin, verifying hazards, isolations, and sign-offs. Covered activities and approval rules are set by site procedures.",
+    "defZh": "在开展动火、受限空间进入或动土等较高风险或非常规作业前须办理的书面许可制度，用于逐项核实危害、能量隔离和签批手续。适用范围与审批流程由各矿山现场规程规定。"
+  },
+  {
+    "id": "confined-space",
+    "en": "Confined Space",
+    "abbr": "",
+    "aliases": [
+      "confined space entry",
+      "有限空间",
+      "密闭空间"
+    ],
+    "zh": "受限空间",
+    "category": "production",
+    "defEn": "An enclosed or partially enclosed space not designed for continuous occupancy — such as a tank, chute, bin, or sump — where limited openings, poor air quality, toxic gases, or engulfment pose serious hazards. Entry requires dedicated permits, gas testing, and site-approved rescue controls.",
+    "defZh": "封闭或半封闭、并非为人员长期居留设计的空间（如储罐、溜槽、矿仓或水池），常因出入口受限、缺氧、有毒有害气体或物料掩埋而存在严重风险。进入前须按现场规程办理许可、检测气体并落实应急救援措施。"
+  },
+  {
+    "id": "working-at-heights",
+    "en": "Working at Heights",
+    "abbr": "WAH",
+    "aliases": [
+      "work at heights",
+      "working at height",
+      "fall protection",
+      "高空作业",
+      "登高作业"
+    ],
+    "zh": "高处作业",
+    "category": "production",
+    "defEn": "Any task carried out where a person could fall from one level to another and be injured, such as on elevated walkways, crushers, fixed plant, or mobile equipment. Trigger heights, training, and fall-protection rules vary by jurisdiction and site standards.",
+    "defZh": "人员在存在坠落高差且可能造成伤害的位置进行的作业，常见于高位平台、破碎机、选厂固定设施或大型设备检修。判定高度阈值、培训资质及防坠落要求因所在法规和矿山标准而异。"
+  },
+  {
+    "id": "exclusion-zone",
+    "en": "Exclusion Zone",
+    "abbr": "",
+    "aliases": [
+      "no-go zone",
+      "barricaded zone",
+      "blast exclusion zone",
+      "禁入区",
+      "安全警戒区",
+      "隔离区"
+    ],
+    "zh": "警戒区",
+    "category": "production",
+    "defEn": "A marked or barricaded area that people and equipment are prohibited from entering due to a hazard such as blasting, unsupported ground, suspended loads, or active slope movement. Zone boundaries and re-entry authorisation follow site procedures.",
+    "defZh": "因爆破、未支护岩面、吊装作业或边坡移动等风险而划定并围蔽的区域，严禁无关人员和设备进入。警戒范围与解除进入条件均按现场安全规程执行。"
+  },
+  {
+    "id": "tag-board",
+    "en": "Tag Board",
+    "abbr": "",
+    "aliases": [
+      "mine tag board",
+      "underground tag board",
+      "tally board",
+      "人员挂牌板",
+      "井下人员挂牌板",
+      "挂牌板"
+    ],
+    "zh": "入井挂牌板",
+    "category": "underground",
+    "defEn": "A physical or electronic board at an underground mine entrance where every person hangs their personal identification tag before going underground and removes it upon returning to surface. It provides a real-time check of who is underground, especially during an emergency.",
+    "defZh": "设在地下矿山入口处的实体或电子牌板，每名人员入井前挂上个人识别牌、出井后取下。它用于实时掌握井下在岗人员名单，在应急撤离和救援时尤为关键。"
+  },
+  {
+    "id": "noise-induced-hearing-loss",
+    "en": "Noise-Induced Hearing Loss",
+    "abbr": "NIHL",
+    "aliases": [
+      "occupational hearing loss",
+      "hearing loss",
+      "noise exposure",
+      "噪声聋",
+      "职业性噪声聋",
+      "听力损伤"
+    ],
+    "zh": "噪声性听力损失",
+    "category": "production",
+    "defEn": "Permanent hearing damage caused by repeated or prolonged exposure to high noise levels from mining equipment such as drills, fans, crushers, and mobile fleets. Allowable exposure limits and hearing-conservation programs are set by local regulations and site standards.",
+    "defZh": "因长期或反复暴露在凿岩机、风机、破碎机及矿用设备等高噪声环境中造成的不可逆听力损伤。职业噪声接触限值及听力保护计划由当地法规与矿山标准规定。"
+  },
+  {
+    "id": "fresh-air-raise",
+    "en": "Fresh Air Raise",
+    "abbr": "FAR",
+    "aliases": [
+      "fresh air rise",
+      "intake airway",
+      "intake raise",
+      "fresh air intake",
+      "新风井",
+      "进风井",
+      "入风天井"
+    ],
+    "zh": "进风天井",
+    "category": "underground",
+    "defEn": "A vertical or steeply inclined underground opening that brings fresh intake air from the surface or an upper horizon down to active mine levels. It pairs with return airways to establish the mine's primary ventilation circuit.",
+    "defZh": "将地表或上部中段的新鲜空气引入井下各作业中段的竖直或急倾斜井巷通道，与回风巷道共同构成矿井的主通风回路。"
+  },
+  {
+    "id": "primary-fan",
+    "en": "Primary Fan",
+    "abbr": "",
+    "aliases": [
+      "main fan",
+      "primary ventilation fan",
+      "surface fan",
+      "主扇",
+      "主要通风机"
+    ],
+    "zh": "主通风机",
+    "category": "underground",
+    "defEn": "A large surface or underground main fan that creates the air pressure difference needed to drive fresh air through the entire underground mine ventilation network. Fan capacity and layout are engineered for each mine's airways and equipment load.",
+    "defZh": "安装在地表或井下主风路上的大型通风设备，通过产生风压差驱动新鲜风流流经整个矿井通风网络。风机风量与布置方案依据各矿井的巷道阻力与设备负荷设计。"
+  },
+  {
+    "id": "ventilation-door",
+    "en": "Ventilation Door",
+    "abbr": "",
+    "aliases": [
+      "vent door",
+      "airlock door",
+      "mine airlock",
+      "通风门",
+      "矿井风门"
+    ],
+    "zh": "风门",
+    "category": "underground",
+    "defEn": "A sturdy door built across an underground airway so vehicles or people can pass while keeping fresh intake air separated from return air. Leaving a ventilation door open can short-circuit airflow and starve active headings of fresh air.",
+    "defZh": "安设在井下风路中的密闭门，既允许人员和车辆通行，又防止进风流与回风流相通。如果风门敞开未关，可能导致风流短路，使作业面风量不足。"
+  },
+  {
+    "id": "wet-bulb-temperature",
+    "en": "Wet-Bulb Temperature",
+    "abbr": "",
+    "aliases": [
+      "wet bulb",
+      "WBT",
+      "psychrometric wet bulb",
+      "湿球温",
+      "井下湿球温度"
+    ],
+    "zh": "湿球温度",
+    "category": "underground",
+    "defEn": "A temperature measurement that reflects both air temperature and humidity, indicating how effectively the human body can cool itself by sweating. Underground mines monitor wet-bulb temperature to manage heat stress, with work limits and controls set by regulations and site procedures.",
+    "defZh": "同时反映空气温度与湿度的温度指标，可衡量人体依靠出汗散热的难易程度。地下矿山常通过监测湿球温度来防控热应激，具体作业限值与降温管控措施按法规和现场规程执行。"
+  },
+  {
+    "id": "sump",
+    "en": "Sump",
+    "abbr": "",
+    "aliases": [
+      "mine sump",
+      "pit sump",
+      "pump sump",
+      "water sump",
+      "水仓",
+      "井底水仓",
+      "矿坑集水坑"
+    ],
+    "zh": "集水坑",
+    "category": "geology",
+    "defEn": "An excavated low point at the bottom of an open pit or underground level where groundwater, stormwater, and mine drainage gather so pumps can lift it out of active workings. Sump capacity and pumping arrangements depend on site inflow and storm conditions.",
+    "defZh": "在露天坑底或井下中段低洼处开挖的汇水空间（地下矿山亦常称水仓），用于汇集地下水、雨水及生产排水，再由水泵抽排至地表或上一级排水站。其容积与泵排配置取决于矿山涌水与暴雨条件。"
+  },
+  {
+    "id": "dewatering-bore",
+    "en": "Dewatering Bore",
+    "abbr": "",
+    "aliases": [
+      "dewatering well",
+      "pumping bore",
+      "production bore",
+      "降水井",
+      "抽水井",
+      "疏干钻孔"
+    ],
+    "zh": "疏干井",
+    "category": "geology",
+    "defEn": "A drilled well fitted with a pump, installed around or inside an open pit or underground mine to lower groundwater levels ahead of mining. Bore depth, spacing, and pumping rates are site-specific and depend on local hydrogeology.",
+    "defZh": "布置在露天坑周边、坑内或地下矿山附近的钻井，井内安装抽水泵，用于在开采前预先降低地下水位。井深、井距和抽水量均取决于具体矿区的水文地质条件。"
+  },
+  {
+    "id": "drawdown",
+    "en": "Drawdown",
+    "abbr": "",
+    "aliases": [
+      "groundwater drawdown",
+      "cone of depression",
+      "water table drawdown",
+      "降深",
+      "疏干降深",
+      "降落漏斗"
+    ],
+    "zh": "水位降深",
+    "category": "geology",
+    "defEn": "The drop in the groundwater table or water pressure around a pumping bore or mine excavation caused by dewatering. How quickly and how far drawdown spreads depends on site-specific rock permeability and aquifer storage.",
+    "defZh": "因抽水疏干而在抽水井或采矿空间周边引起的地下水位或水头下降幅度。水位降深的速率和影响范围取决于具体矿区的岩体渗透性与含水层储水条件。"
+  },
+  {
+    "id": "mine-inflow",
+    "en": "Mine Inflow",
+    "abbr": "",
+    "aliases": [
+      "water inflow",
+      "groundwater inflow",
+      "water ingress",
+      "涌水量",
+      "矿井涌水",
+      "矿坑涌水"
+    ],
+    "zh": "矿山涌水",
+    "category": "geology",
+    "defEn": "The flow of groundwater and surface water entering an open pit or underground mine. Estimating and tracking mine inflow is essential for sizing pumps, sumps, and water storage, as inflow varies widely with geology, depth, and seasonal rainfall.",
+    "defZh": "进入露天采场或地下矿井的地下水与地表水流。估算和监测矿山涌水是配置水泵、水仓和蓄水设施的基础，其大小随地质构造、开采深度和季节性降雨而显著变化。"
+  },
+  {
+    "id": "total-station",
+    "en": "Total Station",
+    "abbr": "",
+    "aliases": [
+      "electronic total station",
+      "robotic total station",
+      "全站型电子速测仪"
+    ],
+    "zh": "全站仪",
+    "category": "openpit",
+    "defEn": "An electronic surveying instrument that measures angles and distances together to find accurate 3D coordinates. Mine surveyors use it in open pits and underground mines to set out designs, survey excavated profiles, and monitor slope prisms.",
+    "defZh": "同时测量角度与距离以获取精确三维坐标的电子测量仪器。矿山测量员在露天矿和地下矿中用它进行放样、实测开挖轮廓以及监测边坡棱镜位移。"
+  },
+  {
+    "id": "cavity-monitoring-system",
+    "en": "Cavity Monitoring System",
+    "abbr": "CMS",
+    "aliases": [
+      "CMS scan",
+      "cavity scan",
+      "stope scan",
+      "void scanner",
+      "采空区监测系统",
+      "空区扫描仪",
+      "采空区三维激光扫描",
+      "CMS扫描"
+    ],
+    "zh": "采空区激光扫描系统",
+    "category": "underground",
+    "defEn": "A laser scanner mounted on an extendable boom that is pushed into a mined-out underground stope to capture a 3D model of the actual void without anyone entering the open stope. Comparing the scan against the design helps measure overbreak, dilution, and recovery.",
+    "defZh": "安装在伸缩杆上的激光扫描设备，可在人员不进入采空区的前提下伸入已出矿的地下采场，获取实际空区的三维模型。将扫描结果与设计模型对比，可用于衡量超挖、贫化和回采率。"
+  },
+  {
+    "id": "reduced-level",
+    "en": "Reduced Level",
+    "abbr": "RL",
+    "aliases": [
+      "elevation",
+      "mine RL",
+      "bench RL",
+      "level RL",
+      "高程",
+      "相对标高",
+      "矿山标高"
+    ],
+    "zh": "标高",
+    "category": "openpit",
+    "defEn": "The vertical height of a point, open pit bench, or underground level measured relative to a chosen reference datum. Some mines use sea level as the datum, while others add a site-specific offset so underground elevations stay positive.",
+    "defZh": "测点、露天台阶或井下中段相对于某一选定基准面的垂直高度。有些矿山以海平面为基准，也有些矿山会采用加偏移量的现场独立基准，以避免井下出现负标高。"
+  },
+  {
+    "id": "mine-grid",
+    "en": "Mine Grid",
+    "abbr": "",
+    "aliases": [
+      "local mine grid",
+      "site grid",
+      "mine coordinate system",
+      "矿区坐标系",
+      "独立坐标系",
+      "矿山局部坐标"
+    ],
+    "zh": "矿山坐标系",
+    "category": "geology",
+    "defEn": "A site-specific coordinate system — usually using Northing, Easting, and RL, and sometimes rotated to align with the orebody strike — used across drilling, surveying, and mine plans. Coordinate transformations are needed whenever data is shared with national or regional map grids.",
+    "defZh": "矿山现场专用的三维坐标体系，通常由北坐标、东坐标和标高组成，有时会旋转以贴合矿体走向，广泛用于钻探、测量和采矿图纸。与国家或区域地图坐标系对接时，必须进行严格的坐标转换。"
+  },
+  {
+    "id": "life-of-mine",
+    "en": "Life of Mine",
+    "abbr": "LOM",
+    "aliases": [
+      "LOM plan",
+      "mine life",
+      "矿山寿命",
+      "全生命周期计划",
+      "LOM计划"
+    ],
+    "zh": "矿山服务年限",
+    "category": "production",
+    "defEn": "The projected remaining operating period over which a mine's economically extractable reserves are scheduled to be mined, along with the long-term plan (LOM plan) covering production, infrastructure, and closure. It is updated regularly as reserves, costs, and commodity prices change.",
+    "defZh": "按计划开采完矿山现有经济可采储量预计所需的剩余运营年限，也常指涵盖生产、基础设施与闭坑在内的全生命周期规划（LOM 计划）。随着储量、成本和金属价格变化，该规划会定期滚动更新。"
+  },
+  {
+    "id": "pit-optimisation",
+    "en": "Pit Optimisation",
+    "abbr": "",
+    "aliases": [
+      "pit optimization",
+      "pit shell",
+      "ultimate pit limit",
+      "Lerchs-Grossmann",
+      "境界优化",
+      "最终境界优化",
+      "露天矿境界优化"
+    ],
+    "zh": "露天境界优化",
+    "category": "openpit",
+    "defEn": "A computer-based economic analysis of a block model using costs, commodity prices, processing recoveries, and geotechnical slope angles to generate nested pit shells and find an economic pit limit. Detailed benches and haul ramps are designed afterward to match site conditions.",
+    "defZh": "综合成本、金属价格、选矿回收率和岩土边坡角等参数，对块体模型开展计算机经济分析并生成一系列嵌套境界壳，以确定经济合理的露天最终境界的方法。详细台阶与运输坡道设计需结合现场条件在其后完成。"
+  },
+  {
+    "id": "pushback",
+    "en": "Pushback",
+    "abbr": "",
+    "aliases": [
+      "cutback",
+      "pit stage",
+      "pit phase",
+      "扩帮",
+      "分期境界",
+      "分期开采",
+      "阶段扩帮"
+    ],
+    "zh": "分期扩帮",
+    "category": "openpit",
+    "defEn": "A planned stage of expanding an open pit wall mined as a discrete phase rather than excavating the entire ultimate pit all at once. Staging pushbacks helps access ore earlier and defer waste stripping, with stage geometry tailored to each pit.",
+    "defZh": "将大型露天矿按阶段分期向外扩展开采的规划单元，而不一次性剥离至最终境界。合理划分分期扩帮有助于提前采出矿石并推迟废石剥离，具体分期几何形态因矿而异。"
+  },
+  {
+    "id": "haul-ramp",
+    "en": "Haul Ramp",
+    "abbr": "",
+    "aliases": [
+      "pit ramp",
+      "haul road",
+      "open pit ramp",
+      "mine haul road",
+      "露天坡道",
+      "出坑坡道",
+      "矿山运输道路"
+    ],
+    "zh": "运输坡道",
+    "category": "openpit",
+    "defEn": "An inclined roadway built along an open pit wall or between surface benches so haul trucks and mobile equipment can travel safely between working levels and the pit rim. Ramp width, gradient, and safety berms depend on truck fleet size and site design standards.",
+    "defZh": "沿露天采场边帮或在台阶之间修建的倾斜行车通道，供矿用卡车和移动设备在各工作台阶与坑口之间安全往返。坡道宽度、坡度及路缘安全挡墙均取决于卡车车型与矿山设计标准。"
   }
 ];
