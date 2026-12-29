@@ -8,7 +8,7 @@ window.I18N = {
     "meta.title.home": "Zhi (Alex) Yang | Open Pit & Underground Geotechnical Engineering",
     "meta.desc.home": "Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone through the Mining Terms Video Series and Bilingual Mining Shorts.",
     "meta.title.terms": "Mining Terms Series | Zhi (Alex) Yang",
-    "meta.desc.terms": "5-minute English mining terminology videos (HR & ERF, Stability Number N′) launching on LinkedIn and YouTube in 2027, plus a searchable bilingual glossary of 60 open pit and underground mining and geotechnical terms.",
+    "meta.desc.terms": "Structured English mining terminology videos (HR & ERF, Stability Number N′) launching on LinkedIn and YouTube in 2027, plus a searchable bilingual glossary of 220 open pit and underground mining and geotechnical terms.",
     "meta.title.shorts": "Bilingual Mining Shorts | Zhi (Alex) Yang",
     "meta.desc.shorts": "Short-form mining and geotechnical videos across Mining Terms Shorts (English) and 矿业术语说（中文短视频）. Launching in 2027.",
     "meta.title.about": "About | Zhi (Alex) Yang",
@@ -20,9 +20,10 @@ window.I18N = {
     "nav.home": "Home",
     "nav.terms": "Mining Terms Series",
     "nav.shorts": "Shorts",
+    "nav.calculators": "Calculators",
     "nav.about": "About",
     "nav.tagline": "GEOTECHNICAL CHANNEL",
-    "status.comingSoon": "Coming soon",
+    "status.comingSoon": "Launching 7 Jan 2027",
     "status.watch": "Open link →",
 
     // Home — Hero
@@ -76,37 +77,44 @@ window.I18N = {
     "latest.all": "All episodes & glossary →",
     "latest.badge": "EP 01",
     "latest.date": "7 JAN 2027",
-    "latest.meta": "Mining Terms Series · ~5 min · English",
+    "latest.meta": "Mining Terms Series · 6.5 min · English",
     "latest.epTitle": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "latest.epDesc": "How geotechnical engineers quantify the geometry of an exposed stope wall — why HR works for regular stopes, where it falls short on irregular shapes, and how ERF evaluates local wall geometry.",
     "btn.youtube": "Watch on YouTube",
-    "btn.youtubeSoon": "YouTube · Coming soon",
+    "btn.youtubeSoon": "YouTube · Launching 7 Jan 2027",
     "btn.linkedin": "View on LinkedIn",
-    "btn.linkedinSoon": "LinkedIn · Coming soon",
+    "btn.linkedinSoon": "LinkedIn · Launching 7 Jan 2027",
 
     // Mining Terms page
     "terms.intro.kicker": "Project 01 · Long-Form Series",
     "terms.intro.title": "Mining Terms Video Series",
-    "terms.intro.lead": "Structured ~5-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable 220-term bilingual glossary of open pit, underground mining, and geotechnical concepts.",
+    "terms.intro.lead": "Structured ~6-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable 220-term bilingual glossary of open pit, underground mining, and geotechnical concepts.",
     "terms.ep.kicker": "Episode Lineup",
     "terms.ep.title": "2027 Episodes",
     "terms.ep.jumpGlossary": "Jump to glossary ↓",
 
-    "ep01.status": "Launching 7 January 2027",
-    "ep01.meta": "~5 min · English · Stope Geometry",
+    "ep01.status": "Launching 7 Jan 2027",
+    "ep01.meta": "6.5 min · English · Stope Geometry",
     "ep01.title": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "ep01.desc": "A practical walkthrough of how open stope wall geometry is quantified — comparing traditional Hydraulic Radius (Area / Perimeter) with the local abutment-based Effective Radius Factor (ERF) for irregular excavations.",
 
     "ep02.badge": "EP 02",
     "ep02.status": "Coming in 2027",
-    "ep02.meta": "~5 min · English · Empirical Stability",
+    "ep02.meta": "~6 min · English · Empirical Stability",
     "ep02.title": "Stability Number (N′)",
     "ep02.desc": "How the Modified Stability Number (N′) combines rock mass quality with stress, joint orientation, and gravity factors to assess open stope surface stability.",
 
     "ep03.badge": "EP 03+",
     "ep03.status": "Coming in 2027",
     "ep03.title": "Upcoming Episodes in Development",
-    "ep03.desc": "Future 5-minute breakdowns will cover rock mass classification, ground support principles, dilution metrics (ELOS), backfill, and underground mining seismicity.",
+    "ep03.desc": "Future ~6-minute breakdowns will cover rock mass classification, ground support principles, dilution metrics (ELOS), backfill, and underground mining seismicity.",
+
+    // Lazy YouTube Embed Player
+    "embed.youtubeBadge": "YOUTUBE · 16:9",
+    "embed.clickToPlay": "Click to play video",
+    "embed.playAriaPrefix": "Play YouTube video: ",
+    "embed.statusLive": "Available now",
+    "embed.upcomingFooter": "MINING TERMS SERIES · ZHI (ALEX) YANG",
 
     // Glossary
     "glossary.kicker": "Reference Index",
@@ -204,9 +212,9 @@ window.I18N = {
     "footer.copy": "© 2026–2027 Zhi (Alex) Yang",
     "footer.disclaimer": "Independent educational channel · Personal views only · Perth, Western Australia",
     "footer.yt": "YouTube",
-    "footer.ytSoon": "YouTube · Coming soon",
+    "footer.ytSoon": "YouTube · Launching 7 Jan 2027",
     "footer.li": "LinkedIn",
-    "footer.liSoon": "LinkedIn · Coming soon"
+    "footer.liSoon": "LinkedIn · Launching 7 Jan 2027"
   },
 
   "zh-Hans": {
@@ -214,7 +222,7 @@ window.I18N = {
     "meta.title.home": "杨志 Zhi (Alex) Yang | 露天与地下岩土工程频道",
     "meta.desc.home": "杨志 Zhi (Alex) Yang，澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。通过 Mining Terms 视频系列与双语矿山 Shorts，让矿山术语人人听得懂。",
     "meta.title.terms": "矿山术语系列 | 杨志 Zhi (Alex) Yang",
-    "meta.desc.terms": "杨志 Zhi (Alex) Yang 打造的约 5 分钟英文矿山术语系列视频（HR & ERF、稳定数 N′），将于 2027 年在 LinkedIn 与 YouTube 上线，附 220 条可搜索中英双语矿山与岩土术语表。",
+    "meta.desc.terms": "杨志 Zhi (Alex) Yang 打造的约 6 分钟英文矿山术语系列视频（HR & ERF、稳定数 N′），将于 2027 年在 LinkedIn 与 YouTube 上线，附 220 条可搜索中英双语矿山与岩土术语表。",
     "meta.title.shorts": "双语 Shorts | 杨志 Zhi (Alex) Yang",
     "meta.desc.shorts": "杨志 Zhi (Alex) Yang 的 Mining Terms Shorts (English) 与「矿业术语说（中文短视频）」双语频道介绍，2027 年上线。",
     "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
@@ -226,9 +234,10 @@ window.I18N = {
     "nav.home": "首页",
     "nav.terms": "矿山术语系列",
     "nav.shorts": "双语 Shorts",
+    "nav.calculators": "计算器",
     "nav.about": "关于",
     "nav.tagline": "岩土工程频道",
-    "status.comingSoon": "即将上线",
+    "status.comingSoon": "2027年1月7日上线",
     "status.watch": "前往平台 →",
 
     // Home — Hero
@@ -282,37 +291,44 @@ window.I18N = {
     "latest.all": "查看全部集数与术语表 →",
     "latest.badge": "第 01 集",
     "latest.date": "2027-01-07",
-    "latest.meta": "Mining Terms 系列 · 约 5 分钟 · 英文",
+    "latest.meta": "Mining Terms 系列 · 6.5 分钟 · 英文",
     "latest.epTitle": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "latest.epDesc": "岩土工程师如何量化采场暴露面的几何尺寸？解析水力半径 HR 在规则采场中的应用与局限，以及有效半径系数 ERF 如何刻画不规则采场的局部几何特征。",
     "btn.youtube": "在 YouTube 观看",
-    "btn.youtubeSoon": "YouTube · 即将上线",
+    "btn.youtubeSoon": "YouTube · 2027年1月7日上线",
     "btn.linkedin": "在 LinkedIn 查看",
-    "btn.linkedinSoon": "LinkedIn · 即将上线",
+    "btn.linkedinSoon": "LinkedIn · 2027年1月7日上线",
 
     // Mining Terms page
     "terms.intro.kicker": "项目 01 · 英文长视频系列",
     "terms.intro.title": "Mining Terms 矿山术语系列",
-    "terms.intro.lead": "每集约 5 分钟的英文结构化术语解析，2027 年起在 LinkedIn 与 YouTube 上线；下方附可实时搜索的 220 条中英双语矿山与岩土术语表。",
+    "terms.intro.lead": "每集约 6 分钟的英文结构化术语解析，2027 年起在 LinkedIn 与 YouTube 上线；下方附可实时搜索的 220 条中英双语矿山与岩土术语表。",
     "terms.ep.kicker": "集数列表",
     "terms.ep.title": "2027 年集数规划",
     "terms.ep.jumpGlossary": "直达术语表 ↓",
 
     "ep01.status": "2027 年 1 月 7 日上线",
-    "ep01.meta": "约 5 分钟 · 英文 · 采场几何",
+    "ep01.meta": "6.5 分钟 · 英文 · 采场几何",
     "ep01.title": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "ep01.desc": "通俗梳理空场采场壁面几何的量化方法：对比传统水力半径 HR（面积/周长）与面向不规则采场的有效半径系数 ERF。",
 
     "ep02.badge": "第 02 集",
     "ep02.status": "2027 年上线",
-    "ep02.meta": "约 5 分钟 · 英文 · 经验稳定性",
+    "ep02.meta": "约 6 分钟 · 英文 · 经验稳定性",
     "ep02.title": "Stability Number (N′) 稳定数",
     "ep02.desc": "拆解稳定数 N′ 如何结合岩体质量、地应力、节理产状与重力因素，衡量采场暴露面自身的稳定能力。",
 
     "ep03.badge": "第 03 集及后续",
     "ep03.status": "2027 年持续更新",
     "ep03.title": "后续集数筹备中",
-    "ep03.desc": "后续约 5 分钟英文长视频将陆续涵盖岩体分级体系、锚杆锚索支护原理、超挖贫化指标（ELOS）、膏体充填与采矿诱发微震等主题。",
+    "ep03.desc": "后续约 6 分钟英文长视频将陆续涵盖岩体分级体系、锚杆锚索支护原理、超挖贫化指标（ELOS）、膏体充填与采矿诱发微震等主题。",
+
+    // Lazy YouTube Embed Player
+    "embed.youtubeBadge": "YOUTUBE · 16:9",
+    "embed.clickToPlay": "点击加载并播放",
+    "embed.playAriaPrefix": "播放 YouTube 视频：",
+    "embed.statusLive": "现已上线",
+    "embed.upcomingFooter": "MINING TERMS 系列 · 杨志 ZHI (ALEX) YANG",
 
     // Glossary
     "glossary.kicker": "术语索引",
@@ -410,8 +426,8 @@ window.I18N = {
     "footer.copy": "© 2026–2027 Zhi (Alex) Yang",
     "footer.disclaimer": "独立教育科普频道 · 仅代表个人观点 · 澳大利亚西澳珀斯",
     "footer.yt": "YouTube",
-    "footer.ytSoon": "YouTube · 即将上线",
+    "footer.ytSoon": "YouTube · 2027年1月7日上线",
     "footer.li": "LinkedIn",
-    "footer.liSoon": "LinkedIn · 即将上线"
+    "footer.liSoon": "LinkedIn · 2027年1月7日上线"
   }
 };

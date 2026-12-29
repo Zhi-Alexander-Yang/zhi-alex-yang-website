@@ -789,25 +789,297 @@ html[lang="zh-Hans"] .hero-positioning {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 24px;
+  transition: border-color var(--ease);
 }
 
+.featured-episode > * {
+  min-width: 0;
+}
+
+.episode-media,
 .video-placeholder-frame {
   position: relative;
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-md);
   overflow: hidden;
   border: 1px solid var(--border-strong);
   background-color: var(--bg-base);
+  transition: border-color var(--ease);
 }
 
-.video-placeholder-frame img,
-.video-placeholder-frame iframe {
+.episode-media.is-embed-ready:hover,
+.episode-media.is-embed-ready:focus-within,
+.video-placeholder-frame.is-embed-ready:hover,
+.video-placeholder-frame.is-embed-ready:focus-within {
+  border-color: var(--gold);
+}
+
+.episode-media.is-embed-active,
+.video-placeholder-frame.is-embed-active {
+  border-color: var(--gold-border);
+  background-color: #000000;
+}
+
+.episode-media > img,
+.video-placeholder-frame > img {
   width: 100%;
   height: 100%;
   border: 0;
   object-fit: cover;
+}
+
+.episode-media iframe,
+.video-placeholder-frame iframe,
+.yt-embed-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* Click-to-load YouTube Facade (zero iframe loaded until clicked) */
+.yt-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: radial-gradient(circle at 28% 24%, #1D232C 0%, #0E1012 78%);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.yt-facade:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+  border-radius: calc(var(--radius-md) - 1px);
+}
+
+.yt-facade-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yt-facade-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(14, 16, 18, 0.64) 0%,
+    rgba(14, 16, 18, 0.24) 44%,
+    rgba(14, 16, 18, 0.86) 100%
+  );
+  pointer-events: none;
+}
+
+.yt-facade-top {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.yt-facade-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(14, 16, 18, 0.86);
+  border: 1px solid var(--gold-border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+  max-width: 72%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.yt-facade-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--gold);
+  flex-shrink: 0;
+}
+
+.yt-facade-duration {
+  padding: 4px 9px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(14, 16, 18, 0.86);
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.yt-facade-play {
+  position: absolute;
+  top: 47%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(14, 16, 18, 0.88);
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: background-color var(--ease), color var(--ease), border-color var(--ease);
+  pointer-events: none;
+}
+
+.yt-facade-play svg {
+  width: 26px;
+  height: 26px;
+  transform: translateX(2px);
+}
+
+.yt-facade:hover .yt-facade-play,
+.yt-facade:focus-visible .yt-facade-play {
+  background-color: var(--gold);
+  color: var(--text-on-gold);
+  border-color: var(--gold-hover);
+}
+
+.yt-facade-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background-color: rgba(12, 14, 17, 0.92);
+  border-top: 1px solid rgba(55, 64, 80, 0.75);
+  pointer-events: none;
+}
+
+.yt-facade-action {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color var(--ease);
+}
+
+.yt-facade:hover .yt-facade-action,
+.yt-facade:focus-visible .yt-facade-action {
+  color: var(--gold);
+}
+
+.yt-facade-host {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+/* Clean 16:9 visual card for future EP 03+ entries without a schematic image */
+.episode-upcoming-visual {
+  width: 100%;
+  height: 100%;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  background-color: #101317;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.episode-upcoming-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.episode-upcoming-tag {
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--gold-border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.episode-upcoming-dur {
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.episode-upcoming-center {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.episode-upcoming-title {
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.episode-upcoming-topic {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.episode-upcoming-footer {
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
 }
 
 .episode-meta {
@@ -840,6 +1112,25 @@ html[lang="zh-Hans"] .hero-positioning {
   border-radius: 3px;
 }
 
+.episode-date-pill.is-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold);
+  background-color: rgba(232, 163, 23, 0.16);
+  border-color: var(--gold);
+  font-weight: 600;
+}
+
+.episode-date-pill.is-live::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--gold);
+  flex-shrink: 0;
+}
+
 .episode-title {
   margin: 0 0 12px;
   font-size: 1.38rem;
@@ -847,6 +1138,7 @@ html[lang="zh-Hans"] .hero-positioning {
   letter-spacing: -0.015em;
   line-height: 1.3;
   color: var(--text-primary);
+  overflow-wrap: break-word;
 }
 
 .episode-summary {
@@ -1548,5 +1840,69 @@ a.footer-link:hover {
     flex-direction: column;
     align-items: flex-start;
     gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-episode {
+    padding: 16px;
+    gap: 20px;
+  }
+
+  .episode-title {
+    font-size: 1.2rem;
+  }
+
+  .episode-links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .episode-links .btn {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .yt-facade-top {
+    top: 8px;
+    left: 8px;
+    right: 8px;
+  }
+
+  .yt-facade-chip,
+  .yt-facade-duration {
+    padding: 3px 8px;
+    font-size: 0.68rem;
+  }
+
+  .yt-facade-play {
+    width: 54px;
+    height: 54px;
+  }
+
+  .yt-facade-play svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .yt-facade-bar {
+    padding: 8px 10px;
+  }
+
+  .yt-facade-action {
+    font-size: 0.76rem;
+  }
+
+  .yt-facade-host {
+    font-size: 0.68rem;
+  }
+
+  .episode-upcoming-visual {
+    padding: 12px 14px;
+  }
+
+  .episode-upcoming-title {
+    font-size: 0.96rem;
   }
 }

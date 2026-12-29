@@ -60,16 +60,16 @@ To test direct Chinese language entry via URL query parameter:
 
 ## 3. Updating Real Links & Video Embeds
 
-Open **`assets/js/site-config.js`**. Every external link and embed across all 4 pages is controlled from this single file:
+Open **`assets/js/site-config.js`**. Every external link, YouTube embed, and Mining Terms episode entry is controlled from this single file:
 
 ```js
 window.SITE_CONFIG = {
   links: {
     youtubeMain: "",          // Main YouTube channel URL
     linkedinProfile: "",      // LinkedIn profile URL
-    ep01Youtube: "",          // Episode 01 YouTube watch URL
+    ep01Youtube: "",          // Optional override for Episode 01 YouTube watch URL
     ep01Linkedin: "",         // Episode 01 LinkedIn post URL
-    ep02Youtube: "",          // Episode 02 YouTube watch URL
+    ep02Youtube: "",          // Optional override for Episode 02 YouTube watch URL
     ep02Linkedin: "",         // Episode 02 LinkedIn post URL
     shortsEnYoutube: "",      // Mining Terms Shorts (English) YouTube URL
     shortsZhYoutube: "",      // 矿业术语说（中文短视频）YouTube URL
@@ -81,41 +81,51 @@ window.SITE_CONFIG = {
     shortsZhWechatChannels: ""
   },
   embeds: {
-    ep01: "",                 // Optional: "https://www.youtube.com/embed/VIDEO_ID"
-    ep02: ""                  // Optional: "https://www.youtube.com/embed/VIDEO_ID"
-  }
+    ep01: "",                 // Paste a YouTube video ID (e.g. "VIDEO_ID") or any YouTube URL
+    ep02: ""                  // (youtu.be/..., youtube.com/watch?v=..., youtube.com/embed/...)
+  },
+  episodes: [
+    // Config-driven Mining Terms episode cards (EP 01, EP 02, and future EP 03+)
+  ]
 };
 ```
 
-- **When a URL is empty (`""`)**: buttons, platform rows, and footer items automatically render as non-clickable **`Coming soon`** / **`即将上线`** (no dead links).
-- **When you fill in a real `https://...` URL**: the corresponding button or platform row automatically becomes an active clickable link (`target="_blank" rel="noopener noreferrer"`).
-- **When you fill in `embeds.ep01`** (for example `"https://www.youtube.com/embed/YOUR_VIDEO_ID"`): the 16:9 schematic image on both the Home page and Mining Terms page automatically upgrades to a live YouTube `<iframe>` player.
+- **When a URL / embed is empty (`""`)**: episode cards display the 16:9 static schematic and non-clickable **`Launching 7 Jan 2027`** / **`2027年1月7日上线`** buttons (zero dead links).
+- **On launch day (single-link workflow)**: paste the YouTube video ID or full YouTube URL into `embeds.ep01` (e.g. `"https://youtu.be/YOUR_VIDEO_ID"` or `"YOUR_VIDEO_ID"`). Both `mining-terms.html` and `index.html` automatically switch to a 16:9 responsive **click-to-load YouTube player** (zero `<iframe>` loaded until clicked) and automatically activate the episode's **Watch on YouTube** button (`https://www.youtube.com/watch?v=YOUR_VIDEO_ID`).
+- **LinkedIn / custom overrides**: paste a real `https://...` URL into `links.ep01Linkedin` (or `links.ep01Youtube` if you want a custom URL instead of the auto-derived watch link) to activate that button immediately.
 
 ---
 
 ## 4. How to Add a New Episode (e.g. EP 03)
 
-1. **Add links & optional embed** in `assets/js/site-config.js`:
-   ```js
-   ep03Youtube: "https://youtu.be/...",
-   ep03Linkedin: "https://www.linkedin.com/posts/...",
-   // inside embeds:
-   ep03: "https://www.youtube.com/embed/..."
-   ```
-2. **Add bilingual text keys** in `assets/js/i18n.js` under both `en` and `"zh-Hans"`:
-   ```js
-   "ep03.badge": "EP 03",
-   "ep03.status": "2027",
-   "ep03.meta": "~5 min · English · Topic",
-   "ep03.title": "Your Episode 03 Title",
-   "ep03.desc": "One-sentence summary of Episode 03."
-   ```
-3. **Add the episode card** in `mining-terms.html` right above the `.episode-expansion` block by duplicating the `<article id="ep-02" class="featured-episode">` block and updating:
-   - `id="ep-03"`
-   - `data-embed-key="ep03"` and thumbnail image path (if not using a YouTube embed)
-   - `data-link-key="ep03Youtube"` and `data-link-key="ep03Linkedin"`
-   - `data-i18n="ep03.*"` attributes
-4. *(Optional)* To highlight the newest episode on `index.html`, update the Episode 01 feature section's `data-embed-key`, `data-link-key`, and text keys (or point `latest.*` in `i18n.js` to the latest release).
+No edits to `mining-terms.html` or `assets/js/main.js` are required. Simply open **`assets/js/site-config.js`** and append one object to `SITE_CONFIG.episodes` (a commented template for `ep03` is already included):
+
+```js
+{
+  key: "ep03",
+  anchor: "ep-03",
+  code: { en: "EP 03", "zh-Hans": "第 03 集" },
+  duration: { en: "~6 min", "zh-Hans": "约 6 分钟" },
+  language: { en: "English", "zh-Hans": "英文" },
+  topic: { en: "Rock Mass Classification", "zh-Hans": "岩体质量分级" },
+  status: { en: "Coming in 2027", "zh-Hans": "2027 年上线" },
+  statusLive: { en: "Available now", "zh-Hans": "现已上线" },
+  title: {
+    en: "Q-System & RMR",
+    "zh-Hans": "Q 系统与 RMR 岩体分级"
+  },
+  summary: {
+    en: "One-sentence summary of Episode 03.",
+    "zh-Hans": "第 03 集的一句话中文简介。"
+  },
+  schematic: "",         // Optional: "assets/images/ep03-schematic.svg"
+  embed: "",             // Paste YouTube ID or URL on launch day (or use SITE_CONFIG.embeds.ep03)
+  youtubeUrl: "",        // Optional override (auto-derived from embed when empty)
+  linkedinUrl: ""        // Optional LinkedIn post URL
+}
+```
+
+Save `site-config.js` and refresh `mining-terms.html` — the new card, bilingual EN/中文 text, lazy 16:9 YouTube player (once `embed` is populated), and the upcoming expansion badge (`EP 04+`) update automatically.
 
 ---
 
