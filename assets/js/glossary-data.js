@@ -58,7 +58,7 @@ window.GLOSSARY_TERMS = [
     zh: "Q 系统",
     category: "rockmass",
     defEn: "An empirical rock mass classification method for underground excavations that accounts for block size, joint surface shear strength, water conditions, and active stress conditions.",
-    defZh: "广泛用于地下工程的经验岩体分级体系，综合考虑岩体块度、节理面抗剪特性及应力与水文条件。"
+    defZh: "广泛用于地下工程的经验岩体分级体系，综合考虑岩体块度、节理面抗剪特性、地下水条件及地应力状态。"
   },
   {
     id: "rmr",
@@ -155,8 +155,8 @@ window.GLOSSARY_TERMS = [
     aliases: ["friction stabilizer", "管缝式锚杆"],
     zh: "摩擦锚杆",
     category: "rockmass",
-    defEn: "A tubular steel rock bolt driven into a slightly undersized borehole to provide immediate ground support through radial friction against the rock wall.",
-    defZh: "打入略小孔径钻孔中的管状钢质锚杆，依靠杆体与岩壁之间的径向摩擦力提供即时支护作用。"
+    defEn: "A tubular steel rock bolt that grips the borehole wall by radial friction — either driven into a slightly undersized hole or expanded against the wall with water pressure — to provide immediate ground support.",
+    defZh: "依靠管状杆体与孔壁之间的径向摩擦力提供即时支护的锚杆，可打入孔径略小于杆体的钻孔，也可用水压使杆体膨胀贴紧孔壁。"
   },
   {
     id: "shotcrete",
@@ -175,8 +175,8 @@ window.GLOSSARY_TERMS = [
     aliases: ["paste backfill", "cemented paste backfill", "CPB"],
     zh: "膏体充填",
     category: "underground",
-    defEn: "An engineered high-density mixture of dewatered tailings, water, and binder pumped into mined stopes to provide regional and adjacent-stope support.",
-    defZh: "由脱水尾矿、水与胶凝材料配制的高浓度膏状充填料，泵送入采空区以支撑围岩并辅助邻近采场回采。"
+    defEn: "An engineered high-density mixture of dewatered tailings, water, and binder pumped or gravity-fed into mined stopes to provide regional and adjacent-stope support.",
+    defZh: "由脱水尾矿、水与胶凝材料配制的高浓度膏状充填料，泵送或自流输送入采空区以支撑围岩并辅助邻近采场回采。"
   },
   {
     id: "crown-pillar",
@@ -206,7 +206,7 @@ window.GLOSSARY_TERMS = [
     zh: "采矿诱发地震活动",
     category: "rockmass",
     defEn: "Ground vibration and rock mass energy release triggered by stress redistribution around underground excavations and geological structures during mining.",
-    defZh: "地下采矿引发围岩应力重分布及地质构造失稳时所产生的岩体能量释放与微震活动。"
+    defZh: "地下采矿引发围岩应力重分布及地质构造活动时所产生的岩体能量释放与地面震动（包括微震及较强矿震）。"
   },
   {
     id: "fos",
@@ -216,7 +216,7 @@ window.GLOSSARY_TERMS = [
     zh: "安全系数",
     category: "rockmass",
     defEn: "The conceptual ratio of resisting capacity to driving load or demand in a geotechnical analysis, used to evaluate relative stability margins.",
-    defZh: "岩土工程分析中抗力与荷载需求之比的概念指标，用于评估相对稳定裕度。"
+    defZh: "岩土工程分析中抵抗能力与驱动荷载的比值，用于评估相对稳定裕度。"
   },
 
   // =========================================================================
@@ -300,7 +300,7 @@ window.GLOSSARY_TERMS = [
     zh: "出矿口",
     category: "underground",
     defEn: "A short underground opening at the base of a stope or caving zone where broken ore flows down for loading by underground loaders, often requiring reinforced brow support.",
-    defZh: "位于采场或崩落区底部的出矿通道口，爆落矿石经此汇集并由井下铲运设备装运，其眉线部位通常需要加强支护。"
+    defZh: "位于采场或崩落区底部的出矿通道口，爆落或崩落的矿石经此汇集并由井下铲运设备装运，其眉线部位通常需要加强支护。"
   },
   {
     id: "ore-pass",
@@ -344,7 +344,7 @@ window.GLOSSARY_TERMS = [
     zh: "树脂锚杆",
     category: "rockmass",
     defEn: "A deformed or threaded steel rock bolt bonded into a borehole with fast-setting resin cartridges, providing stiff, high-load ground reinforcement in permanent or higher-demand excavations.",
-    defZh: "采用快凝树脂药卷将螺纹钢或变形钢杆体锚固于岩孔中的锚杆，刚度与承载力较高，常用于服务期较长或支护需求较高的巷道。"
+    defZh: "采用快凝树脂药卷将螺纹钢或带肋钢筋杆体锚固于岩孔中的锚杆，刚度与承载力较高，常用于服务期较长或支护需求较高的巷道。"
   },
   {
     id: "wire-mesh",
@@ -374,7 +374,7 @@ window.GLOSSARY_TERMS = [
     zh: "岩爆",
     category: "rockmass",
     defEn: "A sudden, violent failure and ejection of rock caused by the rapid release of stored strain energy in highly stressed underground rock masses, often triggered by mining-induced seismicity.",
-    defZh: "高地应力地下岩体中积聚的弹性应变能骤然释放所引发的剧烈岩体破坏与弹射现象，常伴随采矿诱发微震事件。"
+    defZh: "高地应力地下岩体中积聚的弹性应变能骤然释放所引发的剧烈岩体破坏与弹射现象，常由采矿诱发地震活动触发。"
   },
   {
     id: "ucs",
@@ -423,8 +423,8 @@ window.GLOSSARY_TERMS = [
     aliases: ["structural wedge", "key block", "rock wedge", "wedge", "楔形体破坏", "楔体垮落"],
     zh: "楔体失稳",
     category: "rockmass",
-    defEn: "A structurally controlled failure mode in which two or more intersecting geological discontinuities isolate a rock block that slides or falls into an open pit slope or underground excavation.",
-    defZh: "受地质结构面控制的典型破坏模式，指两组及以上相交结构面切割出孤立岩块并沿交线滑落或坍入露天边坡或地下空间。"
+    defEn: "A structurally controlled failure mode in which two or more intersecting geological discontinuities isolate a rock block that slides out of an open pit slope or falls into an underground excavation.",
+    defZh: "受地质结构面控制的典型破坏模式，指两组及以上相交结构面切割出孤立岩块并沿交线从露天边坡滑出或坍入地下空间。"
   },
 
   // =========================================================================
@@ -532,7 +532,7 @@ window.GLOSSARY_TERMS = [
     zh: "疏干排水",
     category: "geology",
     defEn: "The controlled removal or lowering of groundwater around an open pit or underground mine using pumping bores, sumps, or drain holes to maintain dry working areas and reduce pore water pressure.",
-    defZh: "通过抽水井、集水坑或泄水孔等手段有控制地排除或降低露天矿及地下矿周边地下水位，以改善作业条件并降低孔隙水压力。"
+    defZh: "通过抽水井、集水坑或泄水孔等手段有控制地疏排地下水或降低地下水位，以改善作业条件并降低孔隙水压力。"
   },
   {
     id: "water-table",
@@ -572,7 +572,7 @@ window.GLOSSARY_TERMS = [
     zh: "风化",
     category: "geology",
     defEn: "The physical breakdown and chemical alteration of rock near the Earth's surface caused by water, air, and biological activity, which progressively reduces intact strength (weathering grade scales vary by classification standard).",
-    defZh: "近地表岩石在水、大气及生物等作用下发生的物理破碎与化学蚀变过程，会逐步降低岩石强度（具体风化等级划分标准因规范体系而异）。"
+    defZh: "近地表岩石在水、大气及生物等作用下发生的物理破碎与化学分解过程，会逐步降低岩石强度（具体风化等级划分标准因规范体系而异）。"
   },
 
   // =========================================================================
@@ -712,7 +712,7 @@ window.GLOSSARY_TERMS = [
     "zh": "抗动载支护",
     "category": "rockmass",
     "defEn": "A ground-support system designed to absorb energy and retain rock during rapid loading, such as that associated with seismic events or rockbursts.",
-    "defZh": "能够在微震或岩爆等快速动力加载过程中吸收能量并约束住岩体的支护体系。"
+    "defZh": "能够在矿震（采矿诱发地震事件）或岩爆等快速动力加载过程中吸收能量并约束岩体的支护体系。"
   },
   {
     "id": "yielding-support",
@@ -976,8 +976,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "充填采矿法",
     "category": "underground",
-    "defEn": "A mining method in which ore is extracted in successive slices and the mined-out space is backfilled, providing both ground support and a working floor for the next slice.",
-    "defZh": "分层回采矿石并将采空区充填的采矿方法，充填体既支撑围岩，也为下一分层作业提供工作平台。"
+    "defEn": "A mining method in which ore is extracted in successive slices and the mined-out space is backfilled, with the fill supporting the walls and, in overhand mining, forming the working floor for the next slice.",
+    "defZh": "分层回采矿石并将采空区充填的采矿方法，充填体支撑围岩，在上向回采时还为下一分层作业提供工作平台。"
   },
   {
     "id": "drift-and-fill-mining",
@@ -1003,7 +1003,7 @@ window.GLOSSARY_TERMS = [
     "zh": "房柱采矿法",
     "category": "underground",
     "defEn": "A method for relatively flat-lying orebodies in which rooms are excavated while pillars of ore or rock are left in place to support the roof.",
-    "defZh": "适用于缓倾斜矿体的采矿方法，开挖矿房的同时留设矿柱或岩柱支撑顶板。"
+    "defZh": "适用于水平或缓倾斜矿体的采矿方法，开挖矿房的同时留设矿柱或岩柱支撑顶板。"
   },
   {
     "id": "block-caving",
@@ -1029,8 +1029,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "分段崩落法",
     "category": "underground",
-    "defEn": "A method in which ore is blasted from sublevels and drawn from below while overlying waste rock caves and follows the ore down.",
-    "defZh": "在分段巷道中爆破矿石并从下方放矿，同时使上覆废石随之崩落的采矿方法。"
+    "defEn": "A method in which ore is blasted upward from sublevel drifts and drawn at the drift ends on the same sublevel while overlying waste rock caves and follows the ore down.",
+    "defZh": "在分段巷道中向上爆破矿石并从该分段巷道端部出矿，同时使上覆废石随之崩落的采矿方法。"
   },
   {
     "id": "panel-caving",
@@ -1055,8 +1055,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "留矿法",
     "category": "underground",
-    "defEn": "A method for steeply dipping orebodies in which broken ore is temporarily left in the stope to support the walls and provide a working platform, then drawn off as mining advances.",
-    "defZh": "适用于急倾斜矿体的采矿方法，将爆落矿石暂时留在采场内支撑两帮并作为作业平台，随回采推进再逐步放出。"
+    "defEn": "A method for steeply dipping orebodies in which broken ore is temporarily left in the stope to support the walls and provide a working platform, with only enough drawn during mining to keep working room, and the rest drawn off when the stope is finished.",
+    "defZh": "适用于急倾斜矿体的采矿方法，将爆落矿石暂时留在采场内支撑两帮并作为作业平台，回采期间只放出保持作业空间所需的矿石，其余在采场回采结束后集中放出。"
   },
   {
     "id": "vertical-crater-retreat",
@@ -1124,7 +1124,7 @@ window.GLOSSARY_TERMS = [
     "zh": "二期采场",
     "category": "underground",
     "defEn": "A stope mined after adjacent primary stopes have been extracted and, where the method requires it, backfilled.",
-    "defZh": "在相邻一期采场回采完成、并在采矿方法要求时完成充填之后再开采的采场。"
+    "defZh": "在相邻一期采场回采完成（按采矿方法要求需充填的，还须完成充填）后再开采的采场。"
   },
   {
     "id": "retreat-mining",
@@ -1137,7 +1137,7 @@ window.GLOSSARY_TERMS = [
     "zh": "后退式开采",
     "category": "underground",
     "defEn": "Mining that progresses back toward the main access or shaft, so that worked-out areas are left behind the advancing production front.",
-    "defZh": "回采方向逐步退向主运输通道或井筒的开采方式，采空区留在生产前锋之后。"
+    "defZh": "回采方向逐步退向主运输通道或井筒的开采方式，采空区留在回采工作面之后。"
   },
   {
     "id": "mine-development",
@@ -1183,7 +1183,7 @@ window.GLOSSARY_TERMS = [
     "zh": "中段",
     "category": "underground",
     "defEn": "A main horizontal horizon in an underground mine, typically containing access, haulage, ventilation, and service openings at a given elevation.",
-    "defZh": "地下矿山的主要水平开采层位，通常在同一标高布置运输、通风、行人及辅助硐室等巷道。"
+    "defZh": "地下矿山的主要水平开采层位，通常在同一标高布置运输、通风、行人巷道及辅助硐室等井巷工程。"
   },
   {
     "id": "refuge-chamber",
@@ -1277,7 +1277,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "rockmass",
     "defEn": "How far a joint or other discontinuity extends through the rock. The more persistent it is, the less intact rock is left to resist sliding.",
-    "defZh": "节理等结构面在岩体中延伸的范围。延续性越好，能够阻止滑动的完整岩石就越少。",
+    "defZh": "节理等结构面在岩体中延伸的范围。延展性越强，能够阻止滑动的完整岩石就越少。",
     "en": "Persistence",
     "id": "persistence",
     "zh": "延展性"
@@ -1401,7 +1401,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "rockmass",
     "defEn": "Solid rock between the natural fractures, such as an unbroken piece of drill core. Most laboratory strength tests are done on intact rock.",
-    "defZh": "天然裂隙之间没有破裂的实体岩石，例如一段完好的岩芯。多数室内强度试验测的就是完整岩石。",
+    "defZh": "天然裂隙之间没有破裂的实体岩石，例如一段完好的岩心。多数室内强度试验测的就是完整岩石。",
     "en": "Intact Rock",
     "id": "intact-rock",
     "zh": "完整岩石"
@@ -1987,7 +1987,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "production",
     "defEn": "The size range of the broken rock after a blast. It affects how easily the rock can be loaded, hauled, and crushed.",
-    "defZh": "爆破后碎石的大小及其分布情况，直接影响装载、运输和破碎的效率。",
+    "defZh": "爆破后矿岩块体的大小及其分布情况，直接影响装载、运输和破碎的效率。",
     "en": "Fragmentation",
     "id": "fragmentation",
     "zh": "爆破块度"
@@ -2036,7 +2036,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "production",
     "defEn": "The wait after a blast or a significant seismic event before people may go back into an area, so that fumes can clear and the ground can be checked. The site must confirm that conditions are safe first.",
-    "defZh": "爆破或较大微震事件后，到人员获准返回作业区之前的等待时间，用于排除炮烟并检查围岩。返回之前，现场必须先确认条件安全。",
+    "defZh": "爆破或较强采矿诱发地震（矿震）事件后，到人员获准返回作业区之前的等待时间，用于排除炮烟并检查围岩。返回之前，现场必须先确认条件安全。",
     "en": "Re-entry Time",
     "id": "re-entry-time",
     "zh": "返回时间"
@@ -2053,7 +2053,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "production",
     "defEn": "Loading and removing broken rock from a heading or stope after blasting, usually with a loader. \"Bogging\" is the common word on Australian sites; \"mucking\" is used elsewhere.",
-    "defZh": "爆破后用铲运机等设备把掘进工作面或采场内的碎石装走的作业。澳大利亚现场多称 bogging，其他地区多称 mucking。",
+    "defZh": "爆破后用铲运机等设备把掘进工作面或采场内的爆落矿石或废石装运清除的作业。澳大利亚现场多称 bogging，其他地区多称 mucking。",
     "en": "Bogging",
     "id": "bogging",
     "zh": "出矿 / 出渣"
@@ -2070,7 +2070,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "production",
     "defEn": "A low-profile underground loader that scoops up broken rock, carries it a short distance, and dumps it into an ore pass, stockpile, or truck.",
-    "defZh": "一种低矮的井下装运设备，铲起碎石后短距离运行，再卸入溜矿井、堆矿点或卡车。",
+    "defZh": "一种低矮的井下装运设备，铲起爆落矿岩后短距离运送，再卸入溜矿井、矿堆或卡车。",
     "en": "Load-Haul-Dump Loader",
     "id": "lhd",
     "zh": "铲运机"
@@ -2170,8 +2170,8 @@ window.GLOSSARY_TERMS = [
       "风筒"
     ],
     "category": "underground",
-    "defEn": "A fan and duct system that carries air from the main airflow into a dead-end heading, where it would not flow by itself.",
-    "defZh": "用局部通风机和风筒，把主风流中的空气送入独头掘进工作面的通风方式，因为空气不会自行流到那里。",
+    "defEn": "A fan and duct system that ventilates a dead-end heading the main airflow cannot reach, either blowing fresh air in or exhausting used air out.",
+    "defZh": "用局部通风机和风筒为独头掘进工作面通风的方式，可压入新鲜空气，也可抽出污风。",
     "en": "Auxiliary Ventilation",
     "id": "auxiliary-ventilation",
     "zh": "局部通风"
@@ -2280,13 +2280,13 @@ window.GLOSSARY_TERMS = [
       "diamond core drilling",
       "core drilling",
       "drill core",
-      "岩芯钻探",
-      "金刚石岩芯钻探",
-      "岩芯"
+      "岩心钻探",
+      "金刚石岩心钻探",
+      "岩心"
     ],
     "category": "geology",
     "defEn": "Drilling with a hollow, diamond-tipped bit that recovers a solid core of rock. The core is logged and sampled for geology, grade, and rock strength.",
-    "defZh": "用镶有金刚石的空心钻头钻进并取出岩芯的钻探方法。取出的岩芯用于编录和取样，以了解地质情况、品位和岩石强度。",
+    "defZh": "用镶有金刚石的空心钻头钻进并取出岩心的钻探方法。取出的岩心用于编录和取样，以了解地质情况、品位和岩石强度。",
     "en": "Diamond Drilling",
     "id": "diamond-drilling",
     "zh": "金刚石钻探"
@@ -2507,7 +2507,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "processing",
     "defEn": "The facility where ore is crushed, ground, and treated to recover the valuable metal or mineral. On many sites it is simply called the mill.",
-    "defZh": "对矿石进行破碎、磨矿和选别处理，以回收有用金属或矿物的工厂。澳大利亚现场常简称为 mill。",
+    "defZh": "对矿石进行破碎、磨矿和选别处理，以回收有用金属或矿物的工厂。许多矿山现场常简称为 mill。",
     "en": "Processing Plant",
     "id": "processing-plant",
     "zh": "选矿厂"
@@ -2652,7 +2652,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "processing",
     "defEn": "The product of processing in which the valuable mineral has been gathered into a much smaller mass of material.",
-    "defZh": "经选别后得到的产品，其中有用矿物被富集到少得多的物料中。",
+    "defZh": "经选别富集得到的产品，有用矿物含量大幅提高，而物料总质量显著减少。",
     "en": "Concentrate",
     "id": "concentrate",
     "zh": "精矿"
@@ -3087,7 +3087,7 @@ window.GLOSSARY_TERMS = [
     ],
     "category": "underground",
     "defEn": "The load on the body when it cannot shed heat fast enough in hot, humid work. Deep or poorly ventilated underground areas raise the risk.",
-    "defZh": "在高温高湿环境中作业时，人体散热跟不上而承受的负担。深部或通风不良的井下区域风险更高。",
+    "defZh": "在高温高湿环境中作业时，人体散热不及而承受的生理热负荷。深部或通风不良的井下区域风险更高。",
     "en": "Heat Stress",
     "id": "heat-stress",
     "zh": "热应激"
@@ -3245,7 +3245,7 @@ window.GLOSSARY_TERMS = [
     "zh": "选矿药剂",
     "category": "processing",
     "defEn": "A chemical substance added during mineral processing — such as in flotation, leaching, pH adjustment, or thickening — to help separate or recover valuable minerals. Safe handling, storage, and dosing follow site procedures and chemical safety rules.",
-    "defZh": "在浮选、浸出、调浆或浓缩等选矿工序中加入的化学物质，用于帮助分离或回收有用矿物。药剂的储存、使用和投加须遵守现场安全规程与化学品管理规定。"
+    "defZh": "在浮选、浸出、pH 调节或浓缩等选矿工序中加入的化学物质，用于帮助分离或回收有用矿物。药剂的储存、使用和投加须遵守现场安全规程与化学品管理规定。"
   },
   {
     "id": "tailings-beach",
@@ -3317,7 +3317,7 @@ window.GLOSSARY_TERMS = [
     "zh": "非产酸岩石",
     "category": "geology",
     "defEn": "Rock or mine waste tested and classified as unlikely to generate acid when exposed to air and water, often used for constructing covers, encapsulating PAF waste, or general landform work. Classification criteria depend on site geochemical testing.",
-    "defZh": "经地球化学试验判定在暴露于空气和水后不易产酸的岩石或矿山废料，常用于构筑覆盖层、包裹潜在产酸废石（PAF）或一般排土场整形。具体判定标准取决于现场地球化学测试结果。"
+    "defZh": "经地球化学试验判定在暴露于空气和水后不易产酸的岩石或矿山废料，常用于构筑覆盖层、包裹潜在产酸废石（PAF）或一般排土场整形。具体分类依据取决于现场地球化学测试方案与评价要求。"
   },
   {
     "id": "topsoil",
@@ -3479,7 +3479,7 @@ window.GLOSSARY_TERMS = [
     "zh": "作业许可证",
     "category": "production",
     "defEn": "A formal written authorisation required before higher-risk or non-routine tasks — such as hot work, confined-space entry, or ground disturbance — can begin, verifying hazards, isolations, and sign-offs. Covered activities and approval rules are set by site procedures.",
-    "defZh": "在开展动火、受限空间进入或动土等较高风险或非常规作业前须办理的书面许可制度，用于逐项核实危害、能量隔离和签批手续。适用范围与审批流程由各矿山现场规程规定。"
+    "defZh": "在开展动火、受限空间进入或动土等较高风险或非常规作业前须办理的书面授权许可，用于逐项核实危害、能量隔离和签批手续。适用范围与审批流程由各矿山现场规程规定。"
   },
   {
     "id": "confined-space",
@@ -3526,7 +3526,7 @@ window.GLOSSARY_TERMS = [
     "zh": "警戒区",
     "category": "production",
     "defEn": "A marked or barricaded area that people and equipment are prohibited from entering due to a hazard such as blasting, unsupported ground, suspended loads, or active slope movement. Zone boundaries and re-entry authorisation follow site procedures.",
-    "defZh": "因爆破、未支护岩面、吊装作业或边坡移动等风险而划定并围蔽的区域，严禁无关人员和设备进入。警戒范围与解除进入条件均按现场安全规程执行。"
+    "defZh": "因爆破、未支护岩面、吊装作业或边坡移动等风险而划定并围蔽的区域，禁止人员和设备进入。警戒范围以及解除警戒、重新进入的审批条件均按现场安全规程执行。"
   },
   {
     "id": "tag-board",
@@ -3815,7 +3815,7 @@ window.GLOSSARY_TERMS = [
     "zh": "分期扩帮",
     "category": "openpit",
     "defEn": "A planned stage of expanding an open pit wall mined as a discrete phase rather than excavating the entire ultimate pit all at once. Staging pushbacks helps access ore earlier and defer waste stripping, with stage geometry tailored to each pit.",
-    "defZh": "将大型露天矿按阶段分期向外扩展开采的规划单元，而不一次性剥离至最终境界。合理划分分期扩帮有助于提前采出矿石并推迟废石剥离，具体分期几何形态因矿而异。"
+    "defZh": "将露天矿边帮按阶段分期向外扩展开采的作业阶段（而非一次性剥离至最终境界）。合理划分分期扩帮有助于提前采出矿石并推迟废石剥离，具体分期几何形态因矿而异。"
   },
   {
     "id": "haul-ramp",
@@ -3868,7 +3868,7 @@ window.GLOSSARY_TERMS = [
       "geological logging",
       "geotechnical logging",
       "core shed",
-      "岩芯编录",
+      "岩心编录",
       "地质编录",
       "钻孔编录"
     ],
@@ -4636,7 +4636,7 @@ window.GLOSSARY_TERMS = [
     "zh": "围岩碎胀",
     "category": "rockmass",
     "defEn": "The volume expansion that occurs as stressed rock around an underground opening fractures, dilates, and pushes inward into the excavation. Managing rock mass bulking is a central consideration when selecting surface support and yielding reinforcement in high-stress or seismically active ground.",
-    "defZh": "高应力或动载作用下开挖周边岩体破裂、剪胀并向巷道内部鼓出所引起的体积膨胀现象。控制围岩碎胀是高地压及微震活跃矿区选择表面支护与让压加固体系的核心考量。"
+    "defZh": "高应力或动载作用下开挖周边岩体破裂、剪胀并向开挖空间内部鼓出所引起的体积膨胀现象。控制围岩碎胀是高地压及采矿诱发地震活跃矿区选择表面支护与让压加固体系的核心考量。"
   },
   {
     "id": "steel-strap",
@@ -4692,7 +4692,7 @@ window.GLOSSARY_TERMS = [
     "zh": "超前插杆支护",
     "category": "rockmass",
     "defEn": "A pre-support method in which steel bars, pipes, or self-drilling anchors are installed at a shallow angle ahead of an advancing tunnel face around the arch before excavation. Spiling creates a protective canopy that helps prevent ravelling or collapse in very poor or faulted ground.",
-    "defZh": "在掘进工作面前方沿拱部外插角预先打入或注浆安设钢棒、钢管或自钻式锚杆的超前支护工艺。超前插杆支护在开挖前形成保护棚盖，有助于防止极破碎或断层带围岩发生坍塌冒落。"
+    "defZh": "在掘进工作面前方沿拱部轮廓以较小角度预先打入或注浆安设钢棒、钢管或自钻式锚杆的超前支护工艺。超前插杆支护在开挖前形成保护棚盖，有助于防止极破碎或断层带围岩发生坍塌冒落。"
   },
   {
     "id": "bulbed-cable-bolt",
@@ -4782,7 +4782,7 @@ window.GLOSSARY_TERMS = [
     "zh": "支护修复",
     "category": "rockmass",
     "defEn": "The process of installing replacement or additional ground support in an existing underground excavation whose original support has corroded, been damaged by blasting or squeezing, or no longer suits current ground conditions. Rehabilitation work follows strict scaling and entry procedures to keep crews protected.",
-    "defZh": "对既有井下巷道中因锈蚀、爆破损伤、围岩大变形或地压条件变化而失效的原有支护进行更换或补强的作业。支护修复通常配合严格的撬毛与准入规程，以保障作业人员安全。"
+    "defZh": "对既有井下巷道中因锈蚀、爆破或挤压变形受损，或不再适应当前围岩条件的原有支护进行更换或补强的作业。支护修复通常配合严格的撬毛与准入规程，以保障作业人员安全。"
   },
   {
     "id": "booster-fan",
@@ -5120,7 +5120,7 @@ window.GLOSSARY_TERMS = [
     "zh": "封底充填",
     "category": "underground",
     "defEn": "The initial, typically higher-binder lift of paste or cemented backfill placed at the bottom of a stope to cover the drawpoint brow and allowed to cure before continuous main pouring begins. Letting the plug gain early strength helps isolate the fill barricade from high hydrostatic pressures generated by the overlying fill column.",
-    "defZh": "在采场底部先行浇筑的一段通常胶凝材料掺量更高的膏体或胶结充填层，覆盖出矿口眉线并经初步养护后再进行上部主采场连续充填。封底充填获得早期强度后，可有效降低上部充填料柱对充填挡墙产生的静水压力。"
+    "defZh": "在采场底部先行浇筑的膏体或胶结充填层，其胶凝材料掺量通常更高，覆盖出矿口眉线并经初步养护后再进行上部主采场连续充填。封底充填获得早期强度后，可有效降低上部充填料柱对充填挡墙产生的静水压力。"
   },
   {
     "id": "backfill-binder",
@@ -5155,7 +5155,7 @@ window.GLOSSARY_TERMS = [
     "zh": "充填体养护",
     "category": "underground",
     "defEn": "The period after cemented backfill is placed during which hydration reactions progress and the fill develops the strength required before adjacent stoping or undercut exposure. Curing rate and strength gain depend on binder chemistry, water content, temperature, and drainage conditions.",
-    "defZh": "胶结充填料填入采空区后，胶凝材料持续发生水化反应并逐步增长至满足邻近回采或揭露要求强度的过程与时间。养护速率及强度增长取决于胶凝材料体系、含水率、环境温度及排水条件。"
+    "defZh": "胶结充填料填入采空区后，胶凝材料持续发生水化反应、使充填体强度逐步增长至满足邻近回采或揭露要求的过程与时间。养护速率及强度增长取决于胶凝材料体系、含水率、环境温度及排水条件。"
   },
   {
     "id": "fill-arching",
@@ -5172,7 +5172,7 @@ window.GLOSSARY_TERMS = [
     "zh": "充填体拱效应",
     "category": "underground",
     "defEn": "A load-transfer mechanism in which shear friction along rough stope walls supports part of the backfill's self-weight, reducing vertical stress near the stope base and lateral loads on barricades below full overburden pressure. Arching effectiveness depends on stope aspect ratio, wall roughness, and fill shear strength.",
-    "defZh": "充填体自重在沉降过程中通过与粗糙采场壁面之间的剪摩擦向两侧围岩传递的力学机制，使采场底部的竖向应力及充填挡墙侧向压力低于全自重上覆压力。拱效应的显著程度取决于采场高宽比、壁面粗糙度及充填体抗剪特性。"
+    "defZh": "充填体在沉降过程中借助与粗糙采场壁面之间的摩擦力，将部分自重传递至两侧围岩的力学机制，使采场底部的竖向应力及充填挡墙侧向压力低于全自重上覆压力。拱效应的显著程度取决于采场高宽比、壁面粗糙度及充填体抗剪特性。"
   },
   {
     "id": "slump-test",
@@ -5386,7 +5386,7 @@ window.GLOSSARY_TERMS = [
     "zh": "通风构筑物",
     "category": "underground",
     "defEn": "An umbrella term for permanent or temporary underground structures — such as ventilation stoppings, doors, regulators, overcasts, seals, and brattice — installed to guide, separate, or throttle airflow through the mine network. Maintaining structural integrity and low leakage across VCDs is essential for routine ventilation efficiency and emergency smoke control.",
-    "defZh": "用于引导、分隔或调节井下风流走向的各类永久或临时工程设施的总称，包括通风密闭墙、风门、调节风窗、风桥、封闭墙及导风帘等。保持通风构筑物完好与低漏风率，对日常通风效率及火灾烟气隔离均至关重要。"
+    "defZh": "用于引导、分隔或调节井下风流的各类永久或临时工程设施的总称，包括通风密闭墙、风门、调节风窗、风桥、封闭墙及导风帘等。保持通风构筑物完好与低漏风率，对日常通风效率及火灾烟气隔离均至关重要。"
   },
   {
     "id": "dry-bulb-temperature",
@@ -5434,7 +5434,7 @@ window.GLOSSARY_TERMS = [
     "zh": "风速表",
     "category": "underground",
     "defEn": "A handheld or fixed measurement instrument — most commonly a rotating-vane or thermal hot-wire device — used to measure air velocity in underground airways and ventilation ducts. Combining average measured air velocity with airway cross-sectional area provides the volumetric airflow rate during ventilation checks and surveys.",
-    "defZh": "用于测定井下巷道或风筒内空气流速的便携式或固定式仪表，常见类型包括叶轮式风速表和热线式风速仪。在通风检查和阻力测定中，将实测平均风速乘以巷道断面积即可求得通过风量。"
+    "defZh": "用于测定井下巷道或风筒内空气流速的便携式或固定式仪表，常见类型包括叶轮式风速表和热线式风速仪。在通风检查和通风测定中，将实测平均风速乘以巷道断面积即可求得通过风量。"
   },
   {
     "id": "blast-fumes",
@@ -5675,7 +5675,7 @@ window.GLOSSARY_TERMS = [
     "zh": "硫酸盐侵蚀",
     "category": "underground",
     "defEn": "Chemical degradation of cured cemented backfill that occurs when dissolved sulphates — often produced by oxidation of sulphide minerals in tailings or mine water — react with hydrated cement phases. Over time, expansive reaction products and binder leaching can cause cracking and marked strength loss in the backfill.",
-    "defZh": "当尾矿或矿井水中硫化物氧化生成的溶解性硫酸盐与已水化水泥产物发生化学反应时，引起胶结充填体性能退化的现象。长期作用下，膨胀性反应产物与胶凝组分溶蚀会导致充填体开裂并出现显著强度衰减。"
+    "defZh": "尾矿或矿井水中硫化物氧化生成的溶解性硫酸盐与已水化水泥产物发生化学反应，从而导致胶结充填体性能退化的现象。长期作用下，膨胀性反应产物与胶凝组分溶蚀会导致充填体开裂并出现显著强度衰减。"
   },
   {
     "id": "secondary-egress",
@@ -5694,7 +5694,7 @@ window.GLOSSARY_TERMS = [
     "zh": "第二安全出口",
     "category": "underground",
     "defEn": "An independent escape route — commonly a dedicated ladderway raise or separate shaft or decline connection — maintained so underground personnel can evacuate safely if the primary access is blocked by fire, smoke, or ground failure. Keeping secondary egress clear, signposted, and regularly inspected is a fundamental underground mine safety requirement.",
-    "defZh": "独立于主斜坡道或主竖井之外的备用井下撤离通道，通常由专用梯子间逃生天井或另一条连通地表的井巷构成。当主通道因火灾、烟气或冒顶受阻时，保持畅通、标识清晰并定期检查的第二安全出口是井下人员安全撤离的基本保障。"
+    "defZh": "独立于主斜坡道或主竖井之外的备用井下撤离通道，通常由专用梯子间逃生天井或另一条连通地表的井巷构成。第二安全出口须平时保持畅通、标识清晰并定期检查，在主通道因火灾、烟气或冒顶受阻时为井下人员提供基本撤离保障。"
   },
   {
     "id": "stench-gas",
@@ -5712,8 +5712,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "恶臭警报气体",
     "category": "underground",
-    "defEn": "A pungent, non-toxic odourant — commonly ethyl mercaptan or wintergreen-based compounds — released into primary intake ventilation and compressed-air lines to rapidly warn underground crews of an emergency. Carried directly by the airstream into remote workings where sirens or radios may fail, it triggers immediate evacuation or refuge procedures.",
-    "defZh": "在紧急情况下向矿井主进风流和压风管路中注入的强气味、无毒警报物质（常用乙硫醇或冬青油类制剂），用于快速向全矿井下人员发出应急警示。由于气味随风流直达声光或无线信号难以覆盖的偏远工作面，它常作为井下紧急撤离或进入避难硐室的触发信号。"
+    "defEn": "A pungent odourant, harmless at the very low concentrations used for warning — commonly ethyl mercaptan or wintergreen-based compounds — released into primary intake ventilation and compressed-air lines to rapidly warn underground crews of an emergency. Carried directly by the airstream into remote workings where sirens or radios may fail, it triggers immediate evacuation or refuge procedures.",
+    "defZh": "在紧急情况下向矿井主进风流和压风管路中注入的强气味警报物质（警报所用浓度极低，对人体无害）（常用乙硫醇或冬青油类制剂），用于快速向全矿井下人员发出应急警示。由于气味随风流直达声光或无线信号难以覆盖的偏远工作面，它常作为井下紧急撤离或进入避难硐室的触发信号。"
   },
   {
     "id": "mine-rescue-team",
@@ -5876,7 +5876,7 @@ window.GLOSSARY_TERMS = [
     "zh": "透水溃泥",
     "category": "underground",
     "defEn": "A sudden, uncontrolled inflow of water, saturated mud, tailings, or wet backfill into active underground workings from flooded historical openings, aquifers, surface water bodies, or wet drawpoints. Because inrushes can inundate mine levels with little warning, probe drilling, dewatering, and engineered bulkheads are core preventive controls.",
-    "defZh": "来自积水老空区、含水层、地表水体或饱水出矿口的水、泥浆、尾矿或湿充填料突然失控涌入井下作业空间的重特大灾害。由于透水溃泥往往突发性极强，超前探放水、疏干排水及工程防水密闭墙是核心防控措施。"
+    "defZh": "来自积水老空区、含水层、地表水体或饱水出矿口的水、泥浆、尾矿或湿充填料突然失控涌入井下作业空间的严重灾害。由于透水溃泥往往突发性极强，超前探放水、疏干排水及工程防水密闭墙是核心防控措施。"
   },
   {
     "id": "airblast",
@@ -5912,7 +5912,7 @@ window.GLOSSARY_TERMS = [
     "zh": "灭火系统",
     "category": "production",
     "defEn": "An automatic or manually activated extinguishing system — commonly using dry chemical powder, foam, or water mist — installed on mining mobile equipment, fuel bays, workshops, and electrical rooms to control fires rapidly at their source. In underground mines, fast fire suppression is vital because smoke can spread quickly through the ventilation circuit.",
-    "defZh": "安装在矿用移动设备、井下加油站、维修硐室及配电室等处的自动或手动灭火装置，常用干粉、泡沫或水雾介质在火源初期快速控火。在地下矿山中，及时灭火尤为关键，因为火灾烟气会迅速随通风回路蔓延。"
+    "defZh": "安装在矿用移动设备、加油站、维修车间或硐室及配电室等处的自动或手动灭火装置，常用干粉、泡沫或水雾介质在火源初期快速控火。在地下矿山中，及时灭火尤为关键，因为火灾烟气会迅速随通风回路蔓延。"
   },
   {
     "id": "critical-control-management",
@@ -5929,7 +5929,7 @@ window.GLOSSARY_TERMS = [
     "zh": "关键控制措施管理",
     "category": "production",
     "defEn": "A structured mining safety framework focused on identifying, assigning clear accountability for, and routinely verifying the vital few controls whose failure could allow a fatal or catastrophic incident. Rather than diluting attention across minor hazards, it concentrates operational assurance on high-consequence risks such as ground collapse, fires, inrushes, and vehicle interactions.",
-    "defZh": "聚焦于识别、明确责任人并定期验证少数核心防护措施的结构化矿山安全管理体系，一旦这些关键控制措施失效便可能引发亡人或灾难性事故。该方法不将精力分散于一般隐患，而是把现场核查重点集中在冒顶、火灾、透水及车辆碰撞等高后果风险上。"
+    "defZh": "聚焦于识别、明确责任人并定期验证少数核心防护措施的结构化矿山安全管理体系，一旦这些关键控制措施失效便可能引发亡人或灾难性事故。该方法避免将管理精力平均分散在轻微隐患上，而是把现场核查重点集中在冒顶、火灾、透水及车辆碰撞等高后果风险上。"
   },
 
   // =========================================================================
@@ -6287,7 +6287,7 @@ window.GLOSSARY_TERMS = [
     "zh": "爆破后裂",
     "category": "openpit",
     "defEn": "Unwanted blast-induced rock fracturing and displacement extending behind the planned final dig limit or design bench crest in an open pit. Excessive backbreak flattens the bench face angle, narrows the catch berm, and leaves loose crest rock that elevates rockfall risk.",
-    "defZh": "露天台阶爆破过程中，超出设计最终开挖线或坡顶线向保留岩体内部延伸的非计划爆破破裂与松动现象。严重的爆破后裂会削弱台阶坡面角、缩窄安全平台宽度，并形成松动坡顶增加落石风险。"
+    "defZh": "露天台阶爆破过程中，超出设计最终开挖线或坡顶线向保留岩体内部延伸的非计划爆破破裂与松动现象。严重的爆破后裂会使台阶坡面角变缓、缩窄安全平台宽度，并形成松动坡顶增加落石风险。"
   },
   {
     "id": "mineral-liberation",
@@ -6490,14 +6490,14 @@ window.GLOSSARY_TERMS = [
       "air core",
       "AC drilling",
       "air-core rig",
-      "空气岩芯钻探",
+      "空气岩心钻探",
       "AC钻探",
       "气举反循环浅钻"
     ],
     "zh": "空气岩心钻探",
     "category": "geology",
     "defEn": "A rapid, cost-effective shallow exploration drilling technique using dual-tube rods, a steel or tungsten blade bit, and compressed air to return relatively clean weathered rock chips and core-like pieces from unconsolidated cover and regolith. It is widely used in early-stage exploration to test geochemical anomalies down to fresh bedrock refusal before deeper RC or diamond drilling.",
-    "defZh": "使用双壁钻杆、刮刀钻头与压缩空气将松散覆盖层和风化壳中的岩屑及柱状岩心样返送至地表的快速、低成本浅层勘探钻进方法。空气岩心钻探常用于早期找矿阶段，在开展更深的反循环或金刚石钻探前，沿风化壳底部基岩界面追索矿化异常。"
+    "defZh": "使用双壁钻杆、刮刀钻头与压缩空气将松散覆盖层和风化壳中的岩屑及柱状岩心样返送至地表的快速、低成本浅层勘探钻进方法。空气岩心钻探常用于早期找矿阶段，在开展更深的反循环或金刚石钻探前，钻至新鲜基岩遇阻为止以检验地球化学异常。"
   },
   {
     "id": "core-recovery",
@@ -6507,7 +6507,7 @@ window.GLOSSARY_TERMS = [
       "total core recovery",
       "TCR",
       "drill core recovery",
-      "岩芯采取率",
+      "岩心采取率",
       "岩心回收率",
       "总岩心采取率"
     ],
@@ -6524,7 +6524,7 @@ window.GLOSSARY_TERMS = [
       "core orientation",
       "orientated core",
       "oriented diamond core",
-      "定向岩芯",
+      "定向岩心",
       "岩心定向",
       "定向取心"
     ],
@@ -6584,7 +6584,7 @@ window.GLOSSARY_TERMS = [
     "zh": "刻槽取样",
     "category": "geology",
     "defEn": "A geological sampling method that cuts a continuous, uniform-cross-section groove across an exposed rock face — such as a surface trench, outcrop, or underground development face — to collect all rock material along a defined interval. When cut perpendicular to mineralisation, channel sampling provides an unbiased sample comparable in quality to drill core for grade estimation and grade control.",
-    "defZh": "在探槽、地表露头或井下掘进掌子面等暴露岩面上，按一定规格连续刻凿均匀沟槽并收集全部碎屑的地质取样方法。沿垂直矿化走向布置的刻槽取样能够提供代表性良好的样品，常用于品位估算与生产品位控制。"
+    "defZh": "在探槽、地表露头或井下掘进工作面等暴露岩面上，按一定规格连续刻凿均匀沟槽并收集全部碎屑的地质取样方法。沿垂直矿化走向布置的刻槽取样能够提供代表性良好的样品，常用于品位估算与生产品位控制。"
   },
   {
     "id": "infill-drilling",
@@ -6794,7 +6794,7 @@ window.GLOSSARY_TERMS = [
     "zh": "节理面抗压强度",
     "category": "rockmass",
     "defEn": "The effective uniaxial compressive strength of the rock forming the wall surfaces of a discontinuity, commonly estimated in the field with a Schmidt rebound hammer or reduced from intact rock strength where weathering or alteration is present. Together with the joint roughness coefficient, it is a core input to the empirical Barton-Bandis joint shear strength criterion.",
-    "defZh": "构成结构面或节理壁面表层岩石的有效单轴抗压强度，现场常采用回弹仪估算，并在结构面存在风化或蚀变时相对完整岩石强度予以折减。它与节理粗糙度系数（JRC）共同构成经典巴顿—班迪斯（Barton-Bandis）结构面抗剪强度准则的核心参数。"
+    "defZh": "节理或结构面壁面表层岩石的有效单轴抗压强度，现场常采用回弹仪估算，并在结构面存在风化或蚀变时相对完整岩石强度予以折减。它与节理粗糙度系数（JRC）共同构成经典巴顿—班迪斯（Barton-Bandis）结构面抗剪强度准则的核心参数。"
   },
   {
     "id": "triaxial-test",
@@ -6811,7 +6811,7 @@ window.GLOSSARY_TERMS = [
     "zh": "三轴压缩试验",
     "category": "rockmass",
     "defEn": "A standard laboratory rock-mechanics test in which a cylindrical core specimen is subjected to hydraulic confining pressure around its sides while axial load is increased to failure. Performing triaxial tests across multiple confining pressures establishes intact rock strength envelopes used to derive Mohr-Coulomb and Hoek-Brown parameters.",
-    "defZh": "岩体力学室内标准试验之一，通过对圆柱形岩心试件侧面施加液压围压并同步逐级增加轴向荷载直至试件破坏，以测定岩石在三向应力状态下的力学行为。开展多级围压三轴压缩试验可拟合完整岩石强度包络线，用于确定莫尔-库仑与霍克-布朗准则参数。"
+    "defZh": "岩体力学室内标准试验之一，在向圆柱形岩心试件侧面施加恒定液压围压的条件下持续增加轴向荷载直至试件破坏，以测定岩石在三向应力状态下的力学行为。开展不同围压下的多组三轴压缩试验可拟合完整岩石强度包络线，用于确定莫尔-库仑与霍克-布朗准则参数。"
   },
   {
     "id": "bench-stoping",
@@ -6828,7 +6828,7 @@ window.GLOSSARY_TERMS = [
     "zh": "台阶空场采矿法",
     "category": "underground",
     "defEn": "A mechanised underground open-stoping method for steep, narrow orebodies in which horizontal ore benches between closely spaced sublevels are drilled and blasted in retreat into an open slot. Broken ore is bogged from the lower sill drive, and waste rock backfill may be tipped progressively from the upper sublevel to limit open wall spans.",
-    "defZh": "适用于急倾斜薄至中厚矿体的机械化地下空场采矿方法，在间距较小的相邻分段之间布置炮孔，向切割槽方向后退式爆破回采矿石台阶。崩落矿石由下部分段巷道铲运出矿，必要时可从上分段持续溜放废石充填以控制暴露壁面跨度。"
+    "defZh": "适用于急倾斜窄矿体的机械化地下空场采矿方法，在间距较小的相邻分段之间布置炮孔，向切割槽方向后退式爆破回采矿石台阶。爆落矿石由下部分段巷道铲运出矿，必要时可从上分段持续溜放废石充填以控制暴露壁面跨度。"
   },
   {
     "id": "uphole-retreat",
@@ -7063,7 +7063,7 @@ window.GLOSSARY_TERMS = [
     "zh": "抽水试验",
     "category": "geology",
     "defEn": "A controlled field hydrogeological test in which groundwater is pumped from a test bore while water-level drawdown and subsequent recovery are recorded in both the pumping bore and nearby observation bores. Pumping tests characterise aquifer transmissivity, storage properties, and fault or boundary behaviour needed for dewatering design.",
-    "defZh": "在试验钻孔内按控制流量定流量或阶梯流量抽水，并同步观测抽水孔及周边观测孔水位降深与恢复过程的现场水文地质试验。抽水试验用于测定含水层导水系数、储水特征及断层水文边界性质，是矿山疏干排水设计的重要依据。"
+    "defZh": "在试验钻孔内按受控流量（定流量或阶梯流量）抽水，并同步观测抽水孔及周边观测孔水位降深与恢复过程的现场水文地质试验。抽水试验用于测定含水层导水系数、储水特征及断层水文边界性质，是矿山疏干排水设计的重要依据。"
   },
   {
     "id": "seepage",
@@ -7226,7 +7226,7 @@ window.GLOSSARY_TERMS = [
     "zh": "疲劳管理",
     "category": "production",
     "defEn": "A structured workplace safety approach to recognising and controlling reduced alertness caused by extended shifts, night work, disrupted sleep cycles, or long remote-site rosters. Effective fatigue management combines sensible roster design, rest-hour limits, operator alertness monitoring, and a supportive reporting culture before tiredness leads to an incident.",
-    "defZh": "针对长班次、夜班倒班、昼夜节律紊乱及偏远矿区轮班制度导致的警觉性下降，系统性识别与管控作业疲劳的安全管理方法。有效的疲劳管理结合合理排班、强制休息时长、驾驶员状态监测及鼓励提前报备疲倦的职场文化，防止疲劳引发事故。"
+    "defZh": "针对长班次、夜班倒班、昼夜节律紊乱及偏远矿区轮班制度导致的警觉性下降，系统性识别与管控作业疲劳的安全管理方法。有效的疲劳管理结合合理排班、合理休息时长限制、操作人员警觉性监测及鼓励提前报备疲倦的职场文化，防止疲劳引发事故。"
   },
   {
     "id": "hydrogen-sulphide",
@@ -7279,7 +7279,7 @@ window.GLOSSARY_TERMS = [
     "zh": "领结图分析",
     "category": "production",
     "defEn": "A visual risk-assessment method that places a central unwanted event — such as a ground collapse or underground fire — between its initiating threats and preventive controls on the left, and its mitigating controls and potential consequences on the right. Mining operations widely pair bowtie analysis with critical control management to clarify and verify high-consequence hazard barriers.",
-    "defZh": "一种直观的图形化风险分析方法，以重大失控顶事件（如冒顶垮塌或井下火灾）为中心，左侧梳理致因威胁与预防控制措施，右侧展示减缓控制措施与潜在后果。矿山企业广泛将领结图分析与关键控制措施管理结合使用，以明确并核查高后果风险的各道防线。"
+    "defZh": "一种直观的图形化风险分析方法，以某一不希望发生的重大失控事件（风险分析中称顶事件，如冒顶垮塌或井下火灾）为中心，左侧梳理致因威胁与预防控制措施，右侧展示减缓控制措施与潜在后果。矿山企业广泛将领结图分析与关键控制措施管理结合使用，以明确并核查高后果风险的各道防线。"
   },
   {
     "id": "near-miss",
@@ -7315,7 +7315,7 @@ window.GLOSSARY_TERMS = [
     "zh": "蓄积能量",
     "category": "production",
     "defEn": "Residual gravitational, mechanical, hydraulic, pneumatic, electrical, or thermal energy remaining inside machinery, suspended loads, pressurised hoses, compressed springs, or stressed rock even after the primary power source is switched off. Identifying, dissipating, or mechanically restraining stored energy is a mandatory step during isolation before maintenance begins.",
-    "defZh": "在主动力源切断后，仍残留在机械设备、悬吊重物、承压液压管路、受压弹簧或高应力岩体中的重力、机械、液压、气压、电能或热能。在设备检修与能量隔离过程中，必须先识别、释放或机械锁定全部蓄积能量，以防意外释放伤人。"
+    "defZh": "在主动力源切断后，仍残留在机械设备、悬吊重物、承压液压管路、受压弹簧或高应力岩体中的重力势能、机械能、液压能、气压能、电能或热能。在设备检修与能量隔离过程中，必须先识别、释放或机械锁定全部蓄积能量，以防意外释放伤人。"
   },
   {
     "id": "health-surveillance",
