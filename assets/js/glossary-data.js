@@ -976,8 +976,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "充填采矿法",
     "category": "underground",
-    "defEn": "A mining method in which ore is extracted in successive slices and the mined-out space is backfilled, with the fill supporting the walls and, in overhand mining, forming the working floor for the next slice.",
-    "defZh": "分层回采矿石并将采空区充填的采矿方法，充填体支撑围岩，在上向回采时还为下一分层作业提供工作平台。"
+    "defEn": "A mining method in which ore is extracted in successive slices, either upward (overhand) or downward (underhand), and the mined-out space is backfilled. In overhand mining the fill forms the working floor for the next slice; in underhand mining it forms an artificial roof overhead.",
+    "defZh": "分层回采矿石并将采空区充填的采矿方法，可自下而上（上向）也可自上而下（下向）推进。上向回采时充填体是下一分层的工作平台，下向回采时充填体则成为头顶的人工顶板。"
   },
   {
     "id": "drift-and-fill-mining",
