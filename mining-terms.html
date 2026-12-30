@@ -29,6 +29,11 @@
   <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preload" as="image" href="assets/images/ep01-schematic.svg">
+  <script src="assets/js/site-config.js" defer></script>
+  <script src="assets/js/glossary-data.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -152,7 +157,7 @@
             <!-- Episode 01 (static fallback when JS is unavailable) -->
             <article id="ep-01" class="featured-episode">
               <div class="episode-media" data-embed-key="ep01" data-embed-title="Episode 01: Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)">
-                <img src="assets/images/ep01-schematic.svg" alt="Schematic (not to scale) comparing Hydraulic Radius (Area / Perimeter) and Effective Radius Factor (ERF) local boundary geometry">
+                <img src="assets/images/ep01-schematic.svg" width="1280" height="720" decoding="async" fetchpriority="high" alt="Schematic (not to scale) comparing Hydraulic Radius (Area / Perimeter) and Effective Radius Factor (ERF) local boundary geometry">
               </div>
 
               <div class="episode-body">
@@ -176,7 +181,7 @@
             <!-- Episode 02 (static fallback when JS is unavailable) -->
             <article id="ep-02" class="featured-episode">
               <div class="episode-media" data-embed-key="ep02" data-embed-title="Episode 02: Stability Number (N′)">
-                <img src="assets/images/ep02-schematic.svg" alt="Schematic (not to scale) showing conceptual factors Q prime, A, B, and C feeding into Stability Number N prime">
+                <img src="assets/images/ep02-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" alt="Schematic (not to scale) showing conceptual factors Q prime, A, B, and C feeding into Stability Number N prime">
               </div>
 
               <div class="episode-body">
@@ -342,10 +347,5 @@
       </div>
     </div>
   </footer>
-
-  <script src="assets/js/site-config.js" defer></script>
-  <script src="assets/js/glossary-data.js" defer></script>
-  <script src="assets/js/i18n.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
