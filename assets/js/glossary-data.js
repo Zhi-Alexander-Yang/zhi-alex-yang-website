@@ -85,7 +85,7 @@ window.GLOSSARY_TERMS = [
     abbr: "RQD",
     zh: "岩石质量指标",
     category: "rockmass",
-    defEn: "A standard drill-core logging index defined as the proportion of intact, sound rock core pieces longer than 10 cm relative to the total drill run length, used to indicate rock mass fracturing intensity.",
+    defEn: "A standard drill-core logging index defined as the combined length of intact, sound rock core pieces longer than 10 cm expressed as a percentage of the total drill run length, used to indicate rock mass fracturing intensity.",
     defZh: "钻孔岩心编录中的基础指标，指长度大于 10 cm 的完整岩心段累计长度占钻进回次总长度的比例，用于反映岩体的破碎与裂隙发育程度。"
   },
   {
@@ -145,7 +145,7 @@ window.GLOSSARY_TERMS = [
     aliases: ["cablebolt", "钢绞线锚索", "预应力锚索"],
     zh: "锚索",
     category: "rockmass",
-    defEn: "A long, flexible steel strand grouted into boreholes to provide deep ground reinforcement across wide spans, intersections, or stope walls.",
+    defEn: "A long, flexible steel strand grouted into a borehole to provide deep ground reinforcement across wide spans, intersections, or stope walls.",
     defZh: "注浆锚固在深孔中的高强度柔性钢绞线构件，常用于大跨度巷道、交叉口或采场壁面的深部加固。"
   },
   {
@@ -185,7 +185,7 @@ window.GLOSSARY_TERMS = [
     aliases: ["surface crown pillar", "顶板矿柱"],
     zh: "顶柱",
     category: "underground",
-    defEn: "A horizontal or sub-horizontal body of rock retained above an underground excavation to maintain overall stability and separate working horizons or the surface.",
+    defEn: "A horizontal or sub-horizontal body of rock retained above an underground excavation to maintain overall stability and separate it from upper working horizons or the surface.",
     defZh: "留设在地下采场或采空区上方的水平或近水平岩柱，用于维持整体稳定并隔离上部作业区或地表。"
   },
   {
@@ -215,7 +215,7 @@ window.GLOSSARY_TERMS = [
     aliases: ["FOS", "FS", "SF", "safety factor"],
     zh: "安全系数",
     category: "rockmass",
-    defEn: "The conceptual ratio of resisting capacity to driving load or demand in a geotechnical analysis, used to evaluate relative stability margins.",
+    defEn: "The ratio of resisting capacity to driving load or demand in a geotechnical analysis, used to evaluate relative stability margins.",
     defZh: "岩土工程分析中抵抗能力与驱动荷载的比值，用于评估相对稳定裕度。"
   },
 
@@ -259,7 +259,7 @@ window.GLOSSARY_TERMS = [
     aliases: ["drive", "ore drive", "level drive", "平巷", "沿脉巷道"],
     zh: "沿脉平巷",
     category: "underground",
-    defEn: "A horizontal or gently graded underground tunnel driven roughly parallel to the strike of an orebody or mineralized zone to provide access for exploration, drilling, or ore extraction.",
+    defEn: "A horizontal or gently graded underground tunnel driven roughly parallel to the strike of an orebody or mineralised zone to provide access for exploration, drilling, or ore extraction.",
     defZh: "大致沿矿体或矿化带走向掘进的水平或微倾斜地下巷道，用于探矿、凿岩或采矿作业通行。"
   },
   {
@@ -269,7 +269,7 @@ window.GLOSSARY_TERMS = [
     aliases: ["cross-cut", "cross cut", "X-cut", "石门", "穿脉平巷"],
     zh: "穿脉",
     category: "underground",
-    defEn: "A horizontal underground tunnel driven approximately perpendicular to the strike of an orebody to connect main access drives with production headings or to intersect mineralized zones.",
+    defEn: "A horizontal underground tunnel driven approximately perpendicular to the strike of an orebody to connect main access drives with production headings or to intersect mineralised zones.",
     defZh: "大致垂直于矿体走向掘进的水平巷道，用于连接主要运输巷道与采矿工作面或穿切矿化带。"
   },
   {
@@ -319,7 +319,7 @@ window.GLOSSARY_TERMS = [
     aliases: ["mine fill", "fill", "rock fill", "CRF", "CAF", "充填体", "回填"],
     zh: "充填",
     category: "underground",
-    defEn: "Waste rock, classified tailings, sand, or cemented mixtures placed into mined-out underground stopes to support surrounding rock walls, reduce surface subsidence, and allow extraction of adjacent ore.",
+    defEn: "Waste rock, tailings, sand, or cemented mixtures placed into mined-out underground stopes — and the process of placing them — to support surrounding rock walls, reduce surface subsidence, and allow extraction of adjacent ore.",
     defZh: "将废石、尾砂或胶结混合料回填入地下采空区的工艺及所形成的充填体，用于支撑围岩、控制地表沉降并保障邻近矿体回采。"
   },
 
@@ -363,7 +363,7 @@ window.GLOSSARY_TERMS = [
     aliases: ["check scaling", "mechanical scaling", "hydro-scaling", "barring down", "检撬", "撬帮问顶"],
     zh: "撬毛",
     category: "rockmass",
-    defEn: "The controlled removal of loose, fractured, or potentially detachable rock slabs from freshly blasted or exposed backs and walls using a scaling bar or mechanized scaler.",
+    defEn: "The controlled removal of loose, fractured, or potentially detachable rock slabs from freshly blasted or exposed backs and walls using a scaling bar or mechanised scaler.",
     defZh: "使用撬棍或机械撬毛台车，有控制地清除爆破后或暴露岩面顶板与两帮上的松动浮石及潜在危岩的作业。"
   },
   {
@@ -801,7 +801,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "纤维喷射混凝土",
     "category": "rockmass",
-    "defEn": "Shotcrete containing short fibres distributed through the mix to improve toughness and crack control after the concrete cracks.",
+    "defEn": "Shotcrete containing short fibres distributed through the mix to improve post-crack toughness and limit crack growth.",
     "defZh": "掺有短纤维的喷射混凝土，纤维分布于混凝土基体中，可提高开裂后的韧性与裂缝控制能力。"
   },
   {
@@ -1055,7 +1055,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "留矿法",
     "category": "underground",
-    "defEn": "A method for steeply dipping orebodies in which broken ore is temporarily left in the stope to support the walls and provide a working platform, with only enough drawn during mining to keep working room, and the rest drawn off when the stope is finished.",
+    "defEn": "A method for steeply dipping orebodies in which broken ore is temporarily left in the stope to support the walls and form a working floor. Only enough ore is drawn during mining to maintain working room, with the rest drawn off once the stope is finished.",
     "defZh": "适用于急倾斜矿体的采矿方法，将爆落矿石暂时留在采场内支撑两帮并作为作业平台，回采期间只放出保持作业空间所需的矿石，其余在采场回采结束后集中放出。"
   },
   {
@@ -1136,7 +1136,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "后退式开采",
     "category": "underground",
-    "defEn": "Mining that progresses back toward the main access or shaft, so that worked-out areas are left behind the advancing production front.",
+    "defEn": "Mining that progresses back towards the main access or shaft, so that worked-out areas are left behind the active production front.",
     "defZh": "回采方向逐步退向主运输通道或井筒的开采方式，采空区留在回采工作面之后。"
   },
   {
@@ -1167,7 +1167,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "掘进工作面",
     "category": "underground",
-    "defEn": "The advancing end of an underground tunnel or drift where drilling, blasting, mucking, and support installation take place.",
+    "defEn": "The advancing end of an underground tunnel or drift where drilling, blasting, bogging (mucking), and support installation take place.",
     "defZh": "地下巷道向前推进的端部工作面，在此进行凿岩、爆破、出渣和支护安装等作业。"
   },
   {
@@ -1213,8 +1213,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "冒顶片帮",
     "category": "underground",
-    "defEn": "The unintended collapse or detachment of rock in an underground excavation, most commonly from the roof, but sometimes also from the walls or shoulders, often associated with ground-support failure.",
-    "defZh": "地下开挖空间岩体发生非计划垮落或脱落的现象，以顶板冒落为主，有时也发生在两帮或肩部，常与支护失效有关。"
+    "defEn": "The unintended collapse or detachment of rock in an underground excavation, most commonly from the roof, but sometimes also from the walls or shoulders, often occurring in unsupported ground or where ground support is inadequate or fails.",
+    "defZh": "地下开挖空间岩体发生非计划垮落或脱落的现象，以顶板冒落为主，有时也发生在两帮或肩部，常发生在未支护区域，或支护不足、失效之处。"
   },
 
   // =========================================================================
@@ -1777,7 +1777,7 @@ window.GLOSSARY_TERMS = [
       "裂隙含水层"
     ],
     "category": "geology",
-    "defEn": "A layer or zone of rock or soil that stores groundwater and lets it flow through in useful amounts.",
+    "defEn": "A layer or zone of rock or soil that stores groundwater and lets it flow through in significant amounts.",
     "defZh": "能够储存地下水，并能让相当数量的水在其中流动的岩层或土层。",
     "en": "Aquifer",
     "id": "aquifer",
@@ -1890,8 +1890,8 @@ window.GLOSSARY_TERMS = [
       "数码雷管"
     ],
     "category": "production",
-    "defEn": "A small device that sets off the main explosive charge. Detonators with different delays let holes fire in a planned order.",
-    "defZh": "用来引爆主装药的小型起爆器材。采用不同延期时间的雷管，可以让各炮孔按设计顺序起爆。",
+    "defEn": "A small initiating device used to set off an explosive charge, either directly or through a booster. Detonators with different delays let holes fire in a planned order.",
+    "defZh": "用来直接或经起爆药包（助爆剂）引爆炸药的小型起爆器材。采用不同延期时间的雷管，可以让各炮孔按设计顺序起爆。",
     "en": "Detonator",
     "id": "detonator",
     "zh": "雷管"
@@ -1938,7 +1938,7 @@ window.GLOSSARY_TERMS = [
       "空孔"
     ],
     "category": "production",
-    "defEn": "A group of closely spaced parallel holes near the middle of a development face, some left empty, that fires first. It opens a void for the rest of the round to break into.",
+    "defEn": "A group of closely spaced parallel holes near the middle of a development face, where the charged holes fire first into uncharged empty holes. This opens a void for the rest of the round to break into.",
     "defZh": "布置在掘进工作面中部的一组密集平行孔，其中部分为不装药的空孔。这组炮孔最先起爆，为后续炮孔的岩石破碎提供空间。",
     "en": "Burn Cut",
     "id": "burn-cut",
@@ -1986,7 +1986,7 @@ window.GLOSSARY_TERMS = [
       "岩石破碎"
     ],
     "category": "production",
-    "defEn": "The size range of the broken rock after a blast. It affects how easily the rock can be loaded, hauled, and crushed.",
+    "defEn": "The size distribution of the broken rock after a blast. It affects how easily the rock can be loaded, hauled, and crushed.",
     "defZh": "爆破后矿岩块体的大小及其分布情况，直接影响装载、运输和破碎的效率。",
     "en": "Fragmentation",
     "id": "fragmentation",
@@ -2035,8 +2035,8 @@ window.GLOSSARY_TERMS = [
       "爆后等待时间"
     ],
     "category": "production",
-    "defEn": "The wait after a blast or a significant seismic event before people may go back into an area, so that fumes can clear and the ground can be checked. The site must confirm that conditions are safe first.",
-    "defZh": "爆破或较强采矿诱发地震（矿震）事件后，到人员获准返回作业区之前的等待时间，用于排除炮烟并检查围岩。返回之前，现场必须先确认条件安全。",
+    "defEn": "The wait after a blast or a significant seismic event before people may go back into an area, allowing fumes to clear and the rock mass or seismic activity to settle. The site must check and confirm that conditions are safe before general re-entry.",
+    "defZh": "爆破或较强采矿诱发地震（矿震）事件后，到人员获准返回作业区之前的等待时间，用于排尽炮烟并让围岩及矿震活动趋于稳定。全面放行之前，现场必须检查确认条件安全。",
     "en": "Re-entry Time",
     "id": "re-entry-time",
     "zh": "返回时间"
@@ -2603,7 +2603,7 @@ window.GLOSSARY_TERMS = [
       "矿石浆体"
     ],
     "category": "processing",
-    "defEn": "A mixture of finely ground ore and water that can be pumped and stirred through the processing plant.",
+    "defEn": "A mixture of finely ground ore and water that can be pumped and agitated as it moves through the processing plant.",
     "defZh": "磨细的矿石与水混合而成的浆体，可以在选矿厂内用泵输送和搅拌。",
     "en": "Slurry",
     "id": "slurry",
@@ -2685,7 +2685,7 @@ window.GLOSSARY_TERMS = [
       "碳浸法"
     ],
     "category": "processing",
-    "defEn": "A gold process in which leaching and adsorption onto activated carbon take place in the same tanks.",
+    "defEn": "A gold-recovery process in which leaching and adsorption onto activated carbon take place in the same tanks.",
     "defZh": "一种提金工艺，金的浸出与活性炭吸附在同一组槽内同时进行。",
     "en": "Carbon-in-Leach",
     "id": "carbon-in-leach",
@@ -2702,7 +2702,7 @@ window.GLOSSARY_TERMS = [
       "碳浆法"
     ],
     "category": "processing",
-    "defEn": "A gold process in which the gold is leached first and then adsorbed onto activated carbon in a separate set of tanks.",
+    "defEn": "A gold-recovery process in which the gold is leached first and then adsorbed onto activated carbon in a separate set of tanks.",
     "defZh": "一种提金工艺，先浸出金，再在另一组槽内用活性炭吸附已溶解的金。",
     "en": "Carbon-in-Pulp",
     "id": "carbon-in-pulp",
@@ -2854,7 +2854,7 @@ window.GLOSSARY_TERMS = [
       "入厂品位"
     ],
     "category": "processing",
-    "defEn": "The grade of the ore as it enters the processing plant. It reflects any dilution and blending that happened after mining.",
+    "defEn": "The grade of the ore as it enters the processing plant. It reflects dilution during mining and any blending before processing.",
     "defZh": "矿石进入选矿厂时的品位，其中已包含开采贫化和配矿的影响。",
     "en": "Head Grade",
     "id": "head-grade",
@@ -2887,8 +2887,8 @@ window.GLOSSARY_TERMS = [
       "尾矿池"
     ],
     "category": "processing",
-    "defEn": "The engineered area where tailings are stored, including the embankments, drainage, and monitoring that keep them contained.",
-    "defZh": "用于堆存尾矿的工程设施，包括保证尾矿不外泄的坝体、排水和监测系统。",
+    "defEn": "The engineered facility where tailings are stored, including the embankments and drainage systems that keep them contained, along with monitoring systems.",
+    "defZh": "用于堆存尾矿的工程设施，包括拦挡尾矿的坝体和排水系统，以及监测系统。",
     "en": "Tailings Storage Facility",
     "id": "tailings-storage-facility",
     "zh": "尾矿库"
@@ -3086,8 +3086,8 @@ window.GLOSSARY_TERMS = [
       "高温作业"
     ],
     "category": "underground",
-    "defEn": "The load on the body when it cannot shed heat fast enough in hot, humid work. Deep or poorly ventilated underground areas raise the risk.",
-    "defZh": "在高温高湿环境中作业时，人体散热不及而承受的生理热负荷。深部或通风不良的井下区域风险更高。",
+    "defEn": "The load on the body when it cannot shed heat fast enough while working in hot or humid conditions. Deep or poorly ventilated underground areas raise the risk.",
+    "defZh": "在高温或高湿环境中作业时，人体散热不及而承受的生理热负荷。深部或通风不良的井下区域风险更高。",
     "en": "Heat Stress",
     "id": "heat-stress",
     "zh": "热应激"
@@ -3139,8 +3139,8 @@ window.GLOSSARY_TERMS = [
       "停电挂牌"
     ],
     "category": "production",
-    "defEn": "Cutting off and locking out every energy source, such as electricity, hydraulic pressure, or moving parts, before anyone works on equipment.",
-    "defZh": "在检修设备之前，切断并锁定所有能量来源（如电力、液压和运动部件）的安全措施。",
+    "defEn": "Disconnecting, locking out, and verifying the isolation of every energy source — including electricity, hydraulic pressure, and stored mechanical energy — before anyone works on equipment.",
+    "defZh": "在检修设备之前，切断、锁定并验证隔离所有能量来源（如电力、液压和蓄积的机械能），释放残余能量的安全措施。",
     "en": "Isolation",
     "id": "isolation",
     "zh": "能量隔离"
@@ -3156,7 +3156,7 @@ window.GLOSSARY_TERMS = [
       "氧气自救器"
     ],
     "category": "underground",
-    "defEn": "A small breathing device carried underground that supplies its own oxygen for a limited time, so the wearer can reach a refuge or safe area through smoke or bad air.",
+    "defEn": "A small breathing device carried underground that supplies its own oxygen for a limited time, so the wearer can reach a refuge or safe area through smoke, toxic gases, or oxygen-deficient air.",
     "defZh": "井下人员随身携带的小型呼吸装置，能在有限时间内自行供氧，帮助佩戴者穿过烟雾或有害气体，到达避难硐室或安全区域。",
     "en": "Self-Contained Self-Rescuer",
     "id": "self-rescuer",
@@ -3212,7 +3212,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "磨矿细度",
     "category": "processing",
-    "defEn": "How finely ore is ground before metal recovery, commonly expressed as P80 — the particle size through which 80% of the ground material passes. The target grind size is site-specific and balances mineral liberation against grinding energy and throughput.",
+    "defEn": "How finely ore is ground before metal recovery, commonly expressed as P80 — the sieve size through which 80% of the ground material passes. The target grind size is site-specific and balances mineral liberation against grinding energy and throughput.",
     "defZh": "矿石在进入选别回收前被磨细的程度，常用 P80（即 80% 物料能够通过的筛孔尺寸）表示。目标磨矿细度因矿石性质和矿山条件而异，需在矿物单体解离与磨矿能耗、处理量之间权衡。"
   },
   {
@@ -3262,7 +3262,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "尾矿干滩",
     "category": "processing",
-    "defEn": "The gently sloping surface of deposited tailings extending from a tailings dam crest down toward the decant pond. Keeping an adequate beach helps push stored water away from the embankment wall, with minimum beach requirements set by the site's TSF design.",
+    "defEn": "The gently sloping surface of deposited tailings extending from a tailings dam crest down towards the decant pond. Keeping an adequate beach helps keep stored water away from the embankment wall, with minimum beach requirements set by the site's tailings storage facility (TSF) design.",
     "defZh": "从尾矿坝坝顶向库内澄清水区平缓延伸的尾矿沉积面。保持足够的干滩有助于使库内积水远离坝体，具体干滩长度要求由各尾矿库的工程设计确定。"
   },
   {
@@ -3316,7 +3316,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "非产酸岩石",
     "category": "geology",
-    "defEn": "Rock or mine waste tested and classified as unlikely to generate acid when exposed to air and water, often used for constructing covers, encapsulating PAF waste, or general landform work. Classification criteria depend on site geochemical testing.",
+    "defEn": "Rock or mine waste tested and classified as unlikely to generate acid when exposed to air and water, often used for constructing covers, encapsulating potentially acid-forming (PAF) waste, or general landform work. Classification criteria depend on site geochemical testing.",
     "defZh": "经地球化学试验判定在暴露于空气和水后不易产酸的岩石或矿山废料，常用于构筑覆盖层、包裹潜在产酸废石（PAF）或一般排土场整形。具体分类依据取决于现场地球化学测试方案与评价要求。"
   },
   {
@@ -3365,7 +3365,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "矿坑湖",
     "category": "openpit",
-    "defEn": "A body of water that forms in an open pit after mining and dewatering stop and groundwater inflow and rainfall gradually fill the void. Its final water level, wall stability, and water quality are site-specific and assessed as part of mine closure planning.",
+    "defEn": "A body of water that forms in an open pit after mining and dewatering stop, as groundwater inflow and rainfall gradually fill the void. Its final water level, wall stability, and water quality are site-specific and assessed as part of mine closure planning.",
     "defZh": "露天采矿和疏干排水停止后，地下水涌入与大气降水逐渐汇集在采坑内形成的水体。其最终水位、边坡稳定性及水质具有显著的场地差异性，需在矿山闭坑规划中专门评估。"
   },
   {
@@ -3381,7 +3381,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "水平衡",
     "category": "geology",
-    "defEn": "An accounting of all water entering, stored on, reused within, lost from (such as through evaporation or seepage), and leaving a mine site over time. Sites use water balance models to plan water supply, stormwater storage, and environmental compliance.",
+    "defEn": "An accounting of all water entering, stored on, reused within, and leaving a mine site over time, including losses such as evaporation and seepage. Sites use water balance models to plan water supply, stormwater storage, and environmental compliance.",
     "defZh": "对一定时期内进入矿区、在矿区储存和循环利用、因蒸发或渗漏损失以及外排的全部水量进行系统核算的方法。矿山借助水平衡模型统筹供水保障、雨水调蓄与环保合规管理。"
   },
   {
@@ -3414,7 +3414,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "抑尘",
     "category": "production",
-    "defEn": "Operational and environmental measures used to stop dust from becoming airborne on haul roads, stockpiles, crushers, and underground headings — such as water carts, sprays, road binders, and enclosures. Specific methods depend on local climate, material type, and site conditions.",
+    "defEn": "Operational and environmental measures used to reduce or control airborne dust around haul roads, stockpiles, crushers, and underground headings — such as water carts, sprays, road binders, and enclosures. Specific methods depend on local climate, material type, and site conditions.",
     "defZh": "在运输道路、矿堆、破碎站及井下工作面采取的防止粉尘扬起的作业与环保措施，如洒水车洒水、喷雾、道路抑尘剂和密闭罩等。具体做法因气候、物料性质和现场条件而异。"
   },
   {
@@ -3492,7 +3492,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "受限空间",
     "category": "production",
-    "defEn": "An enclosed or partially enclosed space not designed for continuous occupancy — such as a tank, chute, bin, or sump — where limited openings, poor air quality, toxic gases, or engulfment pose serious hazards. Entry requires dedicated permits, gas testing, and site-approved rescue controls.",
+    "defEn": "An enclosed or partially enclosed space not designed for continuous occupancy — such as a tank, chute, bin, or sump — where limited entry and exit, oxygen deficiency, toxic gases, or engulfment pose serious hazards. Entry requires dedicated permits, gas testing, and site-approved rescue controls.",
     "defZh": "封闭或半封闭、并非为人员长期居留设计的空间（如储罐、溜槽、矿仓或水池），常因出入口受限、缺氧、有毒有害气体或物料掩埋而存在严重风险。进入前须按现场规程办理许可、检测气体并落实应急救援措施。"
   },
   {
@@ -3643,7 +3643,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "集水坑",
     "category": "geology",
-    "defEn": "An excavated low point at the bottom of an open pit or underground level where groundwater, stormwater, and mine drainage gather so pumps can lift it out of active workings. Sump capacity and pumping arrangements depend on site inflow and storm conditions.",
+    "defEn": "An excavated low point at the bottom of an open pit or underground level where groundwater, stormwater, and mine drainage gather so pumps can lift the water out of active workings. Sump capacity and pumping arrangements depend on site inflow and storm conditions.",
     "defZh": "在露天坑底或井下中段低洼处开挖的汇水空间（地下矿山亦常称水仓），用于汇集地下水、雨水及生产排水，再由水泵抽排至地表或上一级排水站。其容积与泵排配置取决于矿山涌水与暴雨条件。"
   },
   {
@@ -3660,7 +3660,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "疏干井",
     "category": "geology",
-    "defEn": "A drilled well fitted with a pump, installed around or inside an open pit or underground mine to lower groundwater levels ahead of mining. Bore depth, spacing, and pumping rates are site-specific and depend on local hydrogeology.",
+    "defEn": "A drilled well fitted with a pump, installed around or inside an open pit — or near an underground mine — to lower groundwater levels ahead of mining. Bore depth, spacing, and pumping rates are site-specific and depend on local hydrogeology.",
     "defZh": "布置在露天坑周边、坑内或地下矿山附近的钻井，井内安装抽水泵，用于在开采前预先降低地下水位。井深、井距和抽水量均取决于具体矿区的水文地质条件。"
   },
   {
