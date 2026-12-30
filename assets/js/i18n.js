@@ -109,6 +109,7 @@ window.I18N = {
     "ep01.meta": "6.5 min · English · Stope Geometry",
     "ep01.title": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "ep01.desc": "A practical walkthrough of how open stope wall geometry is quantified — comparing traditional Hydraulic Radius (Area / Perimeter) with the local abutment-based Effective Radius Factor (ERF) for irregular excavations.",
+    "ep01.articleCta": "Read Guide: What is HR? →",
 
     "ep02.badge": "EP 02",
     "ep02.status": "Coming in 2027",
@@ -387,6 +388,7 @@ window.I18N = {
     "ep01.meta": "6.5 分钟 · 英文 · 采场几何",
     "ep01.title": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "ep01.desc": "通俗梳理空场采场壁面几何的量化方法：对比传统水力半径 HR（面积/周长）与面向不规则采场的有效半径系数 ERF。",
+    "ep01.articleCta": "阅读指南：什么是水力半径 →",
 
     "ep02.badge": "第 02 集",
     "ep02.status": "2027 年上线",

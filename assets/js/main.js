@@ -517,6 +517,14 @@
       linksRow.appendChild(ytBtn);
       linksRow.appendChild(liBtn);
 
+      var articleBtn = null;
+      if (ep.articleUrl) {
+        articleBtn = document.createElement("a");
+        articleBtn.className = "btn btn-secondary btn-sm";
+        articleBtn.href = ep.articleUrl;
+        linksRow.appendChild(articleBtn);
+      }
+
       body.appendChild(meta);
       body.appendChild(titleEl);
       body.appendChild(summaryEl);
@@ -539,7 +547,8 @@
         titleEl: titleEl,
         summaryEl: summaryEl,
         ytBtn: ytBtn,
-        liBtn: liBtn
+        liBtn: liBtn,
+        articleBtn: articleBtn
       });
     }
 
@@ -602,6 +611,13 @@
         liSoonCustom || dict["btn.linkedinSoon"] || "LinkedIn · Launching 7 Jan 2027",
         "coming-soon"
       );
+
+      if (ref.articleBtn) {
+        ref.articleBtn.textContent =
+          pickLocalized(ep.articleLabel, lang) ||
+          dict["ep01.articleCta"] ||
+          "Read Guide →";
+      }
     }
 
     // Automatically advance EP 03+ badge if additional episodes are added to SITE_CONFIG.episodes
@@ -840,6 +856,9 @@
       var t = filtered[i];
       var card = document.createElement("article");
       card.className = "term-card";
+      if (t.id) {
+        card.id = "term-" + t.id;
+      }
 
       var top = document.createElement("div");
       top.className = "term-top";
@@ -1661,6 +1680,46 @@
     }
   }
 
+  function highlightGlossaryHash(shouldScroll) {
+    var grid = document.getElementById("glossary-grid");
+    if (!grid) return;
+
+    var prev = grid.querySelectorAll(".term-card.is-target-term");
+    for (var i = 0; i < prev.length; i++) {
+      prev[i].classList.remove("is-target-term");
+    }
+
+    var hash = window.location.hash;
+    if (hash && hash.indexOf("#term-") === 0) {
+      var targetEl = document.getElementById(hash.slice(1));
+      if (targetEl && grid.contains(targetEl)) {
+        targetEl.classList.add("is-target-term");
+        if (shouldScroll && typeof targetEl.scrollIntoView === "function") {
+          targetEl.scrollIntoView({ behavior: "auto", block: "center" });
+        }
+      }
+    }
+  }
+
+  function initGlossaryDeepLink() {
+    var grid = document.getElementById("glossary-grid");
+    if (!grid) return;
+
+    var params = new URLSearchParams(window.location.search);
+    var qParam = params.get("q");
+    if (qParam) {
+      var input = document.getElementById("glossary-search");
+      glossaryState.query = qParam;
+      if (input) input.value = qParam;
+      renderGlossary();
+    }
+
+    highlightGlossaryHash(true);
+    window.addEventListener("hashchange", function () {
+      highlightGlossaryHash(true);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var initialLang = resolveInitialLang();
     initEpisodes(initialLang);
@@ -1670,5 +1729,6 @@
     initGlossaryControls();
     initShortsScheduleControls();
     applyLanguage(initialLang);
+    initGlossaryDeepLink();
   });
 })();

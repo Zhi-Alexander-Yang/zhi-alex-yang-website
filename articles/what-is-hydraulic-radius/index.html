@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is Hydraulic Radius (HR) in Underground Mining? Formula, Example &amp; ERF | Zhi (Alex) Yang</title>
+  <meta name="description" content="Learn what Hydraulic Radius (HR) means in underground open stope mining: HR = L×W/[2(L+W)], a complete 30×20 m worked example (HR = 6.0 m), why shape affects stope stability, ERF, common misconceptions, and FAQ.">
+  <meta name="author" content="Zhi (Alex) Yang">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0E1012">
+  <link rel="canonical" href="https://zhialexyang.com/articles/what-is-hydraulic-radius/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Zhi (Alex) Yang">
+  <meta property="og:url" content="https://zhialexyang.com/articles/what-is-hydraulic-radius/">
+  <meta property="og:title" content="What is Hydraulic Radius (HR) in Underground Mining? Formula, Example &amp; ERF | Zhi (Alex) Yang">
+  <meta property="og:description" content="Learn what Hydraulic Radius (HR) means in underground open stope mining: HR = L×W/[2(L+W)], a complete 30×20 m worked example (HR = 6.0 m), why shape affects stope stability, ERF, common misconceptions, and FAQ.">
+  <meta property="og:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="article:author" content="Zhi (Alex) Yang">
+  <meta property="article:published_time" content="2026-12-30">
+  <meta property="article:modified_time" content="2026-12-30">
+  <meta property="article:section" content="Geotechnical Engineering">
+  <meta property="article:tag" content="Hydraulic Radius">
+  <meta property="article:tag" content="Effective Radius Factor">
+  <meta property="article:tag" content="Open Stope Stability">
+  <meta property="article:tag" content="Underground Mining">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://zhialexyang.com/articles/what-is-hydraulic-radius/">
+  <meta name="twitter:title" content="What is Hydraulic Radius (HR) in Underground Mining? Formula, Example &amp; ERF | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Textbook guide to Hydraulic Radius (HR = L×W/[2(L+W)]), 30×20 m worked example (HR = 6.0 m), stope shape &amp; stability, ERF, misconceptions, and FAQ.">
+  <meta name="twitter:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://zhialexyang.com/articles/what-is-hydraulic-radius/#article",
+          "headline": "What is Hydraulic Radius (HR) in Underground Mining? Formula, Example & ERF",
+          "alternativeHeadline": "什么是水力半径（HR）？地下采矿公式、30×20 m 算例与 ERF 详解",
+          "description": "A textbook-grounded guide to Hydraulic Radius (HR = L×W/[2(L+W)]) in underground open stope mining, featuring a 30×20 m worked example (HR = 6.0 m), why shape affects stope stability, Effective Radius Factor (ERF), common misconceptions, and FAQs.",
+          "url": "https://zhialexyang.com/articles/what-is-hydraulic-radius/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://zhialexyang.com/articles/what-is-hydraulic-radius/"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://zhialexyang.com/assets/images/og-cover.png",
+            "width": 1200,
+            "height": 630
+          },
+          "inLanguage": ["en-AU", "zh-Hans"],
+          "datePublished": "2026-12-30",
+          "dateModified": "2026-12-30",
+          "articleSection": "Underground Mining & Geotechnical Engineering",
+          "keywords": [
+            "Hydraulic Radius",
+            "HR mining formula",
+            "Effective Radius Factor",
+            "ERF",
+            "Radius Factor",
+            "open stope stability",
+            "Mathews Potvin stability graph",
+            "stope geometry",
+            "水力半径",
+            "有效半径系数"
+          ],
+          "author": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang",
+            "alternateName": "杨志",
+            "jobTitle": "Senior Geotechnical Engineer",
+            "url": "https://zhialexyang.com/about.html"
+          },
+          "publisher": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang"
+          },
+          "isPartOf": {
+            "@id": "https://zhialexyang.com/#website"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://zhialexyang.com/articles/what-is-hydraulic-radius/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zhialexyang.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Mining Terms Series",
+              "item": "https://zhialexyang.com/mining-terms.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "What is Hydraulic Radius (HR)?",
+              "item": "https://zhialexyang.com/articles/what-is-hydraulic-radius/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://zhialexyang.com/articles/what-is-hydraulic-radius/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What are the units of Hydraulic Radius in underground mining?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Hydraulic Radius is measured in metres (m) because it equals exposed surface area (m²) divided by boundary perimeter (m). It acts as a characteristic length scale of abutment proximity rather than a literal circular radius."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the maximum Hydraulic Radius for a fixed stope height (or short span) W?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For a rectangular exposed surface with a fixed shorter dimension W, Hydraulic Radius mathematically approaches W / 2 as the longer span L grows toward infinity. For example, if W = 20 m, HR can never exceed 10.0 m regardless of how long the stope extends along strike."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should Effective Radius Factor (ERF) be used instead of Hydraulic Radius (HR)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use ERF whenever an exposed stope face deviates significantly from a simple four-sided supported rectangle — for instance, L-shaped or stepped walls, cutouts, faces with internal rib or island pillars, or excavations where one boundary is partially unconfined."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should HR be calculated separately for the hangingwall, footwall, and stope back?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Every exposed planar surface of an open stope (hangingwall, footwall, back/crown, and endwalls) has its own dimensions, dip angle, stress state, and gravity factor (C), so each wall is evaluated with its own HR paired against its own Modified Stability Number (N′)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there a single universal safe Hydraulic Radius limit for all open stopes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. There is no universal safe HR threshold across underground mines. Acceptable spans depend on rock mass quality, persistent geological structures, in-situ and mining-induced stress, wall dip, blasting practice, exposure duration, and ground support strategy, and must always be determined through qualified, site-specific geotechnical engineering."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-title-key="meta.title.articleHr" data-desc-key="meta.desc.articleHr">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home" data-i18n-aria="a11y.brandHome">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation" data-i18n-aria="a11y.primaryNav">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link is-active" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+          <a class="nav-link" href="../../calculators/" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation" data-i18n-aria="a11y.mobileNav">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link is-active" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+      <a class="mobile-nav-link" href="../../calculators/" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Article Hero Intro -->
+    <section class="page-intro article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria="artHr.bc.aria">
+          <ol class="breadcrumb-list">
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link" href="../../index.html" data-i18n="artHr.bc.home">Home</a>
+              <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            </li>
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link" href="../../mining-terms.html" data-i18n="artHr.bc.series">Mining Terms Series</a>
+              <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            </li>
+            <li class="breadcrumb-item">
+              <span class="breadcrumb-current" aria-current="page" data-i18n="artHr.bc.current">What is Hydraulic Radius?</span>
+            </li>
+          </ol>
+        </nav>
+
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="artHr.hero.kicker">Technical Guide · Companion to Episode 01</div>
+          <h1 class="page-title" data-i18n="artHr.hero.title">What is Hydraulic Radius (HR) in Underground Mining?</h1>
+          <p class="page-lead" data-i18n="artHr.hero.lead">
+            A textbook-grounded guide to how geotechnical engineers quantify open stope wall geometry — covering the Hydraulic Radius formula, a step-by-step 30 × 20 m worked example, why excavation shape controls stability, Effective Radius Factor (ERF), common pitfalls, and FAQs.
+          </p>
+        </div>
+
+        <div class="article-meta-bar">
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artHr.meta.authorLabel">Author</span>
+            <span class="article-meta-val" data-i18n="artHr.meta.authorVal">Zhi (Alex) Yang · Senior Geotechnical Engineer</span>
+          </div>
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artHr.meta.updatedLabel">Published</span>
+            <time class="article-meta-val" datetime="2026-12-30" data-i18n="artHr.meta.updatedVal">December 2026</time>
+          </div>
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artHr.meta.readLabel">Reading Time</span>
+            <span class="article-meta-val" data-i18n="artHr.meta.readVal">~8 min read</span>
+          </div>
+          <a class="article-meta-badge" href="#episode-01" data-i18n="artHr.meta.companion">EP 01 · HR &amp; ERF</a>
+        </div>
+
+        <!-- Prominent Schematic / Not-for-Design Disclaimer -->
+        <div class="article-disclaimer" role="note" aria-label="Educational disclaimer">
+          <svg class="article-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+          </svg>
+          <p class="article-disclaimer-text" data-i18n="artHr.disclaimer">
+            Schematic educational guide only — all diagrams and worked examples are schematic (not to scale) and drawn strictly from public geotechnical textbooks and literature. Not for site-specific engineering design.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Article Layout (Prose + Sticky Sidebar) -->
+    <section class="section article-body-section">
+      <div class="container">
+        <!-- Mobile / Tablet Collapsible TOC -->
+        <details class="mobile-toc">
+          <summary class="mobile-toc-summary">
+            <span data-i18n="artHr.toc.mobileLabel">Jump to section</span>
+            <span class="mobile-toc-chevron" aria-hidden="true">→</span>
+          </summary>
+          <div class="mobile-toc-body">
+            <ol class="toc-list">
+              <li><a class="toc-link" href="#definition"><span class="toc-num">01</span><span data-i18n="artHr.toc.01">Definition &amp; Formula</span></a></li>
+              <li><a class="toc-link" href="#worked-example"><span class="toc-num">02</span><span data-i18n="artHr.toc.02">Worked Example (30 × 20 m)</span></a></li>
+              <li><a class="toc-link" href="#why-shape-matters"><span class="toc-num">03</span><span data-i18n="artHr.toc.03">Why Shape Matters</span></a></li>
+              <li><a class="toc-link" href="#erf"><span class="toc-num">04</span><span data-i18n="artHr.toc.04">Effective Radius Factor (ERF)</span></a></li>
+              <li><a class="toc-link" href="#misconceptions"><span class="toc-num">05</span><span data-i18n="artHr.toc.05">Common Misconceptions</span></a></li>
+              <li><a class="toc-link" href="#faq"><span class="toc-num">06</span><span data-i18n="artHr.toc.06">Frequently Asked Questions</span></a></li>
+              <li><a class="toc-link" href="#episode-01"><span class="toc-num">07</span><span data-i18n="artHr.toc.07">Episode 01 &amp; References</span></a></li>
+            </ol>
+          </div>
+        </details>
+
+        <div class="article-layout">
+          <!-- Left / Main Monograph Prose Column -->
+          <article class="article-main">
+            <!-- Section 01: Definition & Formula -->
+            <section id="definition" class="article-section" aria-labelledby="h-definition">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artHr.s1.kicker">Section 01 · Definition &amp; Formula</div>
+                <h2 id="h-definition" class="article-h2" data-i18n="artHr.s1.title">What is Hydraulic Radius (HR)?</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artHr.s1.p1">
+                In underground hard-rock mining, <strong><a href="../../mining-terms.html#term-hr">Hydraulic Radius (HR)</a></strong> — also called the <strong>Shape Factor (S)</strong> in the classic Mathews (1981) and Potvin (1988) Stability Graph literature — is a geometric parameter that expresses both the <em>size</em> and the <em>aspect ratio</em> of a single exposed excavation surface in one number.
+              </p>
+
+              <p class="article-p" data-i18n-html="artHr.s1.p2">
+                Whether you are looking at an open <a href="../../mining-terms.html#term-stope">stope</a> <a href="../../mining-terms.html#term-hangingwall">hangingwall</a>, <a href="../../mining-terms.html#term-footwall">footwall</a>, crown/back, or endwall, Hydraulic Radius is defined simply as the <strong>exposed surface area divided by its supported boundary perimeter</strong>. Because area is in square metres (m²) and perimeter is in metres (m), HR carries units of <strong>metres (m)</strong>.
+              </p>
+
+              <!-- Formula Box -->
+              <div class="formula-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s1.eqHeader">Hydraulic Radius — Core Equations</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s1.eqBadge">UNITS: METRES (m)</span>
+                  </span>
+                </div>
+                <div class="formula-card-body">
+                  <div class="formula-equation-grid">
+                    <div class="formula-tile">
+                      <span class="formula-tile-label" data-i18n="artHr.s1.eqGeneralLabel">General Planar Surface</span>
+                      <div class="formula-math">HR = A / P</div>
+                    </div>
+                    <div class="formula-tile is-primary">
+                      <span class="formula-tile-label" data-i18n="artHr.s1.eqRectLabel">Rectangular Exposed Face</span>
+                      <div class="formula-math">HR = L × W / [2(L + W)]</div>
+                    </div>
+                  </div>
+                  <dl class="formula-vars">
+                    <div class="formula-var-row">
+                      <dt>A</dt>
+                      <dd data-i18n="artHr.s1.varA">Area of the single exposed planar stope face (m²)</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>P</dt>
+                      <dd data-i18n="artHr.s1.varP">Supported boundary perimeter surrounding that face (m)</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>L</dt>
+                      <dd data-i18n="artHr.s1.varL">Length (strike span) of a rectangular exposed surface (m)</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>W</dt>
+                      <dd data-i18n="artHr.s1.varW">Width or height (dip height / sublevel span) of the face (m)</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <p class="article-p" data-i18n-html="artHr.s1.p3">
+                For a rectangular exposed stope wall with length (strike span) <code>L</code> and width or height <code>W</code> bounded on all four sides by solid abutments, substituting <code>A = L × W</code> and <code>P = 2(L + W)</code> produces the standard textbook formula <code>HR = L × W / [2(L + W)]</code>. Rearranging the same expression as <code>HR = (W / 2) / (1 + W / L)</code> immediately reveals an essential geometric property: whenever <code>W</code> is fixed and <code>L</code> is stretched indefinitely, HR asymptotically approaches <strong>W / 2</strong>.
+              </p>
+            </section>
+
+            <!-- Section 02: Worked Example (30 x 20 m -> HR 6.0 m) -->
+            <section id="worked-example" class="article-section" aria-labelledby="h-worked-example">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artHr.s2.kicker">Section 02 · Worked Example</div>
+                <h2 id="h-worked-example" class="article-h2" data-i18n="artHr.s2.title">Step-by-Step Calculation: 30 m × 20 m Stope Wall</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artHr.s2.p1">
+                Consider a schematic, regular rectangular open-stope hangingwall with a strike length of <strong>L = 30 m</strong> and an exposed wall height of <strong>W = 20 m</strong>, continuously supported along all four edges by surrounding rock abutments (such as unmined rock or adjacent <a href="../../mining-terms.html#term-rib-pillar">rib</a> and <a href="../../mining-terms.html#term-crown-pillar">crown pillars</a>).
+              </p>
+
+              <!-- Figure 01: Inline Engineering Schematic SVG (30 x 20 m) -->
+              <figure class="figure-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s2.figHeader">Figure 01 · Worked Example Geometry (30 × 20 m)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s2.figScale">SCHEMATIC — NOT TO SCALE</span>
+                  </span>
+                </div>
+                <div class="figure-stage">
+                  <svg class="figure-svg" viewBox="0 0 760 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig1-svg-title">
+                    <title id="fig1-svg-title">Schematic (not to scale) of a 30 m by 20 m rectangular exposed stope face showing Area 600 m², Perimeter 100 m, and Hydraulic Radius HR = 6.0 m</title>
+                    <defs>
+                      <pattern id="grid-art-1" width="32" height="32" patternUnits="userSpaceOnUse">
+                        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D222C" stroke-width="1"/>
+                      </pattern>
+                      <pattern id="hatch-abut" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+                        <line x1="0" y1="0" x2="0" y2="10" stroke="#2D3545" stroke-width="1.4"/>
+                      </pattern>
+                    </defs>
+
+                    <rect width="760" height="390" fill="#0E1116"/>
+                    <rect width="760" height="390" fill="url(#grid-art-1)"/>
+                    <rect x="14" y="14" width="732" height="362" fill="none" stroke="#252B35" stroke-width="1.2"/>
+
+                    <!-- Top Blueprint Label -->
+                    <text x="34" y="42" fill="#949EAD" font-family="Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" data-i18n="artHr.s2.svgTopLabel">EXPOSED RECTANGULAR STOPE WALL · SUPPORTED ON 4 ABUTMENTS</text>
+
+                    <!-- Surrounding Host Rock / Abutment Hatch Frame -->
+                    <rect x="142" y="64" width="446" height="236" rx="3" fill="url(#hatch-abut)" stroke="#374050" stroke-width="1" stroke-dasharray="5,4"/>
+                    <text x="365" y="83" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="11" letter-spacing="0.6" data-i18n="artHr.s2.svgAbutTop">ABUTMENT / PILLAR BOUNDARY</text>
+
+                    <!-- Exposed Rectangular Face (360 x 180 scaled conceptually for 30 x 20) -->
+                    <rect x="185" y="96" width="360" height="172" fill="#14171C" stroke="#E8A317" stroke-width="2.4"/>
+
+                    <!-- Corner Abutment Markers -->
+                    <circle cx="185" cy="96" r="3.5" fill="#E8A317"/>
+                    <circle cx="545" cy="96" r="3.5" fill="#E8A317"/>
+                    <circle cx="185" cy="268" r="3.5" fill="#E8A317"/>
+                    <circle cx="545" cy="268" r="3.5" fill="#E8A317"/>
+
+                    <!-- Subtle Center Axes -->
+                    <line x1="185" y1="182" x2="545" y2="182" stroke="#252B35" stroke-width="1" stroke-dasharray="4,4"/>
+                    <line x1="365" y1="96" x2="365" y2="268" stroke="#252B35" stroke-width="1" stroke-dasharray="4,4"/>
+
+                    <!-- Center Result Box -->
+                    <rect x="200" y="138" width="330" height="86" rx="4" fill="#0E1012" fill-opacity="0.92" stroke="#E8A317" stroke-opacity="0.45"/>
+                    <text x="365" y="173" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="19" font-weight="700" data-i18n="artHr.s2.svgCenterEq">HR = 600 / 100 = 6.0 m</text>
+                    <text x="365" y="203" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="11.5" data-i18n="artHr.s2.svgCenterSub">Area A = 600 m²  ·  Perimeter P = 100 m</text>
+
+                    <!-- Left & Right Abutment Labels -->
+                    <text x="163" y="182" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.5" transform="rotate(-90 163 182)" data-i18n="artHr.s2.svgAbutLeft">ABUTMENT</text>
+                    <text x="567" y="182" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.5" transform="rotate(90 567 182)" data-i18n="artHr.s2.svgAbutRight">ABUTMENT</text>
+
+                    <!-- Bottom Dimension Line: L = 30 m -->
+                    <line x1="185" y1="318" x2="545" y2="318" stroke="#B4BCC9" stroke-width="1.6"/>
+                    <line x1="185" y1="310" x2="185" y2="326" stroke="#B4BCC9" stroke-width="1.6"/>
+                    <line x1="545" y1="310" x2="545" y2="326" stroke="#B4BCC9" stroke-width="1.6"/>
+                    <rect x="295" y="305" width="140" height="24" rx="3" fill="#0E1116"/>
+                    <text x="365" y="322" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="13.5" font-weight="700" data-i18n="artHr.s2.svgSpanL">Length L = 30 m</text>
+
+                    <!-- Right Dimension Line: W = 20 m -->
+                    <line x1="616" y1="96" x2="616" y2="268" stroke="#B4BCC9" stroke-width="1.6"/>
+                    <line x1="608" y1="96" x2="624" y2="96" stroke="#B4BCC9" stroke-width="1.6"/>
+                    <line x1="608" y1="268" x2="624" y2="268" stroke="#B4BCC9" stroke-width="1.6"/>
+                    <text x="634" y="186" fill="#F2F4F7" font-family="Consolas, monospace" font-size="13.5" font-weight="700" data-i18n="artHr.s2.svgSpanW">W = 20 m</text>
+
+                    <!-- Footer Strip -->
+                    <text x="380" y="362" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="11" letter-spacing="0.6" data-i18n="artHr.s2.svgFooter">SCHEMATIC — NOT TO SCALE · EDUCATIONAL ILLUSTRATION ONLY</text>
+                  </svg>
+                </div>
+                <figcaption class="figure-caption" data-i18n="artHr.s2.figCap">
+                  Figure 1 (schematic, not to scale): A rectangular 30 m × 20 m exposed stope face bounded on all four edges by solid rock abutments yields Area A = 600 m², Perimeter P = 100 m, and Hydraulic Radius HR = 6.0 m.
+                </figcaption>
+              </figure>
+
+              <!-- Step-by-Step Worked Card -->
+              <div class="worked-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s2.workedHeader">Worked Calculation — 30 m × 20 m Rectangular Surface</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s2.workedBadge">HR = 6.0 m</span>
+                  </span>
+                </div>
+
+                <div class="worked-steps">
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artHr.s2.step1Tag">Step 1</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artHr.s2.step1Title">Compute exposed surface area (A)</h3>
+                      <p class="worked-step-eq" data-i18n-html="artHr.s2.step1Eq">A = L × W = 30 m × 20 m = <span class="eq-result">600 m²</span></p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artHr.s2.step2Tag">Step 2</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artHr.s2.step2Title">Compute supported perimeter (P)</h3>
+                      <p class="worked-step-eq" data-i18n-html="artHr.s2.step2Eq">P = 2(L + W) = 2 × (30 m + 20 m) = <span class="eq-result">100 m</span></p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artHr.s2.step3Tag">Step 3</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artHr.s2.step3Title">Divide area by perimeter to obtain HR</h3>
+                      <p class="worked-step-eq" data-i18n-html="artHr.s2.step3Eq">HR = L × W / [2(L + W)] = 600 m² / 100 m = <span class="eq-result">6.0 m</span></p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artHr.s2.step4Tag">Check</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artHr.s2.step4Title">Compare with the upper bound (W / 2) and center ERF</h3>
+                      <p class="worked-step-eq" data-i18n-html="artHr.s2.step4Eq">Aspect ratio L : W = 1.5 : 1 · Theoretical limit (W / 2) = 10.0 m · Center ERF (RF) = <span class="eq-result">6.53 m</span></p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="worked-summary-strip">
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artHr.s2.mArea">Area (A)</span>
+                    <span class="worked-metric-val">600 m²</span>
+                  </div>
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artHr.s2.mPerim">Perimeter (P)</span>
+                    <span class="worked-metric-val">100 m</span>
+                  </div>
+                  <div class="worked-metric is-gold">
+                    <span class="worked-metric-label" data-i18n="artHr.s2.mHr">Hydraulic Radius</span>
+                    <span class="worked-metric-val">6.0 m</span>
+                  </div>
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artHr.s2.mRf">Center ERF (RF)</span>
+                    <span class="worked-metric-val">6.53 m</span>
+                  </div>
+                </div>
+
+                <p class="worked-note" data-i18n-html="artHr.s2.workedNote">
+                  Notice that 6.0 m is neither the half-width (10 m) nor the half-length (15 m). It reflects the combined confinement of both the 30 m and 20 m spans. You can inspect this exact 30 × 20 m face interactively in the <a href="../../calculators/hr-erf/">HR / ERF Calculator</a>.
+                </p>
+              </div>
+
+              <!-- Interactive Companion Calculator Banner -->
+              <aside class="calc-cta-banner" aria-label="Interactive HR and ERF Calculator">
+                <div class="calc-cta-copy">
+                  <div class="calc-cta-kicker" data-i18n="artHr.s2.ctaKicker">Interactive Companion Tool</div>
+                  <h3 class="calc-cta-title" data-i18n="artHr.s2.ctaTitle">Explore this exact 30 × 20 m case live in the HR / ERF Calculator</h3>
+                  <p class="calc-cta-desc" data-i18n="artHr.s2.ctaDesc">
+                    The interactive calculator opens directly on the 30 × 20 m preset (HR = 6.00 m, Center RF = 6.53 m). Adjust L and W, drag the 5° ray-casting probe point, or toggle the ERF heatmap.
+                  </p>
+                </div>
+                <a class="btn btn-primary btn-sm" href="../../calculators/hr-erf/" data-i18n="artHr.s2.ctaBtn">Launch HR / ERF Calculator →</a>
+              </aside>
+            </section>
+
+            <!-- Section 03: Why Shape Matters for Stope Stability -->
+            <section id="why-shape-matters" class="article-section" aria-labelledby="h-shape">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artHr.s3.kicker">Section 03 · Geomechanics Intuition</div>
+                <h2 id="h-shape" class="article-h2" data-i18n="artHr.s3.title">Why Excavation Shape Matters for Stope Stability</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artHr.s3.p1">
+                Why do geotechnical engineers bother computing Area / Perimeter instead of just quoting the exposed wall area in square metres? The answer comes down to <strong>abutment confinement and stress arching</strong>.
+              </p>
+
+              <p class="article-p" data-i18n-html="artHr.s3.p2">
+                An exposed stope face does not float freely in space. Its perimeter sits clamped against surrounding solid rock — host rock walls, sill or <a href="../../mining-terms.html#term-crown-pillar">crown pillars</a>, and <a href="../../mining-terms.html#term-rib-pillar">rib pillars</a>. Near those boundaries, rock blocks benefit from lateral clamping stresses and arching across the shorter span. Near the middle of a wide, compact face, rock sits far away from every boundary, allowing stress relaxation, joint dilation, and gravity-driven slabbing or unravelling.
+              </p>
+
+              <h3 class="article-h3" data-i18n="artHr.s3.sub1">Same Exposed Area (600 m²), Very Different Geometric Exposure</h3>
+
+              <!-- Figure 02: Constant Area Shape Comparison SVG -->
+              <figure class="figure-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s3.figHeader">Figure 02 · Constant-Area Shape Comparison (A = 600 m²)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s3.figScale">SCHEMATIC — NOT TO SCALE</span>
+                  </span>
+                </div>
+                <div class="figure-stage">
+                  <svg class="figure-svg" viewBox="0 0 760 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig2-svg-title">
+                    <title id="fig2-svg-title">Schematic (not to scale) comparing three 600 square metre rectangular stope faces: 24.5 by 24.5 m (HR 6.12 m), 30 by 20 m (HR 6.00 m), and 60 by 10 m (HR 4.29 m)</title>
+                    <defs>
+                      <pattern id="grid-art-2" width="32" height="32" patternUnits="userSpaceOnUse">
+                        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D222C" stroke-width="1"/>
+                      </pattern>
+                    </defs>
+
+                    <rect width="760" height="330" fill="#0E1116"/>
+                    <rect width="760" height="330" fill="url(#grid-art-2)"/>
+                    <rect x="14" y="14" width="732" height="302" fill="none" stroke="#252B35" stroke-width="1.2"/>
+
+                    <text x="34" y="42" fill="#949EAD" font-family="Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" data-i18n="artHr.s3.svg2Title">IDENTICAL AREA (A = 600 m²) · DIFFERENT ABUTMENT PROXIMITY</text>
+
+                    <!-- Panel A: 24.5 x 24.5 m -->
+                    <g transform="translate(28, 62)">
+                      <rect x="0" y="0" width="224" height="212" rx="4" fill="#14171C" stroke="#252B35"/>
+                      <text x="112" y="24" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" data-i18n="artHr.s3.svg2AName">A. Square (24.5 × 24.5 m)</text>
+                      <rect x="58" y="44" width="108" height="108" fill="#1B1F26" stroke="#E8A317" stroke-width="2"/>
+                      <circle cx="112" cy="98" r="24" fill="#E8A317" fill-opacity="0.14" stroke="#E8A317" stroke-width="1.2" stroke-dasharray="4,3"/>
+                      <text x="112" y="103" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="13" font-weight="700">HR = 6.12 m</text>
+                      <text x="112" y="182" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.5" data-i18n="artHr.s3.svg2ASub">P = 98 m · Large core</text>
+                    </g>
+
+                    <!-- Panel B: 30 x 20 m -->
+                    <g transform="translate(268, 62)">
+                      <rect x="0" y="0" width="224" height="212" rx="4" fill="#14171C" stroke="#E8A317" stroke-opacity="0.5"/>
+                      <text x="112" y="24" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" data-i18n="artHr.s3.svg2BName">B. Example (30 × 20 m)</text>
+                      <rect x="40" y="54" width="144" height="96" fill="#1B1F26" stroke="#E8A317" stroke-width="2.2"/>
+                      <circle cx="112" cy="102" r="20" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.2" stroke-dasharray="4,3"/>
+                      <text x="112" y="107" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="13" font-weight="700">HR = 6.00 m</text>
+                      <text x="112" y="182" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="10.5" data-i18n="artHr.s3.svg2BSub">P = 100 m · 1.5:1 ratio</text>
+                    </g>
+
+                    <!-- Panel C: 60 x 10 m -->
+                    <g transform="translate(508, 62)">
+                      <rect x="0" y="0" width="224" height="212" rx="4" fill="#14171C" stroke="#252B35"/>
+                      <text x="112" y="24" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" data-i18n="artHr.s3.svg2CName">C. Slender (60 × 10 m)</text>
+                      <rect x="20" y="80" width="184" height="44" fill="#1B1F26" stroke="#949EAD" stroke-width="2"/>
+                      <line x1="112" y1="80" x2="112" y2="124" stroke="#E8A317" stroke-width="1.4" stroke-dasharray="3,3"/>
+                      <text x="112" y="107" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="13" font-weight="700">HR = 4.29 m</text>
+                      <text x="112" y="182" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.5" data-i18n="artHr.s3.svg2CSub">P = 140 m · Close walls</text>
+                    </g>
+
+                    <text x="380" y="302" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="11" letter-spacing="0.6" data-i18n="artHr.s3.svg2Footer">SCHEMATIC — NOT TO SCALE · SHORTER SPAN GOVERNS ARCHING CONFINEMENT</text>
+                  </svg>
+                </div>
+                <figcaption class="figure-caption" data-i18n="artHr.s3.figCap">
+                  Figure 2 (schematic, not to scale): Three rectangles with identical exposed area (600 m²). As the shape becomes narrower, perimeter increases and surrounding abutments sit much closer to the centerline, lowering HR from 6.12 m to 4.29 m.
+                </figcaption>
+              </figure>
+
+              <p class="article-p" data-i18n-html="artHr.s3.p3">
+                Table 1 illustrates this directly using four rectangular surfaces that all have the <strong>exact same exposed area (600 m²)</strong>. A compact 24.5 × 24.5 m square face has an HR of <strong>6.12 m</strong>, whereas a long, narrow 120 × 5 m strip with the identical 600 m² area has an HR of only <strong>2.40 m</strong> — because every rock block in the narrow strip is within 2.5 m of a supporting abutment.
+              </p>
+
+              <!-- Table 1: Same Area, Different Shapes -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s3.t1Header">Table 1 · Constant Area (A = 600 m²) Across Different Shapes</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s3.t1Badge">AREA FIXED</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artHr.s3.colDims">Dimensions (L × W)</th>
+                        <th scope="col" data-i18n="artHr.s3.colAspect">Aspect Ratio</th>
+                        <th scope="col" data-i18n="artHr.s3.colArea">Area (A)</th>
+                        <th scope="col" data-i18n="artHr.s3.colPerim">Perimeter (P)</th>
+                        <th scope="col" data-i18n="artHr.s3.colHr">HR (m)</th>
+                        <th scope="col" data-i18n="artHr.s3.colRf">Center ERF / RF (m)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="num-col">24.49 × 24.49 m</td>
+                        <td class="num-col">1.0 : 1</td>
+                        <td class="num-col">600 m²</td>
+                        <td class="num-col">98.0 m</td>
+                        <td class="num-col">6.12 m</td>
+                        <td class="num-col">6.81 m</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td class="num-col"><strong>30 × 20 m</strong></td>
+                        <td class="num-col">1.5 : 1</td>
+                        <td class="num-col">600 m²</td>
+                        <td class="num-col">100.0 m</td>
+                        <td class="num-col val-gold">6.00 m</td>
+                        <td class="num-col">6.53 m</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">60 × 10 m</td>
+                        <td class="num-col">6.0 : 1</td>
+                        <td class="num-col">600 m²</td>
+                        <td class="num-col">140.0 m</td>
+                        <td class="num-col">4.29 m</td>
+                        <td class="num-col">3.87 m</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">120 × 5 m</td>
+                        <td class="num-col">24.0 : 1</td>
+                        <td class="num-col">600 m²</td>
+                        <td class="num-col">250.0 m</td>
+                        <td class="num-col">2.40 m</td>
+                        <td class="num-col">1.96 m</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artHr.s3.t1Note">
+                  RF values computed via 72-ray (5°) casting at rectangle center (L/2, W/2), matching the site HR / ERF Calculator.
+                </p>
+              </div>
+
+              <h3 class="article-h3" data-i18n="artHr.s3.sub2">Diminishing Returns When One Span Is Fixed</h3>
+
+              <p class="article-p" data-i18n-html="artHr.s3.p4">
+                A second hallmark of the formula is <strong>diminishing returns</strong>. Keep the shorter span fixed at <strong>W = 20 m</strong> and gradually stretch the strike length <strong>L</strong>. Extending from 20 × 20 m to 30 × 20 m adds <strong>+1.00 m</strong> of HR (from 5.00 m to 6.00 m). Extending an additional 40 m from 60 × 20 m to 100 × 20 m adds only <strong>+0.83 m</strong> (from 7.50 m to 8.33 m). Once an excavation is roughly four to five times longer than it is tall, arching is controlled predominantly by the shorter dimension, and HR levels off toward <code>W / 2 = 10.0 m</code>.
+              </p>
+
+              <!-- Table 2: Fixed Short Span W = 20 m -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s3.t2Header">Table 2 · Fixed Short Span (W = 20 m) as Strike Length (L) Increases</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s3.t2Badge">LIMIT: W / 2 = 10.0 m</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artHr.s3.colDims">Dimensions (L × W)</th>
+                        <th scope="col" data-i18n="artHr.s3.colAspect">Aspect Ratio</th>
+                        <th scope="col" data-i18n="artHr.s3.colArea">Area (A)</th>
+                        <th scope="col" data-i18n="artHr.s3.colPerim">Perimeter (P)</th>
+                        <th scope="col" data-i18n="artHr.s3.colHr">HR (m)</th>
+                        <th scope="col" data-i18n="artHr.s3.colRf">Center ERF / RF (m)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="num-col">20 × 20 m</td>
+                        <td class="num-col">1.0 : 1</td>
+                        <td class="num-col">400 m²</td>
+                        <td class="num-col">80.0 m</td>
+                        <td class="num-col">5.00 m</td>
+                        <td class="num-col">5.56 m</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td class="num-col"><strong>30 × 20 m</strong></td>
+                        <td class="num-col">1.5 : 1</td>
+                        <td class="num-col">600 m²</td>
+                        <td class="num-col">100.0 m</td>
+                        <td class="num-col val-gold">6.00 m</td>
+                        <td class="num-col">6.53 m</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">60 × 20 m</td>
+                        <td class="num-col">3.0 : 1</td>
+                        <td class="num-col">1,200 m²</td>
+                        <td class="num-col">160.0 m</td>
+                        <td class="num-col">7.50 m</td>
+                        <td class="num-col">7.45 m</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">100 × 20 m</td>
+                        <td class="num-col">5.0 : 1</td>
+                        <td class="num-col">2,000 m²</td>
+                        <td class="num-col">240.0 m</td>
+                        <td class="num-col">8.33 m</td>
+                        <td class="num-col">7.70 m</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col" data-i18n="artHr.s3.t2InfRow">∞ × 20 m (limit)</td>
+                        <td class="num-col" data-i18n="artHr.s3.t2InfAspect">∞ : 1</td>
+                        <td class="num-col">—</td>
+                        <td class="num-col">—</td>
+                        <td class="num-col">10.00 m</td>
+                        <td class="num-col">≈ 7.85 m</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artHr.s3.t2Note">
+                  As L grows much larger than W, HR approaches W/2 = 10.00 m while center ERF (RF) approaches (π/8)W ≈ 0.39 W ≈ 7.85 m.
+                </p>
+              </div>
+
+              <div class="insight-box">
+                <h3 class="insight-title" data-i18n="artHr.s3.insightTitle">Key Takeaway — The Stability Graph Context</h3>
+                <p class="insight-text" data-i18n-html="artHr.s3.insightBody">
+                  Hydraulic Radius quantifies <strong>geometry alone</strong> — it is the horizontal axis of the Mathews–Potvin Stability Graph. On the vertical axis sits the <strong><a href="../../mining-terms.html#term-n-prime">Modified Stability Number (N′)</a></strong>, which accounts for rock mass quality (<code>Q′</code>), induced stress (<code>A</code>), joint orientation (<code>B</code>), and gravity/wall inclination (<code>C</code>). For a given rock mass condition (<code>N′</code>), larger HR values correspond empirically to greater wall relaxation and higher potential <a href="../../mining-terms.html#term-elos">ELOS</a> / <a href="../../mining-terms.html#term-dilution">dilution</a>. You can explore the vertical axis interactively with the <a href="../../calculators/stability-number/">Stability Number (N′) Calculator</a>.
+                </p>
+              </div>
+            </section>
+
+            <!-- Section 04: Effective Radius Factor (ERF) -->
+            <section id="erf" class="article-section" aria-labelledby="h-erf">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artHr.s4.kicker">Section 04 · Irregular Geometries</div>
+                <h2 id="h-erf" class="article-h2" data-i18n="artHr.s4.title">Effective Radius Factor (ERF): Going Beyond Simple Rectangles</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artHr.s4.p1">
+                Global Hydraulic Radius works well for clean, four-sided rectangles, but real underground stopes are rarely textbook rectangles. Orebody pinching, access cutouts, stepped blast boundaries, or internal pillars create <strong>irregular exposed surfaces</strong> where a single global <code>Area / Perimeter</code> ratio can mask local weak spots — or penalize a wall unevenly.
+              </p>
+
+              <p class="article-p" data-i18n-html="artHr.s4.p2">
+                To solve this, Milne, Pakalnis &amp; Lunder (1996) introduced the <strong><a href="../../mining-terms.html#term-erf">Effective Radius Factor (ERF)</a></strong>. Instead of compressing an entire stope face into one global number, ERF evaluates abutment proximity at <em>any specific point</em> on the exposed wall by casting rays outward at uniform angular increments (commonly every 5°, giving <code>n = 72</code> rays) to the surrounding boundaries and taking half the harmonic mean of those ray distances.
+              </p>
+
+              <div class="formula-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s4.eqHeader">Effective Radius Factor (ERF) — Milne, Pakalnis &amp; Lunder (1996)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s4.eqBadge">LOCAL RAY CASTING</span>
+                  </span>
+                </div>
+                <div class="formula-card-body">
+                  <div class="formula-equation-grid is-single">
+                    <div class="formula-tile is-primary">
+                      <span class="formula-tile-label" data-i18n="artHr.s4.eqLabel">Point-Based Harmonic Mean Boundary Distance</span>
+                      <div class="formula-math">ERF = 0.5 / [ (1 / n) Σ (1 / r<sub>θ</sub>) ]</div>
+                    </div>
+                  </div>
+                  <dl class="formula-vars">
+                    <div class="formula-var-row">
+                      <dt>n</dt>
+                      <dd data-i18n="artHr.s4.varN">Number of evenly spaced radial rays cast from the point (commonly n = 72 at 5° increments)</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>r<sub>θ</sub></dt>
+                      <dd data-i18n="artHr.s4.varR">Distance from the evaluation point to the nearest supporting boundary along ray θ (m)</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>RF</dt>
+                      <dd data-i18n="artHr.s4.varRf">Radius Factor (RF) — maximum ERF value across the exposed surface (weakest boundary confinement)</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <p class="article-p" data-i18n-html="artHr.s4.p3">
+                The peak ERF across an exposed surface is called the <strong>Radius Factor (RF = max ERF)</strong>. On an unobstructed rectangle, symmetry places RF at the geometric center <code>(L/2, W/2)</code>. Near an edge midpoint, ERF drops markedly; near a corner where two boundaries intersect, ERF drops sharply toward zero. On compact rectangles such as <strong>30 × 20 m</strong>, global HR (<strong>6.00 m</strong>) and center RF (<strong>6.53 m</strong>) are close in magnitude. On very slender shapes such as <strong>100 × 20 m</strong>, HR rises toward <code>0.50 W</code> (<strong>8.33 m</strong>), whereas RF stays smaller (<strong>7.70 m</strong>, approaching <code>≈ 0.39 W</code>) — a distinction you can test live in the <a href="../../calculators/hr-erf/">HR / ERF Calculator</a>.
+              </p>
+
+              <!-- Table 3: HR vs ERF -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artHr.s4.cmpHeader">Table 3 · Hydraulic Radius (HR) vs. Effective Radius Factor (ERF)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artHr.s4.cmpBadge">COMPARISON</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artHr.s4.cmpColFeat">Characteristic</th>
+                        <th scope="col" data-i18n="artHr.s4.cmpColHr">Hydraulic Radius (HR)</th>
+                        <th scope="col" data-i18n="artHr.s4.cmpColErf">Effective Radius Factor (ERF)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong data-i18n="artHr.s4.r1k">Spatial scope</strong></td>
+                        <td data-i18n="artHr.s4.r1hr">Single global ratio (Area / Perimeter) for the entire exposed face</td>
+                        <td data-i18n="artHr.s4.r1erf">Evaluated locally at any point (x, y) across the exposed face; peak value is RF</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artHr.s4.r2k">Best suited for</strong></td>
+                        <td data-i18n="artHr.s4.r2hr">Regular, convex 4-sided rectangular surfaces with continuous boundary support</td>
+                        <td data-i18n="artHr.s4.r2erf">Irregular, stepped, L-shaped walls, cutouts, or surfaces broken by internal pillars</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artHr.s4.r3k">Long slender limit (L ≫ W)</strong></td>
+                        <td data-i18n="artHr.s4.r3hr">Approaches 0.50 W (W / 2)</td>
+                        <td data-i18n="artHr.s4.r3erf">Center RF approaches (π / 8) W ≈ 0.39 W</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artHr.s4.r4k">Edge &amp; corner sensitivity</strong></td>
+                        <td data-i18n="artHr.s4.r4hr">Does not distinguish wall center from corners or pillar proximity</td>
+                        <td data-i18n="artHr.s4.r4erf">Drops substantially near edges and approaches zero in confined corners</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 05: Common Misconceptions -->
+            <section id="misconceptions" class="article-section" aria-labelledby="h-misconceptions">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artHr.s5.kicker">Section 05 · Pitfalls to Avoid</div>
+                <h2 id="h-misconceptions" class="article-h2" data-i18n="artHr.s5.title">Five Common Misconceptions About Hydraulic Radius</h2>
+              </div>
+
+              <div class="misconception-stack">
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">01</span>
+                    <h3 class="misconception-title" data-i18n="artHr.s5.m1Title">Assuming HR is the radius of a circle — or confusing it with open-channel wetted perimeter</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artHr.s5.m1Body">
+                    Despite the word “radius,” HR is not the radius of a circle fitting inside a stope: for a square of side <code>a</code>, <code>HR = a / 4</code> (half the inscribed circle radius), and for a circle of radius <code>R</code>, <code>HR = R / 2</code>. Likewise, open-channel hydraulics divides flow area by <em>wetted</em> perimeter (excluding the free water surface), whereas underground stope HR uses the <strong>supported rock perimeter</strong> around a planar wall.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">02</span>
+                    <h3 class="misconception-title" data-i18n="artHr.s5.m2Title">Calculating one HR for an entire 3D stope instead of per exposed surface</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artHr.s5.m2Body">
+                    A three-dimensional open stope has multiple distinct exposed surfaces — <a href="../../mining-terms.html#term-hangingwall">hangingwall</a>, <a href="../../mining-terms.html#term-footwall">footwall</a>, crown/back, and endwalls — each with different dimensions, dips, induced stress regimes, and gravity factors. Computing volume divided by total surface area is incorrect; HR is always calculated <strong>individually for each exposed 2D face</strong>.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">03</span>
+                    <h3 class="misconception-title" data-i18n="artHr.s5.m3Title">Treating equal exposed area as equal geometric stability exposure</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artHr.s5.m3Body">
+                    Two walls with the same 600 m² area can experience completely different geometric exposure. As shown in Table 1, a compact 24.5 × 24.5 m face (<code>HR = 6.12 m</code>) leaves a large central zone far from abutments, whereas a 120 × 5 m strip (<code>HR = 2.40 m</code>) keeps every point close to boundary confinement.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">04</span>
+                    <h3 class="misconception-title" data-i18n="artHr.s5.m4Title">Applying L × W / [2(L + W)] directly to irregular shapes, pillars, or free boundaries</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artHr.s5.m4Body">
+                    The shortcut <code>HR = L × W / [2(L + W)]</code> assumes a clean rectangle continuously supported on all four edges. On L-shaped walls, walls with a free/unconfined edge adjacent to an open void, or faces broken by internal pillars, the rectangular formula does not represent true boundary support — making <a href="../../mining-terms.html#term-erf">ERF</a> or proper boundary adjustment essential.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">05</span>
+                    <h3 class="misconception-title" data-i18n="artHr.s5.m5Title">Treating an HR number alone as a pass/fail stability design verdict</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artHr.s5.m5Body">
+                    HR describes excavation geometry only; it tells you nothing by itself about rock mass quality, geological structures, stress clamping/relaxation, blasting damage, stand-up time, or ground support (such as cable bolting). The same HR value can perform very differently across different rock masses and orientations, which is why empirical methods pair HR with <a href="../../mining-terms.html#term-n-prime">Stability Number (N′)</a> and site-specific geotechnical engineering.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 06: FAQ (5 Items) -->
+            <section id="faq" class="article-section" aria-labelledby="h-faq">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artHr.s6.kicker">Section 06 · Quick Answers</div>
+                <h2 id="h-faq" class="article-h2" data-i18n="artHr.s6.title">Frequently Asked Questions</h2>
+              </div>
+
+              <div class="faq-list">
+                <details class="faq-item" open>
+                  <summary class="faq-question">
+                    <span data-i18n="artHr.s6.q1">What are the units of Hydraulic Radius in underground mining?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artHr.s6.a1">
+                    Hydraulic Radius is measured in <strong>metres (m)</strong> because it equals exposed surface area (m²) divided by boundary perimeter (m). It acts as a characteristic length scale of abutment proximity rather than a literal circular radius.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artHr.s6.q2">What is the maximum Hydraulic Radius for a fixed stope height (or short span) W?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artHr.s6.a2">
+                    For a rectangular exposed surface with a fixed shorter dimension <code>W</code>, Hydraulic Radius mathematically approaches <strong>W / 2</strong> as the longer span <code>L</code> grows toward infinity. For example, if <code>W = 20 m</code>, HR can never exceed <strong>10.0 m</strong> regardless of how long the stope extends along strike.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artHr.s6.q3">When should Effective Radius Factor (ERF) be used instead of Hydraulic Radius (HR)?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artHr.s6.a3">
+                    Use <strong><a href="../../mining-terms.html#term-erf">ERF</a></strong> whenever an exposed stope face deviates significantly from a simple four-sided supported rectangle — for instance, L-shaped or stepped walls, cutouts, faces with internal rib or island pillars, or excavations where one boundary is partially unconfined. On complex shapes, point-by-point ray casting reveals local poorly confined zones that a single global Area / Perimeter ratio hides.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artHr.s6.q4">Should HR be calculated separately for the hangingwall, footwall, and stope back?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artHr.s6.a4">
+                    Yes. Every exposed planar surface of an open <a href="../../mining-terms.html#term-stope">stope</a> (<a href="../../mining-terms.html#term-hangingwall">hangingwall</a>, <a href="../../mining-terms.html#term-footwall">footwall</a>, back/crown, and endwalls) has its own dimensions, dip angle, stress state, and gravity factor (<code>C</code>). Each wall is therefore evaluated with its own HR paired against its own <a href="../../mining-terms.html#term-n-prime">Modified Stability Number (N′)</a>.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artHr.s6.q5">Is there a single universal “safe” Hydraulic Radius limit for all open stopes?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artHr.s6.a5">
+                    No. There is no universal “safe” HR threshold across underground mines. Acceptable spans depend on rock mass quality, persistent geological structures, in-situ and mining-induced stress, wall dip, blasting practice, exposure duration, and ground support strategy — and must always be determined through qualified, site-specific geotechnical engineering.
+                  </p>
+                </details>
+              </div>
+            </section>
+          </article>
+
+          <!-- Right Sticky Sidebar (Desktop) -->
+          <aside class="article-sidebar" aria-label="Article navigation and tools">
+            <!-- TOC Card -->
+            <div class="sidebar-card sidebar-toc-card">
+              <div class="spec-card-header">
+                <span data-i18n="artHr.toc.header">On This Page</span>
+              </div>
+              <div class="sidebar-card-body">
+                <ol class="toc-list">
+                  <li><a class="toc-link" href="#definition"><span class="toc-num">01</span><span data-i18n="artHr.toc.01">Definition &amp; Formula</span></a></li>
+                  <li><a class="toc-link" href="#worked-example"><span class="toc-num">02</span><span data-i18n="artHr.toc.02">Worked Example (30 × 20 m)</span></a></li>
+                  <li><a class="toc-link" href="#why-shape-matters"><span class="toc-num">03</span><span data-i18n="artHr.toc.03">Why Shape Matters</span></a></li>
+                  <li><a class="toc-link" href="#erf"><span class="toc-num">04</span><span data-i18n="artHr.toc.04">Effective Radius Factor (ERF)</span></a></li>
+                  <li><a class="toc-link" href="#misconceptions"><span class="toc-num">05</span><span data-i18n="artHr.toc.05">Common Misconceptions</span></a></li>
+                  <li><a class="toc-link" href="#faq"><span class="toc-num">06</span><span data-i18n="artHr.toc.06">Frequently Asked Questions</span></a></li>
+                  <li><a class="toc-link" href="#episode-01"><span class="toc-num">07</span><span data-i18n="artHr.toc.07">Episode 01 &amp; References</span></a></li>
+                </ol>
+              </div>
+            </div>
+
+            <!-- Quick Formula & Calculator CTA Card -->
+            <div class="sidebar-card">
+              <div class="spec-card-header">
+                <span data-i18n="artHr.side.formulaHeader">Quick Reference</span>
+                <span class="spec-status">
+                  <span class="spec-dot" aria-hidden="true"></span>
+                  <span data-i18n="artHr.side.formulaStatus">EP 01</span>
+                </span>
+              </div>
+              <div class="sidebar-card-body">
+                <div class="quick-formula-line">HR = L × W / [2(L + W)]</div>
+                <p class="quick-formula-note" data-i18n="artHr.side.formulaNote">
+                  For a 30 × 20 m rectangular exposed wall: Area = 600 m², Perimeter = 100 m, HR = 6.0 m.
+                </p>
+                <a class="btn btn-primary btn-sm" href="../../calculators/hr-erf/" data-i18n="artHr.side.calcCta">Open HR / ERF Calculator →</a>
+              </div>
+            </div>
+
+            <!-- Quick Glossary Chips Card -->
+            <div class="sidebar-card">
+              <div class="spec-card-header">
+                <span data-i18n="artHr.side.glossaryHeader">Related Glossary Terms</span>
+              </div>
+              <div class="sidebar-card-body">
+                <div class="sidebar-glossary-list">
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-hr">HR</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-erf">ERF</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-n-prime">N′</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-stope">Stope</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-hangingwall">HW</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-footwall">FW</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-elos">ELOS</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-rib-pillar">Rib Pillar</a>
+                </div>
+                <a class="sidebar-more-link" href="../../mining-terms.html#glossary" data-i18n="artHr.side.glossaryAll">Browse all 420 glossary terms →</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07: Companion Episode 01, Related Glossary & References -->
+    <section id="episode-01" class="section article-companion-section" aria-labelledby="h-companion">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="artHr.s7.kicker">Section 07 · Companion Video &amp; Glossary</div>
+            <h2 id="h-companion" class="section-title" data-i18n="artHr.s7.title">Episode 01 Video, Related Glossary &amp; References</h2>
+          </div>
+          <a class="section-link" href="../../mining-terms.html#ep-01" data-i18n="artHr.ep.seriesBtn">View Episode 1 on Mining Terms Series →</a>
+        </div>
+
+        <!-- Episode 01 Feature Card (hydrates embed & links directly from SITE_CONFIG) -->
+        <article class="featured-episode" aria-labelledby="ep01-companion-title">
+          <div class="video-placeholder-frame" data-embed-key="ep01" data-embed-title="Episode 01: Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)">
+            <img src="../../assets/images/ep01-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic (not to scale) comparing Hydraulic Radius (HR = Area / Perimeter) on a rectangular stope face with Effective Radius Factor (ERF) radial boundary distances on an irregular surface">
+          </div>
+
+          <div class="episode-body">
+            <div class="episode-meta">
+              <span class="episode-badge" data-i18n="latest.badge">EP 01</span>
+              <span class="episode-date-pill" data-ep01-status>Launching 7 Jan 2027</span>
+              <span data-i18n="ep01.meta">6.5 min · English · Stope Geometry</span>
+            </div>
+            <h3 id="ep01-companion-title" class="episode-title" data-i18n="ep01.title">Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)</h3>
+            <p class="episode-summary" data-i18n-html="artHr.ep.summary">
+              Watch the ~6.5-minute English video walkthrough accompanying this guide — visually comparing Hydraulic Radius (HR) on regular stope faces with local abutment-based Effective Radius Factor (ERF) on irregular excavations.
+            </p>
+            <div class="episode-links">
+              <a class="btn btn-primary btn-sm is-coming-soon" data-link-key="ep01Youtube" data-label-active="btn.youtube" data-label-soon="btn.youtubeSoon" aria-disabled="true" tabindex="-1">YouTube · Launching 7 Jan 2027</a>
+              <a class="btn btn-secondary btn-sm is-coming-soon" data-link-key="ep01Linkedin" data-label-active="btn.linkedin" data-label-soon="btn.linkedinSoon" aria-disabled="true" tabindex="-1">LinkedIn · Launching 7 Jan 2027</a>
+              <a class="btn btn-secondary btn-sm" href="../../mining-terms.html#ep-01" data-i18n="artHr.ep.seriesBtn">View Episode 1 on Mining Terms Series →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Related Glossary Entries -->
+        <div class="article-refs-card article-gloss-card">
+          <div class="section-header article-gloss-header">
+            <div>
+              <h3 class="article-refs-title article-gloss-title" data-i18n="artHr.gloss.title">Related Glossary Entries</h3>
+              <p class="article-p article-gloss-lead" data-i18n="artHr.gloss.lead">Jump straight to concise bilingual definitions in the 420-term glossary:</p>
+            </div>
+            <a class="section-link" href="../../mining-terms.html#glossary" data-i18n="artHr.gloss.allBtn">Explore Full 420-Term Glossary →</a>
+          </div>
+
+          <div class="related-glossary-grid">
+            <a class="related-term-link" href="../../mining-terms.html#term-hr">
+              <div>
+                <span class="related-term-name">Hydraulic Radius <span class="term-abbr">HR</span></span>
+                <span class="related-term-zh">水力半径</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-erf">
+              <div>
+                <span class="related-term-name">Effective Radius Factor <span class="term-abbr">ERF</span></span>
+                <span class="related-term-zh">有效半径系数</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-n-prime">
+              <div>
+                <span class="related-term-name">Stability Number <span class="term-abbr">N′</span></span>
+                <span class="related-term-zh">稳定数</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-stope">
+              <div>
+                <span class="related-term-name">Stope</span>
+                <span class="related-term-zh">采场</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-hangingwall">
+              <div>
+                <span class="related-term-name">Hangingwall <span class="term-abbr">HW</span></span>
+                <span class="related-term-zh">上盘</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-elos">
+              <div>
+                <span class="related-term-name">Equivalent Linear Overbreak / Slough <span class="term-abbr">ELOS</span></span>
+                <span class="related-term-zh">等效线性超挖</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-rib-pillar">
+              <div>
+                <span class="related-term-name">Rib Pillar</span>
+                <span class="related-term-zh">间柱</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-dilution">
+              <div>
+                <span class="related-term-name">Dilution</span>
+                <span class="related-term-zh">贫化</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Public Textbook & Literature References -->
+        <div class="article-refs-card">
+          <div class="section-kicker" data-i18n="artHr.refs.kicker">Public Textbook &amp; Literature References</div>
+          <h3 class="article-refs-title" data-i18n="artHr.refs.title">Further Reading</h3>
+          <ol class="article-refs-list">
+            <li>
+              Mathews, K. E., Hoek, E., Wyllie, D. C., &amp; Stewart, S. B. V. (1981).
+              <em>Prediction of stable excavation spans for mining at depths below 1,000 metres in hard rock</em>.
+              CANMET Report DSS Serial No. OSQ80-00081, Ottawa.
+            </li>
+            <li>
+              Potvin, Y. (1988).
+              <em>Empirical open stope design in Canada</em>.
+              PhD Thesis, Department of Mining and Mineral Process Engineering, University of British Columbia, Vancouver.
+            </li>
+            <li>
+              Nickson, S. D. (1992).
+              <em>Cable support guidelines for underground hard rock mine operations</em>.
+              MASc Thesis, Department of Mining and Mineral Process Engineering, University of British Columbia, Vancouver.
+            </li>
+            <li>
+              Milne, D. M., Pakalnis, R., &amp; Lunder, P. (1996).
+              <em>Approach to the quantification of hangingwall behaviour</em>.
+              Transactions of the Institution of Mining and Metallurgy (Section A: Mining Industry), Vol. 105, pp. A69–A74.
+            </li>
+            <li>
+              Hutchinson, D. J., &amp; Diederichs, M. S. (1996).
+              <em>Cablebolting in Underground Mines</em>.
+              BiTech Publishers, Richmond, BC.
+            </li>
+          </ol>
+
+          <p class="article-footer-disclaimer" data-i18n="artHr.refs.disclaimer">
+            Disclaimer: This guide is an independent educational resource presenting established concepts from public rock mechanics textbooks and published literature. All figures are schematic (not to scale). It contains no proprietary or mine-specific parameters and must not be used as a substitute for qualified site-specific geotechnical engineering design.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Launching 7 Jan 2027</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Launching 7 Jan 2027</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="./article-hr.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>
