@@ -18,6 +18,9 @@
   <meta name="twitter:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/site-config.js" defer></script>
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
   <style>
     /* ========================================================================
        Calculators Hub Page Styles
@@ -525,8 +528,6 @@
     </div>
   </footer>
 
-  <script src="../assets/js/site-config.js"></script>
-  <script src="../assets/js/i18n.js"></script>
   <script>
     (function () {
       "use strict";
@@ -633,24 +634,26 @@
         }
       };
 
-      if (window.I18N) {
-        if (!window.I18N.en["nav.calculators"]) {
-          window.I18N.en["nav.calculators"] = "Calculators";
-        }
-        if (window.I18N["zh-Hans"] && !window.I18N["zh-Hans"]["nav.calculators"]) {
-          window.I18N["zh-Hans"]["nav.calculators"] = "计算器";
-        }
-        Object.keys(CALC_HUB_I18N.en).forEach(function (k) {
-          window.I18N.en[k] = CALC_HUB_I18N.en[k];
-        });
-        if (window.I18N["zh-Hans"]) {
-          Object.keys(CALC_HUB_I18N["zh-Hans"]).forEach(function (k) {
-            window.I18N["zh-Hans"][k] = CALC_HUB_I18N["zh-Hans"][k];
+      // Runs on DOMContentLoaded after deferred scripts execute, before main.js's listener
+      document.addEventListener("DOMContentLoaded", function () {
+        if (window.I18N) {
+          if (!window.I18N.en["nav.calculators"]) {
+            window.I18N.en["nav.calculators"] = "Calculators";
+          }
+          if (window.I18N["zh-Hans"] && !window.I18N["zh-Hans"]["nav.calculators"]) {
+            window.I18N["zh-Hans"]["nav.calculators"] = "计算器";
+          }
+          Object.keys(CALC_HUB_I18N.en).forEach(function (k) {
+            window.I18N.en[k] = CALC_HUB_I18N.en[k];
           });
+          if (window.I18N["zh-Hans"]) {
+            Object.keys(CALC_HUB_I18N["zh-Hans"]).forEach(function (k) {
+              window.I18N["zh-Hans"][k] = CALC_HUB_I18N["zh-Hans"][k];
+            });
+          }
         }
-      }
+      });
     })();
   </script>
-  <script src="../assets/js/main.js"></script>
 </body>
 </html>

@@ -278,6 +278,8 @@
     // Lazy YouTube poster thumbnail with graceful fallback (maxres -> hq -> local schematic)
     var poster = document.createElement("img");
     poster.className = "yt-facade-poster";
+    poster.width = 1280;
+    poster.height = 720;
     poster.alt = "";
     poster.loading = "lazy";
     poster.decoding = "async";
@@ -473,6 +475,14 @@
       } else if (ep.schematic) {
         schematicImg = document.createElement("img");
         schematicImg.src = ep.schematic;
+        schematicImg.width = 1280;
+        schematicImg.height = 720;
+        schematicImg.decoding = "async";
+        if (i === 0) {
+          schematicImg.setAttribute("fetchpriority", "high");
+        } else {
+          schematicImg.loading = "lazy";
+        }
         schematicImg.alt = pickLocalized(ep.schematicAlt, lang) || pickLocalized(ep.title, lang);
         media.appendChild(schematicImg);
       } else {
@@ -719,17 +729,46 @@
     }
   }
 
-  function matchesGlossaryQuery(item, q, tokens) {
-    var haystack = normalizeSearch([
-      item.en,
-      item.abbr,
-      item.zh,
-      (item.aliases || []).join(" "),
-      item.defEn,
-      item.defZh,
-      item.episode || ""
-    ].join(" "));
+  var glossaryIndexSource = null;
+  var glossaryIndexEntries = null;
 
+  function getGlossarySearchIndex(terms) {
+    if (glossaryIndexSource === terms && glossaryIndexEntries) {
+      return glossaryIndexEntries;
+    }
+    var entries = new Array(terms.length);
+    for (var i = 0; i < terms.length; i++) {
+      var item = terms[i];
+      var abbr = normalizeSearch(item.abbr);
+      var en = normalizeSearch(item.en);
+      var zh = normalizeSearch(item.zh);
+      var aliases = (item.aliases || []).map(normalizeSearch);
+      var defs = normalizeSearch([item.defEn, item.defZh, item.episode || ""].join(" "));
+      var haystack = normalizeSearch([
+        item.en,
+        item.abbr,
+        item.zh,
+        (item.aliases || []).join(" "),
+        item.defEn,
+        item.defZh,
+        item.episode || ""
+      ].join(" "));
+      entries[i] = {
+        abbr: abbr,
+        en: en,
+        zh: zh,
+        aliases: aliases,
+        defs: defs,
+        haystack: haystack
+      };
+    }
+    glossaryIndexSource = terms;
+    glossaryIndexEntries = entries;
+    return entries;
+  }
+
+  function matchesGlossaryEntry(entry, q, tokens) {
+    var haystack = entry.haystack;
     if (haystack.indexOf(q) !== -1) return true;
 
     if (tokens.length > 1) {
@@ -741,11 +780,11 @@
     return false;
   }
 
-  function scoreGlossaryMatch(item, q) {
-    var abbr = normalizeSearch(item.abbr);
-    var en = normalizeSearch(item.en);
-    var zh = normalizeSearch(item.zh);
-    var aliases = (item.aliases || []).map(normalizeSearch);
+  function scoreGlossaryEntry(entry, q) {
+    var abbr = entry.abbr;
+    var en = entry.en;
+    var zh = entry.zh;
+    var aliases = entry.aliases;
 
     if (abbr === q || en === q || zh === q) return 0;
     for (var i = 0; i < aliases.length; i++) {
@@ -774,8 +813,7 @@
       if (aliases[k].indexOf(q) !== -1) return 2;
     }
 
-    var defs = normalizeSearch([item.defEn, item.defZh, item.episode || ""].join(" "));
-    if (defs.indexOf(q) !== -1) return 3;
+    if (entry.defs.indexOf(q) !== -1) return 3;
 
     return 4;
   }
@@ -786,6 +824,7 @@
 
     var dict = getDict(currentLang);
     var terms = window.GLOSSARY_TERMS;
+    var searchIndex = getGlossarySearchIndex(terms);
     var rawQuery = (glossaryState.query || "").trim();
     var q = normalizeSearch(glossaryState.query);
     var tokens = q ? q.split(" ") : [];
@@ -805,13 +844,17 @@
     for (var idx = 0; idx < terms.length; idx++) {
       var item = terms[idx];
       if (cat !== "all" && item.category !== cat) continue;
-      if (q && !matchesGlossaryQuery(item, q, tokens)) continue;
-      indexed.push({ item: item, order: idx });
+      if (q && !matchesGlossaryEntry(searchIndex[idx], q, tokens)) continue;
+      indexed.push({
+        item: item,
+        order: idx,
+        score: q ? scoreGlossaryEntry(searchIndex[idx], q) : 0
+      });
     }
 
     if (q) {
       indexed.sort(function (a, b) {
-        var diff = scoreGlossaryMatch(a.item, q) - scoreGlossaryMatch(b.item, q);
+        var diff = a.score - b.score;
         return diff !== 0 ? diff : a.order - b.order;
       });
     }
@@ -1753,16 +1796,6 @@
       }
     }
 
-    // Image alt text
-    var altNodes = document.querySelectorAll("[data-i18n-alt]");
-    for (var m = 0; m < altNodes.length; m++) {
-      var altKey = altNodes[m].getAttribute("data-i18n-alt");
-      if (Object.prototype.hasOwnProperty.call(dict, altKey)) {
-        altNodes[m].setAttribute("alt", dict[altKey]);
-      }
-    }
-
-    // Sync document <title>, <meta name="description">, and Open Graph / Twitter tags
     // Sync menu toggle open/close label in active language
     syncMenuToggleLabel(lang);
 
