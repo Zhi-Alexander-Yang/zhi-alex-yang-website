@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backfill (CRF / Paste Fill) Calculator — Stope Sequence, Binder, Mitchell UCS &amp; Fresh Fill Pressure | Zhi (Alex) Yang</title>
+  <meta name="description" content="Interactive educational underground mine backfill calculator (CRF / Paste Fill) paired with Mining Terms Episode 8 — stope volume &amp; primary/secondary extraction sequence, fill tonnage &amp; binder savings, Mitchell et al. (1982) exposed-face UCS, and fresh liquid backfill pressure.">
+  <meta name="author" content="Zhi (Alex) Yang">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0E1012">
+  <link rel="canonical" href="https://zhialexyang.com/calculators/backfill/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zhi (Alex) Yang">
+  <meta property="og:url" content="https://zhialexyang.com/calculators/backfill/">
+  <meta property="og:title" content="Backfill (CRF / Paste Fill) Calculator | Zhi (Alex) Yang">
+  <meta property="og:description" content="Explore primary/secondary stope extraction, backfill tonnage and binder strategy, Mitchell (1982) exposed-face strength, and fresh liquid fill hydrostatic pressure — companion to Mining Terms Episode 8.">
+  <meta property="og:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://zhialexyang.com/calculators/backfill/">
+  <meta name="twitter:title" content="Backfill (CRF / Paste Fill) Calculator | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Interactive educational calculator for underground backfill volume, binder dosage, Mitchell exposed-face strength, and fresh fill hydrostatic pressure — Mining Terms Episode 8.">
+  <meta name="twitter:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="./calculator-backfill.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "@id": "https://zhialexyang.com/calculators/backfill/#app",
+      "name": "Backfill (CRF / Paste Fill) Interactive Calculator",
+      "url": "https://zhialexyang.com/calculators/backfill/",
+      "description": "Interactive educational calculator for underground mine backfill (CRF and Paste Fill) covering primary/secondary stoping sequence, backfill tonnage and binder requirements, Mitchell et al. (1982) exposed-face UCS, and fresh liquid backfill hydrostatic pressure.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en-AU", "zh-Hans"],
+      "author": {
+        "@type": "Person",
+        "@id": "https://zhialexyang.com/#person",
+        "name": "Zhi (Alex) Yang"
+      },
+      "isPartOf": {
+        "@id": "https://zhialexyang.com/#website"
+      }
+    }
+  </script>
+</head>
+<body data-title-key="meta.title.calcBackfill" data-desc-key="meta.desc.calcBackfill">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home" data-i18n-aria="a11y.brandHome">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation" data-i18n-aria="a11y.primaryNav">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+          <a class="nav-link is-active" href="../" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation" data-i18n-aria="a11y.mobileNav">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Mining Terms Series</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">Shorts</a>
+      <a class="mobile-nav-link is-active" href="../" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Page Intro -->
+    <section class="page-intro calc-intro">
+      <div class="container">
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="bf.intro.kicker">Interactive Calculator · Mining Terms Episode 8</div>
+          <h1 class="page-title" data-i18n="bf.intro.title">Backfill (CRF / Paste Fill) Calculator</h1>
+          <p class="page-lead" data-i18n="bf.intro.lead">
+            Explore why underground mines backfill stopes: trace primary–secondary ore recovery across a five-stope row, estimate backfill and binder tonnage, evaluate Mitchell’s exposed-face strength model, and visualize fresh liquid backfill pressure on barricades.
+          </p>
+        </div>
+
+        <!-- Prominent Educational & Site-Specific Engineering Disclaimer -->
+        <div class="calc-disclaimer" role="note" aria-label="Educational and engineering disclaimer" data-i18n-aria="bf.disclaimer.aria">
+          <svg class="calc-disclaimer-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+          </svg>
+          <div class="calc-disclaimer-body">
+            <p class="calc-disclaimer-text" data-i18n="bf.disclaimer.primary">
+              Schematic educational tool only — not for engineering design.
+            </p>
+            <p class="calc-disclaimer-sub" data-i18n="bf.disclaimer.detail">
+              All formulas are standard textbook models for conceptual learning only. Backfill strength targets, binder recipes, filling rates, barricade designs, and exclusion zones are strictly site-specific and must be verified by a qualified competent person.
+            </p>
+          </div>
+        </div>
+
+        <!-- Module Navigation & Reset Bar -->
+        <div class="module-nav-bar">
+          <nav class="module-jump-nav" aria-label="Calculator modules" data-i18n-aria="bf.nav.aria">
+            <a class="module-pill" href="#module-sequence"><span class="pill-num">01</span> <span data-i18n="bf.nav.m1">Volume &amp; Sequence</span></a>
+            <a class="module-pill" href="#module-binder"><span class="pill-num">02</span> <span data-i18n="bf.nav.m2">Fill &amp; Binder</span></a>
+            <a class="module-pill" href="#module-mitchell"><span class="pill-num">03</span> <span data-i18n="bf.nav.m3">Mitchell UCS</span></a>
+            <a class="module-pill" href="#module-pressure"><span class="pill-num">04</span> <span data-i18n="bf.nav.m4">Fresh Fill Pressure</span></a>
+          </nav>
+          <button type="button" id="btn-reset-all" class="tool-btn" data-i18n="bf.nav.reset">Reset Ep 8 Defaults</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 1 — Stope Volume & Primary / Secondary Extraction Sequence
+         ==================================================================== -->
+    <section id="module-sequence" class="section calc-module-section" aria-labelledby="m1-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="bf.m1.kicker">Module 01 · Stope Geometry &amp; Ore Recovery</div>
+            <h2 id="m1-heading" class="section-title" data-i18n="bf.m1.title">Stope Volume &amp; Primary–Secondary Sequence</h2>
+          </div>
+
+          <div class="mode-toggle" role="group" aria-label="Backfill sequence stage" data-i18n-aria="bf.m1.stageAria">
+            <button type="button" id="btn-stage-before" class="mode-btn" data-seq-stage="before" aria-pressed="false" data-i18n="bf.m1.stageBefore">Before Backfill (60%)</button>
+            <button type="button" id="btn-stage-after" class="mode-btn is-active" data-seq-stage="after" aria-pressed="true" data-i18n="bf.m1.stageAfter">After Backfill · Mining Secondaries (100%)</button>
+          </div>
+        </div>
+
+        <p class="module-takeaway" data-i18n="bf.m1.takeaway">
+          In a five-stope row (P1–P5), mining primaries (P1, P3, P5) without backfill forces the two secondaries (P2, P4) to remain permanently as ore pillars — leaving 40% of the panel in the ground. Backfilling primaries with cemented fill allows secondaries to be safely extracted.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Stope Geometry Inputs -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m1.inputsHeader">Single Stope Dimensions</span>
+                <span class="formula-tag">V = L × W × H</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Stope Length L -->
+                <div class="control-group" id="group-m1-len">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-len" data-i18n="bf.m1.lenLabel">Stope Length along Row (L)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-len" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="20" aria-describedby="error-m1-len">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-len" class="range-slider" min="5" max="60" step="1" value="20" aria-label="Stope length slider in metres" data-i18n-aria="bf.m1.lenSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>5 m</span>
+                    <span>30 m</span>
+                    <span>60 m</span>
+                  </div>
+                  <p id="error-m1-len" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Stope Width W -->
+                <div class="control-group" id="group-m1-wid">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-wid" data-i18n="bf.m1.widLabel">Stope Width (W)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-wid" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="15" aria-describedby="error-m1-wid">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-wid" class="range-slider" min="3" max="50" step="1" value="15" aria-label="Stope width slider in metres" data-i18n-aria="bf.m1.widSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>3 m</span>
+                    <span>25 m</span>
+                    <span>50 m</span>
+                  </div>
+                  <p id="error-m1-wid" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Stope Height H -->
+                <div class="control-group" id="group-m1-hgt">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-hgt" data-i18n="bf.m1.hgtLabel">Stope Height (H)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-hgt" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="30" aria-describedby="error-m1-hgt">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-hgt" class="range-slider" min="10" max="80" step="1" value="30" aria-label="Stope height slider in metres" data-i18n-aria="bf.m1.hgtSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>10 m</span>
+                    <span>45 m</span>
+                    <span>80 m</span>
+                  </div>
+                  <p id="error-m1-hgt" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Ore Density -->
+                <div class="control-group" id="group-m1-rho">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m1-rho" data-i18n="bf.m1.rhoLabel">Ore Density (ρ)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m1-rho" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="3.0" aria-describedby="error-m1-rho">
+                      <span class="num-unit" aria-hidden="true">t/m³</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m1-rho" class="range-slider" min="2.0" max="4.5" step="0.1" value="3.0" aria-label="Ore density slider in tonnes per cubic metre" data-i18n-aria="bf.m1.rhoSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>2.0 t/m³</span>
+                    <span>3.2 t/m³</span>
+                    <span>4.5 t/m³</span>
+                  </div>
+                  <p id="error-m1-rho" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <div class="formula-box" aria-live="polite">
+                  <div class="formula-symbolic" data-i18n="bf.m1.formulaSym">V = L × W × H · Stope Ore = V × ρ_ore</div>
+                  <div class="formula-live" id="out-m1-formula-live">20 × 15 × 30 = 9,000 m³ · 27,000 t / stope</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Single Stope & 5-Stope Summary Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m1.summaryHeader">Single Stope &amp; 5-Stope Panel</span>
+                <span class="compare-delta-pill" data-i18n="bf.m1.panelPill">P1–P5 · 3P + 2S</span>
+              </div>
+              <div class="calc-card-body">
+                <div class="dual-metric-row">
+                  <div class="metric-tile metric-tile-gold">
+                    <span class="tile-label" data-i18n="bf.m1.volOutLabel">Single Stope Volume</span>
+                    <span class="tile-val tile-val-gold" id="out-m1-vol">9,000 m³</span>
+                    <span class="tile-sub" id="out-m1-dim-sub">20 m × 15 m × 30 m</span>
+                  </div>
+                  <div class="metric-tile">
+                    <span class="tile-label" data-i18n="bf.m1.oreOutLabel">Single Stope Ore</span>
+                    <span class="tile-val" id="out-m1-stope-ore">27,000 t</span>
+                    <span class="tile-sub" id="out-m1-rho-sub">at 3.0 t/m³</span>
+                  </div>
+                </div>
+
+                <div class="panel-total-bar">
+                  <span class="panel-total-label" data-i18n="bf.m1.panelTotalLabel">Five-Stope Total Ore (P1–P5)</span>
+                  <span class="panel-total-val" id="out-m1-panel-ore">135,000 t</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Long-Section Diagram + Recovery Comparison -->
+          <div class="calc-main-col">
+            <div class="calc-card">
+              <div class="diagram-header">
+                <div class="diagram-title-wrap">
+                  <span class="diagram-title" data-i18n="bf.m1.diagTitle">Long-Section · Looking at the Hangingwall</span>
+                  <span class="diagram-meta-pill" data-i18n="bf.common.notToScale">Schematic · Not to scale</span>
+                </div>
+                <span class="diagram-stage-pill" id="out-m1-stage-pill">Mining Secondaries · 100%</span>
+              </div>
+
+              <div class="svg-stage">
+                <svg id="svg-sequence" class="diagram-svg" viewBox="0 0 680 330" role="img" aria-label="Long-section looking at the hangingwall showing five stopes P1 to P5 in primary and secondary extraction sequence" data-i18n-aria="bf.m1.svgAria"></svg>
+              </div>
+
+              <div class="seq-compare-wrap">
+                <div class="seq-compare-grid">
+                  <!-- Without Backfill -->
+                  <div class="seq-box seq-box-warn" id="card-seq-nofill">
+                    <div class="seq-box-top">
+                      <span class="compare-code compare-code-warn" data-i18n="bf.m1.noFillTag">NO BACKFILL</span>
+                      <span class="seq-box-name" data-i18n="bf.m1.noFillTitle">Primaries Only (P1, P3, P5)</span>
+                    </div>
+                    <div class="seq-pct-row">
+                      <span class="seq-val seq-val-warn" id="out-m1-lost-pct">40%</span>
+                      <span class="seq-val-desc" data-i18n="bf.m1.lostDesc">permanently left behind</span>
+                    </div>
+                    <div class="seq-detail-list">
+                      <div class="seq-detail-item">
+                        <span data-i18n="bf.m1.minedPrimLabel">Mined (60% · P1, P3, P5)</span>
+                        <strong id="out-m1-prim-ore">81,000 t</strong>
+                      </div>
+                      <div class="seq-detail-item seq-detail-warn">
+                        <span data-i18n="bf.m1.leftSecLabel">Left Behind (40% · P2, P4)</span>
+                        <strong id="out-m1-sec-ore">54,000 t</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- With Backfilled Primaries -->
+                  <div class="seq-box seq-box-gold is-selected" id="card-seq-withfill">
+                    <div class="seq-box-top">
+                      <span class="compare-code compare-code-gold" data-i18n="bf.m1.withFillTag">WITH BACKFILL</span>
+                      <span class="seq-box-name" data-i18n="bf.m1.withFillTitle">Primaries Filled → Extract Secondaries</span>
+                    </div>
+                    <div class="seq-pct-row">
+                      <span class="seq-val seq-val-gold">100%</span>
+                      <span class="seq-val-desc" data-i18n="bf.m1.recoveredDesc">panel extraction (nominal)</span>
+                    </div>
+                    <div class="seq-detail-list">
+                      <div class="seq-detail-item">
+                        <span data-i18n="bf.m1.totalRecLabel">Total Recovered (P1–P5)</span>
+                        <strong id="out-m1-total-rec">135,000 t</strong>
+                      </div>
+                      <div class="seq-detail-item seq-detail-good">
+                        <span data-i18n="bf.m1.unlockedLabel">Unlocked from Secondaries</span>
+                        <strong id="out-m1-unlocked">+54,000 t</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <p class="live-callout" id="out-m1-live-note" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 2 — Backfill Tonnage & Binder Content
+         ==================================================================== -->
+    <section id="module-binder" class="section calc-module-section" aria-labelledby="m2-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="bf.m2.kicker">Module 02 · Material Mass &amp; Cementitious Binder</div>
+            <h2 id="m2-heading" class="section-title" data-i18n="bf.m2.title">Backfill Tonnage &amp; Binder Strategy</h2>
+          </div>
+
+          <div class="mode-toggle" role="group" aria-label="Stope exposure role for binder" data-i18n-aria="bf.m2.roleAria">
+            <button type="button" id="btn-role-primary" class="mode-btn is-active" data-stope-role="primary" aria-pressed="true" data-i18n="bf.m2.rolePrimary">Primary (Exposed · Needs Binder)</button>
+            <button type="button" id="btn-role-secondary" class="mode-btn" data-stope-role="secondary" aria-pressed="false" data-i18n="bf.m2.roleSecondary">Secondary (Unexposed · No Binder)</button>
+          </div>
+        </div>
+
+        <p class="module-takeaway module-takeaway-gold" data-i18n="bf.m2.ruleBanner">
+          Core rule: Fill that will be exposed needs binder. Primaries stand as unsupported fill walls when adjacent secondaries are mined, so they require cemented fill; secondaries that will never be exposed can often be filled without binder, saving substantial cement cost.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Fill & Binder Inputs -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m2.inputsHeader">Backfill Mix &amp; Volume Inputs</span>
+                <span class="formula-tag" id="m2-link-status" data-i18n="bf.m2.linkedM1">Synced to Module 1</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Stope Void Volume -->
+                <div class="control-group" id="group-m2-vol">
+                  <div class="control-top">
+                    <div class="label-with-badge">
+                      <label class="control-label" for="input-m2-vol" data-i18n="bf.m2.volLabel">Stope Volume (V)</label>
+                      <button type="button" id="btn-m2-sync-vol" class="link-mini-btn is-hidden" data-i18n="bf.m2.syncBtn">Sync M1</button>
+                    </div>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m2-vol" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="9000" aria-describedby="error-m2-vol">
+                      <span class="num-unit" aria-hidden="true">m³</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m2-vol" class="range-slider" min="1000" max="30000" step="100" value="9000" aria-label="Stope volume slider in cubic metres" data-i18n-aria="bf.m2.volSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>1,000 m³</span>
+                    <span>15,000 m³</span>
+                    <span>30,000 m³</span>
+                  </div>
+                  <p id="error-m2-vol" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Fill Ratio % -->
+                <div class="control-group" id="group-m2-fillpct">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m2-fillpct" data-i18n="bf.m2.fillPctLabel">Fill Ratio (% of Volume)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m2-fillpct" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="100" aria-describedby="error-m2-fillpct">
+                      <span class="num-unit" aria-hidden="true">%</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m2-fillpct" class="range-slider" min="50" max="100" step="1" value="100" aria-label="Fill ratio percentage slider" data-i18n-aria="bf.m2.fillPctSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>50%</span>
+                    <span>75%</span>
+                    <span>100%</span>
+                  </div>
+                  <p id="error-m2-fillpct" class="input-error is-hidden" role="alert"></p>
+                  <div class="inline-note inline-note-amber" data-i18n="bf.m2.fullNotTight">
+                    Full ≠ tight: even at 100% nominal fill volume, rill angles, settlement, shrinkage, or fill-point geometry can still leave an unfilled gap beneath the stope back (roof).
+                  </div>
+                </div>
+
+                <!-- Backfill Unit Weight γ -->
+                <div class="control-group" id="group-m2-gamma">
+                  <div class="control-top">
+                    <div>
+                      <label class="control-label" for="input-m2-gamma" data-i18n="bf.m2.gammaLabel">Backfill Unit Weight (γ)</label>
+                      <span class="control-hint" id="out-m2-gamma-hint" data-i18n="bf.m2.gammaHint">≈ 2.00 t/m³ · Illustrative example value (not typical)</span>
+                    </div>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m2-gamma" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="20" aria-describedby="error-m2-gamma">
+                      <span class="num-unit" aria-hidden="true">kN/m³</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m2-gamma" class="range-slider" min="14" max="25" step="0.5" value="20" aria-label="Backfill unit weight slider in kilonewtons per cubic metre" data-i18n-aria="bf.m2.gammaSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>14 kN/m³</span>
+                    <span>20 kN/m³</span>
+                    <span>25 kN/m³</span>
+                  </div>
+                  <p id="error-m2-gamma" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Binder Content % -->
+                <div class="control-group" id="group-m2-binder">
+                  <div class="control-top">
+                    <div>
+                      <label class="control-label" for="input-m2-binder" data-i18n="bf.m2.binderLabel">Binder Content (Primary)</label>
+                      <span class="control-hint" data-i18n="bf.m2.binderLitHint">Literature range: 3–6% (cemented fill reviews, not site design)</span>
+                    </div>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m2-binder" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="5.0" aria-describedby="error-m2-binder">
+                      <span class="num-unit" aria-hidden="true">%</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m2-binder" class="range-slider" min="0" max="8" step="0.5" value="5" aria-label="Binder content percentage slider" data-i18n-aria="bf.m2.binderSliderAria">
+                  <!-- Literature 3-6% visual scale band -->
+                  <div class="lit-range-bar" aria-hidden="true">
+                    <div class="lit-range-band" style="left: 37.5%; width: 37.5%;"></div>
+                  </div>
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0%</span>
+                    <span class="tick-gold" data-i18n="bf.m2.litRangeTick">3–6% literature range</span>
+                    <span>8%</span>
+                  </div>
+                  <p id="error-m2-binder" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Tonnage, Binder Outputs & Primary vs Secondary Comparison -->
+          <div class="calc-main-col">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m2.resultsHeader">Backfill &amp; Binder Output (Single Stope)</span>
+                <span class="compare-delta-pill" id="out-m2-role-badge">Primary · Binder Required</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Primary Metric: Active Stope Binder + Fill Mass -->
+                <div class="m2-headline-grid">
+                  <div class="metric-tile">
+                    <span class="tile-label" data-i18n="bf.m2.fillVolLabel">Placed Fill Volume</span>
+                    <span class="tile-val" id="out-m2-fill-vol">9,000 m³</span>
+                    <span class="tile-sub" id="out-m2-fill-vol-sub">100% of 9,000 m³ void</span>
+                  </div>
+
+                  <div class="metric-tile">
+                    <span class="tile-label" data-i18n="bf.m2.fillMassLabel">Backfill Tonnage</span>
+                    <span class="tile-val" id="out-m2-fill-mass">18,000 t</span>
+                    <span class="tile-sub" id="out-m2-fill-mass-sub">9,000 m³ × 2.00 t/m³</span>
+                  </div>
+
+                  <div class="metric-tile metric-tile-gold" id="tile-m2-binder">
+                    <span class="tile-label" id="out-m2-binder-label" data-i18n="bf.m2.binderOutPrimary">Required Binder (Primary)</span>
+                    <span class="tile-val tile-val-gold" id="out-m2-binder-mass">900 t</span>
+                    <span class="tile-sub" id="out-m2-binder-sub">18,000 t × 5.0%</span>
+                  </div>
+                </div>
+
+                <!-- Primary vs Secondary Side-by-Side Comparison -->
+                <div class="role-compare-section">
+                  <div class="sub-section-label" data-i18n="bf.m2.compareTitle">Primary vs. Secondary Binder Comparison</div>
+                  <div class="role-compare-grid">
+                    <div class="role-card role-card-primary is-highlighted" id="card-role-primary">
+                      <div class="role-card-head">
+                        <span class="compare-code compare-code-gold" data-i18n="bf.m2.primCode">PRIMARY</span>
+                        <span class="role-status" data-i18n="bf.m2.primStatus">Will be exposed</span>
+                      </div>
+                      <div class="role-val role-val-gold" id="out-m2-prim-binder">900 t</div>
+                      <div class="role-meta" id="out-m2-prim-meta">5.0% binder · 2,700 t across 3 primaries</div>
+                      <div class="role-bar-track" aria-hidden="true">
+                        <div class="role-bar role-bar-gold" id="bar-m2-prim" style="width: 100%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="role-card role-card-secondary" id="card-role-secondary">
+                      <div class="role-card-head">
+                        <span class="compare-code compare-code-good" data-i18n="bf.m2.secCode">SECONDARY</span>
+                        <span class="role-status" data-i18n="bf.m2.secStatus">Never exposed</span>
+                      </div>
+                      <div class="role-val role-val-good" id="out-m2-sec-binder">0 t</div>
+                      <div class="role-meta" id="out-m2-sec-meta">0% binder · saves 900 t per stope</div>
+                      <div class="role-bar-track" aria-hidden="true">
+                        <div class="role-bar role-bar-good" id="bar-m2-sec" style="width: 0%;"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Savings Banner -->
+                  <div class="savings-strip" aria-live="polite">
+                    <div class="savings-item">
+                      <span class="savings-label" data-i18n="bf.m2.saveSingleLabel">Binder Saved per Secondary Stope</span>
+                      <strong class="savings-val" id="out-m2-save-stope">900 t</strong>
+                    </div>
+                    <div class="savings-divider" aria-hidden="true"></div>
+                    <div class="savings-item">
+                      <span class="savings-label" data-i18n="bf.m2.savePanelLabel">Saved Across 2 Secondaries (P2 &amp; P4)</span>
+                      <strong class="savings-val" id="out-m2-save-panel">1,800 t (40% less binder)</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Explicit Simplified Assumptions Box -->
+                <aside class="assumptions-box" aria-labelledby="m2-assump-title">
+                  <div id="m2-assump-title" class="assumptions-title" data-i18n="bf.m2.assumpTitle">Simplified Educational Assumptions</div>
+                  <ul class="assumptions-list">
+                    <li data-i18n="bf.m2.assump1">Density conversion uses ρ ≈ γ ÷ 10 (taking g ≈ 10 m/s², so γ = 20 kN/m³ corresponds to 2.0 t/m³ — an illustrative example value, not a typical site value).</li>
+                    <li data-i18n="bf.m2.assump2">Binder tonnes = Fill dry mass × Binder % (simplified assumption treating placed fill tonnage on a dry-mass basis; real plants distinguish dry-solids vs. wet-total definitions and account for water content).</li>
+                    <li data-i18n="bf.m2.assump3">Literature cemented-fill binder ranges of 3–6% come from general industry reviews (e.g., Grice, 1998; Potvin et al., 2005; Belem &amp; Benzaazoua, 2008) and are never site design recipes.</li>
+                  </ul>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 3 — Exposed Face Required Strength (Mitchell et al., 1982)
+         ==================================================================== -->
+    <section id="module-mitchell" class="section calc-module-section" aria-labelledby="m3-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="bf.m3.kicker">Module 03 · Free-Standing Backfill Stability</div>
+            <h2 id="m3-heading" class="section-title" data-i18n="bf.m3.title">Exposed Face Strength — Mitchell Formula (1982)</h2>
+          </div>
+
+          <button type="button" id="btn-m3-match-m1" class="linked-strip" data-i18n="bf.m3.matchM1">Match M1 Stope Face (W × H)</button>
+        </div>
+
+        <p class="module-takeaway" data-i18n="bf.m3.takeaway">
+          When a secondary stope is extracted, the cured primary backfill wall must stand unsupported across height H and strike span L. Mitchell, Olsen &amp; Smith (1982) account for side-wall arching along the confining rock abutments — predicting a much lower required UCS than simple self-weight (γH) or 2D vertical-cut (½γH) estimates.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Mitchell Inputs -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m3.inputsHeader">Exposed Wall Parameters</span>
+                <span class="formula-tag">UCS = γH / (1 + H/L)</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Exposed Face Span L -->
+                <div class="control-group" id="group-m3-len">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m3-len" data-i18n="bf.m3.lenLabel">Exposed Face Length / Span (L)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m3-len" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="15" aria-describedby="error-m3-len">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m3-len" class="range-slider" min="3" max="60" step="1" value="15" aria-label="Exposed face length slider in metres" data-i18n-aria="bf.m3.lenSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>3 m</span>
+                    <span>30 m</span>
+                    <span>60 m</span>
+                  </div>
+                  <p id="error-m3-len" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Exposed Face Height H -->
+                <div class="control-group" id="group-m3-hgt">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m3-hgt" data-i18n="bf.m3.hgtLabel">Exposed Face Height (H)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m3-hgt" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="30" aria-describedby="error-m3-hgt">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m3-hgt" class="range-slider" min="5" max="80" step="1" value="30" aria-label="Exposed face height slider in metres" data-i18n-aria="bf.m3.hgtSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>5 m</span>
+                    <span>40 m</span>
+                    <span>80 m</span>
+                  </div>
+                  <p id="error-m3-hgt" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Backfill Unit Weight γ -->
+                <div class="control-group" id="group-m3-gamma">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m3-gamma" data-i18n="bf.m3.gammaLabel">Backfill Unit Weight (γ)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m3-gamma" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="20" aria-describedby="error-m3-gamma">
+                      <span class="num-unit" aria-hidden="true">kN/m³</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m3-gamma" class="range-slider" min="14" max="25" step="0.5" value="20" aria-label="Backfill unit weight slider for Mitchell formula" data-i18n-aria="bf.m3.gammaSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>14 kN/m³</span>
+                    <span>20 kN/m³</span>
+                    <span>25 kN/m³</span>
+                  </div>
+                  <p id="error-m3-gamma" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Factor of Safety FS -->
+                <div class="control-group" id="group-m3-fs">
+                  <div class="control-top">
+                    <div>
+                      <label class="control-label" for="input-m3-fs" data-i18n="bf.m3.fsLabel">Factor of Safety (FS)</label>
+                      <span class="control-hint" data-i18n="bf.m3.fsNoRec">FS is site-specific — this page does not recommend a value</span>
+                    </div>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m3-fs" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="1.0" aria-describedby="error-m3-fs">
+                      <span class="num-unit" aria-hidden="true">×</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m3-fs" class="range-slider" min="1.0" max="2.5" step="0.1" value="1.0" aria-label="Factor of safety slider" data-i18n-aria="bf.m3.fsSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span data-i18n="bf.m3.fsTickMin">1.0 (limit)</span>
+                    <span>1.75</span>
+                    <span>2.5</span>
+                  </div>
+                  <p id="error-m3-fs" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Live Aspect Ratio Status -->
+                <div class="aspect-check-box" id="m3-aspect-box" aria-live="polite">
+                  <div class="aspect-check-top">
+                    <span class="aspect-check-label" data-i18n="bf.m3.ratioCheckLabel">Geometry Check (L / H ≤ 1.5)</span>
+                    <span class="aspect-check-val" id="out-m3-ratio">L / H = 0.50</span>
+                  </div>
+                  <p class="aspect-check-note" id="out-m3-ratio-note"></p>
+                </div>
+
+                <div class="formula-box" aria-live="polite">
+                  <div class="formula-symbolic">UCS<sub>req</sub> = γH / (1 + H/L) · Mitchell et al. (1982)</div>
+                  <div class="formula-live" id="out-m3-formula-live">20 × 30 / (1 + 30/15) = 600 / 3.00 = 200 kPa</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: UCS Results, 3-Way Historical Comparison, SVG & Limitations -->
+          <div class="calc-main-col">
+            <!-- Primary Mitchell & 3-Way Historical Comparison Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m3.resultsHeader">Required Unconfined Compressive Strength (UCS)</span>
+                <span class="compare-delta-pill" id="out-m3-arch-pill">Arching factor: 1 / 3.00</span>
+              </div>
+
+              <div class="calc-card-body">
+                <div class="dual-metric-row">
+                  <div class="metric-tile metric-tile-gold">
+                    <span class="tile-label"><span data-i18n="bf.m3.mitchellCriticalPrefix">Mitchell</span> UCS<sub>req</sub> <span data-i18n="bf.m3.mitchellCriticalSuffix">(FS = 1.0 Critical)</span></span>
+                    <span class="tile-val tile-val-gold" id="out-m3-ucs">200 kPa</span>
+                    <span class="tile-sub" id="out-m3-ucs-mpa">0.20 MPa · limit equilibrium</span>
+                  </div>
+
+                  <div class="metric-tile metric-tile-fs" id="tile-m3-factored">
+                    <span class="tile-label" id="out-m3-fs-label"><span data-i18n="bf.m3.factoredPrefix">Factored Strength</span> (UCS<sub>req</sub> × FS)</span>
+                    <span class="tile-val" id="out-m3-ucs-fs">200 kPa</span>
+                    <span class="tile-sub" id="out-m3-ucs-fs-sub">at FS = 1.0 (0.20 MPa · user input)</span>
+                  </div>
+                </div>
+
+                <!-- 3-Method Historical Comparison Bars -->
+                <div class="method-compare-block">
+                  <div class="sub-section-label" data-i18n="bf.m3.histCompareTitle">Comparison vs. Historical Estimates (FS = 1.0)</div>
+
+                  <div class="method-bars">
+                    <!-- 1. Self-Weight γH -->
+                    <div class="method-row">
+                      <div class="method-row-top">
+                        <span class="method-name" data-i18n="bf.m3.mSelfWeight">Self-Weight Overburden (γH)</span>
+                        <span class="method-val" id="out-m3-gh">600 kPa</span>
+                      </div>
+                      <div class="method-bar-track" aria-hidden="true">
+                        <div class="method-bar method-bar-muted" id="bar-m3-gh" style="width: 100%;"></div>
+                      </div>
+                      <div class="method-note" id="out-m3-gh-note" data-i18n="bf.m3.mSelfWeightNote">Full column weight · ignores shear geometry &amp; side-wall arching</div>
+                    </div>
+
+                    <!-- 2. Vertical Face 1/2 γH -->
+                    <div class="method-row">
+                      <div class="method-row-top">
+                        <span class="method-name" data-i18n="bf.m3.mHalfWeight">2D Vertical Free-Standing Face (½γH)</span>
+                        <span class="method-val" id="out-m3-halfgh">300 kPa</span>
+                      </div>
+                      <div class="method-bar-track" aria-hidden="true">
+                        <div class="method-bar method-bar-slate" id="bar-m3-halfgh" style="width: 50%;"></div>
+                      </div>
+                      <div class="method-note" id="out-m3-halfgh-note" data-i18n="bf.m3.mHalfWeightNote">Classic 2D vertical cut (φ = 0) · ignores confining side walls</div>
+                    </div>
+
+                    <!-- 3. Mitchell (1982) -->
+                    <div class="method-row method-row-highlight">
+                      <div class="method-row-top">
+                        <span class="method-name method-name-gold" data-i18n="bf.m3.mMitchell">Mitchell et al. (1982) · γH / (1 + H/L)</span>
+                        <span class="method-val method-val-gold" id="out-m3-mitchell-bar-val">200 kPa</span>
+                      </div>
+                      <div class="method-bar-track" aria-hidden="true">
+                        <div class="method-bar method-bar-gold" id="bar-m3-mitchell" style="width: 33.3%;"></div>
+                      </div>
+                      <div class="method-note" id="out-m3-mitchell-note">33% of γH · side-wall arching transfers load to adjacent rock walls</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Exposed Face Schematic SVG Card -->
+            <div class="calc-card">
+              <div class="diagram-header">
+                <div class="diagram-title-wrap">
+                  <span class="diagram-title" data-i18n="bf.m3.diagTitle">Exposed Primary Fill Walls · After Secondary Mining</span>
+                  <span class="diagram-meta-pill" data-i18n="bf.common.notToScale">Schematic · Not to scale</span>
+                </div>
+                <span class="formula-tag" id="out-m3-face-dim">L = 15 m × H = 30 m</span>
+              </div>
+
+              <div class="svg-stage">
+                <svg id="svg-exposure" class="diagram-svg" viewBox="0 0 680 340" role="img" aria-label="Schematic cutaway looking into a mined-out secondary stope flanked by two standing cemented primary backfill walls with exposed length L and height H" data-i18n-aria="bf.m3.svgAria"></svg>
+              </div>
+
+              <!-- Mandatory Mitchell Limitations & Reality Check -->
+              <div class="limits-panel">
+                <div class="limits-title" data-i18n="bf.m3.limitsTitle">Model Assumptions, Limits &amp; Field Reality</div>
+                <ul class="limits-list">
+                  <li>
+                    <strong data-i18n="bf.m3.lim1Lead">Geometry limit (L ≤ 1.5H):</strong>
+                    <span data-i18n="bf.m3.lim1Body">Mitchell’s simplified formula loses accuracy when exposed length L exceeds 1.5H and side-wall arching diminishes.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="bf.m3.lim2Lead">Core assumptions (φ = 0, c_b = ½ UCS):</strong>
+                    <span data-i18n="bf.m3.lim2Body">Assumes zero internal friction (φ = 0) and full side-wall bond strength c_b = ½ UCS along the two confining rock walls.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="bf.m3.lim3Lead">Strength is only one factor:</strong>
+                    <span data-i18n="bf.m3.lim3Body">Exposure type (vertical side exposure vs. horizontal undercut), curing time, placement quality, cold joints, and plant QC equally govern whether a fill wall stands.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="bf.m3.lim4Lead">No “typical strength”:</strong>
+                    <span data-i18n="bf.m3.lim4Body">Published backfill strength examples span from a few hundred kPa to several MPa depending on geometry, exposure type, and site conditions.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 4 — Fresh Backfill Pressure (Liquid Hydrostatic Upper Bound)
+         ==================================================================== -->
+    <section id="module-pressure" class="section calc-module-section" aria-labelledby="m4-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="bf.m4.kicker">Module 04 · Hydrostatic Load &amp; Barricade Safety</div>
+            <h2 id="m4-heading" class="section-title" data-i18n="bf.m4.title">Fresh Backfill Pressure (Liquid Load Upper Bound)</h2>
+          </div>
+
+          <span class="context-pill context-pill-warn" data-i18n="bf.m4.upperBoundBadge">Full-Liquid Hydrostatic Upper-Bound Schematic</span>
+        </div>
+
+        <p class="module-takeaway" data-i18n="bf.m4.takeaway">
+          Freshly placed paste or slurry behaves initially like a heavy liquid: hydrostatic pressure grows linearly with depth as p = γ × h. Real cured or arched paste pressures are usually lower, yet late-stage pouring remains a well-known risk period for fill barricades.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left Column: Hydrostatic Inputs & Readouts -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m4.inputsHeader">Fresh Fill Column Parameters</span>
+                <span class="formula-tag">p = γ × h</span>
+              </div>
+
+              <div class="calc-card-body">
+                <!-- Quick Depth Examples -->
+                <div class="preset-bar">
+                  <span class="preset-label" data-i18n="bf.m4.quickDepths">Quick Depth</span>
+                  <div class="preset-chips" role="group" aria-label="Quick depth presets" data-i18n-aria="bf.m4.quickDepthsAria">
+                    <button type="button" class="preset-chip" data-depth-preset="10">10 m</button>
+                    <button type="button" class="preset-chip" data-depth-preset="20">20 m</button>
+                    <button type="button" class="preset-chip is-active" data-depth-preset="30">30 m</button>
+                  </div>
+                </div>
+
+                <!-- Fresh Fill Depth h -->
+                <div class="control-group" id="group-m4-depth">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m4-depth" data-i18n="bf.m4.depthLabel">Fresh Fill Depth (h)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m4-depth" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="30" aria-describedby="error-m4-depth">
+                      <span class="num-unit" aria-hidden="true">m</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m4-depth" class="range-slider" min="0" max="60" step="0.5" value="30" aria-label="Fresh fill depth slider in metres" data-i18n-aria="bf.m4.depthSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>0 m</span>
+                    <span>30 m</span>
+                    <span>60 m</span>
+                  </div>
+                  <p id="error-m4-depth" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Unit Weight γ -->
+                <div class="control-group" id="group-m4-gamma">
+                  <div class="control-top">
+                    <label class="control-label" for="input-m4-gamma" data-i18n="bf.m4.gammaLabel">Fresh Fill Unit Weight (γ)</label>
+                    <div class="num-input-wrap">
+                      <input type="text" id="input-m4-gamma" class="num-input" inputmode="decimal" autocomplete="off" spellcheck="false" value="20" aria-describedby="error-m4-gamma">
+                      <span class="num-unit" aria-hidden="true">kN/m³</span>
+                    </div>
+                  </div>
+                  <input type="range" id="slider-m4-gamma" class="range-slider" min="14" max="25" step="0.5" value="20" aria-label="Fresh fill unit weight slider" data-i18n-aria="bf.m4.gammaSliderAria">
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>14 kN/m³</span>
+                    <span>20 kN/m³</span>
+                    <span>25 kN/m³</span>
+                  </div>
+                  <p id="error-m4-gamma" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <div class="formula-box" aria-live="polite">
+                  <div class="formula-symbolic" data-i18n="bf.m4.formulaSym">p = γ × h (full liquid hydrostatic upper bound)</div>
+                  <div class="formula-live" id="out-m4-formula-live">20 × 30 = 600 kPa (0.60 MPa)</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pressure Output Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="bf.m4.resultHeader">Liquid Pressure Upper Bound</span>
+                <span class="formula-tag" id="out-m4-grad-pill">20.0 kPa / m</span>
+              </div>
+              <div class="calc-card-body">
+                <div class="primary-metric-row">
+                  <div>
+                    <div class="metric-label" id="out-m4-p-label" data-i18n="bf.m4.bottomPLabel">Pressure at Depth h</div>
+                    <div class="metric-sub" id="out-m4-p-sub">at h = 30 m · γ = 20 kN/m³</div>
+                  </div>
+                  <div class="metric-value metric-value-warn" id="out-m4-p">600 kPa</div>
+                </div>
+
+                <div class="sub-metrics-grid-2x2">
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="bf.m4.inMpaLabel">In Megapascals</span>
+                    <span class="sub-metric-val" id="out-m4-mpa">0.60 MPa</span>
+                  </div>
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="bf.m4.ref10mLabel">At 10 m Depth</span>
+                    <span class="sub-metric-val" id="out-m4-p10">200 kPa</span>
+                  </div>
+                </div>
+
+                <div class="inline-note" data-i18n="bf.m4.upperBoundNote">
+                  Upper-bound schematic only: real paste pressures are normally lower due to stope arching and binder hydration/setting — however the final stages of filling remain a known risk period for barricades. Filling rate, barricade design, and exclusion zones are site-engineered; this page provides no design values.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Draggable Triangular Pressure Diagram + Critical Safety Card -->
+          <div class="calc-main-col">
+            <div class="calc-card">
+              <div class="diagram-header">
+                <div class="diagram-title-wrap">
+                  <span class="diagram-title" data-i18n="bf.m4.diagTitle">Linear Liquid Pressure Profile (Triangular)</span>
+                  <span class="diagram-meta-pill" data-i18n="bf.common.notToScale">Schematic · Not to scale</span>
+                </div>
+                <span class="formula-tag" id="out-m4-drag-readout">h = 30 m → 600 kPa</span>
+              </div>
+
+              <div class="svg-stage svg-stage-interactive">
+                <svg
+                  id="svg-pressure"
+                  class="diagram-svg diagram-svg-draggable"
+                  viewBox="0 0 680 370"
+                  tabindex="0"
+                  role="slider"
+                  aria-label="Interactive fresh backfill hydrostatic pressure diagram. Drag the depth handle up or down, or use Up and Down arrow keys to adjust fresh fill depth."
+                  aria-valuemin="0"
+                  aria-valuemax="60"
+                  aria-valuenow="30"
+                  aria-valuetext="30 metres depth, 600 kilopascals"
+                  data-i18n-aria="bf.m4.svgAria"
+                ></svg>
+              </div>
+
+              <div class="diagram-hint" id="m4-drag-hint" data-i18n="bf.m4.dragHint">
+                Drag the gold depth handle up or down (mouse or touch), click anywhere along the column, or focus the diagram and press Up / Down Arrow keys (Shift for fine 0.5 m steps).
+              </div>
+            </div>
+
+            <!-- Critical Barricade Warning Signs & Exclusion Zone Safety Alert -->
+            <div class="barricade-alert-card" role="alert" aria-labelledby="barricade-safety-heading">
+              <div class="barricade-alert-head">
+                <svg class="barricade-alert-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+                  <path d="M10 2.5L18.2 16.8H1.8L10 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <line x1="10" y1="7.5" x2="10" y2="12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  <circle cx="10" cy="14.5" r="0.95" fill="currentColor"/>
+                </svg>
+                <h3 id="barricade-safety-heading" class="barricade-alert-title" data-i18n="bf.m4.safetyTitle">Barricade Warning Signs &amp; Exclusion Zone Safety</h3>
+              </div>
+
+              <div class="warning-signs-chips" aria-label="Barricade warning signs" data-i18n-aria="bf.m4.signsAria">
+                <span class="warn-chip" data-i18n="bf.m4.signLeaks">Leaks</span>
+                <span class="warn-chip" data-i18n="bf.m4.signCracks">Cracks</span>
+                <span class="warn-chip" data-i18n="bf.m4.signBulging">Bulging</span>
+                <span class="warn-chip" data-i18n="bf.m4.signPonding">Ponding</span>
+              </div>
+
+              <p class="barricade-alert-body" data-i18n="bf.m4.safetyBody">
+                Leaks, cracks, bulging, or water ponding around a fill barricade are critical warning signs of potential instability.
+              </p>
+
+              <div class="barricade-protocol-box">
+                <p class="barricade-protocol-main" data-i18n="bf.m4.safetyProtocol">
+                  Stop first, report immediately, and let a competent person decide.
+                </p>
+                <p class="barricade-protocol-noentry" data-i18n="bf.m4.safetyNoEntry">
+                  Never enter the exclusion zone to inspect a barricade.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BOTTOM — Safety Scope Banner, Episode 8 Callout, Related Calcs & Refs
+         ==================================================================== -->
+    <section class="section" aria-labelledby="refs-heading">
+      <div class="container">
+        <!-- Dedicated Safety & Scope Reminder -->
+        <div class="safety-banner" role="note" aria-labelledby="safety-heading">
+          <div class="section-kicker" data-i18n="bf.safety.kicker">Engineering Scope &amp; Safety Notice</div>
+          <h2 id="safety-heading" class="safety-banner-title" data-i18n="bf.safety.title">Educational Schematic Only — Site-Specific Engineering Required</h2>
+          <div class="safety-banner-grid">
+            <p class="safety-banner-text" data-i18n="bf.safety.p1">
+              This calculator uses published textbook relationships only (no site-specific or proprietary mine data) to illustrate backfill concepts from Episode 8. It must never be used for stope fill strength specification, binder recipes, or barricade engineering.
+            </p>
+            <p class="safety-banner-text" data-i18n="bf.safety.p2">
+              Required fill strength, curing schedules, filling rates, barricade structures, and exclusion zones are all site-specific and must be determined and signed off by a qualified competent person in accordance with site procedures.
+            </p>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <!-- Left: Episode 8 Callout + Related Calculators -->
+          <div class="bottom-left-col">
+            <aside class="episode-callout" aria-labelledby="ep-callout-heading">
+              <div class="episode-meta">
+                <span class="episode-badge" data-i18n="bf.ep.badge">EP 08</span>
+                <span class="episode-date-pill" data-i18n="bf.ep.series">MINING TERMS SERIES</span>
+              </div>
+              <h2 id="ep-callout-heading" class="episode-callout-title" data-i18n="bf.ep.title">Mining Terms Video Series — Episode 8</h2>
+              <p class="episode-callout-desc" data-i18n="bf.ep.desc">
+                Companion interactive calculator for Episode 8 on the Mining Terms Series page — covering CRF and paste fill, primary–secondary extraction, binder trade-offs, Mitchell exposed-face strength, and barricade safety.
+              </p>
+              <a class="btn btn-primary btn-sm" href="../../mining-terms.html" data-i18n="bf.ep.cta">
+                Explore Mining Terms Series (Episode 8: Backfill)
+              </a>
+            </aside>
+
+            <!-- Related Interactive Calculators -->
+            <div class="related-calcs-card">
+              <div class="section-kicker" data-i18n="bf.related.kicker">Related Calculators</div>
+              <div class="related-calcs-list">
+                <a class="related-calc-link" href="../hr-erf/">
+                  <div>
+                    <div class="related-calc-name" data-i18n="bf.related.hrTitle">HR / ERF Calculator</div>
+                    <div class="related-calc-desc" data-i18n="bf.related.hrDesc">Episode 1 · Hydraulic Radius &amp; Effective Radius Factor</div>
+                  </div>
+                  <span class="related-calc-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="related-calc-link" href="../elos-dilution/">
+                  <div>
+                    <div class="related-calc-name" data-i18n="bf.related.elosTitle">ELOS &amp; Dilution Calculator</div>
+                    <div class="related-calc-desc" data-i18n="bf.related.elosDesc">Episode 3 · Wall Overbreak, Dilution &amp; Grade Impact</div>
+                  </div>
+                  <span class="related-calc-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Published Backfill Literature References -->
+          <div class="refs-card">
+            <div class="section-kicker" data-i18n="bf.refs.kicker">References</div>
+            <h2 id="refs-heading" class="refs-title" data-i18n="bf.refs.title">Key Backfill Engineering Literature</h2>
+            <ol class="refs-list">
+              <li>
+                Mitchell, R. J., Olsen, R. S., &amp; Smith, J. D. (1982).
+                <em>Model studies on cemented tailings used in mine backfill</em>.
+                Canadian Geotechnical Journal, Vol. 19, No. 1, pp. 14–28.
+              </li>
+              <li>
+                Grice, A. G. (1998).
+                <em>Underground mining with backfill</em>.
+                Proceedings of the 2nd Annual Summit — Mine Tailings Disposal Systems, Brisbane, Australia, pp. 234–239.
+              </li>
+              <li>
+                Potvin, Y., Thomas, E. G., &amp; Fourie, A. B. (Eds.) (2005).
+                <em>Handbook on Mine Fill</em>.
+                Australian Centre for Geomechanics (ACG), Perth.
+              </li>
+              <li>
+                Belem, T., &amp; Benzaazoua, M. (2008).
+                <em>Design and application of underground mine paste backfill technology</em>.
+                Geotechnical and Geological Engineering, Vol. 26, No. 2, pp. 147–174.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Coming soon</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming soon</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site-config.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="./calculator-backfill.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

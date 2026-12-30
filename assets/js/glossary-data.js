@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (380 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (420 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -5930,5 +5930,711 @@ window.GLOSSARY_TERMS = [
     "category": "production",
     "defEn": "A structured mining safety framework focused on identifying, assigning clear accountability for, and routinely verifying the vital few controls whose failure could allow a fatal or catastrophic incident. Rather than diluting attention across minor hazards, it concentrates operational assurance on high-consequence risks such as ground collapse, fires, inrushes, and vehicle interactions.",
     "defZh": "聚焦于识别、明确责任人并定期验证少数核心防护措施的结构化矿山安全管理体系，一旦这些关键控制措施失效便可能引发亡人或灾难性事故。该方法不将精力分散于一般隐患，而是把现场核查重点集中在冒顶、火灾、透水及车辆碰撞等高后果风险上。"
+  },
+
+  // =========================================================================
+  // Batch 9 Expansion — Underground Equipment & Operations, Open-Pit Mining,
+  // Mineral Processing & Tailings, and Geological Exploration (40 terms)
+  // =========================================================================
+  {
+    "id": "charge-up-rig",
+    "en": "Charge-Up Rig",
+    "abbr": "",
+    "aliases": [
+      "explosive charging rig",
+      "charging rig",
+      "charge wagon",
+      "ANFO charger",
+      "乳化装药台车",
+      "井下装药车",
+      "爆破装药台车"
+    ],
+    "zh": "装药台车",
+    "category": "production",
+    "defEn": "A mobile, rubber-tyred underground vehicle fitted with an elevating work basket and bulk-explosive pumping system for loading blastholes in development headings and production stopes. Mechanised charging improves placement consistency and keeps crews further from unsupported faces during blast preparation.",
+    "defZh": "配备升降作业平台与散装炸药泵送系统的井下无轨自行式设备，用于在掘进工作面和采场炮孔中开展装药作业。机械化装药可提高装药效率与一致性，并改善爆破准备阶段的作业安全性。"
+  },
+  {
+    "id": "shotcrete-sprayer",
+    "en": "Shotcrete Sprayer",
+    "abbr": "",
+    "aliases": [
+      "shotcrete rig",
+      "mechanised shotcrete sprayer",
+      "mechanized shotcrete sprayer",
+      "sprayer rig",
+      "喷浆台车",
+      "喷射混凝土台车",
+      "混凝土湿喷机"
+    ],
+    "zh": "湿喷台车",
+    "category": "rockmass",
+    "defEn": "A self-propelled underground mobile rig equipped with an articulated spraying boom, concrete pump, and accelerator dosing unit for applying wet-mix shotcrete onto freshly excavated rock faces. Remote-controlled boom operation allows crews to install surface support from beneath already supported ground.",
+    "defZh": "配备多关节喷射机械臂、混凝土泵送单元及速凝剂计量系统的井下自行式支护设备，用于向新开挖岩面喷射湿拌混凝土。借助遥控喷射臂，操作人员可在已支护区域内完成表面支护作业。"
+  },
+  {
+    "id": "integrated-tool-carrier",
+    "en": "Integrated Tool Carrier",
+    "abbr": "",
+    "aliases": [
+      "IT",
+      "ITC",
+      "IT loader",
+      "utility loader",
+      "mine utility vehicle",
+      "井下多功能车",
+      "综合工具车",
+      "辅助作业车"
+    ],
+    "zh": "多功能服务车",
+    "category": "underground",
+    "defEn": "A versatile rubber-tyred underground utility loader fitted with a quick-coupler boom that accepts interchangeable attachments such as forks, work baskets, material jibs, and buckets. It supports routine mine services including hanging ventilation ducts, extending water and air pipes, and delivering ground-support consumables.",
+    "defZh": "装有快速连接机构的多用途井下轮胎式辅助设备，可根据任务切换货叉、高空作业篮、吊臂或铲斗等属具。它广泛承担井下风筒吊挂、风水电管路延伸及支护材料转运等日常辅助作业。"
+  },
+  {
+    "id": "rockbreaker",
+    "en": "Rockbreaker",
+    "abbr": "",
+    "aliases": [
+      "boom-mounted rockbreaker",
+      "hydraulic rockbreaker",
+      "rock breaker",
+      "stationary rockbreaker",
+      "固定式破碎锤",
+      "液压破碎锤",
+      "格筛破碎锤"
+    ],
+    "zh": "破碎锤",
+    "category": "production",
+    "defEn": "A hydraulically driven percussion hammer mounted on an articulated boom at a grizzly, drawpoint, or primary crusher station to break oversized rock boulders. Using a rockbreaker reduces blockages in the ore-handling circuit and minimises the need for hazardous secondary blasting.",
+    "defZh": "安装在格筛、出矿口或粗碎站处的机械臂式液压冲击破碎装置，用于就地解小超规格大块矿岩。使用破碎锤既可防止溜矿与破碎系统堵塞，也能显著减少风险较高的二次爆破作业。"
+  },
+  {
+    "id": "grizzly",
+    "en": "Grizzly",
+    "abbr": "",
+    "aliases": [
+      "grizzly screen",
+      "grizzly bars",
+      "scalping grizzly",
+      "ore pass grizzly",
+      "固定格筛",
+      "溜井格筛",
+      "条筛"
+    ],
+    "zh": "格筛",
+    "category": "underground",
+    "defEn": "A heavy-duty frame of parallel steel rails or bars installed across an ore pass, chute, or crusher feed opening to screen out oversized boulders before they enter the handling system. By trapping large rocks on top for mechanical breaking, a grizzly helps prevent severe ore-pass hang-ups and equipment damage.",
+    "defZh": "架设在溜矿井井口、放矿溜槽或破碎机给料口上方的一组重型平行钢轨或钢格栅，用于拦截超规格大块矿岩进入运矿系统。格筛可将大块截留在筛面以便及时破岩，从而减少溜井卡堵和设备损坏。"
+  },
+  {
+    "id": "headframe",
+    "en": "Headframe",
+    "abbr": "",
+    "aliases": [
+      "head frame",
+      "pithead frame",
+      "poppet head",
+      "winding tower",
+      "竖井井架",
+      "提升井架",
+      "天轮架"
+    ],
+    "zh": "井架",
+    "category": "underground",
+    "defEn": "The tall structural steel or concrete tower erected directly over a mine shaft to support the top sheave wheels and guide hoisting ropes between the surface winder and underground skips or cages. Alongside bearing hoisting loads, the headframe typically houses ore-dumping scrolls and shaft collar infrastructure.",
+    "defZh": "矗立在矿山竖井井口上方的高耸钢结构或混凝土构筑物，用于支承天轮并导向连接地表提升机与井下箕斗或罐笼的提升钢丝绳。井架不仅承担提升荷载，通常还集成卸载设施与井口作业结构。"
+  },
+  {
+    "id": "sill-pillar",
+    "en": "Sill Pillar",
+    "abbr": "",
+    "aliases": [
+      "horizontal pillar",
+      "level pillar",
+      "mining sill pillar",
+      "水平矿柱",
+      "中段底柱",
+      "水平隔离矿柱"
+    ],
+    "zh": "底柱",
+    "category": "underground",
+    "defEn": "A horizontal or sub-horizontal slab of rock or ore left between vertically stacked stoping horizons or mining levels to maintain local and regional stability. Because stresses concentrate strongly in narrowing sill pillars as upper and lower stopes converge, their geometry, sequencing, and recovery require careful geotechnical evaluation.",
+    "defZh": "留设在上下相邻采场中段或回采盘区之间的水平或近水平矿岩柱，用于维持局部与区域围岩稳定。随着上下部采场逐步逼近，底柱内往往形成显著应力集中，其尺寸留设、回采顺序与回收方案需经过审慎的岩土评估。"
+  },
+  {
+    "id": "drawbell",
+    "en": "Drawbell",
+    "abbr": "",
+    "aliases": [
+      "draw bell",
+      "extraction bell",
+      "caving drawbell",
+      "受矿漏斗",
+      "出矿漏斗",
+      "拉底漏斗"
+    ],
+    "zh": "放矿漏斗",
+    "category": "underground",
+    "defEn": "A funnel-shaped void excavated above extraction drawpoints in block caving, panel caving, or open stoping to channel broken ore smoothly toward loading drives. Well-formed drawbells help promote uniform ore flow, limit hang-ups, and protect the surrounding extraction-level pillars.",
+    "defZh": "在自然崩落法、盘区崩落法或空场法出矿口上方爆破形成的漏斗状空间，用于将上部崩落或爆破的矿石顺畅导入出矿巷道。形状规整的放矿漏斗有助于保持均匀放矿、减少卡堵并保护出矿水平矿柱稳定。"
+  },
+  {
+    "id": "undercut",
+    "en": "Undercut",
+    "abbr": "",
+    "aliases": [
+      "undercutting",
+      "undercut level",
+      "undercut drive",
+      "拉底",
+      "拉底水平",
+      "下部拉底"
+    ],
+    "zh": "拉底工程",
+    "category": "underground",
+    "defEn": "A horizontal excavation blasted across the base of an ore column or stope block to remove support from beneath the rock mass, create initial expansion void, or establish a lower extraction horizon. In block and panel caving, progressive undercutting is the primary step that initiates and sustains upward gravity caving.",
+    "defZh": "在矿块或采场底部开掘并爆破形成的水平拉空工程，用于解除上部矿岩支撑、提供初始补偿空间或形成下部出矿水平。在自然崩落法与盘区崩落法中，推进拉底工程是诱发并维持矿体自下而上持续崩落的核心环节。"
+  },
+  {
+    "id": "secondary-blasting",
+    "en": "Secondary Blasting",
+    "abbr": "",
+    "aliases": [
+      "secondary breakage",
+      "pop shooting",
+      "plaster shooting",
+      "mudcapping",
+      "boulder blasting",
+      "二次破岩",
+      "大块二次爆破",
+      "解小爆破"
+    ],
+    "zh": "二次爆破",
+    "category": "production",
+    "defEn": "Additional blasting carried out after a primary production blast to break oversized boulders or clear hung-up rock in drawpoints, muckpiles, or open-pit benches so material can be safely loaded and crushed. Because it often involves unconfined charges and elevated flyrock or concussion risk, operations aim to minimise it through good primary fragmentation and mechanical rockbreakers.",
+    "defZh": "在主生产爆破之后针对残留超规格大块或出矿口卡堵岩块实施的补充爆破（如浅孔爆破或裸露药包爆破），以便装载机和破碎机安全处理。由于二次爆破往往伴随飞石与冲击波风险，矿山通常优先通过优化主爆块度及采用破碎锤来减少其使用。"
+  },
+  {
+    "id": "boxcut",
+    "en": "Boxcut",
+    "abbr": "",
+    "aliases": [
+      "box cut",
+      "decline boxcut",
+      "portal boxcut",
+      "open-cut trench",
+      "明槽",
+      "露天开沟",
+      "斜坡道明槽"
+    ],
+    "zh": "拉沟",
+    "category": "openpit",
+    "defEn": "An initial excavated trench or open cut dug into the surface to expose a shallow orebody, establish the first working bench of an open pit, or create a stable highwall face for an underground decline portal. Careful slope drainage and wall reinforcement around a boxcut are essential when it serves as a long-term underground access entry.",
+    "defZh": "在地表先行开挖的初始沟槽或明槽，用于揭露浅部矿体、建立露天矿首个工作台阶，或为地下斜坡道硐口形成稳定的采场高帮。当拉沟作为长期地下通道入口时，做好周边防排水与高帮支护尤为关键。"
+  },
+  {
+    "id": "pre-stripping",
+    "en": "Pre-Stripping",
+    "abbr": "",
+    "aliases": [
+      "prestripping",
+      "pre-strip",
+      "overburden stripping",
+      "capital stripping",
+      "预剥离",
+      "前期剥离",
+      "超前剥离"
+    ],
+    "zh": "基建剥离",
+    "category": "openpit",
+    "defEn": "The large-scale excavation and removal of soil, weathered overburden, and barren waste rock before commercial ore mining begins in an open pit or new pushback. Pre-stripping establishes safe bench geometry and exposes continuous ore faces ready for scheduled production.",
+    "defZh": "在露天矿正式投产或新分期扩帮进入矿石回采前，先行大规模剥除表土、覆盖层及无矿废石的作业阶段。基建剥离用于形成安全规范的台阶几何形态，并为后续按计划连续采矿揭露矿体工作面。"
+  },
+  {
+    "id": "flitch",
+    "en": "Flitch",
+    "abbr": "",
+    "aliases": [
+      "mining flitch",
+      "bench flitch",
+      "selective flitch",
+      "水平分层",
+      "薄分层开采",
+      "台阶分层"
+    ],
+    "zh": "采掘分层",
+    "category": "openpit",
+    "defEn": "A thin horizontal slice excavated as a vertical subdivision of a full open-pit bench, commonly mined in two or more passes after blasting. Mining in flitches allows excavators to follow irregular ore–waste boundaries more closely, reducing dilution and improving ore selectivity.",
+    "defZh": "将完整露天工作台阶沿垂向细分后逐层采掘的较薄水平分层，通常在爆破后分两层或多层铲装。采用采掘分层有助于挖掘机更贴合不规则矿岩界线作业，从而减少矿石贫化并提高选择性开采效果。"
+  },
+  {
+    "id": "free-digging",
+    "en": "Free-Digging",
+    "abbr": "",
+    "aliases": [
+      "free dig",
+      "free digging",
+      "free-dig material",
+      "direct excavation",
+      "直接挖掘",
+      "无爆破挖掘",
+      "自由挖掘"
+    ],
+    "zh": "免爆直挖",
+    "category": "openpit",
+    "defEn": "The direct excavation of soft, weathered, or unconsolidated overburden and ore by hydraulic excavators, shovels, or loaders without requiring prior drilling and blasting. Where ground conditions allow free-digging, mines save explosives cost and avoid blast-induced disturbance to adjacent pit walls.",
+    "defZh": "对于强风化、松软或松散的覆盖层与矿体，无需预先穿孔爆破即可直接由挖掘机、电铲或装载机铲装的作业方式。在地质条件允许免爆直挖的区域，矿山既可节省爆破成本，也能避免爆破对邻近边坡造成扰动。"
+  },
+  {
+    "id": "in-pit-dumping",
+    "en": "In-Pit Dumping",
+    "abbr": "",
+    "aliases": [
+      "in-pit waste dump",
+      "pit backfilling",
+      "in-pit backfill",
+      "内排",
+      "采坑回填",
+      "内排土"
+    ],
+    "zh": "坑内排土",
+    "category": "openpit",
+    "defEn": "The practice of hauling and tipping waste rock into previously mined-out portions of an open pit rather than transporting it to an external surface waste rock dump. In-pit dumping shortens haulage distances, reduces surface land disturbance, and can assist progressive rehabilitation and final highwall buttressing.",
+    "defZh": "将露天剥离废石直接排弃至已采毕露天坑区域、而非运往外部排土场的作业方式。坑内排土能够缩短卡车运距、减少地表占地扰动，并有助于渐进式复垦以及对终了采场高帮起到反压稳定作用。"
+  },
+  {
+    "id": "strip-mining",
+    "en": "Strip Mining",
+    "abbr": "",
+    "aliases": [
+      "strip mine",
+      "area strip mining",
+      "contour strip mining",
+      "露天条采",
+      "条带开采",
+      "剥离开采"
+    ],
+    "zh": "条带式露天开采",
+    "category": "openpit",
+    "defEn": "A surface mining method well suited to shallow, flat-lying tabular deposits — such as coal seams, bauxite, or mineral sands — in which overburden is removed in successive parallel strips to expose the underlying resource. Waste excavated from each new strip is typically cast directly into the adjacent mined-out strip to enable continuous backfilling and rehabilitation.",
+    "defZh": "适用于埋藏较浅、近水平层状矿床（如煤层、铝土矿或重砂矿）的地表开采方法，按平行条带依次剥离覆盖层并采出下部矿产。新开条带剥离出的废石通常直接内排至相邻已采空条带中，便于连续回填与生态复垦。"
+  },
+  {
+    "id": "electric-rope-shovel",
+    "en": "Electric Rope Shovel",
+    "abbr": "",
+    "aliases": [
+      "rope shovel",
+      "cable shovel",
+      "electric mining shovel",
+      "power shovel",
+      "钢绳电铲",
+      "电铲",
+      "机械正铲"
+    ],
+    "zh": "矿用电铲",
+    "category": "openpit",
+    "defEn": "A very large, electrically powered crawler-mounted surface shovel that uses wire-rope hoists and a rigid dipper handle to load ultra-class haul trucks in high-tonnage open-pit mines. Compared with diesel hydraulic excavators, electric rope shovels offer high bucket capacity and long service life at the cost of lower mobility due to trailing power cables.",
+    "defZh": "由电力驱动、采用钢丝绳提升机构与刚性斗杆的大型履带式露天装载设备，广泛用于特大型露天矿为巨型矿用卡车装车。与柴油液压挖掘机相比，矿用电铲单斗容积大、使用寿命长，但因拖曳高压电缆而转场机动性相对较低。"
+  },
+  {
+    "id": "dragline",
+    "en": "Dragline",
+    "abbr": "",
+    "aliases": [
+      "walking dragline",
+      "dragline excavator",
+      "吊斗铲",
+      "步履式拉铲",
+      "拉铲"
+    ],
+    "zh": "拉铲挖掘机",
+    "category": "openpit",
+    "defEn": "A massive surface excavating machine featuring a long lattice boom and a large bucket suspended on hoist and drag wire ropes, commonly moved on walking shoes across strip-mining benches. Draglines strip thick overburden efficiently at low unit cost by pulling material toward the machine and casting it directly across the active pit into the mined-out strip.",
+    "defZh": "配备超长桁架臂架及由提升绳和牵引绳悬吊大型铲斗的超大型露天剥离设备，多采用步履式行走机构在条带式露天矿作业。拉铲挖掘机通过向机身方向拖挖覆盖层并直接跨坑抛卸至已采空条带，实现高效率、低单耗的大规模剥离。"
+  },
+  {
+    "id": "rotary-blasthole-drill",
+    "en": "Rotary Blasthole Drill",
+    "abbr": "",
+    "aliases": [
+      "rotary drill",
+      "tricone drill",
+      "surface blasthole drill",
+      "open-pit drill rig",
+      "露天牙轮钻机",
+      "旋转穿孔钻机",
+      "露天潜孔钻机"
+    ],
+    "zh": "牙轮钻机",
+    "category": "openpit",
+    "defEn": "A heavy track-mounted surface drill rig that applies high downward pulldown force and continuous rotation to a roller-cone bit while flushing cuttings out with compressed air to drill large-diameter production blastholes on open-pit benches. It is the primary drilling machine for high-volume hard-rock surface blasting.",
+    "defZh": "露天矿台阶穿孔作业的主力重型履带式钻机，通过向三牙轮钻头施加较大轴压与连续回转破碎岩石，并利用压缩空气排出岩粉，以钻凿大孔径生产炮孔。牙轮钻机广泛适用于大规模硬岩露天矿的台阶爆破穿孔。"
+  },
+  {
+    "id": "backbreak",
+    "en": "Backbreak",
+    "abbr": "",
+    "aliases": [
+      "blast backbreak",
+      "crest backbreak",
+      "wall backbreak",
+      "帮壁后裂",
+      "爆破后冲",
+      "台阶后裂"
+    ],
+    "zh": "爆破后裂",
+    "category": "openpit",
+    "defEn": "Unwanted blast-induced rock fracturing and displacement extending behind the planned final dig limit or design bench crest in an open pit. Excessive backbreak flattens the bench face angle, narrows the catch berm, and leaves loose crest rock that elevates rockfall risk.",
+    "defZh": "露天台阶爆破过程中，超出设计最终开挖线或坡顶线向保留岩体内部延伸的非计划爆破破裂与松动现象。严重的爆破后裂会削弱台阶坡面角、缩窄安全平台宽度，并形成松动坡顶增加落石风险。"
+  },
+  {
+    "id": "mineral-liberation",
+    "en": "Mineral Liberation",
+    "abbr": "",
+    "aliases": [
+      "liberation",
+      "ore liberation",
+      "liberation size",
+      "单体解离",
+      "解离度",
+      "矿物解离"
+    ],
+    "zh": "矿物单体解离",
+    "category": "processing",
+    "defEn": "The physical detachment of valuable ore minerals from surrounding gangue minerals into discrete particles during crushing and grinding. Achieving sufficient mineral liberation is essential so separation processes such as gravity concentration, froth flotation, or leaching can expose and recover the target minerals.",
+    "defZh": "在破碎与磨矿过程中，将有用矿石矿物从伴生脉石矿物中机械剥离出来、使其成为相互独立单体颗粒的过程。达到充分的矿物单体解离，是重选、浮选或浸出等后续选冶工序有效回收有用矿物的前提。"
+  },
+  {
+    "id": "bond-work-index",
+    "en": "Bond Work Index",
+    "abbr": "BWi",
+    "aliases": [
+      "Bond ball mill work index",
+      "BBWi",
+      "work index",
+      "grindability index",
+      "球磨功指数",
+      "磨矿功指数",
+      "邦德磨矿功指数"
+    ],
+    "zh": "邦德功指数",
+    "category": "processing",
+    "defEn": "A standard laboratory comminution index measuring an ore's resistance to grinding, expressed in energy per unit mass (typically kilowatt-hours per tonne). Metallurgists and plant designers use the Bond Work Index to size grinding mills and estimate the electrical power required to reach a target grind size.",
+    "defZh": "通过标准实验室试验测得的衡量矿石抗磨碎难易程度的常用指标，通常以单位质量能耗（千瓦时/吨）表示。选矿工程师依据邦德功指数估算达到目标磨矿细度所需的电耗，并用于磨机规格选型与碎磨流程评估。"
+  },
+  {
+    "id": "high-pressure-grinding-rolls",
+    "en": "High-Pressure Grinding Rolls",
+    "abbr": "HPGR",
+    "aliases": [
+      "high pressure grinding rolls",
+      "roller press",
+      "HPGR crusher",
+      "高压辊磨",
+      "辊压机"
+    ],
+    "zh": "高压辊磨机",
+    "category": "processing",
+    "defEn": "A comminution machine that compresses a bed of crushed ore between two counter-rotating rolls under very high pressure, inducing intense inter-particle breakage and micro-cracking. HPGR circuits are widely adopted in hard-rock plants to improve energy efficiency and reduce downstream ball-mill grinding demand.",
+    "defZh": "利用两个相向旋转的重型压辊对矿石料层施加极高压力、通过颗粒间相互挤压破碎并产生微裂纹的碎磨设备。高压辊磨机在硬岩选矿厂中广泛用于降低碎磨综合能耗并减轻后续球磨机负荷。"
+  },
+  {
+    "id": "magnetic-separation",
+    "en": "Magnetic Separation",
+    "abbr": "",
+    "aliases": [
+      "magnetic concentrator",
+      "low-intensity magnetic separation",
+      "LIMS",
+      "WHIMS",
+      "磁选法",
+      "磁力选矿",
+      "磁选机"
+    ],
+    "zh": "磁选",
+    "category": "processing",
+    "defEn": "A physical mineral concentration method that passes dry crushed ore or wet slurry through a magnetic field to separate strongly or weakly magnetic minerals — such as magnetite — from non-magnetic gangue. It is also used ahead of crushers and conveyors with tramp-iron magnets to protect equipment from scrap steel.",
+    "defZh": "使干式矿料或湿式矿浆通过磁场，利用矿物磁性差异将强磁性或弱磁性矿物（如磁铁矿）与非磁性脉石分离的物理选矿方法。此外，选厂破碎与胶带系统前端也常配置除铁磁选装置，以防金属杂物损坏设备。"
+  },
+  {
+    "id": "pressure-oxidation",
+    "en": "Pressure Oxidation",
+    "abbr": "POX",
+    "aliases": [
+      "autoclave oxidation",
+      "pressure leaching",
+      "sulphide pressure oxidation",
+      "sulfide pressure oxidation",
+      "高压氧化",
+      "热压氧化",
+      "加压浸出"
+    ],
+    "zh": "加压氧化",
+    "category": "processing",
+    "defEn": "A hydrometallurgical pre-treatment process in which refractory sulphide gold ore or concentrate is oxidised in high-temperature, high-pressure autoclaves injected with oxygen. Breaking down the encapsulating sulphide matrix liberates microscopic gold particles so conventional cyanide leaching can achieve high recovery.",
+    "defZh": "在高温高压釜内通入氧气，将难处理硫化金矿石或金精矿中的硫化物矿物彻底氧化分解的湿法预处理工艺。通过破坏包裹金粒的硫化物晶格，使微细粒金充分暴露，从而大幅提高后续氰化浸出的选矿回收率。"
+  },
+  {
+    "id": "preg-robbing",
+    "en": "Preg-Robbing",
+    "abbr": "",
+    "aliases": [
+      "preg robbing",
+      "carbonaceous preg-robbing",
+      "gold preg-robbing",
+      "吸附劫金",
+      "碳质劫金",
+      "劫金"
+    ],
+    "zh": "劫金现象",
+    "category": "processing",
+    "defEn": "A metallurgical interference during gold cyanidation in which naturally occurring organic carbon or certain clay minerals in the ore prematurely adsorb dissolved gold-cyanide complexes from solution. Because this gold reports to the tailings instead of the activated carbon circuit, preg-robbing ores reduce recovery and often require pre-treatment or modified leaching strategies.",
+    "defZh": "金矿氰化浸出过程中，矿石中天然存在的有机碳质物或特定黏土矿物抢先吸附溶液中已溶解金氰络合物的不利选冶现象。被劫夺的金会随尾矿流失而降低选矿回收率，因此劫金矿石往往需要预处理或调整浸出工艺。"
+  },
+  {
+    "id": "cyanide-detoxification",
+    "en": "Cyanide Detoxification",
+    "abbr": "",
+    "aliases": [
+      "cyanide detox",
+      "cyanide destruction",
+      "CN detox",
+      "WAD cyanide destruction",
+      "尾矿破氰",
+      "含氰尾矿解毒",
+      "氰化物破坏"
+    ],
+    "zh": "破氰处理",
+    "category": "processing",
+    "defEn": "Chemical treatment of gold-plant tailings slurry or process water prior to discharge into a tailings storage facility to oxidise toxic free and weak-acid-dissociable cyanide into far less hazardous compounds. Effective cyanide detoxification protects wildlife, groundwater, and site environmental compliance.",
+    "defZh": "在金矿选厂尾矿浆或工艺水排入尾矿库之前，采用化学氧化等工艺将有毒游离氰化物及弱酸解离氰化物转化为低毒或无害产物的环保处理过程。规范的破氰处理是保护野生动物、地下水安全及满足矿山环保合规的重要措施。"
+  },
+  {
+    "id": "upstream-raise",
+    "en": "Upstream Raise",
+    "abbr": "",
+    "aliases": [
+      "upstream tailings dam",
+      "upstream construction",
+      "upstream embankment",
+      "上游法筑坝",
+      "上游式尾矿坝",
+      "上游法"
+    ],
+    "zh": "上游式筑坝",
+    "category": "processing",
+    "defEn": "A staged tailings dam construction method in which each new embankment lift is built progressively inward over previously deposited tailings beach material. While it uses the least construction fill volume, its structural integrity relies heavily on wide beaches, low phreatic surfaces, and strict protection against static or seismic liquefaction.",
+    "defZh": "随着库容需求增加，将后续各期子坝逐步向尾矿库内侧已沉积的尾矿干滩上叠加筑高的尾矿坝筑坝方法。上游式筑坝所需筑坝土石方量较少，但其稳定性高度依赖较宽的干滩、较低的浸润线及对静态与地震液化的严格防控。"
+  },
+  {
+    "id": "downstream-raise",
+    "en": "Downstream Raise",
+    "abbr": "",
+    "aliases": [
+      "downstream tailings dam",
+      "downstream construction",
+      "downstream embankment",
+      "下游法筑坝",
+      "下游式尾矿坝",
+      "下游法"
+    ],
+    "zh": "下游式筑坝",
+    "category": "processing",
+    "defEn": "A staged tailings dam construction method in which each successive lift is placed entirely outward on the downstream slope of the starter embankment using engineered rockfill or earthfill. Because no embankment lifts rest on unconsolidated tailings, downstream raises generally provide the highest seismic and static stability at the cost of larger fill volumes and footprint.",
+    "defZh": "将后续各期子坝全部筑于初期坝下游外坡一侧、全部采用工程填筑岩土材料加高的尾矿坝筑坝方法。由于坝体不坐落在未固结尾砂之上，下游式筑坝通常具备最高的静力与抗震稳定性，但填筑工程量与占地面积也相应更大。"
+  },
+  {
+    "id": "centreline-raise",
+    "en": "Centreline Raise",
+    "abbr": "",
+    "aliases": [
+      "centerline raise",
+      "centreline tailings dam",
+      "centerline tailings dam",
+      "centreline construction",
+      "中线法筑坝",
+      "中线式尾矿坝",
+      "中线法"
+    ],
+    "zh": "中线式筑坝",
+    "category": "processing",
+    "defEn": "A staged tailings dam construction method in which successive lifts are built vertically along the original crest axis of the starter dam, placing fill partly over the tailings beach and partly on the downstream slope. It represents an engineering compromise between the lower material requirements of upstream raises and the higher structural stability of downstream raises.",
+    "defZh": "沿初期坝顶中轴线垂直向上逐期加高、同时将部分筑坝料铺设在尾矿干滩侧且主要结构位于下游坡一侧的尾矿坝筑坝方法。中线式筑坝在工程填筑量与坝体抗滑抗震稳定性之间取得了折中平衡。"
+  },
+  {
+    "id": "geochemical-survey",
+    "en": "Geochemical Survey",
+    "abbr": "",
+    "aliases": [
+      "geochemistry",
+      "soil sampling",
+      "stream sediment sampling",
+      "rock chip sampling",
+      "化探",
+      "地球化学勘探",
+      "土壤地球化学测量"
+    ],
+    "zh": "地球化学勘查",
+    "category": "geology",
+    "defEn": "The systematic collection and laboratory analysis of soil, stream sediment, rock chip, vegetation, or water samples across an exploration area to detect elevated trace-element concentrations. Plotting these geochemical anomalies helps geologists narrow large tenements down to priority drill targets.",
+    "defZh": "在勘查区内系统采集土壤、水系沉积物、岩石碎块、植物或水样并进行化学分析，以圈定成矿元素或伴生指示元素异常的找矿方法。结合地质填图解析地球化学异常，可帮助地质人员将大范围矿权区逐步缩小至重点钻探靶区。"
+  },
+  {
+    "id": "air-core-drilling",
+    "en": "Air-Core Drilling",
+    "abbr": "AC",
+    "aliases": [
+      "aircore drilling",
+      "air core",
+      "AC drilling",
+      "air-core rig",
+      "空气岩芯钻探",
+      "AC钻探",
+      "气举反循环浅钻"
+    ],
+    "zh": "空气岩心钻探",
+    "category": "geology",
+    "defEn": "A rapid, cost-effective shallow exploration drilling technique using dual-tube rods, a steel or tungsten blade bit, and compressed air to return relatively clean weathered rock chips and core-like pieces from unconsolidated cover and regolith. It is widely used in early-stage exploration to test geochemical anomalies down to fresh bedrock refusal before deeper RC or diamond drilling.",
+    "defZh": "使用双壁钻杆、刮刀钻头与压缩空气将松散覆盖层和风化壳中的岩屑及柱状岩心样返送至地表的快速、低成本浅层勘探钻进方法。空气岩心钻探常用于早期找矿阶段，在开展更深的反循环或金刚石钻探前，沿风化壳底部基岩界面追索矿化异常。"
+  },
+  {
+    "id": "core-recovery",
+    "en": "Core Recovery",
+    "abbr": "",
+    "aliases": [
+      "total core recovery",
+      "TCR",
+      "drill core recovery",
+      "岩芯采取率",
+      "岩心回收率",
+      "总岩心采取率"
+    ],
+    "zh": "岩心采取率",
+    "category": "geology",
+    "defEn": "The percentage of solid rock core actually recovered from a diamond drill core barrel compared with the total interval length drilled in a run. Monitoring core recovery helps geologists judge assay sample reliability and alerts geotechnical engineers to heavily fractured, weathered, or cavity-prone ground.",
+    "defZh": "金刚石钻探单回次实际从岩心管中取出的岩心总长度占该回次钻进进尺长度的百分比。核查岩心采取率既可评估化验样品的代表性与可靠性，也能提示岩土工程师关注强破碎、强风化或溶蚀空洞发育地段。"
+  },
+  {
+    "id": "oriented-core",
+    "en": "Oriented Core",
+    "abbr": "",
+    "aliases": [
+      "core orientation",
+      "orientated core",
+      "oriented diamond core",
+      "定向岩芯",
+      "岩心定向",
+      "定向取心"
+    ],
+    "zh": "定向岩心",
+    "category": "geology",
+    "defEn": "Diamond drill core marked at the bottom of the hole with a physical reference line before being broken off so its exact three-dimensional position in the rock mass can be reconstructed at surface. Oriented core allows geologists and geotechnical engineers to measure the true dip and dip direction of veins, faults, and joint sets.",
+    "defZh": "在井底折断提取前利用定向工具标定基准参考线的金刚石钻探岩心，回到地表后可还原其在地下岩体中的原始三维空间方位。借助定向岩心，地质与岩土工程师能够准确量测矿脉、断层及节理组的真实倾角与倾向。"
+  },
+  {
+    "id": "downhole-survey",
+    "en": "Downhole Survey",
+    "abbr": "",
+    "aliases": [
+      "drillhole survey",
+      "borehole survey",
+      "gyro survey",
+      "hole deviation survey",
+      "孔内测斜",
+      "钻孔轨迹测量",
+      "陀螺测斜"
+    ],
+    "zh": "钻孔测斜",
+    "category": "geology",
+    "defEn": "The measurement of drillhole azimuth and inclination at intervals along a borehole using gyroscopic or magnetic instruments to track how the hole bends away from its planned trajectory. Accurate downhole surveys ensure mineralised intercepts and geological contacts are positioned reliably in three-dimensional models.",
+    "defZh": "使用陀螺仪或磁性测斜仪沿钻孔不同深度分段测定方位角与倾角，以追踪钻孔偏离设计轨迹程度的测量作业。准确的钻孔测斜数据是确保矿化见矿段与地质界线在三维模型中精确定位的基础。"
+  },
+  {
+    "id": "true-width",
+    "en": "True Width",
+    "abbr": "",
+    "aliases": [
+      "true thickness",
+      "orebody true width",
+      "apparent width",
+      "downhole width",
+      "真厚",
+      "矿体真厚度",
+      "视厚度"
+    ],
+    "zh": "真厚度",
+    "category": "geology",
+    "defEn": "The actual perpendicular thickness of an orebody or mineralised zone measured normal to its strike and dip, rather than the longer apparent intercept length recorded when a drillhole intersects the zone at an oblique angle. Distinguishing true width from downhole length is essential when interpreting exploration results and estimating resource volume.",
+    "defZh": "垂直于矿体走向与倾向测得的实际法向厚度，区别于钻孔斜穿矿体时记录到的偏长孔深见矿长度（视厚度）。在解读勘探见矿报告和估算资源体积时，区分真厚度与钻孔视厚度至关重要。"
+  },
+  {
+    "id": "channel-sampling",
+    "en": "Channel Sampling",
+    "abbr": "",
+    "aliases": [
+      "channel sample",
+      "face channel sampling",
+      "trench channel sampling",
+      "槽样采集",
+      "掌子面刻槽取样",
+      "刻槽采样"
+    ],
+    "zh": "刻槽取样",
+    "category": "geology",
+    "defEn": "A geological sampling method that cuts a continuous, uniform-cross-section groove across an exposed rock face — such as a surface trench, outcrop, or underground development face — to collect all rock material along a defined interval. When cut perpendicular to mineralisation, channel sampling provides an unbiased sample comparable in quality to drill core for grade estimation and grade control.",
+    "defZh": "在探槽、地表露头或井下掘进掌子面等暴露岩面上，按一定规格连续刻凿均匀沟槽并收集全部碎屑的地质取样方法。沿垂直矿化走向布置的刻槽取样能够提供代表性良好的样品，常用于品位估算与生产品位控制。"
+  },
+  {
+    "id": "infill-drilling",
+    "en": "Infill Drilling",
+    "abbr": "",
+    "aliases": [
+      "resource infill drilling",
+      "definition drilling",
+      "close-spaced drilling",
+      "加密钻进",
+      "储量加密钻探",
+      "勘探网加密"
+    ],
+    "zh": "加密钻探",
+    "category": "geology",
+    "defEn": "Drilling additional exploration or resource-definition holes at tighter spacing between existing drillholes within a known mineralised zone. Infill drilling improves understanding of geological and grade continuity, reduces estimation uncertainty, and supports upgrading Mineral Resources to higher-confidence categories.",
+    "defZh": "在已知矿化范围内既有钻孔之间按更密网度补充施工的勘探或资源界定钻孔。加密钻探能够提高对地质构造与品位连续性的认识、降低估算不确定性，并支持将矿产资源量升级至更高置信度类别。"
+  },
+  {
+    "id": "greenfields-exploration",
+    "en": "Greenfields Exploration",
+    "abbr": "",
+    "aliases": [
+      "greenfield exploration",
+      "grassroots exploration",
+      "early-stage exploration",
+      "新区勘查",
+      "草根勘探",
+      "绿地找矿"
+    ],
+    "zh": "绿地勘探",
+    "category": "geology",
+    "defEn": "Early-stage mineral exploration undertaken in largely unexplored or untested territory well away from active mines and established mineral deposits. While greenfields programmes face lower discovery odds and longer development timelines, they represent the main pathway to discovering entirely new mineral districts.",
+    "defZh": "在远离现有在产矿山和已知矿床、勘查程度较低的陌生区域开展的早期矿产找矿工作。尽管绿地勘探发现成矿的概率相对较低、前期周期更长，但它是发现全新大型成矿区带的主要途径。"
+  },
+  {
+    "id": "brownfields-exploration",
+    "en": "Brownfields Exploration",
+    "abbr": "",
+    "aliases": [
+      "brownfield exploration",
+      "near-mine exploration",
+      "mine-site exploration",
+      "矿区周边勘查",
+      "近矿勘探",
+      "老矿山深边部找矿"
+    ],
+    "zh": "棕地勘探",
+    "category": "geology",
+    "defEn": "Mineral exploration conducted within or immediately adjacent to an existing mining operation or known orebody to test depth extensions, parallel lodes, or nearby satellite targets. Because discoveries can leverage existing processing plants, permits, and haulage infrastructure, brownfields exploration typically carries lower technical risk and faster payback than greenfields work.",
+    "defZh": "在现有在产矿山内部或其紧邻周边开展的找矿勘查，重点追索已知矿体的深部延深、平行矿脉或邻近卫星靶区。由于新发现资源可依托既有选厂、矿权及基础设施开发，棕地勘探通常较绿地勘探风险更低、转化更快。"
   }
 ];

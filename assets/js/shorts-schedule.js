@@ -5,8 +5,6 @@
  *   - meta: High-level counts and launch date (2027-01-07).
  *   - launchBatch: Day 01–14 (14 daily episodes starting 7 Jan 2027).
  *       Fields: day, date, titleEn, titleZh, status ("upcoming" | "published"), links.
- *       NOTE: titleEn / titleZh for Day 01–14 currently use Day 01 / 第 01 期
- *       entries until final titles are filled in.
  *   - reserveBatches: Overview of Day 15–267 (253 reserve shorts) grouped by batch.
  *
  * Link activation logic (handled automatically in assets/js/main.js):
@@ -28,112 +26,112 @@ window.SHORTS_SCHEDULE = {
     {
       day: 1,
       date: "2027-01-07",
-      titleEn: "Day 01",
-      titleZh: "第 01 期",
+      titleEn: "The bag of gold no film thief could run with",
+      titleZh: "电影里的一袋金条，现实中跑不动",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 2,
       date: "2027-01-08",
-      titleEn: "Day 02",
-      titleZh: "第 02 期",
+      titleEn: "The mine alarm you smell",
+      titleZh: "矿井里有一种警报，是用鼻子闻的",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 3,
       date: "2027-01-09",
-      titleEn: "Day 03",
-      titleZh: "第 03 期",
+      titleEn: "The bucket of gravel that stays put upside down",
+      titleZh: "倒过来也不掉的一桶碎石",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 4,
       date: "2027-01-10",
-      titleEn: "Day 04",
-      titleZh: "第 04 期",
+      titleEn: "Who owns the gold under your backyard?",
+      titleZh: "你家后院挖出金子，归谁？",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 5,
       date: "2027-01-11",
-      titleEn: "Day 05",
-      titleZh: "第 05 期",
+      titleEn: "The mine water that was sealed for at least about 1.5 billion years",
+      titleZh: "矿井里流出的水，封存了至少约15亿年",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 6,
       date: "2027-01-12",
-      titleEn: "Day 06",
-      titleZh: "第 06 期",
+      titleEn: "Same area. Why is the long wall more stable?",
+      titleZh: "面积一样，为什么长的那面更稳？",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 7,
       date: "2027-01-13",
-      titleEn: "Day 07",
-      titleZh: "第 07 期",
+      titleEn: "The 70-kilogram nugget found 3 cm down",
+      titleZh: "70公斤的金块，只埋了3厘米",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 8,
       date: "2027-01-14",
-      titleEn: "Day 08",
-      titleZh: "第 08 期",
+      titleEn: "Why you should not look a miner in the eye",
+      titleZh: "在井下，为什么别直视别人的脸",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 9,
       date: "2027-01-15",
-      titleEn: "Day 09",
-      titleZh: "第 09 期",
+      titleEn: "The blast holes we leave empty",
+      titleZh: "故意不装药的炮孔",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 10,
       date: "2027-01-16",
-      titleEn: "Day 10",
-      titleZh: "第 10 期",
+      titleEn: "More than 99% of Earth's gold is in the core",
+      titleZh: "地球99%以上的黄金，都在地核里",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 11,
       date: "2027-01-17",
-      titleEn: "Day 11",
-      titleZh: "第 11 期",
+      titleEn: "What does a geotechnical engineer do all day?",
+      titleZh: "岩土工程师一整天都在干什么？",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 12,
       date: "2027-01-18",
-      titleEn: "Day 12",
-      titleZh: "第 12 期",
+      titleEn: "Twice the air. How many times the power?",
+      titleZh: "风量翻一倍，用电变几倍？",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 13,
       date: "2027-01-19",
-      titleEn: "Day 13",
-      titleZh: "第 13 期",
+      titleEn: "Why mines leave gold behind",
+      titleZh: "明明有金子，为什么不挖？",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     },
     {
       day: 14,
       date: "2027-01-20",
-      titleEn: "Day 14",
-      titleZh: "第 14 期",
+      titleEn: "Why your birthday falls on site year after year",
+      titleZh: "为什么你连着几年都在矿上过生日",
       status: "upcoming",
       links: { enYoutube: "", zhYoutube: "", zhXiaohongshu: "", zhBilibili: "" }
     }
