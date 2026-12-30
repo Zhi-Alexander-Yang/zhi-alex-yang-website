@@ -10,7 +10,7 @@
     en: {
       // Meta
       "meta.title.about": "About | Zhi (Alex) Yang",
-      "meta.desc.about": "Zhi (Alex) Yang — Senior Geotechnical Engineer across Australian open pit and underground gold mining, creator of the Mining Terms video series, bilingual Shorts, 380-term bilingual glossary, and four interactive geotechnical calculators.",
+      "meta.desc.about": "Zhi (Alex) Yang — Senior Geotechnical Engineer across Australian open pit and underground gold mining, creator of the Mining Terms video series, bilingual Shorts, 420-term bilingual glossary, and four interactive geotechnical calculators.",
 
       // Nav fallback (ensures Calculators translates cleanly before hub branch merges)
       "nav.calculators": "Calculators",
@@ -19,7 +19,7 @@
       "about.hero.eyebrow": "About · Open Pit & Underground Geotech · Perth, WA",
       "about.hero.role": "Senior Geotechnical Engineer · Open Pit & Underground Gold Mining, Australia",
       "about.hero.positioning": "Making mining terms clear to everyone.",
-      "about.hero.summary": "Independent creator of the Mining Terms long-form video series, bilingual Shorts, a 380-term bilingual mining & geotechnical glossary, and four interactive geotechnical calculators — built to turn field-grounded open pit and underground concepts into clear English and Chinese explanations.",
+      "about.hero.summary": "Independent creator of the Mining Terms long-form video series, bilingual Shorts, a 420-term bilingual mining & geotechnical glossary, and four interactive geotechnical calculators — built to turn field-grounded open pit and underground concepts into clear English and Chinese explanations.",
       "about.hero.ctaLinkedin": "Connect on LinkedIn",
       "about.hero.ctaResources": "Glossary & 4 Calculators ↓",
 
@@ -57,7 +57,7 @@
       "about.bio.title": "Geotechnical Engineering, Explained Clearly",
       "about.bio.p1": "Zhi (Alex) Yang is a Senior Geotechnical Engineer whose work spans both open pit and underground gold mining in Australia, based in Perth, Western Australia.",
       "about.bio.p2": "Across open pit benches and underground stopes, critical operational decisions rely on shared understanding among geotechnical engineers, mining engineers, geologists, drill-and-blast crews, operators, and project stakeholders — yet specialized rock mechanics terminology and abbreviations often create avoidable barriers across disciplines and languages.",
-      "about.bio.p3": "This independent educational platform brings together the Mining Terms long-form video series, bilingual Shorts, a 380-term searchable EN / 中文 glossary, and four interactive geotechnical calculators — designed to explain foundational concepts with calm engineering rigor rather than jargon.",
+      "about.bio.p3": "This independent educational platform brings together the Mining Terms long-form video series, bilingual Shorts, a 420-term searchable EN / 中文 glossary, and four interactive geotechnical calculators — designed to explain foundational concepts with calm engineering rigor rather than jargon.",
 
       "about.focus.title": "Core Subject Areas",
       "about.focus.c1": "01 · OPEN PIT & UNDERGROUND",
@@ -110,14 +110,14 @@
 
       // Glossary & 4 Calculators Section
       "about.res.kicker": "Free Learning Resources",
-      "about.res.title": "380-Term Bilingual Glossary & 4 Calculators",
+      "about.res.title": "420-Term Bilingual Glossary & 4 Calculators",
       "about.res.calcHubLink": "Open Calculators Hub →",
 
       "about.gloss.code": "BILINGUAL GLOSSARY",
-      "about.gloss.format": "380 TERMS · 6 DOMAINS · EN / 中文",
+      "about.gloss.format": "420 TERMS · 6 DOMAINS · EN / 中文",
       "about.gloss.title": "Searchable Mining & Geotechnical Glossary",
-      "about.gloss.desc": "Look up 380 open pit and underground mining, rock mechanics, geology, drill-and-blast, and processing terms by English name, Chinese translation, abbreviation (HR, ERF, N′, RQD, ELOS, FoS), or alias — written as clear introductory references for general learning.",
-      "about.gloss.cta": "Browse 380-Term Glossary →",
+      "about.gloss.desc": "Look up 420 open pit and underground mining, rock mechanics, geology, drill-and-blast, and processing terms by English name, Chinese translation, abbreviation (HR, ERF, N′, RQD, ELOS, FoS), or alias — written as clear introductory references for general learning.",
+      "about.gloss.cta": "Browse 420-Term Glossary →",
       "about.gloss.meta": "Instant EN / 中文 / abbreviation search",
 
       "about.calc.heading": "Four Interactive Geotechnical Calculators",
@@ -167,7 +167,7 @@
     "zh-Hans": {
       // Meta
       "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
-      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，Mining Terms 英文长视频系列、双语 Shorts、380 词双语术语表与四款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
+      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，Mining Terms 英文长视频系列、双语 Shorts、420 词双语术语表与四款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
 
       // Nav fallback
       "nav.calculators": "计算器",
@@ -176,7 +176,7 @@
       "about.hero.eyebrow": "关于站主 · 露天与地下岩土工程 · 珀斯，西澳",
       "about.hero.role": "高级岩土工程师 · 澳大利亚露天与地下金矿",
       "about.hero.positioning": "让矿山术语人人听得懂。",
-      "about.hero.summary": "Mining Terms 英文长视频系列与双语 Shorts 独立创作者，同时维护本网站的 380 词中英双语矿山与岩土术语表及四款互动教学计算器，致力于用清晰克制的工程语言拆解露天与地下矿山核心概念。",
+      "about.hero.summary": "Mining Terms 英文长视频系列与双语 Shorts 独立创作者，同时维护本网站的 420 词中英双语矿山与岩土术语表及四款互动教学计算器，致力于用清晰克制的工程语言拆解露天与地下矿山核心概念。",
       "about.hero.ctaLinkedin": "前往 LinkedIn 联系",
       "about.hero.ctaResources": "浏览术语表与计算器 ↓",
 
@@ -214,7 +214,7 @@
       "about.bio.title": "把露天与地下岩土工程术语讲明白",
       "about.bio.p1": "杨志（Zhi (Alex) Yang）是一名高级岩土工程师（Senior Geotechnical Engineer），工作覆盖澳大利亚露天与地下金矿岩土工程，常驻西澳大利亚州珀斯（Perth, Western Australia）。",
       "about.bio.p2": "无论是露天台阶边坡还是地下空场采场，矿山一线决策都高度依赖岩土工程师、采矿工程师、地质师、钻爆团队、作业人员与项目管理层之间的共同语言；但高度专业化的岩石力学词汇与英文缩写，往往容易在不同岗位和语言之间形成理解壁垒。",
-      "about.bio.p3": "这个独立科普站点整合了 Mining Terms 英文长视频系列、中英双语 Shorts 短视频、380 词可搜索双语术语表以及四款互动岩土计算器，希望以克制、准确、直观的工程表达，降低矿山与岩土核心概念的学习门槛。",
+      "about.bio.p3": "这个独立科普站点整合了 Mining Terms 英文长视频系列、中英双语 Shorts 短视频、420 词可搜索双语术语表以及四款互动岩土计算器，希望以克制、准确、直观的工程表达，降低矿山与岩土核心概念的学习门槛。",
 
       "about.focus.title": "核心关注方向",
       "about.focus.c1": "01 · 露天与地下",
@@ -267,14 +267,14 @@
 
       // Glossary & 4 Calculators Section
       "about.res.kicker": "免费学习工具",
-      "about.res.title": "380 词双语术语表与四款互动计算器",
+      "about.res.title": "420 词双语术语表与四款互动计算器",
       "about.res.calcHubLink": "进入计算器总览页 →",
 
       "about.gloss.code": "双语术语表",
-      "about.gloss.format": "380 条术语 · 6 大分类 · 中英双语",
+      "about.gloss.format": "420 条术语 · 6 大分类 · 中英双语",
       "about.gloss.title": "可实时检索的矿山与岩土双语术语表",
-      "about.gloss.desc": "收录 380 条露天与地下采矿、岩体力学、地质水文、钻爆生产及选矿尾矿高频词汇，支持按英文、中文、缩写（HR、ERF、N′、RQD、ELOS、FoS）及别名即时检索，提供简明通俗的入门科普解释。",
-      "about.gloss.cta": "进入 380 词双语术语表 →",
+      "about.gloss.desc": "收录 420 条露天与地下采矿、岩体力学、地质水文、钻爆生产及选矿尾矿高频词汇，支持按英文、中文、缩写（HR、ERF、N′、RQD、ELOS、FoS）及别名即时检索，提供简明通俗的入门科普解释。",
+      "about.gloss.cta": "进入 420 词双语术语表 →",
       "about.gloss.meta": "支持中英文、缩写与别名即时搜索",
 
       "about.calc.heading": "四款配套互动岩土计算器",
