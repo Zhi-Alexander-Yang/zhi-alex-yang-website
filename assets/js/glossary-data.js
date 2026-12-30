@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (420 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (460 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -6636,5 +6636,703 @@ window.GLOSSARY_TERMS = [
     "category": "geology",
     "defEn": "Mineral exploration conducted within or immediately adjacent to an existing mining operation or known orebody to test depth extensions, parallel lodes, or nearby satellite targets. Because discoveries can leverage existing processing plants, permits, and haulage infrastructure, brownfields exploration typically carries lower technical risk and faster payback than greenfields work.",
     "defZh": "在现有在产矿山内部或其紧邻周边开展的找矿勘查，重点追索已知矿体的深部延深、平行矿脉或邻近卫星靶区。由于新发现资源可依托既有选厂、矿权及基础设施开发，棕地勘探通常较绿地勘探风险更低、转化更快。"
+  },
+
+  // =========================================================================
+  // Batch 10 Expansion — Geotechnical Engineering, Ground Support & Monitoring,
+  // Underground Mining Methods, Mine Hydrogeology & Environment, and
+  // Occupational Health & Safety (40 terms)
+  // =========================================================================
+  {
+    "id": "inclinometer",
+    "en": "Inclinometer",
+    "abbr": "",
+    "aliases": [
+      "borehole inclinometer",
+      "slope inclinometer",
+      "inclinometer casing",
+      "深层测斜仪",
+      "钻孔测斜仪",
+      "边坡测斜仪"
+    ],
+    "zh": "测斜仪",
+    "category": "rockmass",
+    "defEn": "A geotechnical monitoring instrument lowered along a grooved borehole casing to measure subsurface lateral ground displacement at successive depths. Repeated inclinometer surveys help locate active shear planes and track movement rates inside open-pit slopes, tailings embankments, and weak underground ground.",
+    "defZh": "沿钻孔内带导槽测斜管下放、用于分段量测地下不同深度水平位移的岩土监测仪器。通过定期复测测斜仪数据，可识别露天边坡、尾矿坝体或软弱围岩内部的潜在滑动面位置并跟踪变形速率。"
+  },
+  {
+    "id": "time-domain-reflectometry",
+    "en": "Time Domain Reflectometry",
+    "abbr": "TDR",
+    "aliases": [
+      "TDR cable",
+      "TDR monitoring",
+      "coaxial cable monitoring",
+      "时域反射法",
+      "时域反射仪",
+      "同轴电缆剪切监测"
+    ],
+    "zh": "时域反射监测",
+    "category": "rockmass",
+    "defEn": "A subsurface deformation monitoring technique that sends electrical pulses along a grouted coaxial cable installed in a borehole and analyses reflected signals to pinpoint where the cable is sheared or kinked. Time domain reflectometry provides an economical way to detect rock-mass shear zones in pit slopes, hangingwalls, and caving footprints.",
+    "defZh": "向注浆固定在钻孔中的同轴电缆发射电脉冲并分析反射波形，从而定位电缆受剪切变形或折弯深度的深层岩土监测技术。时域反射监测经济高效，常用于探测露天边坡、采场上盘及崩落影响区内的岩体剪切带。"
+  },
+  {
+    "id": "crackmeter",
+    "en": "Crackmeter",
+    "abbr": "",
+    "aliases": [
+      "crack meter",
+      "vibrating wire crackmeter",
+      "wire extensometer",
+      "jointmeter",
+      "测缝计",
+      "地表裂缝计",
+      "表面位移计"
+    ],
+    "zh": "裂缝计",
+    "category": "rockmass",
+    "defEn": "A surface or near-surface geotechnical gauge mounted across a tension crack, joint, or structural fracture to measure ongoing opening, closing, or shear movement. Crackmeters are widely deployed along open-pit crests, underground pillars, and concrete structures to provide early warning of accelerating instability.",
+    "defZh": "跨接安装在张拉裂缝、节理或结构裂隙两侧的岩土监测仪表，用于持续量测裂缝的张开、闭合或错动位移。裂缝计广泛应用于露天坡顶、井下矿柱及支护结构表面，为岩体加速失稳提供早期预警。"
+  },
+  {
+    "id": "self-drilling-anchor",
+    "en": "Self-Drilling Anchor",
+    "abbr": "SDA",
+    "aliases": [
+      "self-drilling bolt",
+      "hollow-bar anchor",
+      "hollow-bar bolt",
+      "自进式锚杆",
+      "中空自钻锚杆",
+      "自钻式注浆锚杆"
+    ],
+    "zh": "自钻式锚杆",
+    "category": "rockmass",
+    "defEn": "A hollow threaded steel bar fitted with a sacrificial drill bit that drills into the rock mass, remains permanently in the hole as the reinforcement tendon, and serves as the grouting conduit in a single operation. Self-drilling anchors are especially effective in heavily fractured, squeezing, or collapsing ground where conventional boreholes will not stay open.",
+    "defZh": "前端配一次性钻头的中空全螺纹钢锚杆，可在单次作业中完成钻进并直接留置孔内充当注浆通道与加固筋材。自钻式锚杆特别适用于强破碎、挤压变形或易塌孔围岩，能够克服常规钻孔成孔困难的问题。"
+  },
+  {
+    "id": "excavation-damage-zone",
+    "en": "Excavation Damage Zone",
+    "abbr": "EDZ",
+    "aliases": [
+      "excavation disturbed zone",
+      "blast damage zone",
+      "rock mass damage zone",
+      "围岩松动圈",
+      "开挖扰动区",
+      "围岩损伤区"
+    ],
+    "zh": "开挖损伤区",
+    "category": "rockmass",
+    "defEn": "The annulus of fractured, dilated, and weakened rock surrounding an underground opening created by blasting energy and mining-induced stress redistribution. Because the excavation damage zone exhibits lower strength and higher permeability than undisturbed rock, it strongly governs ground support demand and local groundwater seepage.",
+    "defZh": "地下工程开挖后，受爆破冲击与围岩应力重分布共同作用而在巷道或采场周边形成的破裂、剪胀及强度劣化环带。由于开挖损伤区的岩体强度降低且渗透性增大，它直接影响围岩支护需求与局部渗水特征。"
+  },
+  {
+    "id": "stress-shadow",
+    "en": "Stress Shadow",
+    "abbr": "",
+    "aliases": [
+      "stress relaxation zone",
+      "destressed zone",
+      "relaxation zone",
+      "应力松弛区",
+      "卸压区",
+      "低应力区"
+    ],
+    "zh": "应力阴影区",
+    "category": "rockmass",
+    "defEn": "A region of substantially reduced compressive stress formed in the rock mass adjacent to an excavated stope, void, or caved zone because regional stresses flow around the opening instead of through it. While a stress shadow can lower rockburst risk in deep mines, excessive loss of clamping stress across joints can promote unravelling and stope hangingwall dilution.",
+    "defZh": "地下采场、空区或崩落区周边因区域地应力绕流而形成的压应力显著降低区域。尽管应力阴影区在深井开采中有助于缓解高应力岩爆风险，但结构面法向夹紧力过度丧失往往会诱发围岩松动垮落与采场上盘贫化。"
+  },
+  {
+    "id": "abutment-stress",
+    "en": "Abutment Stress",
+    "abbr": "",
+    "aliases": [
+      "abutment pressure",
+      "mining abutment stress",
+      "induced abutment stress",
+      "支承压力",
+      "边界支承压力",
+      "矿柱支承应力"
+    ],
+    "zh": "支承应力",
+    "category": "rockmass",
+    "defEn": "Elevated compressive stress transferred onto unmined rock walls, pillars, and development headings flanking an active stope, longwall face, or caving front as load is shed from the extracted void. Managing abutment stress through careful stope sequencing and enhanced support helps prevent squeezing ground, slabbing, and strainbursts.",
+    "defZh": "矿体采出后原岩荷载向采空区周边转移，并集中作用于采场端壁、矿柱、长壁工作面前方或崩落边界未采岩体上的高应力。通过优化采场回采顺序与加强支护来管控支承应力，可有效降低挤压大变形、板裂及岩爆风险。"
+  },
+  {
+    "id": "kinematic-analysis",
+    "en": "Kinematic Analysis",
+    "abbr": "",
+    "aliases": [
+      "kinematic stability analysis",
+      "stereonet kinematic analysis",
+      "structural kinematic analysis",
+      "运动学稳定性分析",
+      "赤平投影运动学分析",
+      "结构面运动学分析"
+    ],
+    "zh": "运动学分析",
+    "category": "rockmass",
+    "defEn": "A geometric screening method, typically performed on a stereonet, that evaluates whether measured discontinuity orientations and an excavation or slope face allow rock blocks to move freely into the opening. Kinematic analysis identifies potential planar, wedge, and toppling failure modes before detailed force-based limit-equilibrium or numerical calculations are undertaken.",
+    "defZh": "通常借助赤平投影图开展的几何判别方法，用于检验实测结构面产状与边坡或地下开挖面的空间组合是否满足岩块自由滑移或倾倒的几何条件。运动学分析可在开展极限平衡或数值计算前，快速筛查潜在的平面滑动、楔体失稳与倾倒破坏模式。"
+  },
+  {
+    "id": "joint-compressive-strength",
+    "en": "Joint Compressive Strength",
+    "abbr": "JCS",
+    "aliases": [
+      "joint wall compressive strength",
+      "Barton-Bandis JCS",
+      "节理壁抗压强度",
+      "结构面壁岩强度",
+      "节理面强度"
+    ],
+    "zh": "节理面抗压强度",
+    "category": "rockmass",
+    "defEn": "The effective uniaxial compressive strength of the rock forming the wall surfaces of a discontinuity, commonly estimated in the field with a Schmidt rebound hammer or reduced from intact rock strength where weathering or alteration is present. Together with the joint roughness coefficient, it is a core input to the empirical Barton-Bandis joint shear strength criterion.",
+    "defZh": "构成结构面或节理壁面表层岩石的有效单轴抗压强度，现场常采用回弹仪估算，并在结构面存在风化或蚀变时相对完整岩石强度予以折减。它与节理粗糙度系数（JRC）共同构成经典巴顿—班迪斯（Barton-Bandis）结构面抗剪强度准则的核心参数。"
+  },
+  {
+    "id": "triaxial-test",
+    "en": "Triaxial Test",
+    "abbr": "",
+    "aliases": [
+      "triaxial compression test",
+      "confined compression test",
+      "rock triaxial test",
+      "三轴试验",
+      "岩石三轴试验",
+      "常规三轴压缩试验"
+    ],
+    "zh": "三轴压缩试验",
+    "category": "rockmass",
+    "defEn": "A standard laboratory rock-mechanics test in which a cylindrical core specimen is subjected to hydraulic confining pressure around its sides while axial load is increased to failure. Performing triaxial tests across multiple confining pressures establishes intact rock strength envelopes used to derive Mohr-Coulomb and Hoek-Brown parameters.",
+    "defZh": "岩体力学室内标准试验之一，通过对圆柱形岩心试件侧面施加液压围压并同步逐级增加轴向荷载直至试件破坏，以测定岩石在三向应力状态下的力学行为。开展多级围压三轴压缩试验可拟合完整岩石强度包络线，用于确定莫尔-库仑与霍克-布朗准则参数。"
+  },
+  {
+    "id": "bench-stoping",
+    "en": "Bench Stoping",
+    "abbr": "",
+    "aliases": [
+      "longhole benching",
+      "narrow-vein bench stoping",
+      "bench-and-fill stoping",
+      "地下台阶空场法",
+      "台阶回采法",
+      "深孔台阶空场法"
+    ],
+    "zh": "台阶空场采矿法",
+    "category": "underground",
+    "defEn": "A mechanised underground open-stoping method for steep, narrow orebodies in which horizontal ore benches between closely spaced sublevels are drilled and blasted in retreat into an open slot. Broken ore is bogged from the lower sill drive, and waste rock backfill may be tipped progressively from the upper sublevel to limit open wall spans.",
+    "defZh": "适用于急倾斜薄至中厚矿体的机械化地下空场采矿方法，在间距较小的相邻分段之间布置炮孔，向切割槽方向后退式爆破回采矿石台阶。崩落矿石由下部分段巷道铲运出矿，必要时可从上分段持续溜放废石充填以控制暴露壁面跨度。"
+  },
+  {
+    "id": "uphole-retreat",
+    "en": "Uphole Retreat",
+    "abbr": "",
+    "aliases": [
+      "up-hole retreat",
+      "uphole benching",
+      "blind uphole stoping",
+      "上向深孔后退法",
+      "上向孔后退式开采",
+      "上向扇形孔后退采矿法"
+    ],
+    "zh": "上向炮孔后退式采矿法",
+    "category": "underground",
+    "defEn": "An underground stoping variant in which fans of upward blastholes are drilled from a single lower sill drive and fired in retreat without excavating an upper drill drive. Uphole retreat reduces development costs and is widely applied in steep narrow veins, upper-level remnants, and crown-pillar stopes where top access is impractical.",
+    "defZh": "仅依托单一底部凿岩出矿巷道向上钻凿扇形炮孔并逐排后退爆破的地下采矿方法，无需开掘顶部凿岩巷道。上向炮孔后退式采矿法可有效减少采准掘进工程量，常用于急倾斜窄矿脉、上部残矿及不便布置顶部巷道的顶柱回采。"
+  },
+  {
+    "id": "resuing",
+    "en": "Resuing",
+    "abbr": "",
+    "aliases": [
+      "resue mining",
+      "resue stoping",
+      "split blasting",
+      "剥离分采法",
+      "选别分采法",
+      "窄矿脉分采"
+    ],
+    "zh": "分采法",
+    "category": "underground",
+    "defEn": "A highly selective underground mining method for very narrow, high-grade veins in which the barren wall rock and the thin ore vein are blasted and removed in separate passes. By keeping waste rock segregated from the broken ore, resuing minimises dilution and preserves mill feed grade despite its lower productivity and higher labour intensity.",
+    "defZh": "针对极薄高品位矿脉采用的高选择性地下采矿方法，将脉旁围岩与薄矿脉分次爆破并分别清理出矿。通过避免废石混入矿石流，分采法虽生产效率较低、人工投入较大，但能显著降低贫化率并保障入选品位。"
+  },
+  {
+    "id": "square-set-stoping",
+    "en": "Square-Set Stoping",
+    "abbr": "",
+    "aliases": [
+      "square set mining",
+      "square-set timbering",
+      "方框支柱采矿法",
+      "木方框支架法"
+    ],
+    "zh": "方框支架采矿法",
+    "category": "underground",
+    "defEn": "A classical supported underground mining method in which ore is excavated in small cubic blocks and immediately replaced with interlocking rectangular timber frames, often supplemented by waste backfill. Although largely replaced by modern mechanised cut-and-fill mining, square-set stoping remains a foundational textbook method for weak, irregular, high-grade orebodies.",
+    "defZh": "一种经典的支护式地下采矿方法，将矿体按小块段逐次采出并立即架设相互咬合的矩形木方框支架，常配合废石充填以支承松软围岩。尽管现代机械化充填采矿法已基本取代该方法，方框支架采矿法仍是教材中针对极不稳固高品位矿体的代表性范例。"
+  },
+  {
+    "id": "top-slicing",
+    "en": "Top Slicing",
+    "abbr": "",
+    "aliases": [
+      "top-slice caving",
+      "top slicing method",
+      "分层崩落采矿法",
+      "顶部分层崩落法"
+    ],
+    "zh": "下向分层崩落法",
+    "category": "underground",
+    "defEn": "A classical underground caving method in which ore is extracted in horizontal slices starting at the top of the orebody and progressing downward, allowing the overlying waste rock or capping to collapse onto a timber mat after each slice. Though largely superseded by mechanised sublevel and block caving, top slicing illustrates high-recovery caving in weak, heavy ground.",
+    "defZh": "从矿体顶部开始自上而下逐层水平回采的经典地下崩落采矿法，每采完一个分层即允许上覆废石或表岩垮落至铺设的隔离假顶之上。虽然该方法已大多被机械化分段崩落法和自然崩落法替代，但仍是软弱重地压矿体高回采率崩落开采的重要教材案例。"
+  },
+  {
+    "id": "pillar-recovery",
+    "en": "Pillar Recovery",
+    "abbr": "",
+    "aliases": [
+      "pillar extraction",
+      "pillar robbing",
+      "secondary pillar extraction",
+      "矿柱回收",
+      "残柱回采",
+      "二次矿柱回采"
+    ],
+    "zh": "矿柱回采",
+    "category": "underground",
+    "defEn": "The planned secondary extraction of structural pillars — such as rib, sill, or crown pillars — that were originally left in place to support primary stopes or workings. Pillar recovery requires careful stress assessment, backfilling, or controlled caving because removing load-bearing pillars redistributes ground stresses across surrounding excavations.",
+    "defZh": "在一期采场回采完成并经充填或采取受控崩落措施后，对前期留设用于支承围岩的间柱、底柱或顶柱实施二次回采的作业。由于拆除承压矿柱会引起周边围岩地应力剧烈重分布，矿柱回采前必须开展严谨的应力与稳定性评估。"
+  },
+  {
+    "id": "cave-propagation",
+    "en": "Cave Propagation",
+    "abbr": "",
+    "aliases": [
+      "caving propagation",
+      "cave growth",
+      "caveability",
+      "自然崩落扩展",
+      "冒落向上扩展",
+      "可崩性"
+    ],
+    "zh": "崩落扩展",
+    "category": "underground",
+    "defEn": "The progressive upward fracturing and caving of the rock mass above an undercut in block or panel caving, driven by gravity and induced stresses as broken ore is drawn from below. Monitoring cave propagation with microseismic arrays and borehole instruments helps engineers verify continuous caving and prevent hazardous air-gap formation.",
+    "defZh": "自然崩落法或盘区崩落法形成拉底空间并从底部持续放矿后，上覆岩体在重力与诱导应力共同作用下逐级破裂并向上自然冒落扩展的过程。利用微震监测和钻孔仪表跟踪崩落扩展进程，有助于确认岩体持续可崩并防范空顶气隙带来的冲击气浪风险。"
+  },
+  {
+    "id": "draw-control",
+    "en": "Draw Control",
+    "abbr": "",
+    "aliases": [
+      "drawpoint control",
+      "draw management",
+      "caving draw control",
+      "出矿控制",
+      "放矿管理",
+      "均衡放矿"
+    ],
+    "zh": "放矿控制",
+    "category": "underground",
+    "defEn": "The systematic scheduling and tracking of ore tonnage bogged from each drawpoint in block caving, panel caving, or sublevel caving operations. Disciplined draw control maintains even cave propagation, limits early waste dilution, and helps manage abutment stresses and mudrush hazards.",
+    "defZh": "在自然崩落法、盘区崩落法或分段崩落法中，对各出矿口放矿量与放矿顺序进行的精细化计划调度与跟踪管理。严格的放矿控制有助于维持崩落面均匀推进、抑制废石过早混入贫化，并降低支承应力异常集中和溃泥风险。"
+  },
+  {
+    "id": "hang-up",
+    "en": "Hang-Up",
+    "abbr": "",
+    "aliases": [
+      "hangup",
+      "drawpoint hang-up",
+      "ore pass hang-up",
+      "arched boulder blockage",
+      "溜井卡堵",
+      "放矿口卡堵",
+      "悬拱堵塞"
+    ],
+    "zh": "卡斗",
+    "category": "underground",
+    "defEn": "A blockage formed when oversized boulders interlock into a stable arch or when wet fine material bridges across a drawpoint, chute, or ore pass, halting gravity flow of broken rock. Clearing a hang-up is a high-risk underground task typically managed remotely with water cannons, drill booms, or specialised secondary blasting to keep crews away from the brow.",
+    "defZh": "超规格大块矿岩相互咬合成拱或潮湿细料黏结架桥，导致出矿口、放矿溜槽或溜矿井内矿石重力自流中断的堵塞现象。处理卡斗属于高风险井下作业，通常需借助远距离遥控钻机、高压水枪或专用二次爆破手段消除，避免人员接近危险眉线区域。"
+  },
+  {
+    "id": "subsidence",
+    "en": "Subsidence",
+    "abbr": "",
+    "aliases": [
+      "surface subsidence",
+      "mining subsidence",
+      "subsidence trough",
+      "subsidence crater",
+      "开采沉陷",
+      "采动沉陷",
+      "地表塌陷"
+    ],
+    "zh": "地表沉陷",
+    "category": "underground",
+    "defEn": "The downward sinking, trough formation, or surface caving of overlying strata and ground surface caused by underground extraction such as block caving, sublevel caving, longwall mining, or pillar collapse. Predicting and monitoring the subsidence zone is essential for protecting surface infrastructure, managing surface water inflow, and defining safe exclusion boundaries.",
+    "defZh": "自然崩落法、分段崩落法、长壁开采或矿柱失稳等地下采矿活动引起上覆岩层移动并波及地表所造成的下沉盆地或塌陷坑现象。预测与监测地表沉陷影响范围对于保护地表设施、控制地表水灌入井下及划定安全警戒边界至关重要。"
+  },
+  {
+    "id": "aquitard",
+    "en": "Aquitard",
+    "abbr": "",
+    "aliases": [
+      "confining layer",
+      "confining bed",
+      "aquiclude",
+      "隔水层",
+      "相对隔水层",
+      "弱透水岩层"
+    ],
+    "zh": "弱透水层",
+    "category": "geology",
+    "defEn": "A low-permeability geological stratum — such as clay, siltstone, or tightly cemented shale — that transmits groundwater very slowly compared with an adjacent aquifer. Aquitards compartmentalise mine hydrogeological systems and can trap elevated pore water pressures behind open-pit slopes or above underground workings.",
+    "defZh": "相较邻近含水层渗透性极低、地下水运移十分缓慢的岩土层，如黏土层、粉砂岩或致密页岩。弱透水层常将矿区地下水系统分割为不同水文单元，并可能在露天边坡后缘或地下工程顶板上方滞留较高的孔隙水压力。"
+  },
+  {
+    "id": "confined-aquifer",
+    "en": "Confined Aquifer",
+    "abbr": "",
+    "aliases": [
+      "artesian aquifer",
+      "pressurised aquifer",
+      "pressurized aquifer",
+      "承压水层",
+      "自流含水层",
+      "承压含水岩层"
+    ],
+    "zh": "承压含水层",
+    "category": "geology",
+    "defEn": "A fully saturated aquifer bounded above and below by low-permeability confining layers so that its groundwater is held under hydrostatic pressure above atmospheric pressure. Excavating near or breaching a confined aquifer without advance depressurisation can trigger artesian inflows, pit-floor heave, or sudden underground water inrushes.",
+    "defZh": "顶底板均受低渗透性隔水层或弱透水层约束、层内地下水承受高于大气压静水压力的饱水含水层。若未提前疏干降压便在承压含水层附近开挖或将其揭露，易引发自流涌水、露天坑底隆起甚至井下突水事故。"
+  },
+  {
+    "id": "hydraulic-gradient",
+    "en": "Hydraulic Gradient",
+    "abbr": "",
+    "aliases": [
+      "piezometric gradient",
+      "head gradient",
+      "water head gradient",
+      "水力梯度",
+      "渗流坡降",
+      "水头梯度"
+    ],
+    "zh": "水力坡度",
+    "category": "geology",
+    "defEn": "The rate of change in hydraulic head per unit distance along a groundwater flow path, representing the driving potential behind subsurface flow. Steep hydraulic gradients around deep open pits, tailings embankments, and underground excavations elevate seepage velocities and outward seepage forces acting on slopes and dams.",
+    "defZh": "地下水沿渗流路径单位长度上的水头损失或水头变化率，是驱动地下水运移的动力指标。在深大露天采坑、尾矿坝体或地下开挖空间周边，过大的水力坡度会增大渗流流速和指向临空面的渗透力，威胁边坡与坝体稳定。"
+  },
+  {
+    "id": "transmissivity",
+    "en": "Transmissivity",
+    "abbr": "",
+    "aliases": [
+      "aquifer transmissivity",
+      "hydraulic transmissivity",
+      "透水系数",
+      "含水层导水系数",
+      "导水率"
+    ],
+    "zh": "导水系数",
+    "category": "geology",
+    "defEn": "A hydrogeological property describing the capacity of an aquifer to transmit groundwater horizontally across its entire saturated thickness, calculated as hydraulic conductivity multiplied by saturated thickness. Mine hydrogeologists rely on transmissivity values to design dewatering borefields and forecast mine inflow volumes.",
+    "defZh": "表征含水层在整个饱水厚度范围内水平导水能力的水文地质参数，等于渗透系数与含水层饱水厚度的乘积。矿山水文地质工程师常依据导水系数设计疏干井网布置并预测矿山涌水量。"
+  },
+  {
+    "id": "pumping-test",
+    "en": "Pumping Test",
+    "abbr": "",
+    "aliases": [
+      "aquifer test",
+      "pump test",
+      "step-drawdown test",
+      "含水层抽水试验",
+      "抽水测试",
+      "水文抽水试验"
+    ],
+    "zh": "抽水试验",
+    "category": "geology",
+    "defEn": "A controlled field hydrogeological test in which groundwater is pumped from a test bore while water-level drawdown and subsequent recovery are recorded in both the pumping bore and nearby observation bores. Pumping tests characterise aquifer transmissivity, storage properties, and fault or boundary behaviour needed for dewatering design.",
+    "defZh": "在试验钻孔内按控制流量定流量或阶梯流量抽水，并同步观测抽水孔及周边观测孔水位降深与恢复过程的现场水文地质试验。抽水试验用于测定含水层导水系数、储水特征及断层水文边界性质，是矿山疏干排水设计的重要依据。"
+  },
+  {
+    "id": "seepage",
+    "en": "Seepage",
+    "abbr": "",
+    "aliases": [
+      "seepage flow",
+      "groundwater seepage",
+      "tailings seepage",
+      "渗漏",
+      "地下渗流",
+      "坝体渗流"
+    ],
+    "zh": "渗流",
+    "category": "geology",
+    "defEn": "The slow movement and emergence of water through porous soils, fractured rock masses, waste rock dumps, or tailings embankments driven by a hydraulic gradient. Monitoring and intercepting seepage is critical both for maintaining slope and dam stability and for preventing process water or acidic drainage from leaving the mine site.",
+    "defZh": "水在水力坡度驱动下通过多孔土体、裂隙岩体、排土场或尾矿坝体缓慢运移并渗出的现象。监测并截排渗流对于保障边坡与尾矿坝体稳定，以及防止含药剂废水或酸性矿山排水向矿区外迁移均至关重要。"
+  },
+  {
+    "id": "acid-base-accounting",
+    "en": "Acid-Base Accounting",
+    "abbr": "ABA",
+    "aliases": [
+      "ABA testing",
+      "static geochemical testing",
+      "net acid production potential",
+      "NAPP",
+      "acid neutralising capacity",
+      "acid neutralizing capacity",
+      "酸碱核算",
+      "产酸中和平衡测试",
+      "净产酸潜能"
+    ],
+    "zh": "酸碱平衡测试",
+    "category": "geology",
+    "defEn": "A suite of static geochemical laboratory tests that compares a rock or tailings sample's maximum acid-generating potential from sulphide minerals against its natural acid-neutralising capacity from carbonates. Acid-base accounting classifies waste materials as potentially acid forming or non-acid forming so mines can design selective placement and drainage controls.",
+    "defZh": "通过一组静态地球化学室内试验，对比岩石或尾矿样品中硫化物氧化的最大产酸潜能与碳酸盐矿物固有的中和能力的方法。酸碱平衡测试可将废石与尾矿划分为潜在产酸岩石和非产酸岩石，为分类排土与酸性矿山排水防控提供依据。"
+  },
+  {
+    "id": "leachate",
+    "en": "Leachate",
+    "abbr": "",
+    "aliases": [
+      "mine leachate",
+      "waste dump leachate",
+      "tailings leachate",
+      "淋滤液",
+      "废石渗滤液",
+      "浸出渗滤液"
+    ],
+    "zh": "渗滤液",
+    "category": "geology",
+    "defEn": "Water that has percolated through waste rock dumps, ore stockpiles, tailings, or heap-leach pads, dissolving soluble salts, metals, acid, or residual reagents along its path. Collecting, monitoring, and treating leachate prevents degraded mine water from contaminating surrounding soil, streams, and aquifers.",
+    "defZh": "降水或地表水渗透穿过排土场、矿堆、尾矿库或堆浸场的过程中，溶解并携带其中可溶性盐分、金属离子、酸性物质或残余药剂所形成的液体。收集、监测并妥善处理渗滤液，可防止劣质矿山废水污染周边土壤、地表水与含水层。"
+  },
+  {
+    "id": "contact-water",
+    "en": "Contact Water",
+    "abbr": "",
+    "aliases": [
+      "mine contact water",
+      "affected water",
+      "site contact runoff",
+      "受影响矿区水",
+      "矿区受污染径流",
+      "矿山接触水"
+    ],
+    "zh": "接触水",
+    "category": "geology",
+    "defEn": "Rainfall runoff or seepage that has come into physical contact with active pits, disturbed mining areas, ore stockpiles, waste rock dumps, or tailings facilities and may carry elevated sediment, salinity, or metals. Effective mine water management diverts clean non-contact stormwater away from operations so only contact water requires containment, reuse, or treatment.",
+    "defZh": "与在采采坑、扰动地表、矿堆、排土场或尾矿设施发生过物理接触，从而可能携带较高悬浮泥沙、盐度或金属离子的降雨径流与渗水。完善的矿山水平衡管理会通过截洪设施将洁净非接触雨水导流外排，仅对接触水进行收集、回用或达标处理。"
+  },
+  {
+    "id": "cover-system",
+    "en": "Cover System",
+    "abbr": "",
+    "aliases": [
+      "store-and-release cover",
+      "engineered cover",
+      "waste rock cover",
+      "tailings cover",
+      "capping system",
+      "蓄水蒸发覆盖层",
+      "阻隔覆盖层",
+      "废石场覆盖层"
+    ],
+    "zh": "封场覆盖层",
+    "category": "openpit",
+    "defEn": "An engineered multi-layer soil or benign-rock cap placed over waste rock dumps, reactive tailings, or disturbed landforms during mine rehabilitation and closure. Cover systems — including low-permeability barrier covers and arid-climate store-and-release covers — limit rainfall infiltration and oxygen ingress while providing a stable growth medium for revegetation.",
+    "defZh": "在矿山复垦与闭坑阶段铺设于排土场、产酸尾矿库或扰动场地表面的工程化多层土石覆盖结构。封场覆盖层（包括低渗透阻隔型覆盖层与干旱区蓄水—蒸发型覆盖层）可有效抑制雨水下渗与氧气进入，并为植被恢复提供稳定基质。"
+  },
+  {
+    "id": "occupational-exposure-limit",
+    "en": "Occupational Exposure Limit",
+    "abbr": "OEL",
+    "aliases": [
+      "workplace exposure standard",
+      "WES",
+      "threshold limit value",
+      "TLV",
+      "permissible exposure limit",
+      "PEL",
+      "职业暴露限值",
+      "工作场所接触限值",
+      "容许浓度"
+    ],
+    "zh": "职业接触限值",
+    "category": "production",
+    "defEn": "The statutory or guideline upper limit on the airborne concentration of a hazardous substance — such as respirable dust, diesel particulate matter, or toxic gas — to which workers may be exposed over a defined period without adverse health effects. Occupational hygienists measure worker exposure against these limits to verify whether ventilation, dust suppression, and respiratory controls are adequate.",
+    "defZh": "法规或标准规定的作业场所空气中有害物质（如呼吸性粉尘、柴油颗粒物或有毒气体）浓度上限，人员在规定接触时间内处于该限值以下通常不会造成职业健康损害。职业卫生人员通过将现场检测结果与职业接触限值对比，验证通风、抑尘与呼吸防护措施是否有效。"
+  },
+  {
+    "id": "whole-body-vibration",
+    "en": "Whole-Body Vibration",
+    "abbr": "WBV",
+    "aliases": [
+      "WBV exposure",
+      "equipment vibration",
+      "seat vibration",
+      "全身性振动",
+      "整车振动暴露"
+    ],
+    "zh": "全身振动",
+    "category": "production",
+    "defEn": "Mechanical vibration and jarring transmitted through a seat or operator platform into the entire body while operating mobile mining equipment such as haul trucks, loaders, bulldozers, and graders. Prolonged exposure to high vibration levels — amplified by rough haul roads and worn seat suspension — increases the risk of chronic lower-back and spinal disorders.",
+    "defZh": "驾驶或操作矿用卡车、铲运机、推土机及平地机等移动设备时，经座椅或站立平台传导至操作人员全身的机械振动与颠簸冲击。若运输道路凹凸不平或座椅减振失效，长期暴露于较高强度的全身振动会显著增加慢性腰背部及脊柱损伤风险。"
+  },
+  {
+    "id": "hand-arm-vibration",
+    "en": "Hand-Arm Vibration",
+    "abbr": "HAV",
+    "aliases": [
+      "hand-arm vibration syndrome",
+      "HAVS",
+      "vibration white finger",
+      "localised vibration",
+      "localized vibration",
+      "局部振动",
+      "手臂振动",
+      "手传振动病"
+    ],
+    "zh": "手传振动",
+    "category": "production",
+    "defEn": "Localised mechanical vibration transmitted into a worker's hands and arms from handheld percussive or rotary equipment such as airleg rock drills, jackhammers, and impact wrenches. Repeated high exposure can cause vascular, nerve, and joint damage collectively known as hand-arm vibration syndrome.",
+    "defZh": "使用气腿式凿岩机、风镐或冲击扳手等手持式冲击或旋转工具时，直接传导至作业人员手部与手臂的局部机械振动。长期反复暴露于高强度手传振动可引起末梢血管、神经及骨关节损伤，临床上统称为手传振动病。"
+  },
+  {
+    "id": "fatigue-management",
+    "en": "Fatigue Management",
+    "abbr": "",
+    "aliases": [
+      "fatigue risk management",
+      "FRMS",
+      "shift fatigue",
+      "operator fatigue",
+      "疲劳风险管理",
+      "作业疲劳管控",
+      "倒班疲劳管理"
+    ],
+    "zh": "疲劳管理",
+    "category": "production",
+    "defEn": "A structured workplace safety approach to recognising and controlling reduced alertness caused by extended shifts, night work, disrupted sleep cycles, or long remote-site rosters. Effective fatigue management combines sensible roster design, rest-hour limits, operator alertness monitoring, and a supportive reporting culture before tiredness leads to an incident.",
+    "defZh": "针对长班次、夜班倒班、昼夜节律紊乱及偏远矿区轮班制度导致的警觉性下降，系统性识别与管控作业疲劳的安全管理方法。有效的疲劳管理结合合理排班、强制休息时长、驾驶员状态监测及鼓励提前报备疲倦的职场文化，防止疲劳引发事故。"
+  },
+  {
+    "id": "hydrogen-sulphide",
+    "en": "Hydrogen Sulphide",
+    "abbr": "H₂S",
+    "aliases": [
+      "hydrogen sulfide",
+      "H2S",
+      "stinkdamp",
+      "rotten egg gas",
+      "sour gas",
+      "硫化氢气体",
+      "臭瓦斯"
+    ],
+    "zh": "硫化氢",
+    "category": "underground",
+    "defEn": "A colourless, flammable, and acutely toxic mine gas with a characteristic rotten-egg odour at low concentrations, generated by decaying organic matter, stagnant mine water, or chemical reactions involving sulphide minerals and acid. Because higher concentrations rapidly dull the sense of smell, electronic gas detection and positive ventilation are essential controls.",
+    "defZh": "一种无色、易燃且具有剧毒的矿井有害气体，低浓度时带有典型臭鸡蛋气味，可由有机物腐败、老空区积水或硫化物与酸性水反应产生。由于高浓度硫化氢会迅速麻痹人的嗅觉神经，井下必须依靠电子气体检测仪与可靠通风加以防控。"
+  },
+  {
+    "id": "nitrogen-dioxide",
+    "en": "Nitrogen Dioxide",
+    "abbr": "NO₂",
+    "aliases": [
+      "NO2",
+      "oxides of nitrogen",
+      "NOx",
+      "nitrous fumes",
+      "氮氧化物",
+      "硝烟",
+      "二氧化氮气体"
+    ],
+    "zh": "二氧化氮",
+    "category": "underground",
+    "defEn": "A reddish-brown, highly irritant toxic gas generated underground by diesel engine exhaust and incomplete detonation of nitrate-based explosives. Inhaling nitrogen dioxide can severely irritate the deep airways and trigger delayed fluid accumulation in the lungs hours after exposure, making ventilation clearance and gas monitoring vital.",
+    "defZh": "井下柴油设备尾气排放及含硝酸盐炸药不完全爆轰产生的红棕色强刺激性有毒气体。吸入二氧化氮可损伤深部呼吸道并在接触数小时后诱发迟发性肺水肿，因此充分的通风排烟与气体监测尤为关键。"
+  },
+  {
+    "id": "bowtie-analysis",
+    "en": "Bowtie Analysis",
+    "abbr": "",
+    "aliases": [
+      "bow-tie analysis",
+      "bowtie diagram",
+      "bow-tie risk assessment",
+      "领结图法",
+      "领结风险分析",
+      "蝴蝶结分析"
+    ],
+    "zh": "领结图分析",
+    "category": "production",
+    "defEn": "A visual risk-assessment method that places a central unwanted event — such as a ground collapse or underground fire — between its initiating threats and preventive controls on the left, and its mitigating controls and potential consequences on the right. Mining operations widely pair bowtie analysis with critical control management to clarify and verify high-consequence hazard barriers.",
+    "defZh": "一种直观的图形化风险分析方法，以重大失控顶事件（如冒顶垮塌或井下火灾）为中心，左侧梳理致因威胁与预防控制措施，右侧展示减缓控制措施与潜在后果。矿山企业广泛将领结图分析与关键控制措施管理结合使用，以明确并核查高后果风险的各道防线。"
+  },
+  {
+    "id": "near-miss",
+    "en": "Near Miss",
+    "abbr": "",
+    "aliases": [
+      "near hit",
+      "close call",
+      "high-potential incident",
+      "HPI",
+      "险兆事件",
+      "高潜在风险事件",
+      "虚惊事件"
+    ],
+    "zh": "未遂事件",
+    "category": "production",
+    "defEn": "An unplanned workplace event that did not cause injury, illness, or equipment damage, but had the clear potential to do so under slightly different timing or positioning. Encouraging open reporting and investigation of near misses — particularly high-potential incidents — enables mines to strengthen controls before a serious injury occurs.",
+    "defZh": "虽未造成人员伤害、职业病或设备损毁，但在时机或位置稍有差异时便极可能酿成事故的非计划性现场事件。鼓励透明报告并深入调查未遂事件（尤其是高潜在后果事件），有助于矿山在重大事故发生前及时补强安全防线。"
+  },
+  {
+    "id": "stored-energy",
+    "en": "Stored Energy",
+    "abbr": "",
+    "aliases": [
+      "residual energy",
+      "hazardous energy",
+      "gravitational energy",
+      "hydraulic stored energy",
+      "残余能量",
+      "储存能量",
+      "危险能量"
+    ],
+    "zh": "蓄积能量",
+    "category": "production",
+    "defEn": "Residual gravitational, mechanical, hydraulic, pneumatic, electrical, or thermal energy remaining inside machinery, suspended loads, pressurised hoses, compressed springs, or stressed rock even after the primary power source is switched off. Identifying, dissipating, or mechanically restraining stored energy is a mandatory step during isolation before maintenance begins.",
+    "defZh": "在主动力源切断后，仍残留在机械设备、悬吊重物、承压液压管路、受压弹簧或高应力岩体中的重力、机械、液压、气压、电能或热能。在设备检修与能量隔离过程中，必须先识别、释放或机械锁定全部蓄积能量，以防意外释放伤人。"
+  },
+  {
+    "id": "health-surveillance",
+    "en": "Health Surveillance",
+    "abbr": "",
+    "aliases": [
+      "occupational health surveillance",
+      "medical surveillance",
+      "health monitoring",
+      "occupational health monitoring",
+      "职业健康检查",
+      "职业健康监测",
+      "健康监护"
+    ],
+    "zh": "职业健康监护",
+    "category": "production",
+    "defEn": "A structured occupational medicine programme — including periodic lung-function testing, chest imaging, hearing checks, and biological screening — conducted for workers exposed to respirable dust, noise, vibration, or hazardous chemicals. Health surveillance helps detect work-related illness early while indicating whether workplace hygiene controls need reinforcement.",
+    "defZh": "针对接触呼吸性粉尘、噪声、振动或有害化学物质的作业人员开展的系统性职业医学监测计划，涵盖定期肺功能检查、胸部影像筛查、听力测试及生物监测等。职业健康监护既能早期发现职业相关健康异常，也能反馈检验现场职业卫生控制措施是否需要加强。"
   }
 ];

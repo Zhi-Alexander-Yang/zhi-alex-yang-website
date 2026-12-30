@@ -517,6 +517,14 @@
       linksRow.appendChild(ytBtn);
       linksRow.appendChild(liBtn);
 
+      var articleBtn = null;
+      if (ep.articleUrl) {
+        articleBtn = document.createElement("a");
+        articleBtn.className = "btn btn-secondary btn-sm";
+        articleBtn.href = ep.articleUrl;
+        linksRow.appendChild(articleBtn);
+      }
+
       body.appendChild(meta);
       body.appendChild(titleEl);
       body.appendChild(summaryEl);
@@ -539,7 +547,8 @@
         titleEl: titleEl,
         summaryEl: summaryEl,
         ytBtn: ytBtn,
-        liBtn: liBtn
+        liBtn: liBtn,
+        articleBtn: articleBtn
       });
     }
 
@@ -602,6 +611,13 @@
         liSoonCustom || dict["btn.linkedinSoon"] || "LinkedIn · Launching 7 Jan 2027",
         "coming-soon"
       );
+
+      if (ref.articleBtn) {
+        ref.articleBtn.textContent =
+          pickLocalized(ep.articleLabel, lang) ||
+          dict["ep01.articleCta"] ||
+          "Read Guide →";
+      }
     }
 
     // Automatically advance EP 03+ badge if additional episodes are added to SITE_CONFIG.episodes
@@ -840,6 +856,9 @@
       var t = filtered[i];
       var card = document.createElement("article");
       card.className = "term-card";
+      if (t.id) {
+        card.id = "term-" + t.id;
+      }
 
       var top = document.createElement("div");
       top.className = "term-top";
@@ -1419,6 +1438,276 @@
   }
 
   /* ========================================================================
+     Homepage Launch Countdown (2027-01-07 09:00 Australia/Perth, AWST UTC+8)
+     ======================================================================== */
+  // Australia/Perth observes AWST (UTC+08:00) year-round with no DST.
+  var DEFAULT_LAUNCH_TARGET_MS = Date.UTC(2027, 0, 7, 1, 0, 0);
+  var launchTimerId = null;
+
+  function getLaunchTargetMs(sectionEl) {
+    if (sectionEl) {
+      var attr = sectionEl.getAttribute("data-launch-target");
+      if (attr) {
+        var parsed = Date.parse(attr);
+        if (!isNaN(parsed)) return parsed;
+      }
+    }
+    return DEFAULT_LAUNCH_TARGET_MS;
+  }
+
+  function padTwoDigits(num) {
+    return num < 10 ? "0" + num : String(num);
+  }
+
+  function buildLaunchWatchEntries(dict) {
+    var links = (window.SITE_CONFIG && window.SITE_CONFIG.links) || {};
+    var entries = [];
+
+    // 1. Episode 01 YouTube (falls back to embeds.ep01 watch URL, then youtubeMain channel)
+    var ep01YtUrl = isValidHttpUrl(links.ep01Youtube) ? links.ep01Youtube.trim() : "";
+    if (!ep01YtUrl) {
+      var ep01EmbedId = resolveEpisodeEmbedId("ep01", null);
+      if (ep01EmbedId) {
+        ep01YtUrl = getYouTubeWatchUrl(ep01EmbedId);
+      }
+    }
+    if (ep01YtUrl) {
+      entries.push({
+        url: ep01YtUrl,
+        label: dict["launch.watch.ep01Youtube"] || "Watch EP 01 on YouTube ↗",
+        primary: true
+      });
+    } else if (isValidHttpUrl(links.youtubeMain)) {
+      entries.push({
+        url: links.youtubeMain.trim(),
+        label: dict["launch.watch.youtubeMain"] || "Watch on YouTube ↗",
+        primary: true
+      });
+    } else {
+      entries.push({
+        url: "",
+        label: dict["launch.watch.ep01YoutubePending"] || "EP 01 · YouTube · Link updating",
+        primary: false
+      });
+    }
+
+    // 2. Episode 01 LinkedIn
+    if (isValidHttpUrl(links.ep01Linkedin)) {
+      entries.push({
+        url: links.ep01Linkedin.trim(),
+        label: dict["launch.watch.ep01Linkedin"] || "Watch EP 01 on LinkedIn ↗",
+        primary: false
+      });
+    } else {
+      entries.push({
+        url: "",
+        label: dict["launch.watch.ep01LinkedinPending"] || "EP 01 · LinkedIn · Link updating",
+        primary: false
+      });
+    }
+
+    // 3. Bilingual Shorts — English YouTube Channel
+    if (isValidHttpUrl(links.shortsEnYoutube)) {
+      entries.push({
+        url: links.shortsEnYoutube.trim(),
+        label: dict["launch.watch.shortsEnYoutube"] || "English Shorts · YouTube ↗",
+        primary: false
+      });
+    } else {
+      entries.push({
+        url: "",
+        label: dict["launch.watch.shortsEnPending"] || "English Shorts · Link updating",
+        primary: false
+      });
+    }
+
+    // 4. Bilingual Shorts — Chinese Channel (YouTube -> 小红书 -> Bilibili)
+    if (isValidHttpUrl(links.shortsZhYoutube)) {
+      entries.push({
+        url: links.shortsZhYoutube.trim(),
+        label: dict["launch.watch.shortsZhYoutube"] || "Chinese Shorts · YouTube ↗",
+        primary: false
+      });
+    } else if (isValidHttpUrl(links.shortsZhXiaohongshu)) {
+      entries.push({
+        url: links.shortsZhXiaohongshu.trim(),
+        label: dict["launch.watch.shortsZhXiaohongshu"] || "Chinese Shorts · 小红书 ↗",
+        primary: false
+      });
+    } else if (isValidHttpUrl(links.shortsZhBilibili)) {
+      entries.push({
+        url: links.shortsZhBilibili.trim(),
+        label: dict["launch.watch.shortsZhBilibili"] || "Chinese Shorts · Bilibili ↗",
+        primary: false
+      });
+    } else {
+      entries.push({
+        url: "",
+        label: dict["launch.watch.shortsZhPending"] || "Chinese Shorts · Link updating",
+        primary: false
+      });
+    }
+
+    return entries;
+  }
+
+  function renderLaunchWatchLinks(container, dict) {
+    if (!container) return;
+    var entries = buildLaunchWatchEntries(dict);
+    container.innerHTML = "";
+    var frag = document.createDocumentFragment();
+
+    for (var i = 0; i < entries.length; i++) {
+      var entry = entries[i];
+      if (entry.url) {
+        var link = document.createElement("a");
+        link.className = "btn " + (entry.primary ? "btn-primary" : "btn-secondary") + " btn-sm launch-watch-btn";
+        link.href = entry.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = entry.label;
+        frag.appendChild(link);
+      } else {
+        var statusTag = document.createElement("span");
+        statusTag.className = "btn btn-sm is-coming-soon launch-watch-tag";
+        statusTag.setAttribute("aria-disabled", "true");
+        statusTag.textContent = entry.label;
+        frag.appendChild(statusTag);
+      }
+    }
+
+    container.appendChild(frag);
+  }
+
+  function renderLaunchCountdown(lang) {
+    var section = document.getElementById("launch-countdown");
+    if (!section) return false;
+
+    var activeLang = lang || currentLang;
+    var dict = getDict(activeLang);
+    var card = document.getElementById("launch-card");
+    var statusTextEl = document.getElementById("launch-status-text");
+    var timestampEl = document.getElementById("launch-timestamp");
+    var headingEl = document.getElementById("launch-heading");
+    var leadEl = document.getElementById("launch-lead");
+    var countdownPanel = document.getElementById("launch-countdown-panel");
+    var livePanel = document.getElementById("launch-live-panel");
+    var watchLinksEl = document.getElementById("launch-watch-links");
+
+    var targetMs = getLaunchTargetMs(section);
+    var remainingMs = targetMs - Date.now();
+    var isLive = remainingMs <= 0;
+
+    if (card) {
+      card.classList.toggle("is-live", isLive);
+    }
+
+    if (isLive) {
+      if (launchTimerId !== null) {
+        window.clearInterval(launchTimerId);
+        launchTimerId = null;
+      }
+
+      if (statusTextEl) statusTextEl.textContent = dict["launch.status.live"] || "NOW LIVE";
+      if (timestampEl) timestampEl.textContent = dict["launch.target.live"] || "LAUNCHED 7 JAN 2027 · 09:00 AWST";
+      if (headingEl) headingEl.textContent = dict["launch.title.live"] || "Now Live · Mining Terms Episode 1 + Bilingual Shorts";
+      if (leadEl) leadEl.textContent = dict["launch.lead.live"] || "";
+
+      if (countdownPanel) {
+        countdownPanel.classList.add("is-hidden");
+        countdownPanel.hidden = true;
+      }
+      if (livePanel) {
+        livePanel.classList.remove("is-hidden");
+        livePanel.hidden = false;
+      }
+
+      renderLaunchWatchLinks(watchLinksEl, dict);
+      return true;
+    }
+
+    if (statusTextEl) statusTextEl.textContent = dict["launch.status.countdown"] || "LAUNCH COUNTDOWN";
+    if (timestampEl) timestampEl.textContent = dict["launch.target.countdown"] || "7 JAN 2027 · 09:00 AWST (PERTH)";
+    if (headingEl) headingEl.textContent = dict["launch.title.countdown"] || "Premiere · 7 January 2027";
+    if (leadEl) leadEl.textContent = dict["launch.lead.countdown"] || "";
+
+    if (countdownPanel) {
+      countdownPanel.classList.remove("is-hidden");
+      countdownPanel.hidden = false;
+    }
+    if (livePanel) {
+      livePanel.classList.add("is-hidden");
+      livePanel.hidden = true;
+    }
+
+    var totalSeconds = Math.ceil(remainingMs / 1000);
+    var days = Math.floor(totalSeconds / 86400);
+    var hours = Math.floor((totalSeconds % 86400) / 3600);
+    var minutes = Math.floor((totalSeconds % 3600) / 60);
+    var seconds = totalSeconds % 60;
+
+    var daysEl = document.getElementById("countdown-days");
+    var hoursEl = document.getElementById("countdown-hours");
+    var minsEl = document.getElementById("countdown-minutes");
+    var secsEl = document.getElementById("countdown-seconds");
+
+    if (daysEl) daysEl.textContent = padTwoDigits(days);
+    if (hoursEl) hoursEl.textContent = padTwoDigits(hours);
+    if (minsEl) minsEl.textContent = padTwoDigits(minutes);
+    if (secsEl) secsEl.textContent = padTwoDigits(seconds);
+
+    var daysLabelEl = document.getElementById("countdown-days-label");
+    var hoursLabelEl = document.getElementById("countdown-hours-label");
+    var minsLabelEl = document.getElementById("countdown-minutes-label");
+    var secsLabelEl = document.getElementById("countdown-seconds-label");
+
+    if (daysLabelEl) {
+      daysLabelEl.textContent = days === 1
+        ? (dict["launch.unit.day"] || "Day")
+        : (dict["launch.unit.days"] || "Days");
+    }
+    if (hoursLabelEl) {
+      hoursLabelEl.textContent = hours === 1
+        ? (dict["launch.unit.hour"] || "Hour")
+        : (dict["launch.unit.hours"] || "Hours");
+    }
+    if (minsLabelEl) {
+      minsLabelEl.textContent = minutes === 1
+        ? (dict["launch.unit.minute"] || "Min")
+        : (dict["launch.unit.minutes"] || "Mins");
+    }
+    if (secsLabelEl) {
+      secsLabelEl.textContent = seconds === 1
+        ? (dict["launch.unit.second"] || "Sec")
+        : (dict["launch.unit.seconds"] || "Secs");
+    }
+
+    return false;
+  }
+
+  function initLaunchCountdown() {
+    var section = document.getElementById("launch-countdown");
+    if (!section) return;
+
+    var alreadyLive = renderLaunchCountdown(currentLang);
+    if (alreadyLive) return;
+
+    if (launchTimerId !== null) {
+      window.clearInterval(launchTimerId);
+    }
+
+    launchTimerId = window.setInterval(function () {
+      renderLaunchCountdown(currentLang);
+    }, 1000);
+
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) {
+        renderLaunchCountdown(currentLang);
+      }
+    });
+  }
+
+  /* ========================================================================
      Language Application (Text, Placeholders, Title, Meta Description, Links)
      ======================================================================== */
 
@@ -1509,11 +1798,12 @@
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     }
 
-    // Re-hydrate dynamic link labels, episode cards, embeds & glossary cards in active language
+    // Re-hydrate dynamic link labels, episode cards, embeds, glossary & launch countdown in active language
     hydrateLinks(lang);
     syncEpisodesLanguage(lang);
     hydrateEmbeds(lang);
     renderGlossary();
+    renderLaunchCountdown(lang);
 
     try {
       localStorage.setItem(STORAGE_KEY, lang);
@@ -1661,6 +1951,46 @@
     }
   }
 
+  function highlightGlossaryHash(shouldScroll) {
+    var grid = document.getElementById("glossary-grid");
+    if (!grid) return;
+
+    var prev = grid.querySelectorAll(".term-card.is-target-term");
+    for (var i = 0; i < prev.length; i++) {
+      prev[i].classList.remove("is-target-term");
+    }
+
+    var hash = window.location.hash;
+    if (hash && hash.indexOf("#term-") === 0) {
+      var targetEl = document.getElementById(hash.slice(1));
+      if (targetEl && grid.contains(targetEl)) {
+        targetEl.classList.add("is-target-term");
+        if (shouldScroll && typeof targetEl.scrollIntoView === "function") {
+          targetEl.scrollIntoView({ behavior: "auto", block: "center" });
+        }
+      }
+    }
+  }
+
+  function initGlossaryDeepLink() {
+    var grid = document.getElementById("glossary-grid");
+    if (!grid) return;
+
+    var params = new URLSearchParams(window.location.search);
+    var qParam = params.get("q");
+    if (qParam) {
+      var input = document.getElementById("glossary-search");
+      glossaryState.query = qParam;
+      if (input) input.value = qParam;
+      renderGlossary();
+    }
+
+    highlightGlossaryHash(true);
+    window.addEventListener("hashchange", function () {
+      highlightGlossaryHash(true);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     var initialLang = resolveInitialLang();
     initEpisodes(initialLang);
@@ -1670,5 +2000,7 @@
     initGlossaryControls();
     initShortsScheduleControls();
     applyLanguage(initialLang);
+    initLaunchCountdown();
+    initGlossaryDeepLink();
   });
 })();

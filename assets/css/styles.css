@@ -803,6 +803,182 @@ html[lang="zh-Hans"] .hero-positioning {
 }
 
 /* ==========================================================================
+   Launch Countdown Section (Homepage)
+   ========================================================================== */
+.launch-section {
+  padding: 40px 0;
+  background-color: var(--bg-subtle);
+}
+
+.launch-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--gold);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-width: 0;
+}
+
+.launch-card-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 12px 24px;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.launch-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.launch-status-mark {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background-color: var(--gold);
+  flex-shrink: 0;
+}
+
+.launch-card.is-live .launch-status {
+  color: var(--text-on-gold);
+  background-color: var(--gold);
+  padding: 2px 9px;
+  border-radius: 3px;
+}
+
+.launch-card.is-live .launch-status-mark {
+  background-color: var(--text-on-gold);
+  border-radius: 50%;
+}
+
+.launch-timestamp {
+  color: var(--text-secondary);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.launch-card-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 28px 36px;
+  align-items: center;
+  padding: 26px 24px;
+}
+
+.launch-card.is-live .launch-card-body {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.launch-copy {
+  min-width: 0;
+}
+
+.launch-title {
+  margin: 0 0 8px;
+  font-size: clamp(1.24rem, 2.2vw, 1.56rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+html[lang="zh-Hans"] .launch-title {
+  letter-spacing: 0;
+}
+
+.launch-lead {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  overflow-wrap: break-word;
+}
+
+.launch-panel {
+  min-width: 0;
+}
+
+.launch-timer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background-color: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.launch-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 16px 8px;
+  min-width: 0;
+  text-align: center;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.launch-unit:last-child {
+  border-right: none;
+}
+
+.launch-unit-val {
+  font-family: var(--font-mono);
+  font-size: clamp(1.45rem, 3.2vw, 2.15rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--gold);
+}
+
+.launch-unit-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+html[lang="zh-Hans"] .launch-unit-label {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.launch-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.launch-watch-btn,
+.launch-watch-tag {
+  width: 100%;
+  min-height: 46px;
+  min-width: 44px;
+  padding: 10px 16px;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
+}
+
+/* ==========================================================================
    Project Entry Cards & Two-Column Grids
    ========================================================================== */
 .projects-grid {
@@ -1510,6 +1686,12 @@ html[lang="zh-Hans"] .hero-positioning {
 
 .term-card:hover {
   border-color: var(--border-strong);
+}
+
+.term-card:target,
+.term-card.is-target-term {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px var(--gold-border);
 }
 
 .term-top {
@@ -2403,10 +2585,13 @@ a.footer-link:hover {
     gap: 28px;
   }
 
+  .launch-card-body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
   .topics-grid,
   .reserve-grid {
-    grid-template-columns: 1fr;
-  .topics-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -2474,6 +2659,23 @@ a.footer-link:hover {
 
   .section {
     padding: 46px 0;
+  }
+
+  .launch-section {
+    padding: 32px 0;
+  }
+
+  .launch-card-bar {
+    padding: 11px 18px;
+  }
+
+  .launch-card-body {
+    padding: 20px 18px;
+  }
+
+  .launch-actions {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
   }
 
   .projects-grid,
@@ -2638,6 +2840,9 @@ a.footer-link:hover {
 
   .episode-links .btn {
     width: 100%;
+  }
+}
+
 @media (max-width: 420px) {
   .container {
     padding: 0 14px;
@@ -2682,6 +2887,33 @@ a.footer-link:hover {
     text-align: center;
   }
 
+  .launch-card-bar {
+    padding: 10px 14px;
+    font-size: 0.72rem;
+  }
+
+  .launch-card-body {
+    padding: 18px 14px;
+    gap: 16px;
+  }
+
+  .launch-unit {
+    padding: 12px 4px;
+    gap: 4px;
+  }
+
+  .launch-unit-val {
+    font-size: 1.38rem;
+  }
+
+  .launch-unit-label {
+    font-size: 0.68rem;
+  }
+
+  html[lang="zh-Hans"] .launch-unit-label {
+    font-size: 0.74rem;
+  }
+
   .yt-facade-top {
     top: 8px;
     left: 8px;
@@ -2700,6 +2932,10 @@ a.footer-link:hover {
   }
 
   .yt-facade-play svg {
+    width: 20px;
+    height: 20px;
+  }
+
   .project-card,
   .channel-card,
   .prose-card,
@@ -2710,6 +2946,21 @@ a.footer-link:hover {
 
   .term-card {
     padding: 16px 18px;
+  }
+
+  .schedule-tab {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+  }
+
+  .schedule-day-badge {
+    padding: 3px 8px;
+    font-size: 0.74rem;
+  }
+
+  .schedule-lang-tag {
+    font-size: 0.64rem;
+    padding: 1px 5px;
   }
 }
 
@@ -2754,20 +3005,8 @@ a.footer-link:hover {
 
   .episode-upcoming-title {
     font-size: 0.96rem;
-@media (max-width: 420px) {
-  .schedule-tab {
-    padding: 6px 10px;
-    font-size: 0.76rem;
   }
 
-  .schedule-day-badge {
-    padding: 3px 8px;
-    font-size: 0.74rem;
-  }
-
-  .schedule-lang-tag {
-    font-size: 0.64rem;
-    padding: 1px 5px;
   html[lang="zh-Hans"] .brand-name {
     font-size: 0.76rem;
   }
@@ -2782,6 +3021,21 @@ a.footer-link:hover {
   }
 }
 
+@media (max-width: 340px) {
+  .launch-timer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .launch-unit:nth-child(2) {
+    border-right: none;
+  }
+
+  .launch-unit:nth-child(1),
+  .launch-unit:nth-child(2) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -2792,5 +3046,6 @@ a.footer-link:hover {
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

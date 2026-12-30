@@ -75,7 +75,12 @@ window.SITE_CONFIG = {
         "zh-Hans": "示意图（非按比例）：对比水力半径（面积/周长）与有效半径系数（ERF）局部边界几何"
       },
       youtubeLinkKey: "ep01Youtube",
-      linkedinLinkKey: "ep01Linkedin"
+      linkedinLinkKey: "ep01Linkedin",
+      articleUrl: "articles/what-is-hydraulic-radius/",
+      articleLabel: {
+        en: "Read Guide: What is HR? →",
+        "zh-Hans": "阅读指南：什么是水力半径 →"
+      }
     },
     {
       key: "ep02",
