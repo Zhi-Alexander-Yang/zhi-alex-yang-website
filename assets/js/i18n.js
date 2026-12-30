@@ -29,6 +29,11 @@ window.I18N = {
     "status.watch": "Open link →",
 
     // Accessibility labels & image alt text (non-visible)
+    "a11y.skip": "Skip to content",
+    "a11y.disclaimer": "Educational disclaimer",
+    "a11y.channelOverview": "Channel Overview",
+    "a11y.scheduleSummary": "Schedule summary",
+    "a11y.upcomingEpisodes": "Upcoming Episodes",
     "a11y.brandHome": "Zhi (Alex) Yang Home",
     "a11y.primaryNav": "Primary Navigation",
     "a11y.mobileNav": "Mobile Navigation",
@@ -338,6 +343,11 @@ window.I18N = {
     "status.watch": "前往平台 →",
 
     // Accessibility labels & image alt text (non-visible)
+    "a11y.skip": "跳到主要内容",
+    "a11y.disclaimer": "教学免责声明",
+    "a11y.channelOverview": "频道概览",
+    "a11y.scheduleSummary": "排期概览",
+    "a11y.upcomingEpisodes": "后续集数",
     "a11y.brandHome": "杨志 Zhi (Alex) Yang 首页",
     "a11y.primaryNav": "主导航",
     "a11y.mobileNav": "移动端导航",

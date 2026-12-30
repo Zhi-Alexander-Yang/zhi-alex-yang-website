@@ -10,7 +10,7 @@
     en: {
       // Meta
       "meta.title.about": "About | Zhi (Alex) Yang",
-      "meta.desc.about": "Zhi (Alex) Yang — Senior Geotechnical Engineer across Australian open pit and underground gold mining, creator of the Mining Terms video series, bilingual Shorts, 460-term bilingual glossary, and four interactive geotechnical calculators.",
+      "meta.desc.about": "Zhi (Alex) Yang — Senior Geotechnical Engineer across Australian open pit and underground gold mining, creator of the Mining Terms video series, bilingual Shorts, 460-term bilingual glossary, and five interactive geotechnical calculators.",
 
       // Nav fallback (ensures Calculators translates cleanly before hub branch merges)
       "nav.calculators": "Calculators",
@@ -19,9 +19,9 @@
       "about.hero.eyebrow": "About · Open Pit & Underground Geotech · Perth, WA",
       "about.hero.role": "Senior Geotechnical Engineer · Open Pit & Underground Gold Mining, Australia",
       "about.hero.positioning": "Making mining terms clear to everyone.",
-      "about.hero.summary": "Independent creator of the Mining Terms long-form video series, bilingual Shorts, a 460-term bilingual mining & geotechnical glossary, and four interactive geotechnical calculators — built to turn field-grounded open pit and underground concepts into clear English and Chinese explanations.",
+      "about.hero.summary": "Independent creator of the Mining Terms long-form video series, bilingual Shorts, a 460-term bilingual mining & geotechnical glossary, and five interactive geotechnical calculators — built to turn field-grounded open pit and underground concepts into clear English and Chinese explanations.",
       "about.hero.ctaLinkedin": "Connect on LinkedIn",
-      "about.hero.ctaResources": "Glossary & 4 Calculators ↓",
+      "about.hero.ctaResources": "Glossary & 5 Calculators ↓",
 
       // Public Profile Card
       "about.facts.aria": "Public Profile",
@@ -57,7 +57,7 @@
       "about.bio.title": "Geotechnical Engineering, Explained Clearly",
       "about.bio.p1": "Zhi (Alex) Yang is a Senior Geotechnical Engineer whose work spans both open pit and underground gold mining in Australia, based in Perth, Western Australia.",
       "about.bio.p2": "Across open pit benches and underground stopes, critical operational decisions rely on shared understanding among geotechnical engineers, mining engineers, geologists, drill-and-blast crews, operators, and project stakeholders — yet specialized rock mechanics terminology and abbreviations often create avoidable barriers across disciplines and languages.",
-      "about.bio.p3": "This independent educational platform brings together the Mining Terms long-form video series, bilingual Shorts, a 460-term searchable EN / 中文 glossary, and four interactive geotechnical calculators — designed to explain foundational concepts with calm engineering rigor rather than jargon.",
+      "about.bio.p3": "This independent educational platform brings together the Mining Terms long-form video series, bilingual Shorts, a 460-term searchable EN / 中文 glossary, and five interactive geotechnical calculators — designed to explain foundational concepts with calm engineering rigor rather than jargon.",
 
       "about.focus.title": "Core Subject Areas",
       "about.focus.c1": "01 · OPEN PIT & UNDERGROUND",
@@ -108,9 +108,9 @@
       "about.s2.tag4": "FIFO & Field Facts",
       "about.s2.cta": "Explore Bilingual Shorts",
 
-      // Glossary & 4 Calculators Section
+      // Glossary & 5 Calculators Section
       "about.res.kicker": "Free Learning Resources",
-      "about.res.title": "460-Term Bilingual Glossary & 4 Calculators",
+      "about.res.title": "460-Term Bilingual Glossary & 5 Calculators",
       "about.res.calcHubLink": "Open Calculators Hub →",
 
       "about.gloss.code": "BILINGUAL GLOSSARY",
@@ -120,8 +120,8 @@
       "about.gloss.cta": "Browse 460-Term Glossary →",
       "about.gloss.meta": "Instant EN / 中文 / abbreviation search",
 
-      "about.calc.heading": "Four Interactive Geotechnical Calculators",
-      "about.calc.allLink": "View all 4 calculators →",
+      "about.calc.heading": "Five Interactive Geotechnical Calculators",
+      "about.calc.allLink": "View all 5 calculators →",
       "about.calc.disclaimer": "Schematic educational tools paired with Mining Terms episodes — for concept exploration only, not site-specific engineering design.",
       "about.calc.open": "Open Calculator",
 
@@ -144,6 +144,10 @@
       "about.calc4.domain": "Rock Mass Classification",
       "about.calc4.title": "Q / Q′ & RMR Calculator",
       "about.calc4.desc": "Evaluate Barton’s Q-value, Modified Q′ (Jw = SRF = 1), and Bieniawski’s basic RMR₈₉ rating side by side with live classification scales and textbook reference tables.",
+      "about.calc5.ep": "Ep08",
+      "about.calc5.domain": "Backfill",
+      "about.calc5.title": "Backfill (CRF / Paste Fill) Calculator",
+      "about.calc5.desc": "Estimate stope fill volumes, binder tonnage, Mitchell required fill strength and barricade pressure for cemented rock fill and paste fill.",
 
       // LinkedIn Connect Hub
       "about.connect.kicker": "Connect on LinkedIn",
@@ -167,7 +171,7 @@
     "zh-Hans": {
       // Meta
       "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
-      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，Mining Terms 英文长视频系列、双语 Shorts、460 词双语术语表与四款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
+      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，Mining Terms 英文长视频系列、双语 Shorts、460 词双语术语表与五款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
 
       // Nav fallback
       "nav.calculators": "计算器",
@@ -176,7 +180,7 @@
       "about.hero.eyebrow": "关于站主 · 露天与地下岩土工程 · 珀斯，西澳",
       "about.hero.role": "高级岩土工程师 · 澳大利亚露天与地下金矿",
       "about.hero.positioning": "让矿山术语人人听得懂。",
-      "about.hero.summary": "Mining Terms 英文长视频系列与双语 Shorts 独立创作者，同时维护本网站的 460 词中英双语矿山与岩土术语表及四款互动教学计算器，致力于用清晰克制的工程语言拆解露天与地下矿山核心概念。",
+      "about.hero.summary": "Mining Terms 英文长视频系列与双语 Shorts 独立创作者，同时维护本网站的 460 词中英双语矿山与岩土术语表及五款互动教学计算器，致力于用清晰克制的工程语言拆解露天与地下矿山核心概念。",
       "about.hero.ctaLinkedin": "前往 LinkedIn 联系",
       "about.hero.ctaResources": "浏览术语表与计算器 ↓",
 
@@ -214,7 +218,7 @@
       "about.bio.title": "把露天与地下岩土工程术语讲明白",
       "about.bio.p1": "杨志（Zhi (Alex) Yang）是一名高级岩土工程师（Senior Geotechnical Engineer），工作覆盖澳大利亚露天与地下金矿岩土工程，常驻西澳大利亚州珀斯（Perth, Western Australia）。",
       "about.bio.p2": "无论是露天台阶边坡还是地下空场采场，矿山一线决策都高度依赖岩土工程师、采矿工程师、地质师、钻爆团队、作业人员与项目管理层之间的共同语言；但高度专业化的岩石力学词汇与英文缩写，往往容易在不同岗位和语言之间形成理解壁垒。",
-      "about.bio.p3": "这个独立科普站点整合了 Mining Terms 英文长视频系列、中英双语 Shorts 短视频、460 词可搜索双语术语表以及四款互动岩土计算器，希望以克制、准确、直观的工程表达，降低矿山与岩土核心概念的学习门槛。",
+      "about.bio.p3": "这个独立科普站点整合了 Mining Terms 英文长视频系列、中英双语 Shorts 短视频、460 词可搜索双语术语表以及五款互动岩土计算器，希望以克制、准确、直观的工程表达，降低矿山与岩土核心概念的学习门槛。",
 
       "about.focus.title": "核心关注方向",
       "about.focus.c1": "01 · 露天与地下",
@@ -265,9 +269,9 @@
       "about.s2.tag4": "FIFO 与矿山见闻",
       "about.s2.cta": "查看双语短视频频道",
 
-      // Glossary & 4 Calculators Section
+      // Glossary & 5 Calculators Section
       "about.res.kicker": "免费学习工具",
-      "about.res.title": "460 词双语术语表与四款互动计算器",
+      "about.res.title": "460 词双语术语表与五款互动计算器",
       "about.res.calcHubLink": "进入计算器总览页 →",
 
       "about.gloss.code": "双语术语表",
@@ -277,8 +281,8 @@
       "about.gloss.cta": "进入 460 词双语术语表 →",
       "about.gloss.meta": "支持中英文、缩写与别名即时搜索",
 
-      "about.calc.heading": "四款配套互动岩土计算器",
-      "about.calc.allLink": "查看全部四款计算器 →",
+      "about.calc.heading": "五款配套互动岩土计算器",
+      "about.calc.allLink": "查看全部五款计算器 →",
       "about.calc.disclaimer": "与 Mining Terms 视频配套的原理演示与教学科普工具，仅作概念理解用途，不构成现场工程设计依据。",
       "about.calc.open": "打开计算器",
 
@@ -301,6 +305,10 @@
       "about.calc4.domain": "岩体质量分级",
       "about.calc4.title": "Q / Q′ 与 RMR 计算器",
       "about.calc4.desc": "同屏计算 Barton Q 值、修正 Q′（Jw = SRF = 1）与 Bieniawski 基础 RMR₈₉ 评分，提供岩体分级刻度尺与经典教材评分表对照。",
+      "about.calc5.ep": "配套 Ep08",
+      "about.calc5.domain": "矿山充填",
+      "about.calc5.title": "充填（CRF / 膏体充填）计算器",
+      "about.calc5.desc": "估算采场充填体积、胶凝材料用量、Mitchell 充填体所需强度与挡墙压力，适用于胶结废石充填与膏体充填。",
 
       // LinkedIn Connect Hub
       "about.connect.kicker": "LINKEDIN 联系与关注",

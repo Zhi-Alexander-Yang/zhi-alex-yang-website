@@ -81,6 +81,10 @@
       "artHr.s2.svgSpanL": "Length L = 30 m",
       "artHr.s2.svgSpanW": "W = 20 m",
       "artHr.s2.svgFooter": "SCHEMATIC — NOT TO SCALE · EDUCATIONAL ILLUSTRATION ONLY",
+      "artHr.s2.figSvgTitle": "Schematic (not to scale) of a 30 m by 20 m rectangular exposed stope face showing Area 600 m², Perimeter 100 m, and Hydraulic Radius HR = 6.0 m",
+      "artHr.s3.figSvgTitle": "Schematic (not to scale) comparing three 600 square metre rectangular stope faces: 24.5 by 24.5 m (HR 6.12 m), 30 by 20 m (HR 6.00 m), and 60 by 10 m (HR 4.29 m)",
+      "artHr.aside.calcAria": "Interactive HR and ERF Calculator",
+      "artHr.aside.navAria": "Article navigation and tools",
       "artHr.s2.figCap": "Figure 1 (schematic, not to scale): A rectangular 30 m × 20 m exposed stope face bounded on all four edges by solid rock abutments yields Area A = 600 m², Perimeter P = 100 m, and Hydraulic Radius HR = 6.0 m.",
 
       "artHr.s2.workedHeader": "Worked Calculation — 30 m × 20 m Rectangular Surface",
@@ -270,6 +274,10 @@
       "artHr.s2.svgSpanL": "长度 L = 30 m",
       "artHr.s2.svgSpanW": "W = 20 m",
       "artHr.s2.svgFooter": "示意图 — 非按比例 · 仅作教学演示，不用于设计",
+      "artHr.s2.figSvgTitle": "30 m × 20 m 矩形采场暴露面示意图（非等比例）：面积 600 m²、周长 100 m、水力半径 HR = 6.0 m",
+      "artHr.s3.figSvgTitle": "三块 600 m² 矩形采场暴露面对比示意图（非等比例）：24.5 × 24.5 m（HR 6.12 m）、30 × 20 m（HR 6.00 m）、60 × 10 m（HR 4.29 m）",
+      "artHr.aside.calcAria": "HR 与 ERF 互动计算器",
+      "artHr.aside.navAria": "文章导航与工具",
       "artHr.s2.figCap": "图 1（非等比例原理示意）：四周受完整围岩或矿柱约束的 30 m × 20 m 矩形采场暴露面，面积 A = 600 m²，周长 P = 100 m，计算得水力半径 HR = 6.0 m。",
 
       "artHr.s2.workedHeader": "分步计算 — 30 m × 20 m 矩形暴露面",

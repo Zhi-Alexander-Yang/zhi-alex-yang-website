@@ -1803,6 +1803,7 @@
     syncEpisodesLanguage(lang);
     hydrateEmbeds(lang);
     renderGlossary();
+    renderShortsSchedule();
     renderLaunchCountdown(lang);
 
     try {

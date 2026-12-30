@@ -23,6 +23,7 @@
       "meta.desc.calcQRmr": "Interactive educational calculator for Barton's Q-System, Modified Q′ (Jw = SRF = 1), and Bieniawski's basic RMR89 rating table with live rock mass classification and cross-system comparison.",
 
       "qrmr.intro.kicker": "Interactive Calculator · Rock Mass Classification",
+      "qr.scaleAria": "Logarithmic Q and Q-prime rock mass classification scale compared with linear basic RMR89 scale",
       "qrmr.intro.title": "Q / Q′ & RMR Calculator",
       "qrmr.intro.lead": "Calculate Barton’s Q-value, Modified Q′ (with Jw = SRF = 1), and Bieniawski’s basic RMR₈₉ rating side by side with live rock mass classification scales and textbook reference tables.",
       "qrmr.disclaimer": "Schematic educational tool only — not for engineering design. Formulas and basic rating tables follow published textbooks (Barton et al., 1974 / NGI, 2015; Bieniawski, 1989).",
@@ -135,6 +136,7 @@
       "meta.desc.calcQRmr": "面向教学示意的 Barton Q 系统、修正 Q′（Jw = SRF = 1）与 Bieniawski RMR89 基础评分表互动计算器，实时显示岩体等级与双体系对比。",
 
       "qrmr.intro.kicker": "互动计算器 · 岩体质量分级",
+      "qr.scaleAria": "Q 与 Q′ 岩体分级对数刻度与基础 RMR89 线性刻度对比",
       "qrmr.intro.title": "Q / Q′ 与 RMR 计算器",
       "qrmr.intro.lead": "同屏实时计算 Barton Q 值、修正 Q′（Jw = SRF = 1）及 Bieniawski 基础 RMR₈₉ 评分，直观呈现岩体等级刻度尺、双体系对比与公开教材评分表。",
       "qrmr.disclaimer": "本工具仅为教学示意，不得用于工程设计。公式与基础评分表依据公开岩土教材（Barton et al., 1974 / NGI, 2015；Bieniawski, 1989）。",

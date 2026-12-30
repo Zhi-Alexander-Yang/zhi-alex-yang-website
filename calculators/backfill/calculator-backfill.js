@@ -30,6 +30,7 @@
       "bf.disclaimer.primary": "Schematic educational tool only — not for engineering design.",
       "bf.disclaimer.detail": "All formulas are standard textbook models for conceptual learning only. Backfill strength targets, binder recipes, filling rates, barricade designs, and exclusion zones are strictly site-specific and must be verified by a qualified competent person.",
 
+      "bf.pressure.diagramAria": "Interactive fresh backfill hydrostatic pressure diagram. Drag the depth handle up or down, or use Up and Down arrow keys to adjust fresh fill depth.",
       "bf.nav.aria": "Calculator modules",
       "bf.nav.m1": "Volume & Sequence",
       "bf.nav.m2": "Fill & Binder",
@@ -216,6 +217,7 @@
       "bf.disclaimer.primary": "本工具仅为教学示意（Schematic），不得用于工程设计。",
       "bf.disclaimer.detail": "页面全部公式均取自公开教材与经典文献，仅作概念演示。充填体目标强度、胶结剂配方、充填速率、充填挡墙（barricade）设计及禁入区（exclusion zone）划定均为矿山现场特定工程问题（site-specific），须由具资质专业人员（competent person）确认。",
 
+      "bf.pressure.diagramAria": "新鲜充填体静水压力互动示意图。上下拖动手柄，或用上下方向键调整新鲜充填深度。",
       "bf.nav.aria": "计算器模块导航",
       "bf.nav.m1": "体积与回采顺序",
       "bf.nav.m2": "充填量与胶结剂",
