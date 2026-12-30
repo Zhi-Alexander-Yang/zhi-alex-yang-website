@@ -24,6 +24,8 @@ window.SITE_CONFIG = {
     ep01Linkedin: "",
     ep02Youtube: "",
     ep02Linkedin: "",
+    ep03Youtube: "",
+    ep03Linkedin: "",
 
     // Shorts — Mining Terms (English, YouTube)
     shortsEnYoutube: "",
@@ -42,7 +44,8 @@ window.SITE_CONFIG = {
   // to automatically switch that episode card to a lazy click-to-load 16:9 player.
   embeds: {
     ep01: "",
-    ep02: ""
+    ep02: "",
+    ep03: ""
   },
 
   // Mining Terms Masterclass — Config-driven episode lineup (mining-terms.html).
