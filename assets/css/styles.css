@@ -682,6 +682,38 @@ html[lang="zh-Hans"] .section-title {
   flex-shrink: 0;
 }
 
+.avatar-picture {
+  display: block;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.avatar-img {
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  aspect-ratio: 1 / 1;
+  background-color: #021135;
+}
+
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.hero-identity-text {
+  min-width: 0;
+}
+
+.hero-avatar {
+  width: 72px;
+  height: 72px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
+}
+
 .hero-name {
   margin: 0 0 10px;
   font-size: clamp(2.25rem, 4.2vw, 3.25rem);
@@ -692,11 +724,19 @@ html[lang="zh-Hans"] .section-title {
   overflow-wrap: break-word;
 }
 
+.hero-identity .hero-name {
+  margin: 0 0 6px;
+}
+
 .hero-role {
   margin: 0 0 22px;
   font-size: 1.06rem;
   font-weight: 500;
   color: var(--text-secondary);
+}
+
+.hero-identity .hero-role {
+  margin: 0;
 }
 
 .hero-positioning {
@@ -2657,6 +2697,16 @@ a.footer-link:hover {
     padding: 42px 0 44px;
   }
 
+  .hero-identity {
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .hero-avatar {
+    width: 60px;
+    height: 60px;
+  }
+
   .section {
     padding: 46px 0;
   }
@@ -2880,6 +2930,15 @@ a.footer-link:hover {
 
   html[lang="zh-Hans"] .brand-name .name-en {
     font-size: 0.82em;
+  }
+
+  .hero-identity {
+    gap: 12px;
+  }
+
+  .hero-avatar {
+    width: 52px;
+    height: 52px;
   }
 
   .btn {
