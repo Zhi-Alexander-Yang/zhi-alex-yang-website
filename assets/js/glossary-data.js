@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (460 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (500 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -7334,5 +7334,719 @@ window.GLOSSARY_TERMS = [
     "category": "production",
     "defEn": "A structured occupational medicine programme — including periodic lung-function testing, chest imaging, hearing checks, and biological screening — conducted for workers exposed to respirable dust, noise, vibration, or hazardous chemicals. Health surveillance helps detect work-related illness early while indicating whether workplace hygiene controls need reinforcement.",
     "defZh": "针对接触呼吸性粉尘、噪声、振动或有害化学物质的作业人员开展的系统性职业医学监测计划，涵盖定期肺功能检查、胸部影像筛查、听力测试及生物监测等。职业健康监护既能早期发现职业相关健康异常，也能反馈检验现场职业卫生控制措施是否需要加强。"
+  },
+
+  // =========================================================================
+  // Batch 11 Expansion — Open Pit Mining & Waste Dumping, Processing,
+  // Tailings & Water Treatment, Drill, Blast & Haulage Equipment, and
+  // Exploration Geology & Resource Estimation (40 terms)
+  // =========================================================================
+  {
+    "id": "bench-height",
+    "en": "Bench Height",
+    "abbr": "",
+    "aliases": [
+      "single bench height",
+      "double bench height",
+      "working bench height",
+      "台阶高",
+      "工作台阶高度"
+    ],
+    "zh": "台阶高度",
+    "category": "openpit",
+    "defEn": "The vertical distance between the crest and toe of a single excavated bench in an open pit. Bench height is selected to balance excavator digging reach, grade-control selectivity, drilling and blasting efficiency, and local slope stability.",
+    "defZh": "露天矿单个开采台阶坡顶与坡脚之间的垂直高差。台阶高度的确定通常需综合权衡挖掘机作业高度、品位控制选择性、穿孔爆破效率以及局部边坡稳定性。"
+  },
+  {
+    "id": "minimum-mining-width",
+    "en": "Minimum Mining Width",
+    "abbr": "MMW",
+    "aliases": [
+      "min mining width",
+      "minimum working width",
+      "minimum pushback width",
+      "最小开采宽度",
+      "最小平盘宽度",
+      "最小采掘带宽度"
+    ],
+    "zh": "最小工作平盘宽度",
+    "category": "openpit",
+    "defEn": "The narrowest horizontal operating width required on an open-pit bench or pushback so loading equipment and haul trucks can manoeuvre, load, and travel safely and efficiently. Maintaining adequate minimum mining width is an essential practical constraint during pit optimisation, pushback sequencing, and final pit-bottom design.",
+    "defZh": "露天矿工作台阶或分期扩帮区域内，满足挖掘机装车、矿用卡车调头及安全高效运输所需的最小水平作业宽度。在露天境界优化、分期扩帮排程及坑底收尾设计中，保证足够的最小工作平盘宽度是重要的工程约束条件。"
+  },
+  {
+    "id": "drop-cut",
+    "en": "Drop Cut",
+    "abbr": "",
+    "aliases": [
+      "dropcut",
+      "sinking cut",
+      "bench drop cut",
+      "露天开段沟",
+      "下掘开段沟",
+      "新水平掘沟"
+    ],
+    "zh": "开段沟",
+    "category": "openpit",
+    "defEn": "An initial sunken excavation blasted and dug below an active open-pit bench floor to establish a new lower working bench and create a free face for subsequent bench mining. Because a drop cut is tightly confined on multiple sides, blasting and drainage require extra care compared with standard open-face bench blasts.",
+    "defZh": "在现有露天矿工作台阶底盘向下爆破并开挖的初始下沉沟槽，用于开辟下一新工作台阶并为后续台阶正常开采创造自由面。由于开段沟四周受围岩夹制较强且常处于坑内低洼处，其爆破设计与排水控制通常比常规台阶爆破要求更高。"
+  },
+  {
+    "id": "switchback",
+    "en": "Switchback",
+    "abbr": "",
+    "aliases": [
+      "ramp switchback",
+      "haul ramp switchback",
+      "hairpin turn",
+      "折返坡道",
+      "折返弯道",
+      "折返坑线",
+      "回头弯"
+    ],
+    "zh": "折返道",
+    "category": "openpit",
+    "defEn": "A sharp reversal built into an open-pit haul ramp that redirects truck traffic in the opposite direction while maintaining a manageable ramp gradient within the pit geometry. Switchbacks are used when wall constraints, geology, or pit shape prevent a continuous spiral ramp, though they slow haulage and increase tyre wear.",
+    "defZh": "露天矿运输坡道上设置的急转折返段，使矿用卡车改变行驶方向并继续沿可控坡度上下矿坑。当边帮空间、地质条件或采坑几何形态不便布置连续螺旋坡道时常采用折返道，但其会降低行车速度并加剧轮胎磨损。"
+  },
+  {
+    "id": "bank-cubic-metre",
+    "en": "Bank Cubic Metre",
+    "abbr": "BCM",
+    "aliases": [
+      "bank cubic meter",
+      "loose cubic metre",
+      "loose cubic meter",
+      "LCM",
+      "in-situ volume",
+      "自然方",
+      "原状立方米",
+      "松方",
+      "虚方"
+    ],
+    "zh": "实方",
+    "category": "openpit",
+    "defEn": "One cubic metre of rock, ore, or soil measured in its undisturbed, in-situ state before blasting or excavation, used as the standard volume unit for open-pit earthmoving schedules and contracts. It is contrasted with the loose cubic metre (LCM), which measures the expanded volume of the same material after breaking and loading.",
+    "defZh": "矿岩或土体在未经爆破与开挖扰动的原状状态下所占的一立方米体积，是露天矿土石方工程量计量与剥离计划的常用体积单位。实方通常与爆破铲装后体积膨胀形成的松方（虚方，LCM）相对照使用。"
+  },
+  {
+    "id": "swell-factor",
+    "en": "Swell Factor",
+    "abbr": "",
+    "aliases": [
+      "volume swell",
+      "rock swell",
+      "earthmoving swell",
+      "loose-to-bank ratio",
+      "松散率",
+      "体积松散系数",
+      "松方系数"
+    ],
+    "zh": "松散系数",
+    "category": "openpit",
+    "defEn": "A measure of the percentage or ratio by which rock or soil expands in volume after blasting or excavation because air voids form between broken fragments. Accurate swell factors are essential for sizing haul-truck bodies, estimating stockpile volumes, and calculating total waste rock dump capacity.",
+    "defZh": "矿岩或土体经爆破或开挖破碎后，因块体间产生空隙而导致松散体积相对原状体积增大的比例或系数。合理选取松散系数对核算矿用卡车车厢容积、矿堆方量及排土场总容积至关重要。"
+  },
+  {
+    "id": "daylighting",
+    "en": "Daylighting",
+    "abbr": "",
+    "aliases": [
+      "daylighting structure",
+      "daylighting plane",
+      "daylight condition",
+      "slope daylighting",
+      "坡面出露",
+      "顺坡出露",
+      "临空出露"
+    ],
+    "zh": "结构面出露",
+    "category": "openpit",
+    "defEn": "The geometric condition in which a dipping geological discontinuity — such as a fault, joint, bedding plane, or wedge intersection — emerges onto an excavated pit bench face or slope wall. When a structure daylights at an angle flatter than the slope face and steeper than its friction angle, the rock mass loses toe restraint and becomes kinematically free to slide.",
+    "defZh": "断层、节理、层面或楔体交线等倾斜地质结构面在露天采场台阶坡面或边帮上露头临空的几何状态。当不利结构面顺坡出露且其倾角小于边坡角、大于结构面摩擦角时，岩体失去坡脚约束，便具备发生平面或楔体滑动的运动学条件。"
+  },
+  {
+    "id": "slope-buttress",
+    "en": "Slope Buttress",
+    "abbr": "",
+    "aliases": [
+      "buttress",
+      "toe buttress",
+      "waste rock buttress",
+      "buttressing",
+      "坡脚压脚",
+      "压脚反压",
+      "抗滑压脚"
+    ],
+    "zh": "坡脚反压体",
+    "category": "openpit",
+    "defEn": "A compacted or dumped mass of competent waste rock placed against the toe of an unstable open-pit slope or waste dump to add dead weight and increase resisting forces against sliding. Buttressing is a widely used remediation measure when slope movement threatens active ramps, portals, or final walls, provided adequate space is available at the toe.",
+    "defZh": "堆筑于不稳定露天边坡或排土场坡脚处的块石或废石反压结构，通过增加坡脚自重和抗滑阻力来抑制边坡滑动变形。在坡脚具备布置空间的情况下，设置坡脚反压体是保护运输坡道、硐口或采场高帮的常用边坡治理措施。"
+  },
+  {
+    "id": "diversion-drain",
+    "en": "Diversion Drain",
+    "abbr": "",
+    "aliases": [
+      "diversion channel",
+      "interceptor drain",
+      "perimeter drain",
+      "surface water diversion",
+      "截水沟",
+      "防洪沟",
+      "排洪沟"
+    ],
+    "zh": "截洪沟",
+    "category": "openpit",
+    "defEn": "An excavated channel or bunded trench constructed upslope around the perimeter of an open pit or waste rock dump to intercept natural stormwater runoff before it enters disturbed mining areas. Keeping clean surface water out of pit slopes and dumps reduces erosion, lowers pore water pressures, and minimises the volume of contact water requiring site management.",
+    "defZh": "修筑于露天采场或排土场上游外围的排水沟渠或堤沟组合设施，用于在天然地表径流进入矿区扰动范围前将其拦截并引排至安全区域。有效截排外部雨水可减少边坡和排土场冲刷、降低孔隙水压力，并减少需要管理的矿区接触水总量。"
+  },
+  {
+    "id": "angle-of-repose",
+    "en": "Angle of Repose",
+    "abbr": "",
+    "aliases": [
+      "repose angle",
+      "natural angle of repose",
+      "rill angle",
+      "自然安息角",
+      "休止角",
+      "自然休止角"
+    ],
+    "zh": "安息角",
+    "category": "openpit",
+    "defEn": "The steepest natural angle relative to the horizontal at which loose, dry broken rock or granular material can come to rest without slumping or rolling downslope. In open-pit mining, angle of repose governs the natural rill slope of active waste rock dump faces and ore stockpiles before final shaping for rehabilitation.",
+    "defZh": "松散干燥的破碎矿岩或颗粒物料在自然堆积状态下保持稳定而不发生滑塌或滚落的最大水平倾角。在露天矿中，安息角决定了排土场作业边坡及矿堆在未整形复垦前的自然堆积坡面形态。"
+  },
+  {
+    "id": "paddock-dumping",
+    "en": "Paddock Dumping",
+    "abbr": "",
+    "aliases": [
+      "paddock dump",
+      "paddock tipping",
+      "格状排土",
+      "平铺堆排",
+      "分堆排土"
+    ],
+    "zh": "堆垛排土",
+    "category": "openpit",
+    "defEn": "A waste rock dump construction method in which haul trucks tip discrete loads tightly side by side across a flat lift surface before bulldozers push and level the heaps into a compacted layer. Compared with tipping over a high dump edge, paddock dumping reduces coarse-rock segregation, limits air and water ingress into reactive waste, and lowers tip-head edge hazards.",
+    "defZh": "矿用卡车在平坦排土平台上按网格紧邻卸放单个料堆，随后由推土机推平并压实形成薄层的排土作业方式。与沿高边坡边缘倾倒相比，堆垛排土可减轻粗细块石离析、抑制空气与水分进入潜在产酸废石，并降低排土边缘作业风险。"
+  },
+  {
+    "id": "tip-head",
+    "en": "Tip Head",
+    "abbr": "",
+    "aliases": [
+      "tiphead",
+      "dump face",
+      "dumping face",
+      "end tipping",
+      "end dumping",
+      "排土工作面",
+      "卸载眉线",
+      "端头排土"
+    ],
+    "zh": "排土前沿",
+    "category": "openpit",
+    "defEn": "The active advancing crest edge of a waste rock dump or stockpile lift where haul trucks reverse to discharge loads, or short-dump back from the edge for a bulldozer to push over the face. Because freshly tipped rock can settle or slump unexpectedly, tip heads require safety bunds, regular crack inspections, and strict operating procedures.",
+    "defZh": "排土场或矿堆台阶正在向前推进的卸载坡顶边缘区域，矿用卡车在此倒车直接向坡面倾倒，或距边缘一定距离提前卸载再由推土机推排。由于新排散体易发生沉降或塌肩，排土前沿必须设置安全挡墙、加强裂缝巡检并严格执行现场作业规程。"
+  },
+  {
+    "id": "circulating-load",
+    "en": "Circulating Load",
+    "abbr": "",
+    "aliases": [
+      "circulating load ratio",
+      "grinding circulating load",
+      "closed-circuit load",
+      "返砂比",
+      "磨矿循环负荷",
+      "返砂量"
+    ],
+    "zh": "循环负荷",
+    "category": "processing",
+    "defEn": "The stream of coarse oversize particles returned from a classifier — such as a hydrocyclone or screen — back to a grinding mill for further size reduction in a closed-circuit comminution loop, usually expressed as a percentage of fresh mill feed tonnage. Maintaining an appropriate circulating load improves grinding efficiency and reduces over-grinding of fine valuable minerals.",
+    "defZh": "在闭路磨矿流程中，经水力旋流器或筛分设备分级后返回磨矿机重新磨碎的粗粒返砂量，通常以占新给矿量的百分比表示。维持合理的循环负荷有助于提高磨矿效率，并减少有用矿物的过磨损失。"
+  },
+  {
+    "id": "carbon-regeneration",
+    "en": "Carbon Regeneration",
+    "abbr": "",
+    "aliases": [
+      "thermal regeneration",
+      "carbon reactivation",
+      "regeneration kiln",
+      "炭再生",
+      "活性炭热再生",
+      "再生窑"
+    ],
+    "zh": "活性炭再生",
+    "category": "processing",
+    "defEn": "The process of restoring the gold-adsorption activity of barren activated carbon after elution by removing accumulated inorganic scale and heating the carbon in a controlled, low-oxygen regeneration kiln to drive off organic foulants. Effective carbon regeneration keeps gold adsorption kinetics strong across CIL and CIP circuits and lowers soluble gold losses to tailings.",
+    "defZh": "载金炭完成解吸后，通过酸洗除垢并在低氧再生窑中受控加热去除有机污染物，以恢复贫炭吸附活性的选厂工序。良好的活性炭再生可维持炭浸法（CIL）或炭浆法（CIP）流程的吸金速率，减少尾矿中的可溶金损失。"
+  },
+  {
+    "id": "bio-oxidation",
+    "en": "Bio-Oxidation",
+    "abbr": "BIOX",
+    "aliases": [
+      "biooxidation",
+      "bacterial oxidation",
+      "biological oxidation",
+      "sulphide bio-oxidation",
+      "sulfide bio-oxidation",
+      "细菌氧化",
+      "生物预氧化",
+      "微生物氧化"
+    ],
+    "zh": "生物氧化",
+    "category": "processing",
+    "defEn": "A biological pretreatment process for refractory gold ores and flotation concentrates in which specialised acid-loving bacteria oxidise iron and arsenic sulphide minerals in aerated, agitated tanks. Breaking down the encapsulating sulphide matrix exposes microscopic gold particles so they can be recovered efficiently in downstream cyanide leaching.",
+    "defZh": "针对难处理金矿石或浮选金精矿的一种生物预处理工艺，利用嗜酸氧化菌在充气搅拌槽内分解包裹金粒的黄铁矿、毒砂等硫化物矿物。硫化物晶格被氧化破坏后，微细粒金得以充分暴露，从而在后续氰化浸出工序中获得较高回收率。"
+  },
+  {
+    "id": "smelting",
+    "en": "Smelting",
+    "abbr": "",
+    "aliases": [
+      "gold smelting",
+      "bullion smelting",
+      "smelting furnace",
+      "火法熔炼",
+      "金泥熔炼",
+      "熔炼浇铸"
+    ],
+    "zh": "熔炼",
+    "category": "processing",
+    "defEn": "A high-temperature pyrometallurgical process in which metal-bearing concentrates, precipitates, or electrowon gold sludge are melted with chemical fluxes in a furnace to separate molten metal from lighter waste slag. In gold processing plants, gold-room smelting produces poured doré bars ready for shipment to a commercial refinery.",
+    "defZh": "在高温炉内将金属精矿、沉淀物或电积金泥与熔剂共同熔融，利用密度与化学性质差异使熔融金属与熔渣分离的火法冶金过程。在金矿选厂中，冶炼室通过熔炼浇铸产出合质金锭，再送往精炼厂进一步提纯。"
+  },
+  {
+    "id": "filter-press",
+    "en": "Filter Press",
+    "abbr": "",
+    "aliases": [
+      "plate-and-frame filter press",
+      "pressure filter",
+      "tailings filter press",
+      "filter cake",
+      "板框压滤机",
+      "厢式压滤机",
+      "压滤脱水"
+    ],
+    "zh": "压滤机",
+    "category": "processing",
+    "defEn": "A mechanical solid-liquid separation unit that pumps slurry under pressure into chambers lined with filter cloth to squeeze out filtrate water and leave behind a low-moisture solid filter cake. Filter presses are widely used in mining to dewater flotation concentrates, prepare tailings for paste fill plants, and produce dry-stack tailings.",
+    "defZh": "通过高压将矿浆或尾矿浆泵入覆有滤布的滤室，挤出滤液并截留低含水率滤饼的机械固液分离设备。压滤机广泛用于矿山精矿脱水、膏体充填站尾砂过滤以及干排尾矿制备。"
+  },
+  {
+    "id": "spigotting",
+    "en": "Spigotting",
+    "abbr": "",
+    "aliases": [
+      "tailings spigotting",
+      "spigot discharge",
+      "sub-aerial deposition",
+      "支管分散放矿",
+      "坝前放矿",
+      "支管放矿",
+      "多孔放矿"
+    ],
+    "zh": "分散放矿",
+    "category": "processing",
+    "defEn": "The controlled discharge of tailings slurry through multiple small-diameter branch pipes (spigots) spaced along a tailings dam embankment crest. Rotating active spigots promotes even tailings deposition, builds a wide, well-drained tailings beach against the wall, and pushes the decant pond away from the embankment for improved stability.",
+    "defZh": "沿尾矿坝坝顶布设多个小口径放矿支管并轮换开启，使尾矿浆均匀排入库内的尾矿排放方式。分散放矿有利于形成宽阔、排水良好的尾矿干滩，并将澄清水池推离坝体，从而提升尾矿坝运行稳定性。"
+  },
+  {
+    "id": "spillway",
+    "en": "Spillway",
+    "abbr": "",
+    "aliases": [
+      "emergency spillway",
+      "TSF spillway",
+      "dam spillway",
+      "非常溢洪道",
+      "尾矿库溢洪道",
+      "排洪道"
+    ],
+    "zh": "溢洪道",
+    "category": "processing",
+    "defEn": "An engineered overflow channel or hydraulic structure constructed around or through a tailings storage facility or water dam to safely discharge excess stormwater during extreme rainfall events. Properly sized spillways work alongside adequate freeboard to prevent uncontrolled water overtopping and erosion of the dam crest.",
+    "defZh": "修建于尾矿库或蓄水坝周边或坝端的工程泄流通道，用于在极端强降雨工况下安全排泄库内超额洪水。合理设计的溢洪道与安全超高共同保障水体不会漫顶冲刷坝体。"
+  },
+  {
+    "id": "geomembrane-liner",
+    "en": "Geomembrane Liner",
+    "abbr": "",
+    "aliases": [
+      "HDPE liner",
+      "geomembrane",
+      "synthetic liner",
+      "pond liner",
+      "TSF liner",
+      "土工膜",
+      "高密度聚乙烯土工膜",
+      "防渗膜"
+    ],
+    "zh": "防渗土工膜",
+    "category": "processing",
+    "defEn": "A very low-permeability synthetic polymer sheet — most commonly high-density polyethylene (HDPE) — welded into a continuous barrier beneath tailings storage facilities, heap leach pads, and process or evaporation ponds. Geomembrane liners restrict seepage of process chemicals or saline water into underlying soils and groundwater.",
+    "defZh": "铺设并焊接于尾矿库底、堆浸场垫层及工艺水池或蒸发池底部的极低渗透性高分子合成防渗片材，最常见材质为高密度聚乙烯（HDPE）。防渗土工膜可有效阻隔含药剂工艺水或高盐废水向下覆土层和地下水渗漏。"
+  },
+  {
+    "id": "reverse-osmosis",
+    "en": "Reverse Osmosis",
+    "abbr": "RO",
+    "aliases": [
+      "RO plant",
+      "RO desalination",
+      "membrane desalination",
+      "反渗透水处理",
+      "反渗透淡化",
+      "反渗透脱盐"
+    ],
+    "zh": "反渗透",
+    "category": "processing",
+    "defEn": "A pressure-driven membrane water-treatment process that forces saline or brackish water through a semi-permeable membrane to separate dissolved salts and impurities from purified permeate water. Remote mines in arid regions rely heavily on reverse osmosis plants to supply drinking water and low-salinity process water while managing the concentrated brine reject.",
+    "defZh": "施加高压迫使苦咸水或高盐矿井水透过半透膜，从而截留溶解盐类与杂质并产出淡水（产水）的膜法水处理技术。干旱偏远矿区广泛采用反渗透水处理站制备生活饮用水及低盐工艺用水，同时配套处置浓缩盐水。"
+  },
+  {
+    "id": "lime-neutralisation",
+    "en": "Lime Neutralisation",
+    "abbr": "",
+    "aliases": [
+      "lime neutralization",
+      "acid neutralisation",
+      "acid neutralization",
+      "lime dosing",
+      "石灰中和法",
+      "酸性水中和",
+      "石灰投加中和"
+    ],
+    "zh": "石灰中和",
+    "category": "processing",
+    "defEn": "A widely used mine water-treatment and plant-conditioning process in which quicklime or hydrated lime is added to acidic mine drainage or process slurry to raise pH and precipitate dissolved heavy metals as solid hydroxides. In gold plants, lime dosing also maintains alkaline slurry conditions during cyanide leaching to prevent toxic hydrogen cyanide gas formation.",
+    "defZh": "向酸性矿山排水或选矿矿浆中投加生石灰或熟石灰，以提高水体 pH 值并使溶解重金属生成氢氧化物沉淀的常用矿山水处理与调浆工艺。在金矿氰化浸出中，石灰投加还用于维持矿浆碱性环境，防止产生剧毒氰化氢气体。"
+  },
+  {
+    "id": "total-dissolved-solids",
+    "en": "Total Dissolved Solids",
+    "abbr": "TDS",
+    "aliases": [
+      "dissolved solids",
+      "water salinity",
+      "saline mine water",
+      "溶解性总固体",
+      "总溶固",
+      "水体矿化度"
+    ],
+    "zh": "总溶解固体",
+    "category": "processing",
+    "defEn": "A measure of the combined concentration of all inorganic salts, minerals, and small organic molecules dissolved in a water sample that pass through a fine laboratory filter. Monitoring TDS is critical at mines with saline groundwater because high salinity affects equipment corrosion, reagent consumption, reverse osmosis performance, and environmental discharge limits.",
+    "defZh": "表征水样中能够通过微孔滤膜的全部溶解性无机盐类、矿物质及少量溶解有机物总浓度的水质指标。在高盐地下水矿区，监测总溶解固体对评估设备腐蚀、选矿药剂消耗、反渗透脱盐负荷及环保排放合规十分关键。"
+  },
+  {
+    "id": "total-suspended-solids",
+    "en": "Total Suspended Solids",
+    "abbr": "TSS",
+    "aliases": [
+      "suspended solids",
+      "suspended sediment",
+      "non-filterable residue",
+      "悬浮物",
+      "悬浮固体",
+      "总悬浮物"
+    ],
+    "zh": "总悬浮固体",
+    "category": "processing",
+    "defEn": "The dry mass concentration of undissolved solid particles — such as silt, clay, fine rock flour, and organic matter — retained on a standard laboratory filter after filtering a water sample. Mines track TSS across sediment ponds, clarifiers, and discharge points to verify settling efficiency and prevent turbid runoff from harming downstream waterways.",
+    "defZh": "水样经标准滤膜过滤后截留在滤膜上的未溶解固体颗粒（如粉砂、黏土、细岩粉及悬浮有机物）烘干后的质量浓度。矿山常在沉淀池、澄清设施及外排口监测总悬浮固体，以检验沉降处理效果并防止浑浊径流污染下游水体。"
+  },
+  {
+    "id": "sub-drill",
+    "en": "Sub-Drill",
+    "abbr": "",
+    "aliases": [
+      "subdrill",
+      "sub-drilling",
+      "subdrilling",
+      "overdrill",
+      "超深",
+      "底孔超深",
+      "钻孔超深"
+    ],
+    "zh": "炮孔超深",
+    "category": "production",
+    "defEn": "The additional vertical length drilled below the planned bench floor elevation in open-pit or bench blastholes so explosive energy breaks cleanly through the rock toe. Insufficient sub-drill leaves hard, uneven toe humps that hinder loading, whereas excessive sub-drill wastes explosives and damages the crest of the bench below.",
+    "defZh": "露天台阶或地下台阶爆破穿孔时，炮孔底部特意超出设计台阶底盘标高向下多钻的附加深度，以确保底部矿岩充分破碎。炮孔超深不足易残留难挖的根底，超深过大则会浪费炸药并损伤下部台阶顶板与坡顶岩体。"
+  },
+  {
+    "id": "peak-particle-velocity",
+    "en": "Peak Particle Velocity",
+    "abbr": "PPV",
+    "aliases": [
+      "blast vibration",
+      "ground vibration",
+      "vibration monitoring",
+      "峰值质点速度",
+      "爆破振速",
+      "爆破振动速度"
+    ],
+    "zh": "质点峰值振速",
+    "category": "production",
+    "defEn": "The maximum speed at which rock or soil particles oscillate as a blast-induced seismic wave passes a monitoring geophone, widely used as the primary engineering metric for blast ground vibration. Mines monitor PPV to protect nearby open-pit slopes, underground openings, tailings embankments, and surrounding structures or communities.",
+    "defZh": "爆破地震波传播经过监测点时，岩土介质质点振动所达到的最大瞬时速度，是国际和国内通用的爆破振动强度核心评价指标。矿山通过布设测振仪监测质点峰值振速，以保护邻近露天边坡、井下巷道、尾矿坝及周边建构筑物安全。"
+  },
+  {
+    "id": "smooth-blasting",
+    "en": "Smooth Blasting",
+    "abbr": "",
+    "aliases": [
+      "smooth wall blasting",
+      "perimeter blasting",
+      "contour blasting",
+      "cushion blasting",
+      "光爆",
+      "周边爆破",
+      "轮廓爆破"
+    ],
+    "zh": "光面爆破",
+    "category": "production",
+    "defEn": "A controlled wall-blasting technique in which closely spaced, lightly charged perimeter holes are fired last in the blast sequence to shear cleanly along the final excavation profile. Widely used in underground development headings and slope trim cuts, smooth blasting minimises overbreak, reduces rock-mass blast damage, and lowers ground support and scaling demand.",
+    "defZh": "沿开挖最终轮廓线布置间距较密、装药量较轻的周边炮孔，并在爆破起爆顺序末尾起爆以使围岩沿设计轮廓平滑剪断的控制爆破技术。光面爆破广泛应用于地下掘进工作面与边坡修整作业，可显著减少超挖与爆破损伤，降低撬毛和支护工作量。"
+  },
+  {
+    "id": "muckpile",
+    "en": "Muckpile",
+    "abbr": "",
+    "aliases": [
+      "muck pile",
+      "blast muckpile",
+      "broken rock pile",
+      "爆破矿堆",
+      "矿岩爆堆",
+      "爆落矿堆"
+    ],
+    "zh": "爆堆",
+    "category": "production",
+    "defEn": "The heap of fragmented ore or waste rock formed on a bench or underground heading floor immediately after a blast. Muckpile shape, looseness, and horizontal throw directly influence excavator or LHD digging productivity, bucket fill factors, and ore-waste dilution control.",
+    "defZh": "爆破后在露天台阶或地下掘进工作面底板上形成的爆落矿岩堆积体。爆堆的形态、松散程度及前冲抛掷距离直接影响挖掘机或铲运机的铲装效率、满斗率以及矿石贫化控制。"
+  },
+  {
+    "id": "haul-cycle-time",
+    "en": "Haul Cycle Time",
+    "abbr": "",
+    "aliases": [
+      "truck cycle time",
+      "haulage cycle",
+      "load-haul-dump cycle",
+      "卡车循环时间",
+      "装运循环周期",
+      "汽车运输周期"
+    ],
+    "zh": "运输循环时间",
+    "category": "production",
+    "defEn": "The total time required for a haul truck or LHD to complete one full production loop — including spotting, loading, hauling loaded, queuing and tipping, and returning empty to the loading face. Shortening haul cycle times through well-maintained haul roads, efficient dispatch, and balanced loader-truck matching directly increases mine haulage capacity.",
+    "defZh": "矿用卡车或铲运机完成一次完整装运作业循环所需的总时间，涵盖调车对位、装车、重车运行、排队卸载及空车返回等环节。通过改善道路维护、优化调度与合理车铲配比来缩短运输循环时间，可直接提升矿山运能。"
+  },
+  {
+    "id": "payload",
+    "en": "Payload",
+    "abbr": "",
+    "aliases": [
+      "truck payload",
+      "bucket payload",
+      "payload management",
+      "rated payload",
+      "载重量",
+      "实载量",
+      "矿卡载重"
+    ],
+    "zh": "有效载荷",
+    "category": "production",
+    "defEn": "The actual mass of ore or waste rock carried inside a haul truck tray, loader bucket, or hoisting skip during a single production trip. Modern mines track payload with onboard weighing systems to prevent both under-loading (which lowers fleet productivity) and overloading (which accelerates tyre, structural, and braking wear and increases safety risk).",
+    "defZh": "矿用卡车车厢、铲运机铲斗或提升箕斗在单趟作业中实际装载的矿岩质量。现代矿山普遍借助车载称重系统实时监控有效载荷，既避免欠载造成运能浪费，也防止超载引发轮胎、车架及制动系统过早损毁与安全隐患。"
+  },
+  {
+    "id": "equipment-availability",
+    "en": "Equipment Availability",
+    "abbr": "",
+    "aliases": [
+      "mechanical availability",
+      "physical availability",
+      "fleet availability",
+      "设备可动率",
+      "设备完好率",
+      "机械可用率"
+    ],
+    "zh": "设备可用率",
+    "category": "production",
+    "defEn": "The proportion of scheduled calendar or operating time that a mining machine — such as a drill rig, excavator, LHD, or haul truck — is mechanically fit and ready for work rather than down for planned maintenance or unplanned breakdowns. Availability is tracked alongside equipment utilisation to measure fleet reliability and plan mine production schedules.",
+    "defZh": "在计划日历时间或排班时间内，凿岩台车、挖掘机、铲运机或矿用卡车等矿山设备处于机械完好、随时可投入作业状态（未因计划检修或故障停机）的时间占比。现场常将设备可用率与设备利用率结合跟踪，以衡量车队可靠性并编制生产计划。"
+  },
+  {
+    "id": "belt-conveyor",
+    "en": "Belt Conveyor",
+    "abbr": "",
+    "aliases": [
+      "conveyor belt",
+      "overland conveyor",
+      "mine conveyor",
+      "decline conveyor",
+      "皮带输送机",
+      "胶带输送机",
+      "皮带机"
+    ],
+    "zh": "带式输送机",
+    "category": "production",
+    "defEn": "A continuous bulk material-handling system that transports crushed ore or waste rock on an endless reinforced rubber belt supported by idler rollers and driven by motorised pulleys. Belt conveyors are widely used in crushing and stockpiling circuits, overland haulage corridors, and inclined underground declines where steady, high-tonnage transport reduces truck haulage cost and diesel emissions.",
+    "defZh": "以由托辊支承、电动滚筒驱动的环形强化橡胶输送带连续运送破碎矿石或废石的散料输送设备。带式输送机广泛用于破碎与堆场系统、长距离地表运输廊道以及大型地下斜坡道运输，可在高运量工况下显著降低卡车运距与柴油排放。"
+  },
+  {
+    "id": "step-out-drilling",
+    "en": "Step-Out Drilling",
+    "abbr": "",
+    "aliases": [
+      "stepout drilling",
+      "extensional drilling",
+      "exploration step-out",
+      "延伸钻探",
+      "追索钻探",
+      "外扩钻探"
+    ],
+    "zh": "外推钻探",
+    "category": "geology",
+    "defEn": "Exploration drilling positioned outside the currently defined footprint of a known orebody to test whether mineralisation continues along strike, down dip, or down plunge. Successful step-out drilling expands the total mineralised envelope and supports Mineral Resource growth, in contrast to infill drilling inside known limits.",
+    "defZh": "布置在已圈定矿体边界之外的勘探钻探工程，用于验证矿化体沿走向、倾向深部或倾伏方向是否继续延伸。与在已知范围内提高置信度的加密钻探不同，外推钻探的核心目标是扩大矿体边界并实现资源量增储。"
+  },
+  {
+    "id": "plunge",
+    "en": "Plunge",
+    "abbr": "",
+    "aliases": [
+      "plunge angle",
+      "shoot plunge",
+      "fold plunge",
+      "trend and plunge",
+      "倾伏",
+      "矿体倾伏",
+      "倾伏向与倾伏角"
+    ],
+    "zh": "倾伏角",
+    "category": "geology",
+    "defEn": "The vertical angle measured downward from the horizontal to a linear geological feature — such as an ore shoot axis, fold hinge, or structural intersection lineation — along its compass trend. Identifying the plunge of high-grade shoots is critical for aiming exploration drilling and planning underground mine development in structurally controlled gold deposits.",
+    "defZh": "富矿柱轴线、褶皱枢纽或结构面交线等线状地质要素沿其倾伏方向与水平面之间的向下夹角。在受构造控制的硬岩金矿中，准确掌握富矿体倾伏角对布置深部找矿钻孔与规划地下矿山开拓方向尤为关键。"
+  },
+  {
+    "id": "ore-shoot",
+    "en": "Ore Shoot",
+    "abbr": "",
+    "aliases": [
+      "high-grade shoot",
+      "gold shoot",
+      "mineralised shoot",
+      "mineralized shoot",
+      "富矿体",
+      "富矿带",
+      "矿柱状富矿段"
+    ],
+    "zh": "富矿柱",
+    "category": "geology",
+    "defEn": "A concentrated, higher-grade linear or tabular zone of mineralisation located within a broader vein, shear zone, or host structure. In hard-rock gold mines, ore shoots commonly form along fault bends, fold hinges, or structural intersections and often dictate stope layout and mine economics.",
+    "defZh": "赋存于更宽大矿脉、剪切带或含矿构造内部、矿石品位显著富集的柱状或板状高品位矿化段。在硬岩金矿中，富矿柱常受断层转折端、褶皱转折带或构造交汇部位控制，往往直接决定采场布置与矿山经济效益。"
+  },
+  {
+    "id": "orogenic-gold-deposit",
+    "en": "Orogenic Gold Deposit",
+    "abbr": "",
+    "aliases": [
+      "orogenic gold",
+      "lode gold deposit",
+      "mesothermal gold deposit",
+      "shear-hosted gold",
+      "造山型金矿床",
+      "造山带金矿",
+      "脉状金矿"
+    ],
+    "zh": "造山型金矿",
+    "category": "geology",
+    "defEn": "A major class of structurally controlled hard-rock gold deposits formed from deep metamorphic fluids channelled along regional faults and shear zones during mountain-building (orogenic) tectonic events. Hosting much of Western Australia's and Victoria's gold production, orogenic gold deposits typically occur as quartz-carbonate veins and altered wall-rock lodes with strong structural continuity down plunge.",
+    "defZh": "在造山构造运动过程中，深部变质成矿热液沿区域断层与剪切带运移沉淀形成的一类重要构造控制型硬岩金矿床。造山型金矿是西澳大利亚与维多利亚州等地的主要金矿类型，多以石英—碳酸盐脉及蚀变围岩矿脉形式产出，常沿构造倾伏方向具有较强深部延伸性。"
+  },
+  {
+    "id": "wireframe",
+    "en": "Wireframe",
+    "abbr": "",
+    "aliases": [
+      "wireframe model",
+      "3D wireframe",
+      "geological wireframe",
+      "orebody wireframe",
+      "solid model",
+      "线框模型",
+      "矿体线框",
+      "三角网模型"
+    ],
+    "zh": "三维线框模型",
+    "category": "geology",
+    "defEn": "A three-dimensional digital surface or closed solid built from interconnected triangles to represent geological contacts, mineralised envelopes, faults, pit shells, or underground excavations in mine-planning software. Closed orebody wireframes constrain block-model volume and ensure grade estimation stays within geologically interpreted boundaries.",
+    "defZh": "在矿业三维软件中由相互连接的三角网构建而成的数字曲面或封闭实体，用于表达地质界线、矿体包络面、断层、露天境界或井下开挖空间。封闭矿体三维线框模型用于约束块体模型体积，确保品位估值严格限定在地质解译边界内。"
+  },
+  {
+    "id": "geological-domain",
+    "en": "Geological Domain",
+    "abbr": "",
+    "aliases": [
+      "estimation domain",
+      "resource domain",
+      "mineralisation domain",
+      "mineralization domain",
+      "domaining",
+      "估算域",
+      "矿化域",
+      "地质分区"
+    ],
+    "zh": "地质域",
+    "category": "geology",
+    "defEn": "A three-dimensional subdivision of a mineral deposit defined by shared lithology, structural orientation, alteration, weathering state, and grade-distribution characteristics for Mineral Resource estimation. Separating distinct geological domains prevents high-grade mineralisation from being artificially smeared into barren wall rock during interpolation.",
+    "defZh": "在矿产资源量估算中，依据一致的岩性、构造产状、蚀变特征、风化程度及品位分布规律对矿床划分出的三维地质单元。合理划分地质域可在空间插值过程中防止高品位矿化信息被人为涂抹扩散至无矿围岩中。"
+  },
+  {
+    "id": "compositing",
+    "en": "Compositing",
+    "abbr": "",
+    "aliases": [
+      "sample compositing",
+      "drillhole compositing",
+      "length-weighted compositing",
+      "composite sample",
+      "等长组合",
+      "样长组合",
+      "组合样"
+    ],
+    "zh": "样品组合",
+    "category": "geology",
+    "defEn": "The mathematical combination of raw drillhole assay intervals of varying lengths into regular, equal-length sample intervals using length-weighted (and, where needed, density-weighted) averaging before resource modelling. Compositing gives every data point equal volumetric support so statistical summaries, variograms, and kriging weights are not biased by irregular sampling intervals.",
+    "defZh": "在开展资源量建模之前，将原始钻孔中长短不一的化验样段按样长加权（必要时结合体积密度加权）合并为等长规则样段的数学处理步骤。样品组合可确保各数据点具有一致的体积支撑尺度，避免不均匀采样长度对统计分析、变异函数及克里金估值权重产生偏差。"
+  },
+  {
+    "id": "inverse-distance-weighting",
+    "en": "Inverse Distance Weighting",
+    "abbr": "IDW",
+    "aliases": [
+      "inverse distance",
+      "inverse distance squared",
+      "ID2",
+      "IDW interpolation",
+      "距离反比法",
+      "反距离幂次法",
+      "距离倒数加权法"
+    ],
+    "zh": "反距离加权法",
+    "category": "geology",
+    "defEn": "A deterministic spatial interpolation method used in block modelling that estimates an unknown block grade as a weighted average of surrounding drillhole composites, giving closer samples higher weight according to an inverse power of distance. Because it is transparent and does not require a fitted variogram, IDW is widely used for early-stage estimates and as an independent cross-check against kriging.",
+    "defZh": "块体模型品位估值中常用的确定性空间插值方法，按周边钻孔组合样到目标块体距离的倒数幂次分配权重，距离越近的样品权重越高。由于原理直观且不依赖拟合变异函数，反距离加权法常用于早期资源估算或作为克里金法估值的独立交叉校核。"
   }
 ];
