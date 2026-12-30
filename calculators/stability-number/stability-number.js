@@ -96,8 +96,8 @@
       "sn.guide.c3Title": "Schematic Zones & Unsupported Assumption",
       "sn.guide.c3Body": "The plotted boundaries divide the schematic graph into stable, transition, and caved (without cable bolts) zones. Practical stope design requires site-specific structural mapping, stress modelling, support design, and calibration against actual mine reconciliation.",
 
-      "sn.ep.title": "Mining Terms Video Series — Episode 2",
-      "sn.ep.desc": "Explore the companion English video breakdown of Stability Number (N′) on the Mining Terms Series page, or calculate exposed wall geometry in the HR / ERF Calculator.",
+      "sn.ep.title": "Mining Terms Masterclass — Episode 2",
+      "sn.ep.desc": "Explore the companion English video breakdown of Stability Number (N′) on the Mining Terms Masterclass page, or calculate exposed wall geometry in the HR / ERF Calculator.",
       "sn.ep.cta": "Watch Episode 2: Stability Number N′",
       "sn.ep.hrCta": "Open HR / ERF Calculator →",
 
@@ -188,8 +188,8 @@
       "sn.guide.c3Title": "示意分区与无锚索前提",
       "sn.guide.c3Body": "图中示意边界划分为稳定区、过渡区与无锚索垮落区（caved without cable bolts）。实际矿山采场设计必须结合现场结构面编录、地应力分析、支护设计与实测复盘标定。",
 
-      "sn.ep.title": "Mining Terms 矿山术语系列 — 第 02 集",
-      "sn.ep.desc": "前往站内「矿山术语系列」页面查看第 02 集稳定数（N′）配套英文视频介绍，或打开 HR / ERF 计算器测算采场暴露面几何尺度。",
+      "sn.ep.title": "矿业术语精讲 — 第 02 集",
+      "sn.ep.desc": "前往站内「矿业术语精讲」页面查看第 02 集稳定数（N′）配套英文视频介绍，或打开 HR / ERF 计算器测算采场暴露面几何尺度。",
       "sn.ep.cta": "观看第 02 集：Stability Number N′",
       "sn.ep.hrCta": "打开 HR / ERF 计算器 →",
 

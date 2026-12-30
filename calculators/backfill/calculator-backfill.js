@@ -191,9 +191,9 @@
 
       "bf.ep.badge": "EP 08",
       "bf.ep.series": "MINING TERMS SERIES",
-      "bf.ep.title": "Mining Terms Video Series — Episode 8",
-      "bf.ep.desc": "Companion interactive calculator for Episode 8 on the Mining Terms Series page — covering CRF and paste fill, primary–secondary extraction, binder trade-offs, Mitchell exposed-face strength, and barricade safety.",
-      "bf.ep.cta": "Explore Mining Terms Series (Episode 8: Backfill)",
+      "bf.ep.title": "Mining Terms Masterclass — Episode 8",
+      "bf.ep.desc": "Companion interactive calculator for Episode 8 on the Mining Terms Masterclass page — covering CRF and paste fill, primary–secondary extraction, binder trade-offs, Mitchell exposed-face strength, and barricade safety.",
+      "bf.ep.cta": "Explore Mining Terms Masterclass (Episode 8: Backfill)",
 
       "bf.related.kicker": "Related Calculators",
       "bf.related.hrTitle": "HR / ERF Calculator",
@@ -378,9 +378,9 @@
 
       "bf.ep.badge": "第 08 集",
       "bf.ep.series": "MINING TERMS 系列",
-      "bf.ep.title": "Mining Terms 矿山术语系列 — 第 08 集",
-      "bf.ep.desc": "前往站内「矿山术语系列」页面浏览配套第 08 集内容，系统梳理胶结废石充填（CRF）与膏体充填（Paste Fill）、一期/二期回采、胶结剂原则、Mitchell 暴露面强度与充填挡墙安全。",
-      "bf.ep.cta": "查看矿山术语系列（第 08 集：充填 Backfill）",
+      "bf.ep.title": "矿业术语精讲 — 第 08 集",
+      "bf.ep.desc": "前往站内「矿业术语精讲」页面浏览配套第 08 集内容，系统梳理胶结废石充填（CRF）与膏体充填（Paste Fill）、一期/二期回采、胶结剂原则、Mitchell 暴露面强度与充填挡墙安全。",
+      "bf.ep.cta": "查看矿业术语精讲（第 08 集：充填 Backfill）",
 
       "bf.related.kicker": "相关互动计算器",
       "bf.related.hrTitle": "HR / ERF 互动计算器",

@@ -1,6 +1,6 @@
 /**
  * Q / Q′ & RMR Rock Mass Classification Interactive Calculator
- * Companion tool for Mining Terms Series — Episode 5
+ * Companion tool for Mining Terms Masterclass — Episode 5
  *
  * Pure vanilla JS, zero external dependencies.
  * Registers calculator bilingual dictionary keys into window.I18N before main.js runs
@@ -123,9 +123,9 @@
 
       "qrmr.ep.badge": "EP 05",
       "qrmr.ep.status": "COMING IN 2027",
-      "qrmr.ep.title": "Mining Terms Video Series — Episode 5",
+      "qrmr.ep.title": "Mining Terms Masterclass — Episode 5",
       "qrmr.ep.desc": "Companion interactive tool for Episode 5 covering rock mass classification — how Q, Q′, and RMR turn core logging and mapping observations into comparable rock mass ratings.",
-      "qrmr.ep.cta": "Explore Mining Terms Series & Glossary",
+      "qrmr.ep.cta": "Explore Mining Terms Masterclass & Glossary",
 
       "qrmr.refs.kicker": "References",
       "qrmr.refs.title": "Key Geotechnical Literature"
@@ -236,9 +236,9 @@
 
       "qrmr.ep.badge": "EP 05",
       "qrmr.ep.status": "2027 即将上线",
-      "qrmr.ep.title": "Mining Terms 矿山术语系列 — 第 05 集",
+      "qrmr.ep.title": "矿业术语精讲 — 第 05 集",
       "qrmr.ep.desc": "Mining Terms 第 05 集配套互动计算器，聚焦岩体质量分级体系，直观展示 Q、Q′ 与 RMR 如何将岩心编录与现场地质素描转化为可对比的岩体分级指标。",
-      "qrmr.ep.cta": "浏览矿山术语系列与双语术语表",
+      "qrmr.ep.cta": "浏览矿业术语精讲与双语术语表",
 
       "qrmr.refs.kicker": "参考文献",
       "qrmr.refs.title": "经典岩土工程文献"

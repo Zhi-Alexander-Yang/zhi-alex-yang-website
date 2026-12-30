@@ -19,7 +19,7 @@ window.SITE_CONFIG = {
     youtubeMain: "",
     linkedinProfile: "https://www.linkedin.com/in/zhi-yang/",
 
-    // Mining Terms Video Series — Episode links (leave "" before launch)
+    // Mining Terms Masterclass — Episode links (leave "" before launch)
     ep01Youtube: "",
     ep01Linkedin: "",
     ep02Youtube: "",
@@ -45,7 +45,7 @@ window.SITE_CONFIG = {
     ep02: ""
   },
 
-  // Mining Terms Video Series — Config-driven episode lineup (mining-terms.html).
+  // Mining Terms Masterclass — Config-driven episode lineup (mining-terms.html).
   // Adding EP 03+ only requires adding an object below (no HTML changes needed).
   // Each episode resolves its video via: embeds[key] || episode.embed
   // and its buttons via: links[youtubeLinkKey] || episode.youtubeUrl (with auto-fallback

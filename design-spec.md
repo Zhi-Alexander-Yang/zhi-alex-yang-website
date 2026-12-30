@@ -40,7 +40,7 @@ All foreground text colors are verified to meet or exceed **WCAG 2.1 AA (≥ 4.5
 
 1. **Home (`index.html`)**
    - Hero: Identity, role, positioning statement, two entry CTAs, and structured Channel Overview card.
-   - 2027 Projects: Equal-height entry cards for *Mining Terms Video Series* and *Bilingual Mining Shorts*.
+   - 2027 Projects: Equal-height entry cards for *Mining Terms Masterclass* and *Mining Terms in a Minute*.
    - Episode 01 Launch Feature: `EPISODE 01 / Launching 7 January 2027` with schematic (`HR = Area / Perimeter` and conceptual `ERF` local boundary geometry, labeled `Schematic — not to scale`).
 
 2. **Mining Terms (`mining-terms.html`)**

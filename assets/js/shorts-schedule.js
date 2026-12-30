@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining Shorts — 267-Episode Release Schedule Data.
+ * Mining Terms in a Minute — 267-Episode Release Schedule Data.
  *
  * Structure:
  *   - meta: High-level counts and launch date (2027-01-07).

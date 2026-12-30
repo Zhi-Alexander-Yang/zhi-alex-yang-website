@@ -6,10 +6,10 @@ window.I18N = {
   en: {
     // Page titles & descriptions
     "meta.title.home": "Zhi (Alex) Yang | Open Pit & Underground Geotechnical Engineering",
-    "meta.desc.home": "Zhi (Alex) Yang, Senior Geotechnical Engineer in Australian open pit & underground gold mining. Mining Terms Video Series, Bilingual Shorts & 460-term glossary.",
-    "meta.title.terms": "Mining Terms Series | Zhi (Alex) Yang",
+    "meta.desc.home": "Zhi (Alex) Yang, Senior Geotechnical Engineer in Australian open pit & underground gold mining. Mining Terms Masterclass, Mining Terms in a Minute & 460-term glossary.",
+    "meta.title.terms": "Mining Terms Masterclass | Zhi (Alex) Yang",
     "meta.desc.terms": "Structured ~6-minute English mining terms videos (HR & ERF, Stability Number N′) launching in 2027, plus a searchable 460-term bilingual geotechnical glossary.",
-    "meta.title.shorts": "Bilingual Mining Shorts | Zhi (Alex) Yang",
+    "meta.title.shorts": "Mining Terms in a Minute | Zhi (Alex) Yang",
     "meta.desc.shorts": "Under-60-second mining and geotechnical videos across Mining Terms (English) and 矿业术语说（中文短视频）— concepts, FIFO life, and field facts. Launching 2027.",
     "meta.title.about": "About | Zhi (Alex) Yang",
     "meta.desc.about": "About Zhi (Alex) Yang, Senior Geotechnical Engineer in Australian open pit and underground gold mining, based in Perth, WA. Independent educational channel.",
@@ -20,8 +20,8 @@ window.I18N = {
 
     // Global nav & status
     "nav.home": "Home",
-    "nav.terms": "Mining Terms Series",
-    "nav.shorts": "Shorts",
+    "nav.terms": "Masterclass",
+    "nav.shorts": "In a Minute",
     "nav.calculators": "Calculators",
     "nav.about": "About",
     "nav.tagline": "GEOTECHNICAL CHANNEL",
@@ -48,8 +48,8 @@ window.I18N = {
     "hero.role": "Senior Geotechnical Engineer · Open Pit & Underground Gold Mining, Australia",
     "hero.positioning": "Making mining terms clear to everyone.",
     "hero.summary": "Field-grounded geotechnical concepts from underground gold mining in Western Australia — unpacked in ~6-minute English videos and bilingual shorts, launching 2027.",
-    "hero.cta.primary": "Explore Mining Terms Series",
-    "hero.cta.secondary": "Bilingual Shorts",
+    "hero.cta.primary": "Explore Mining Terms Masterclass",
+    "hero.cta.secondary": "Mining Terms in a Minute",
 
     // Home — Overview Card
     "spec.header": "Channel Overview",
@@ -59,9 +59,9 @@ window.I18N = {
     "spec.location.k": "Base",
     "spec.location.v": "Perth, Western Australia",
     "spec.series1.k": "Series 01",
-    "spec.series1.v": "Mining Terms Video Series (~5 min · EN)",
+    "spec.series1.v": "Mining Terms Masterclass (~5 min · EN)",
     "spec.series2.k": "Series 02",
-    "spec.series2.v": "Bilingual Mining Shorts (<60s · EN / 中文)",
+    "spec.series2.v": "Mining Terms in a Minute (<60s · EN / 中文)",
     "spec.platforms.k": "Platforms",
     "spec.platforms.v": "YouTube · LinkedIn · 小红书 · Bilibili",
 
@@ -71,9 +71,9 @@ window.I18N = {
     "launch.target.countdown": "7 JAN 2027 · 09:00 AWST (PERTH)",
     "launch.target.live": "LAUNCHED 7 JAN 2027 · 09:00 AWST",
     "launch.title.countdown": "Premiere · 7 January 2027",
-    "launch.title.live": "Now Live · Mining Terms Episode 1 + Bilingual Shorts",
-    "launch.lead.countdown": "Countdown to Mining Terms Episode 1 + Bilingual Shorts launch",
-    "launch.lead.live": "Episode 01 (HR & ERF) and both bilingual Shorts channels are now live. Choose a platform below to watch:",
+    "launch.title.live": "Now Live · Mining Terms Masterclass Episode 1 + Mining Terms in a Minute",
+    "launch.lead.countdown": "Countdown to Mining Terms Masterclass Episode 1 + Mining Terms in a Minute launch",
+    "launch.lead.live": "Episode 01 (HR & ERF) and both Mining Terms in a Minute channels (English and Chinese) are now live. Choose a platform below to watch:",
     "launch.timerAria": "Time remaining until launch",
     "launch.unit.day": "Day",
     "launch.unit.days": "Days",
@@ -100,7 +100,7 @@ window.I18N = {
     "projects.title": "Two Formats, One Goal",
     "proj1.code": "PROJECT 01",
     "proj1.format": "~5 MIN · ENGLISH",
-    "proj1.title": "Mining Terms Video Series",
+    "proj1.title": "Mining Terms Masterclass",
     "proj1.desc": "Concise ~6-minute English videos unpacking core underground mining and geotechnical terminology — starting with Hydraulic Radius (HR) & ERF and Stability Number (N′). Launching on LinkedIn and YouTube in 2027.",
     "proj1.tag1": "English",
     "proj1.tag2": "YouTube",
@@ -110,7 +110,7 @@ window.I18N = {
 
     "proj2.code": "PROJECT 02",
     "proj2.format": "<60 SEC · EN / 中文",
-    "proj2.title": "Bilingual Mining Shorts",
+    "proj2.title": "Mining Terms in a Minute",
     "proj2.desc": "Fast, focused short-form videos across Mining Terms (English) and 矿业术语说（中文短视频） — covering mining concepts, underground & FIFO life, and surprising field facts.",
     "proj2.tag1": "Mining Terms (EN)",
     "proj2.tag2": "矿业术语说（中文短视频）",
@@ -124,7 +124,7 @@ window.I18N = {
     "latest.all": "All episodes & glossary →",
     "latest.badge": "EP 01",
     "latest.date": "7 JAN 2027",
-    "latest.meta": "Mining Terms Series · 6.5 min · English",
+    "latest.meta": "Mining Terms Masterclass · 6.5 min · English",
     "latest.epTitle": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "latest.epDesc": "How geotechnical engineers quantify the geometry of an exposed stope wall — why HR works for regular stopes, where it falls short on irregular shapes, and how ERF evaluates local wall geometry.",
     "btn.youtube": "Watch on YouTube",
@@ -134,7 +134,7 @@ window.I18N = {
 
     // Mining Terms page
     "terms.intro.kicker": "Project 01 · Long-Form Series",
-    "terms.intro.title": "Mining Terms Video Series",
+    "terms.intro.title": "Mining Terms Masterclass",
     "terms.intro.lead": "Structured ~6-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable 460-term bilingual glossary of open pit, underground mining, and geotechnical concepts.",
     "terms.ep.kicker": "Episode Lineup",
     "terms.ep.title": "2027 Episodes",
@@ -200,7 +200,7 @@ window.I18N = {
 
     // Shorts page
     "shorts.intro.kicker": "Project 02 · Short-Form Channels",
-    "shorts.intro.title": "Bilingual Mining Shorts",
+    "shorts.intro.title": "Mining Terms in a Minute",
     "shorts.intro.lead": "267 concise under-60-second bilingual scripts ready across two dedicated channels — Mining Terms (English) and 矿业术语说 (Chinese) — launching 7 Jan 2027 with 14 daily episodes, then continuing daily or every other day.",
     "shorts.channels.kicker": "Channels",
     "shorts.channels.title": "English & Chinese Channels",
@@ -229,7 +229,7 @@ window.I18N = {
     "shorts.status.published": "Published",
 
     "shorts.schedule.kicker": "2027 Release Schedule",
-    "shorts.schedule.title": "267 Bilingual Shorts Pipeline",
+    "shorts.schedule.title": "267 Mining Terms in a Minute Episodes",
     "shorts.schedule.cadenceNote": "Launching 7 Jan 2027 · 14 daily episodes first, then daily or every other day",
     "shorts.schedule.collapse": "Collapse",
     "shorts.schedule.expand": "Expand",
@@ -278,7 +278,7 @@ window.I18N = {
     "about.bio.title": "Geotechnical Engineering, Explained Clearly",
     "about.bio.p1": "Zhi (Alex) Yang is a Senior Geotechnical Engineer specializing in Australian open pit and underground gold mining and is based in Perth, Western Australia.",
     "about.bio.p2": "Across open pit and underground operations, critical decisions often depend on shared understanding between geotechnical engineers, mining engineers, geologists, operators, and project stakeholders — yet specialized terminology can easily become a barrier.",
-    "about.bio.p3": "Launching in 2027, the Mining Terms Video Series and bilingual Shorts channels aim to bridge that gap with calm, accurate, jargon-free explanations available in both English and Chinese.",
+    "about.bio.p3": "Launching in 2027, the Mining Terms Masterclass and Mining Terms in a Minute channels aim to bridge that gap with calm, accurate, jargon-free explanations available in both English and Chinese.",
     "about.focus.title": "Core Subject Areas",
     "about.focus.1": "Open pit & underground hard-rock geotechnical engineering",
     "about.focus.2": "Open stope geometry & empirical stability concepts",
@@ -296,7 +296,7 @@ window.I18N = {
     "about.facts.langs.k": "Languages",
     "about.facts.langs.v": "English & Mandarin Chinese",
     "about.facts.slate.k": "Projects",
-    "about.facts.slate.v": "Mining Terms Series · Bilingual Shorts",
+    "about.facts.slate.v": "Mining Terms Masterclass · Mining Terms in a Minute",
 
     "about.disclaimer.title": "Independent Educational Notice",
     "about.disclaimer.body": "All videos, diagrams, and glossary entries on this website are independent educational content created solely for general learning. They represent the personal views of Zhi (Alex) Yang only, do not represent any employer, mining operation, or organization, and do not constitute site-specific engineering or design advice.",
@@ -306,7 +306,7 @@ window.I18N = {
     "notfound.title": "Page Not Found",
     "notfound.desc": "The page you are looking for does not exist or may have moved. Use the links below to return to the main sections.",
     "notfound.home": "Back to Home",
-    "notfound.terms": "Explore Mining Terms Series",
+    "notfound.terms": "Explore Mining Terms Masterclass",
 
     // Footer
     "footer.copy": "© 2026–2027 Zhi (Alex) Yang",
@@ -320,11 +320,11 @@ window.I18N = {
   "zh-Hans": {
     // Page titles & descriptions
     "meta.title.home": "杨志 Zhi (Alex) Yang | 露天与地下岩土工程频道",
-    "meta.desc.home": "杨志 Zhi (Alex) Yang，澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。通过 Mining Terms 视频系列与双语矿山 Shorts，让矿山术语人人听得懂。",
-    "meta.title.terms": "矿山术语系列 | 杨志 Zhi (Alex) Yang",
-    "meta.desc.terms": "杨志 Zhi (Alex) Yang 打造的约 6 分钟英文矿山术语系列视频（HR & ERF、稳定数 N′），将于 2027 年在 LinkedIn 与 YouTube 上线，附 460 条可搜索中英双语矿山与岩土术语表。",
-    "meta.title.shorts": "双语 Shorts | 杨志 Zhi (Alex) Yang",
-    "meta.desc.shorts": "杨志 Zhi (Alex) Yang 的 267 条双语矿山 Shorts，分设英文频道 Mining Terms 与中文频道矿业术语说，2027 年 1 月 7 日上线。",
+    "meta.desc.home": "杨志 Zhi (Alex) Yang，澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。通过 《矿业术语精讲》与一分钟矿业术语，让矿山术语人人听得懂。",
+    "meta.title.terms": "矿业术语精讲 | 杨志 Zhi (Alex) Yang",
+    "meta.desc.terms": "杨志 Zhi (Alex) Yang 打造的约 6 分钟英文《矿业术语精讲》系列视频（HR & ERF、稳定数 N′），将于 2027 年在 LinkedIn 与 YouTube 上线，附 460 条可搜索中英双语矿山与岩土术语表。",
+    "meta.title.shorts": "一分钟矿业术语 | 杨志 Zhi (Alex) Yang",
+    "meta.desc.shorts": "杨志 Zhi (Alex) Yang 的 267 条一分钟矿业术语，分设英文频道 Mining Terms 与中文频道矿业术语说，2027 年 1 月 7 日上线。",
     "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
     "meta.desc.about": "杨志 Zhi (Alex) Yang 专业背景简介：澳大利亚露天与地下金矿高级岩土工程师，常驻西澳珀斯。独立教育科普，仅代表个人观点。",
     "meta.title.404": "404 — 页面未找到 | 杨志 Zhi (Alex) Yang",
@@ -334,8 +334,8 @@ window.I18N = {
 
     // Global nav & status
     "nav.home": "首页",
-    "nav.terms": "矿山术语系列",
-    "nav.shorts": "双语 Shorts",
+    "nav.terms": "矿业术语精讲",
+    "nav.shorts": "一分钟矿业术语",
     "nav.calculators": "计算器",
     "nav.about": "关于",
     "nav.tagline": "岩土工程频道",
@@ -362,8 +362,8 @@ window.I18N = {
     "hero.role": "高级岩土工程师 · 澳大利亚露天与地下金矿",
     "hero.positioning": "让矿山术语人人听得懂。",
     "hero.summary": "立足澳大利亚地下金矿一线实践，用约 5 分钟英文深度长视频与中英文短视频，把专业矿山术语讲清、讲透。2027 启航。",
-    "hero.cta.primary": "浏览矿山术语系列",
-    "hero.cta.secondary": "浏览双语 Shorts",
+    "hero.cta.primary": "浏览矿业术语精讲",
+    "hero.cta.secondary": "浏览一分钟矿业术语",
 
     // Home — Overview Card
     "spec.header": "频道概览",
@@ -373,9 +373,9 @@ window.I18N = {
     "spec.location.k": "所在地区",
     "spec.location.v": "澳大利亚 · 西澳珀斯",
     "spec.series1.k": "项目一",
-    "spec.series1.v": "Mining Terms 视频系列（约 5 分钟 · 英文）",
+    "spec.series1.v": "《矿业术语精讲》（约 5 分钟 · 英文）",
     "spec.series2.k": "项目二",
-    "spec.series2.v": "双语矿山 Shorts（60 秒内 · 中 / 英文）",
+    "spec.series2.v": "一分钟矿业术语（60 秒内 · 中 / 英文）",
     "spec.platforms.k": "发布平台",
     "spec.platforms.v": "YouTube · LinkedIn · 小红书 · Bilibili",
 
@@ -385,9 +385,9 @@ window.I18N = {
     "launch.target.countdown": "2027-01-07 09:00 珀斯时间 (AWST)",
     "launch.target.live": "2027-01-07 09:00 珀斯时间已首发",
     "launch.title.countdown": "2027 年 1 月 7 日正式首发",
-    "launch.title.live": "已上线 · Mining Terms Episode 1 + 双语 Shorts",
-    "launch.lead.countdown": "距 Mining Terms Episode 1 + 双语 Shorts 首发还有",
-    "launch.lead.live": "第 01 集（HR & ERF）与中英双语 Shorts 已正式上线，选择下方平台观看：",
+    "launch.title.live": "已上线 · 《矿业术语精讲》第 1 集 + 《一分钟矿业术语》",
+    "launch.lead.countdown": "距《矿业术语精讲》第 1 集 + 《一分钟矿业术语》首发还有",
+    "launch.lead.live": "第 01 集（HR & ERF）与《一分钟矿业术语》已正式上线，选择下方平台观看：",
     "launch.timerAria": "距首发上线剩余时间",
     "launch.unit.day": "天",
     "launch.unit.days": "天",
@@ -414,7 +414,7 @@ window.I18N = {
     "projects.title": "两大内容板块",
     "proj1.code": "项目 01",
     "proj1.format": "约 5 分钟 · 英文长视频",
-    "proj1.title": "Mining Terms 矿山术语系列",
+    "proj1.title": "矿业术语精讲",
     "proj1.desc": "每集约 5 分钟英文长视频，系统拆解地下采矿与岩土工程核心术语——首期讲水力半径（HR）与有效半径系数（ERF），第二期讲稳定数 N′，2027 年在 LinkedIn 与 YouTube 上线。",
     "proj1.tag1": "英文讲解",
     "proj1.tag2": "YouTube",
@@ -424,7 +424,7 @@ window.I18N = {
 
     "proj2.code": "项目 02",
     "proj2.format": "60 秒内 · 中英文双语",
-    "proj2.title": "双语矿山 Shorts",
+    "proj2.title": "一分钟矿业术语",
     "proj2.desc": "分设 Mining Terms (English) 与「矿业术语说（中文短视频）」，一分钟分享矿山概念、地下矿山与 FIFO 生活及反常识小知识。",
     "proj2.tag1": "Mining Terms (EN)",
     "proj2.tag2": "矿业术语说（中文短视频）",
@@ -438,7 +438,7 @@ window.I18N = {
     "latest.all": "查看全部集数与术语表 →",
     "latest.badge": "第 01 集",
     "latest.date": "2027-01-07",
-    "latest.meta": "Mining Terms 系列 · 6.5 分钟 · 英文",
+    "latest.meta": "矿业术语系列 · 6.5 分钟 · 英文",
     "latest.epTitle": "Hydraulic Radius (HR) & Effective Radius Factor (ERF)",
     "latest.epDesc": "岩土工程师如何量化采场暴露面的几何尺寸？解析水力半径 HR 在规则采场中的应用与局限，以及有效半径系数 ERF 如何刻画不规则采场的局部几何特征。",
     "btn.youtube": "在 YouTube 观看",
@@ -448,7 +448,7 @@ window.I18N = {
 
     // Mining Terms page
     "terms.intro.kicker": "项目 01 · 英文长视频系列",
-    "terms.intro.title": "Mining Terms 矿山术语系列",
+    "terms.intro.title": "矿业术语精讲",
     "terms.intro.lead": "每集约 6 分钟的英文结构化术语解析，2027 年起在 LinkedIn 与 YouTube 上线；下方附可实时搜索的 460 条中英双语矿山与岩土术语表。",
     "terms.ep.kicker": "集数列表",
     "terms.ep.title": "2027 年集数规划",
@@ -514,7 +514,7 @@ window.I18N = {
 
     // Shorts page
     "shorts.intro.kicker": "项目 02 · 双语短视频",
-    "shorts.intro.title": "双语矿山 Shorts",
+    "shorts.intro.title": "一分钟矿业术语",
     "shorts.intro.lead": "267 条中英双语矿山短视频脚本已备齐，分设英文频道 Mining Terms 与中文频道「矿业术语说」。2027 年 1 月 7 日启动，首发 14 条每日一条，之后每日或隔日更新。",
     "shorts.channels.kicker": "频道入口",
     "shorts.channels.title": "英文与中文双频道",
@@ -543,7 +543,7 @@ window.I18N = {
     "shorts.status.published": "已上线",
 
     "shorts.schedule.kicker": "2027 发布排期",
-    "shorts.schedule.title": "267 条双语 Shorts 排期概览",
+    "shorts.schedule.title": "267 条《一分钟矿业术语》排期概览",
     "shorts.schedule.cadenceNote": "2027 年 1 月 7 日启动 · 首发 14 条每日一条，之后每日或隔日一条",
     "shorts.schedule.collapse": "收起",
     "shorts.schedule.expand": "展开",
@@ -592,7 +592,7 @@ window.I18N = {
     "about.bio.title": "把岩土工程术语讲明白",
     "about.bio.p1": "杨志（Zhi (Alex) Yang）是一名高级岩土工程师（Senior Geotechnical Engineer），从事澳大利亚露天与地下金矿岩土工程工作，常驻西澳珀斯。",
     "about.bio.p2": "在露天与地下矿山日常运作中，岩土工程师、采矿工程师、地质师、一线作业团队以及管理层需要高效沟通；但高度专业化的工程术语和缩写，往往容易造成跨岗位理解隔阂。",
-    "about.bio.p3": "2027 年启动的 Mining Terms 英文长视频系列与双语短视频频道，希望以克制、准确、通俗的方式，让更多人听得懂矿山与岩土工程的基础语言。",
+    "about.bio.p3": "2027 年启动的 《矿业术语精讲》英文长视频系列与《一分钟矿业术语》短视频频道，希望以克制、准确、通俗的方式，让更多人听得懂矿山与岩土工程的基础语言。",
     "about.focus.title": "关注与分享方向",
     "about.focus.1": "露天与地下硬岩矿山岩土工程实践",
     "about.focus.2": "空场采场几何与经验稳定性概念",
@@ -610,7 +610,7 @@ window.I18N = {
     "about.facts.langs.k": "内容语言",
     "about.facts.langs.v": "英文 & 中文",
     "about.facts.slate.k": "2027 计划",
-    "about.facts.slate.v": "Mining Terms 长视频 · 双语 Shorts",
+    "about.facts.slate.v": "《矿业术语精讲》长视频 · 一分钟矿业术语",
 
     "about.disclaimer.title": "独立教育科普声明",
     "about.disclaimer.body": "本网站中的所有视频、示意图及术语条目均为独立制作的通用科普学习内容，仅代表 Zhi (Alex) Yang 个人观点，不代表任何雇主、矿山项目或机构，亦不构成针对任何具体矿山或工程项目的岩土设计指导。",
@@ -620,7 +620,7 @@ window.I18N = {
     "notfound.title": "页面未找到",
     "notfound.desc": "您访问的页面不存在或已移动，可通过下方入口返回网站主要栏目。",
     "notfound.home": "返回首页",
-    "notfound.terms": "浏览矿山术语系列",
+    "notfound.terms": "浏览矿业术语精讲",
 
     // Footer
     "footer.copy": "© 2026–2027 Zhi (Alex) Yang",

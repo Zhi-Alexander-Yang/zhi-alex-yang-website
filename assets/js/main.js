@@ -1044,7 +1044,7 @@
      Language Application (Text, Placeholders, Alt, Aria, Title, Meta, Links)
      ======================================================================== */
   /* ========================================================================
-     Bilingual Shorts Schedule (Shorts Page)
+     Mining Terms in a Minute Schedule (Shorts Page)
      ======================================================================== */
   var shortsState = {
     page: "1", // "1" (Day 01-07) | "2" (Day 08-14) | "all" (Day 01-14)
@@ -1506,7 +1506,7 @@
       });
     }
 
-    // 3. Bilingual Shorts — English YouTube Channel
+    // 3. Mining Terms in a Minute — English YouTube Channel
     if (isValidHttpUrl(links.shortsEnYoutube)) {
       entries.push({
         url: links.shortsEnYoutube.trim(),
@@ -1521,7 +1521,7 @@
       });
     }
 
-    // 4. Bilingual Shorts — Chinese Channel (YouTube -> 小红书 -> Bilibili)
+    // 4. Mining Terms in a Minute — Chinese Channel (YouTube -> 小红书 -> Bilibili)
     if (isValidHttpUrl(links.shortsZhYoutube)) {
       entries.push({
         url: links.shortsZhYoutube.trim(),
@@ -1610,7 +1610,7 @@
 
       if (statusTextEl) statusTextEl.textContent = dict["launch.status.live"] || "NOW LIVE";
       if (timestampEl) timestampEl.textContent = dict["launch.target.live"] || "LAUNCHED 7 JAN 2027 · 09:00 AWST";
-      if (headingEl) headingEl.textContent = dict["launch.title.live"] || "Now Live · Mining Terms Episode 1 + Bilingual Shorts";
+      if (headingEl) headingEl.textContent = dict["launch.title.live"] || "Now Live · Mining Terms Masterclass Episode 1 + Mining Terms in a Minute";
       if (leadEl) leadEl.textContent = dict["launch.lead.live"] || "";
 
       if (countdownPanel) {

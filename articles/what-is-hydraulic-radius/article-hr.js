@@ -19,7 +19,7 @@
       // Breadcrumb & Hero
       "artHr.bc.aria": "Breadcrumb",
       "artHr.bc.home": "Home",
-      "artHr.bc.series": "Mining Terms Series",
+      "artHr.bc.series": "Mining Terms Masterclass",
       "artHr.bc.current": "What is Hydraulic Radius?",
 
       "artHr.hero.kicker": "Technical Guide · Companion to Episode 01",
@@ -192,8 +192,8 @@
       // Section 07: Companion Episode 01, Related Glossary & References
       "artHr.s7.kicker": "Section 07 · Companion Video & Glossary",
       "artHr.s7.title": "Episode 01 Video, Related Glossary & References",
-      "artHr.ep.heading": "Companion Episode — Mining Terms Series",
-      "artHr.ep.seriesBtn": "View Episode 1 on Mining Terms Series →",
+      "artHr.ep.heading": "Companion Episode — Mining Terms Masterclass",
+      "artHr.ep.seriesBtn": "View Episode 1 on Mining Terms Masterclass →",
 
       "artHr.gloss.title": "Related Glossary Entries",
       "artHr.gloss.lead": "Jump straight to concise bilingual definitions in the 460-term glossary:",
@@ -212,7 +212,7 @@
       // Breadcrumb & Hero
       "artHr.bc.aria": "面包屑导航",
       "artHr.bc.home": "首页",
-      "artHr.bc.series": "矿山术语系列",
+      "artHr.bc.series": "矿业术语精讲",
       "artHr.bc.current": "什么是水力半径？",
 
       "artHr.hero.kicker": "技术长文 · 配套第 01 集",
@@ -385,8 +385,8 @@
       // Section 07: Companion Episode 01, Related Glossary & References
       "artHr.s7.kicker": "第 07 节 · 配套视频与术语",
       "artHr.s7.title": "第 01 集配套视频、关联术语与参考文献",
-      "artHr.ep.heading": "配套视频 — Mining Terms 矿山术语系列",
-      "artHr.ep.seriesBtn": "前往矿山术语系列查看第 01 集 →",
+      "artHr.ep.heading": "配套视频 — 矿业术语精讲",
+      "artHr.ep.seriesBtn": "前往矿业术语精讲查看第 01 集 →",
 
       "artHr.gloss.title": "相关双语术语词条",
       "artHr.gloss.lead": "点击下方词条，直接跳转至 460 词双语术语表对应条目：",

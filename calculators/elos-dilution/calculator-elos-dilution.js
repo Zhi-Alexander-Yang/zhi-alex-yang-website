@@ -142,8 +142,8 @@
 
       "elos.ep.badge": "EP 03",
       "elos.ep.series": "MINING TERMS SERIES",
-      "elos.ep.title": "Mining Terms Video Series — Episode 3",
-      "elos.ep.desc": "Explore the companion Episode 3 walkthrough on the Mining Terms Series page covering ELOS, planned vs. unplanned dilution, CMS scanning, and grade impact.",
+      "elos.ep.title": "Mining Terms Masterclass — Episode 3",
+      "elos.ep.desc": "Explore the companion Episode 3 walkthrough on the Mining Terms Masterclass page covering ELOS, planned vs. unplanned dilution, CMS scanning, and grade impact.",
       "elos.ep.cta": "Watch Episode 3: ELOS & Dilution",
 
       "elos.related.kicker": "Related Calculators",
@@ -286,8 +286,8 @@
 
       "elos.ep.badge": "第 03 集",
       "elos.ep.series": "MINING TERMS 系列",
-      "elos.ep.title": "Mining Terms 矿山术语系列 — 第 03 集",
-      "elos.ep.desc": "前往站内「矿山术语系列」页面查看配套第 03 集内容，系统梳理 ELOS、计划与非计划贫化、CMS 激光扫描与品位影响。",
+      "elos.ep.title": "矿业术语精讲 — 第 03 集",
+      "elos.ep.desc": "前往站内「矿业术语精讲」页面查看配套第 03 集内容，系统梳理 ELOS、计划与非计划贫化、CMS 激光扫描与品位影响。",
       "elos.ep.cta": "观看第 03 集：ELOS 与贫化",
 
       "elos.related.kicker": "相关互动计算器",

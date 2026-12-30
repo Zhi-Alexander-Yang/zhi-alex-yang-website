@@ -10,7 +10,7 @@
     en: {
       // Meta
       "meta.title.about": "About | Zhi (Alex) Yang",
-      "meta.desc.about": "Zhi (Alex) Yang — Senior Geotechnical Engineer across Australian open pit and underground gold mining, creator of the Mining Terms video series, bilingual Shorts, 460-term bilingual glossary, and five interactive geotechnical calculators.",
+      "meta.desc.about": "Zhi (Alex) Yang — Senior Geotechnical Engineer across Australian open pit and underground gold mining, creator of the Mining Terms Masterclass, Mining Terms in a Minute, 460-term bilingual glossary, and five interactive geotechnical calculators.",
 
       // Nav fallback (ensures Calculators translates cleanly before hub branch merges)
       "nav.calculators": "Calculators",
@@ -19,7 +19,7 @@
       "about.hero.eyebrow": "About · Open Pit & Underground Geotech · Perth, WA",
       "about.hero.role": "Senior Geotechnical Engineer · Open Pit & Underground Gold Mining, Australia",
       "about.hero.positioning": "Making mining terms clear to everyone.",
-      "about.hero.summary": "Independent creator of the Mining Terms long-form video series, bilingual Shorts, a 460-term bilingual mining & geotechnical glossary, and five interactive geotechnical calculators — built to turn field-grounded open pit and underground concepts into clear English and Chinese explanations.",
+      "about.hero.summary": "Independent creator of the Mining Terms Masterclass, Mining Terms in a Minute, a 460-term bilingual mining & geotechnical glossary, and five interactive geotechnical calculators — built to turn field-grounded open pit and underground concepts into clear English and Chinese explanations.",
       "about.hero.ctaLinkedin": "Connect on LinkedIn",
       "about.hero.ctaResources": "Glossary & 5 Calculators ↓",
 
@@ -36,7 +36,7 @@
       "about.facts.langs.k": "Languages",
       "about.facts.langs.v": "English & Mandarin Chinese",
       "about.facts.slate.k": "Projects",
-      "about.facts.slate.v": "Mining Terms Series · Bilingual Shorts · Tools",
+      "about.facts.slate.v": "Mining Terms Masterclass · Mining Terms in a Minute · Tools",
       "about.facts.contact.k": "Contact",
       "about.facts.foot": "Independent educational site · Personal views only · No personal email listed",
 
@@ -50,14 +50,14 @@
       "about.m3.label": "Interactive Calculators",
       "about.m3.sub": "HR/ERF · Stability N′ · ELOS · Q/Q′ & RMR",
       "about.m4.label": "Video Series Launch",
-      "about.m4.sub": "Mining Terms (EN) & Bilingual Shorts",
+      "about.m4.sub": "Mining Terms (EN) & Mining Terms in a Minute",
 
       // Professional Background
       "about.bio.kicker": "Professional Background",
       "about.bio.title": "Geotechnical Engineering, Explained Clearly",
       "about.bio.p1": "Zhi (Alex) Yang is a Senior Geotechnical Engineer whose work spans both open pit and underground gold mining in Australia, based in Perth, Western Australia.",
       "about.bio.p2": "Across open pit benches and underground stopes, critical operational decisions rely on shared understanding among geotechnical engineers, mining engineers, geologists, drill-and-blast crews, operators, and project stakeholders — yet specialized rock mechanics terminology and abbreviations often create avoidable barriers across disciplines and languages.",
-      "about.bio.p3": "This independent educational platform brings together the Mining Terms long-form video series, bilingual Shorts, a 460-term searchable EN / 中文 glossary, and five interactive geotechnical calculators — designed to explain foundational concepts with calm engineering rigor rather than jargon.",
+      "about.bio.p3": "This independent educational platform brings together the Mining Terms Masterclass, Mining Terms in a Minute, a 460-term searchable EN / 中文 glossary, and five interactive geotechnical calculators — designed to explain foundational concepts with calm engineering rigor rather than jargon.",
 
       "about.focus.title": "Core Subject Areas",
       "about.focus.c1": "01 · OPEN PIT & UNDERGROUND",
@@ -85,28 +85,28 @@
 
       // Series Section
       "about.series.kicker": "Content Series",
-      "about.series.title": "Mining Terms Series & Bilingual Shorts",
+      "about.series.title": "Mining Terms Masterclass & Mining Terms in a Minute",
       "about.series.allLink": "Explore all episodes →",
 
       "about.s1.code": "LONG-FORM SERIES",
       "about.s1.format": "~6 MIN · ENGLISH · 2027",
-      "about.s1.title": "Mining Terms Video Series",
+      "about.s1.title": "Mining Terms Masterclass",
       "about.s1.desc": "Structured English explainers unpacking core geotechnical and mining concepts — beginning with EP 01 Hydraulic Radius (HR) & Effective Radius Factor (ERF) (launching 7 January 2027) and EP 02 Stability Number (N′), followed by ELOS & dilution, Q / RMR classification, ground support, backfill, and seismicity.",
       "about.s1.tag1": "English",
       "about.s1.tag2": "YouTube & LinkedIn",
       "about.s1.tag3": "EP 01 · 7 Jan 2027",
       "about.s1.tag4": "Paired Calculators",
-      "about.s1.cta": "View Mining Terms Series",
+      "about.s1.cta": "View Mining Terms Masterclass",
 
       "about.s2.code": "BILINGUAL SHORTS",
       "about.s2.format": "<60 SEC · EN / 中文 · 2027",
-      "about.s2.title": "Bilingual Mining Shorts",
+      "about.s2.title": "Mining Terms in a Minute",
       "about.s2.desc": "Under-60-second explainers across two dedicated language channels — Mining Terms (English) on YouTube and 矿业术语说（中文短视频） on YouTube, 小红书, and Bilibili — covering everyday site terminology, ground support basics, underground & Australian FIFO life, and surprising field facts.",
       "about.s2.tag1": "Mining Terms (EN)",
       "about.s2.tag2": "矿业术语说（中文）",
       "about.s2.tag3": "YouTube · 小红书 · Bilibili",
       "about.s2.tag4": "FIFO & Field Facts",
-      "about.s2.cta": "Explore Bilingual Shorts",
+      "about.s2.cta": "Explore Mining Terms in a Minute",
 
       // Glossary & 5 Calculators Section
       "about.res.kicker": "Free Learning Resources",
@@ -171,7 +171,7 @@
     "zh-Hans": {
       // Meta
       "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
-      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，Mining Terms 英文长视频系列、双语 Shorts、460 词双语术语表与五款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
+      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，《矿业术语精讲》英文长视频系列、一分钟矿业术语、460 词双语术语表与五款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
 
       // Nav fallback
       "nav.calculators": "计算器",
@@ -180,7 +180,7 @@
       "about.hero.eyebrow": "关于站主 · 露天与地下岩土工程 · 珀斯，西澳",
       "about.hero.role": "高级岩土工程师 · 澳大利亚露天与地下金矿",
       "about.hero.positioning": "让矿山术语人人听得懂。",
-      "about.hero.summary": "Mining Terms 英文长视频系列与双语 Shorts 独立创作者，同时维护本网站的 460 词中英双语矿山与岩土术语表及五款互动教学计算器，致力于用清晰克制的工程语言拆解露天与地下矿山核心概念。",
+      "about.hero.summary": "《矿业术语精讲》英文长视频系列与一分钟矿业术语 独立创作者，同时维护本网站的 460 词中英双语矿山与岩土术语表及五款互动教学计算器，致力于用清晰克制的工程语言拆解露天与地下矿山核心概念。",
       "about.hero.ctaLinkedin": "前往 LinkedIn 联系",
       "about.hero.ctaResources": "浏览术语表与计算器 ↓",
 
@@ -197,7 +197,7 @@
       "about.facts.langs.k": "内容语言",
       "about.facts.langs.v": "英文 & 中文",
       "about.facts.slate.k": "站点内容",
-      "about.facts.slate.v": "Mining Terms 系列 · 双语 Shorts · 工具",
+      "about.facts.slate.v": "矿业术语系列 · 一分钟矿业术语 · 工具",
       "about.facts.contact.k": "联系渠道",
       "about.facts.foot": "独立教育科普站点 · 仅代表个人观点 · 不公开个人邮箱",
 
@@ -211,14 +211,14 @@
       "about.m3.label": "互动岩土计算器",
       "about.m3.sub": "HR/ERF · 稳定数 N′ · ELOS · Q/Q′ 与 RMR",
       "about.m4.label": "视频双线启航",
-      "about.m4.sub": "Mining Terms 英文长视频与双语 Shorts",
+      "about.m4.sub": "Mining Terms 英文长视频与一分钟矿业术语",
 
       // Professional Background
       "about.bio.kicker": "专业背景",
       "about.bio.title": "把露天与地下岩土工程术语讲明白",
       "about.bio.p1": "杨志（Zhi (Alex) Yang）是一名高级岩土工程师（Senior Geotechnical Engineer），工作覆盖澳大利亚露天与地下金矿岩土工程，常驻西澳大利亚州珀斯（Perth, Western Australia）。",
       "about.bio.p2": "无论是露天台阶边坡还是地下空场采场，矿山一线决策都高度依赖岩土工程师、采矿工程师、地质师、钻爆团队、作业人员与项目管理层之间的共同语言；但高度专业化的岩石力学词汇与英文缩写，往往容易在不同岗位和语言之间形成理解壁垒。",
-      "about.bio.p3": "这个独立科普站点整合了 Mining Terms 英文长视频系列、中英双语 Shorts 短视频、460 词可搜索双语术语表以及五款互动岩土计算器，希望以克制、准确、直观的工程表达，降低矿山与岩土核心概念的学习门槛。",
+      "about.bio.p3": "这个独立科普站点整合了 《矿业术语精讲》英文长视频系列、《一分钟矿业术语》短视频、460 词可搜索双语术语表以及五款互动岩土计算器，希望以克制、准确、直观的工程表达，降低矿山与岩土核心概念的学习门槛。",
 
       "about.focus.title": "核心关注方向",
       "about.focus.c1": "01 · 露天与地下",
@@ -246,28 +246,28 @@
 
       // Series Section
       "about.series.kicker": "内容系列介绍",
-      "about.series.title": "Mining Terms 长视频系列与双语 Shorts",
+      "about.series.title": "《矿业术语精讲》长视频系列与一分钟矿业术语",
       "about.series.allLink": "查看全部集数 →",
 
       "about.s1.code": "英文长视频系列",
       "about.s1.format": "约 6 分钟 · 英文 · 2027",
-      "about.s1.title": "Mining Terms 矿山术语系列",
+      "about.s1.title": "矿业术语精讲",
       "about.s1.desc": "面向国际矿业与工程读者的结构化英文长视频，系统拆解核心岩土与采矿术语——首期 EP 01 讲水力半径（HR）与有效半径系数（ERF）（2027 年 1 月 7 日上线），第二期 EP 02 讲稳定数 N′，后续涵盖 ELOS 与贫化、Q / RMR 分级、支护、充填与微震等主题。",
       "about.s1.tag1": "英文讲解",
       "about.s1.tag2": "YouTube & LinkedIn",
       "about.s1.tag3": "EP 01 · 2027-01-07",
       "about.s1.tag4": "配套互动计算器",
-      "about.s1.cta": "进入矿山术语系列",
+      "about.s1.cta": "进入矿业术语精讲",
 
       "about.s2.code": "双语短视频",
       "about.s2.format": "60 秒内 · 中英双语 · 2027",
-      "about.s2.title": "双语矿山 Shorts",
+      "about.s2.title": "一分钟矿业术语",
       "about.s2.desc": "分设英文频道 Mining Terms (English)（YouTube）与中文频道「矿业术语说（中文短视频）」（YouTube、小红书、Bilibili），用不到一分钟讲清矿山高频术语、支护与充填基础、地下矿山与澳大利亚 FIFO 生活及行业冷知识。",
       "about.s2.tag1": "Mining Terms (EN)",
       "about.s2.tag2": "矿业术语说（中文）",
       "about.s2.tag3": "YouTube · 小红书 · Bilibili",
       "about.s2.tag4": "FIFO 与矿山见闻",
-      "about.s2.cta": "查看双语短视频频道",
+      "about.s2.cta": "查看《一分钟矿业术语》短视频频道",
 
       // Glossary & 5 Calculators Section
       "about.res.kicker": "免费学习工具",
@@ -313,8 +313,8 @@
       // LinkedIn Connect Hub
       "about.connect.kicker": "LINKEDIN 联系与关注",
       "about.connect.title": "关注系列更新，或在 LinkedIn 上专业交流",
-      "about.connect.desc": "LinkedIn 是追踪 2027 年 Mining Terms 长视频更新、探讨露天与地下岩土工程概念，以及推荐术语表词条或计算器主题的主要渠道。",
-      "about.connect.p1": "第一时间获取 2027 年 Mining Terms 长视频发布与图文拆解笔记",
+      "about.connect.desc": "LinkedIn 是追踪 2027 年 《矿业术语精讲》长视频更新、探讨露天与地下岩土工程概念，以及推荐术语表词条或计算器主题的主要渠道。",
+      "about.connect.p1": "第一时间获取 2027 年 《矿业术语精讲》长视频发布与图文拆解笔记",
       "about.connect.p2": "欢迎反馈术语表中英文译法、提出想看的术语拆解或互动计算器建议",
       "about.connect.p3": "面向岩土工程师、采矿工程师、地质师、矿山作业人员与高校学生建立行业连接",
       "about.connect.placeholder": "【占位：如需补充行业分享、客座讲座或技术交流合作意向，可在此填写；不需要可直接删除】",

@@ -1,6 +1,6 @@
 # Zhi (Alex) Yang 个人频道网站
 
-A pure static, zero-dependency, bilingual (English / 中文) personal channel website for **Zhi (Alex) Yang** (Senior Geotechnical Engineer in Australian open pit and underground gold mining, based in Perth, Western Australia) — featuring the *Mining Terms Video Series* and *Bilingual Mining Shorts*.
+A pure static, zero-dependency, bilingual (English / 中文) personal channel website for **Zhi (Alex) Yang** (Senior Geotechnical Engineer in Australian open pit and underground gold mining, based in Perth, Western Australia) — featuring the *Mining Terms Masterclass* and *Mining Terms in a Minute*.
 
 Built with plain HTML, CSS, and JavaScript (no frameworks, no build step, no external CDNs) for fast loading and free static hosting on **GitHub Pages** or **Cloudflare Pages**.
 
@@ -11,8 +11,8 @@ Built with plain HTML, CSS, and JavaScript (no frameworks, no build step, no ext
 ```text
 3_MiningTerms_Website/
 ├── index.html                      # Home page
-├── mining-terms.html               # Mining Terms Series (EP 01, EP 02, EP 03+) + 460-term searchable glossary
-├── shorts.html                     # Bilingual Shorts (Mining Terms (English) / 矿业术语说（中文短视频）)
+├── mining-terms.html               # Mining Terms Masterclass (EP 01, EP 02, EP 03+) + 460-term searchable glossary
+├── shorts.html                     # Mining Terms in a Minute (Mining Terms (English) / 矿业术语说（中文短视频）)
 ├── about.html                      # Public background & independent educational notice
 ├── 404.html                        # Bilingual custom 404 page
 ├── robots.txt                      # Search crawler directives
