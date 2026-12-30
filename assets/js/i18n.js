@@ -42,6 +42,7 @@ window.I18N = {
     "a11y.menuClose": "Close navigation menu",
     "alt.ep01Schematic": "Schematic (not to scale) comparing Hydraulic Radius (Area / Perimeter) and Effective Radius Factor (ERF) local boundary geometry",
     "alt.ep02Schematic": "Schematic (not to scale) showing conceptual factors Q prime, A, B, and C feeding into Stability Number N prime",
+    "avatar.alt": "Illustrated channel avatar of Zhi (Alex) Yang wearing glasses, a gold mining hard hat with headlamp, and an orange work shirt",
 
     // Home — Hero
     "hero.eyebrow": "Open Pit & Underground Gold · Geotechnical Engineering · Perth, WA",
@@ -356,6 +357,7 @@ window.I18N = {
     "a11y.menuClose": "关闭导航菜单",
     "alt.ep01Schematic": "示意图（非等比例）：对比水力半径（面积 / 周长）与有效半径系数（ERF）局部边界几何特征",
     "alt.ep02Schematic": "示意图（非等比例）：展示修正岩体质量 Q′、应力系数 A、节理产状系数 B 与重力系数 C 共同构成稳定数 N′",
+    "avatar.alt": "杨志 Zhi (Alex) Yang 频道插画头像：佩戴眼镜与带矿灯的金色安全帽、身穿橙色工装、深蓝底金色圆框",
 
     // Home — Hero
     "hero.eyebrow": "露天与地下金矿 · 岩土工程 · 珀斯，西澳",

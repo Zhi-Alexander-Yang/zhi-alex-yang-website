@@ -187,6 +187,58 @@ html[lang="zh-Hans"] .about-hero-name .name-en {
   color: var(--gold);
 }
 
+/* Personal Portrait Card (Professional Background Section) */
+.about-portrait-card {
+  margin: 0;
+  padding: 32px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.24);
+}
+
+.about-avatar {
+  width: 208px;
+  height: 208px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
+
+.about-portrait-caption {
+  width: 100%;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.about-portrait-name {
+  font-size: 1.18rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+html[lang="zh-Hans"] .about-portrait-name {
+  letter-spacing: 0;
+}
+
+html[lang="zh-Hans"] .about-portrait-name .name-en {
+  font-size: 0.84em;
+  font-weight: 500;
+  color: #D5DCE6;
+}
+
+.about-portrait-role {
+  margin-top: 6px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
 /* Editable Credentials Card (Placeholders Clearly Annotated) */
 .credentials-card {
   background-color: var(--bg-surface);
@@ -688,6 +740,15 @@ html[lang="zh-Hans"] .linkedin-hub-title {
 
   .glossary-feature-cta .btn {
     width: 100%;
+  }
+
+  .about-portrait-card {
+    padding: 24px 20px 22px;
+  }
+
+  .about-avatar {
+    width: 176px;
+    height: 176px;
   }
 
   .linkedin-action-card {
