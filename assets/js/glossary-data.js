@@ -8171,7 +8171,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "应力集中",
     "category": "rockmass",
-    "defEn": "The localised build-up of rock stress around the boundary of an excavation, sharp corner, borehole, or geological irregularity as regional stresses divert around the opening. High stress concentration can initiate slabbing, spalling, or rockbursting where local stresses approach or exceed rock mass strength, making opening geometry and alignment important geotechnical considerations.",
+    "defEn": "The localised build-up of rock stress around the boundary of an excavation, sharp corner, borehole, or geological irregularity as regional stresses divert around the opening or feature. High stress concentration can initiate slabbing, spalling, or rockbursting where local stresses approach or exceed rock mass strength, making opening geometry and alignment important geotechnical considerations.",
     "defZh": "区域地应力绕过开挖空间、尖角、钻孔或地质不规则部位发生重分布时，在局部边界区域产生高于原岩应力的应力集聚现象。当局部集中应力接近或超过围岩强度时，可能诱发板裂、剥落甚至岩爆，因此开挖断面形态与布置方位是岩土设计的重要考量。"
   },
   {
@@ -8322,7 +8322,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "扇形中深孔凿岩",
     "category": "production",
-    "defEn": "An underground production drilling method in which a longhole drill rig drills fans or complete rings of radiating blastholes across an orebody cross-section from a supported sublevel drill drive. Each ring is charged and fired in sequence into an open stope slot, with ring burden, toe spacing, and hole angles engineered for the site's rock mass and stope geometry.",
+    "defEn": "An underground production drilling method in which a longhole drill rig drills fans or complete rings of radiating blastholes across an orebody cross-section from a supported sublevel drill drive. Each ring is charged and fired in sequence towards an open stope slot, with ring burden, toe spacing, and hole angles engineered for the site's rock mass and stope geometry.",
     "defZh": "在已支护的地下分段凿岩巷道内，使用深孔凿岩台车沿矿体横断面按扇形或环形布置钻凿一排排放射状生产炮孔的凿岩方式。各排炮孔依次装药并向采场切割槽方向起爆，具体排距、孔底距及倾角均需结合矿山岩体条件与采场几何形态设计。"
   },
   {
@@ -8339,7 +8339,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "钻孔偏斜",
     "category": "production",
-    "defEn": "The unintended drift of an exploration or production borehole away from its planned collar azimuth, inclination, and trajectory as hole length increases, driven by collar alignment errors, drill-string bending, and dipping rock foliation or contacts. In longhole stoping, excessive drillhole deviation causes uneven fragmentation, ore loss, and hangingwall or footwall dilution, and is one factor that limits practical sublevel spacing.",
+    "defEn": "The unintended drift of an exploration or production borehole away from its planned azimuth, inclination, and trajectory as hole length increases, driven by collar alignment errors, drill-string bending, and dipping rock foliation or contacts. In longhole stoping, excessive drillhole deviation causes uneven fragmentation, ore loss, and hangingwall or footwall dilution, and is one factor that limits practical sublevel spacing.",
     "defZh": "勘探钻孔或生产炮孔在钻进过程中因开孔定位误差、钻具弯曲以及倾斜岩石面理或地质接触面影响，随孔深增加而逐渐偏离设计方位角、倾角与轨迹的现象。在深孔采矿法中，严重的钻孔偏斜会导致爆破块度不均、矿石损失及上下盘贫化，也是制约分段高度设置的重要因素之一。"
   },
   {
@@ -8373,7 +8373,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "副产品抵扣",
     "category": "production",
-    "defEn": "An accounting adjustment used in mining cost reporting — such as cash cost and all-in sustaining cost (AISC) — in which revenue earned from secondary metals like copper or silver is subtracted from total costs before dividing by primary metal output. Large by-product credits can substantially lower a mine's reported unit cost per ounce of gold and can even make the reported figure negative without changing underlying mining costs.",
+    "defEn": "An accounting adjustment used in mining cost reporting — such as cash cost and all-in sustaining cost (AISC) — in which revenue earned from secondary metals like copper or silver is subtracted from total costs before dividing by primary metal output. Large by-product credits can substantially lower a mine's reported unit cost for its primary metal and can even make the reported figure negative without changing underlying mining costs.",
     "defZh": "在现金成本与全维持成本（AISC）等矿业单位成本核算中，将铜、银等伴生副产品金属的销售收入从总成本中扣减后再除以主金属产量的会计调整做法。当伴生金属收入较高时，副产品抵扣会显著拉低主金属的账面单位成本，甚至出现负值，但这并不会改变矿山实际的采选生产成本。"
   },
   {
@@ -8390,7 +8390,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "矿石损失",
     "category": "production",
-    "defEn": "Economically mineable ore that is left unextracted in pillars or bench remnants, abandoned in blasted muckpiles, or mistakenly sent to a waste rock dump instead of the processing plant, in either underground or open-pit mining. Unlike dilution, which shows up quickly as lower head grade at the mill, ore loss often leaves mill feed grade unchanged and can go unnoticed without careful stope or bench surveys and mine reconciliation.",
+    "defEn": "Economically mineable ore that is left unextracted in pillars or bench remnants, abandoned in blasted muckpiles, or mistakenly sent to a waste rock dump instead of the processing plant, in either underground or open-pit mining. Unlike dilution, which shows up quickly as lower head grade at the mill, ore loss often leaves head grade unchanged and can go unnoticed without careful stope or bench surveys and mine reconciliation.",
     "defZh": "在采矿作业中未能采出、遗留在矿柱或爆堆内，或因误判而被运往排土场的经济可采矿石。不同于会直接拉低选厂入选品位的矿石贫化，矿石损失往往不会改变入磨品位，若不结合采场测量和生产对账，通常更难被及时察觉。"
   },
   {
@@ -8426,7 +8426,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "飞进飞出轮班制",
     "category": "production",
-    "defEn": "A remote-site workforce arrangement widely used in Australian mining in which employees fly from residential cities or regional hubs to a mine site, live in on-site camp accommodation for a scheduled block of shifts (a swing), and fly home for rest days. Roster patterns vary widely by operation and role and are managed alongside fatigue-management and health-and-safety programmes.",
+    "defEn": "A remote-site workforce arrangement widely used in Australia and other mining regions in which employees fly from residential cities or regional hubs to a mine site, live in on-site camp accommodation for a scheduled block of shifts (a swing), and fly home for rest days. Roster patterns vary widely by operation and role and are managed alongside fatigue-management and health-and-safety programmes.",
     "defZh": "澳大利亚等国的偏远矿区广泛采用的用工与通勤模式，员工乘飞机往返居住城市与矿区，在矿区营地集中住宿并连续工作一个班期后，再飞回家休整。具体排班周期因矿山与岗位而异，并需配套疲劳管理及职业健康安全计划共同实施。"
   },
   {
@@ -8443,7 +8443,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "合成孔径雷达干涉测量",
     "category": "openpit",
-    "defEn": "A satellite-based remote-sensing technique that compares phase differences between repeated radar passes over the same area to detect millimetre-scale ground-surface movement across wide footprints. Mining operations use InSAR alongside ground-based monitoring to track regional subsidence, open-pit highwall movement, waste rock dumps, and tailings embankments over time, though revisit intervals and vegetation or rapid disturbance can limit coverage.",
+    "defEn": "A satellite-based remote-sensing technique that compares phase differences between repeated radar passes over the same area to detect millimetre-scale ground-surface movement across wide footprints. Mining operations use interferometric synthetic aperture radar (InSAR) alongside ground-based monitoring to track regional subsidence and movement on open-pit highwalls, waste rock dumps, and tailings embankments over time, though revisit intervals and vegetation or rapid disturbance can limit coverage.",
     "defZh": "通过对比卫星对同一区域多次雷达过境回波的相位差，在大范围内监测毫米级地表位移变化的遥感技术。矿山常将合成孔径雷达干涉测量与地面监测手段配合使用，用于长期跟踪区域地表沉陷、露天采场高帮变形、以及排土场和尾矿坝体变形，但其监测效果受重访周期、植被覆盖及地表剧烈扰动影响。"
   },
   {
@@ -8478,7 +8478,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "爆破位移",
     "category": "openpit",
-    "defEn": "The three-dimensional horizontal and vertical shift of rock and ore during open-pit bench blasting as explosive energy heaves and throws the rock mass into a muckpile. Measuring or modelling blast movement allows mine geologists to translate pre-blast ore–waste boundaries to their post-blast positions so excavators can reduce ore loss and dilution.",
+    "defEn": "The three-dimensional horizontal and vertical shift of ore and waste rock during open-pit bench blasting as explosive energy heaves and throws the rock mass into a muckpile. Measuring or modelling blast movement allows mine geologists to translate pre-blast ore–waste boundaries to their post-blast positions so excavators can reduce ore loss and dilution.",
     "defZh": "露天台阶爆破过程中，矿岩在炸药能量作用下产生隆起与抛掷并最终形成爆堆时所发生的三维水平及垂向位移。通过实测或模拟爆破位移，矿山地质师可将爆前圈定的矿岩界线校正至爆后实际位置，帮助挖掘机减少矿石损失与贫化。"
   },
   {
@@ -8513,7 +8513,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "采掘块段",
     "category": "openpit",
-    "defEn": "A three-dimensional ore or waste parcel designed by mine geologists from grade-control drilling and blasting data on an open-pit bench or flitch, assigning each polygon a specific destination such as high-grade ore, low-grade stockpile, or waste rock dump. Dig blocks are marked out on the muckpile or loaded into excavator guidance screens so operators separate ore from waste accurately during loading.",
+    "defEn": "A three-dimensional ore or waste parcel designed by mine geologists from grade-control drilling and blasting data on an open-pit bench or flitch, with each block assigned a specific destination such as high-grade ore, low-grade stockpile, or waste rock dump. Dig blocks are marked out on the muckpile or loaded into excavator guidance screens so operators separate ore from waste accurately during loading.",
     "defZh": "矿山地质师依据露天台阶或采掘分层上的品位控制钻探与爆破数据圈定的三维矿岩块段，明确标示各块段的类别与去向（如高品位矿石、低品位矿堆或排土场）。采掘块段通常通过现场撒线插旗或导入挖掘机导航系统进行标识，指导铲装作业准确实现矿岩分采。"
   },
   {
@@ -8531,7 +8531,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "靠帮爆破",
     "category": "openpit",
-    "defEn": "A controlled open-pit blasting practice used along the final bench perimeter — typically employing narrower patterns, lighter explosive loads, and carefully timed delays — to excavate the last strip of rock beside a final pit wall while limiting blast-induced backbreak. Often used alongside pre-split blasting, trim blasting helps preserve the design bench face angle and catch berm width.",
+    "defEn": "A controlled open-pit blasting practice used along the final bench perimeter — typically employing tighter drill patterns, lighter explosive loads, and carefully timed delays — to excavate the last strip of rock beside a final pit wall while limiting blast-induced backbreak. Often used alongside pre-split blasting, trim blasting helps preserve the design bench face angle and catch berm width.",
     "defZh": "在露天矿最终边帮附近实施的控制爆破作业，通常采用较密孔网、较小装药量及合理微差延期起爆，以采出紧邻最终边帮的最后一条矿岩带并减轻爆破后裂损伤。靠帮爆破常与预裂爆破配合使用，有助于保持设计的台阶坡面角与安全平台宽度。"
   },
   {
@@ -8583,7 +8583,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "初期坝",
     "category": "processing",
-    "defEn": "The initial engineered earthfill or rockfill dam constructed before tailings deposition begins, establishing the first storage capacity and foundation geometry of a tailings storage facility (TSF). Subsequent staged embankment raises — whether upstream, downstream, or centreline — are built progressively ahead of rising tailings levels throughout the mine life.",
+    "defEn": "The initial engineered earthfill or rockfill dam constructed before tailings deposition begins, establishing the first storage capacity and base embankment geometry of a tailings storage facility (TSF). Subsequent staged embankment raises — whether upstream, downstream, or centreline — are built progressively ahead of rising tailings levels throughout the mine life.",
     "defZh": "在尾矿库开始排放尾矿之前先行修筑的工程化土石坝体，为尾矿库（TSF）提供初始库容及基础断面形态。在矿山运营期间，后续各期上游式、下游式或中线式加高子坝均需随尾矿面上升而超前分期筑高。"
   },
   {
@@ -8619,7 +8619,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "库底排渗",
     "category": "processing",
-    "defEn": "An engineered network of permeable aggregate layers, geotextile filters, and perforated collection pipes installed beneath a tailings storage facility (TSF) or embankment base to collect seepage water safely. Effective underdrainage helps lower the phreatic surface inside the tailings mass, accelerates consolidation, improves embankment stability, and returns recovered water to the process water circuit.",
+    "defEn": "An engineered network of permeable aggregate layers, geotextile filters, and perforated collection pipes installed beneath a tailings storage facility (TSF) or embankment base to collect seepage water safely. Effective underdrainage helps lower the phreatic surface within the tailings mass and embankment, accelerates consolidation, improves embankment stability, and returns recovered water to the process water circuit.",
     "defZh": "铺设在尾矿库（TSF）库底或坝基下方的工程化排渗网络，通常由透水碎石料层、反滤土工布与打孔集水管组成，用于安全导排渗水。良好的库底排渗有助于降低尾矿堆积体及坝体内浸润线、促进尾砂固结、提升坝体稳定性，并将收集的渗水回输至工艺水循环系统。"
   },
   {
@@ -8654,8 +8654,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "传感器矿石分选",
     "category": "processing",
-    "defEn": "An automated pre-concentration process in which crushed rock particles pass beneath sensors — such as optical cameras, X-ray transmission, laser, or electromagnetic detectors — and high-pressure air jets or mechanical diverters eject barren waste rock in mid-flight before grinding. Rejecting waste ahead of the grinding circuit can lift mill head grade and reduce grinding energy, water, and tailings volumes where ore mineralogy provides a measurable sensor contrast.",
-    "defZh": "利用光学成像、X 射线透射、激光或电磁等传感器识别破碎矿块的特征差异，并通过高压气流喷嘴或机械分流装置在矿石进磨前将无矿废石精准抛出的自动化预选工艺。当矿石与脉石具备可识别的物理特征差异时，采用传感器矿石分选可提高入磨品位，并减少磨矿能耗、用水量与尾矿排量。"
+    "defEn": "An automated pre-concentration process in which crushed rock particles are scanned by sensors — such as optical cameras, X-ray transmission, laser, or electromagnetic detectors — and high-pressure air jets or mechanical diverters eject barren waste rock (or, in some setups, the ore) in mid-flight before grinding. Rejecting waste ahead of the grinding circuit can lift mill head grade and reduce grinding energy, water, and tailings volumes where ore mineralogy provides a measurable sensor contrast.",
+    "defZh": "利用光学成像、X 射线透射、激光或电磁等传感器识别破碎矿块的特征差异，并通过高压气流喷嘴或机械分流装置在矿石进磨前将无矿废石（部分工况下为矿石）精准抛出的自动化预选工艺。当矿石与脉石具备可识别的物理特征差异时，采用传感器矿石分选可提高入磨品位，并减少磨矿能耗、用水量与尾矿排量。"
   },
   {
     "id": "autogenous-grinding-mill",
@@ -8705,7 +8705,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "尾矿品位",
     "category": "processing",
-    "defEn": "The concentration of valuable metal remaining in the final tailings stream leaving a processing plant after recovery circuits have finished. Tracking tailings grade — split where applicable into solid residue and solution components — alongside head grade allows metallurgists to monitor metallurgical recovery and detect leach, adsorption, or flotation losses promptly.",
+    "defEn": "The concentration of valuable metal remaining in the final tailings stream leaving a processing plant after all recovery stages. Tracking tailings grade — split where applicable into solid residue and solution components — alongside head grade allows metallurgists to monitor metallurgical recovery and detect leach, adsorption, or flotation losses promptly.",
     "defZh": "选矿厂完成全部回收工序后，随最终尾矿排出的物料中所残留的有用金属含量。选矿工程师将尾矿品位（适用时分别监测固体尾渣与液相组分）与入选品位对照分析，可持续掌握选矿回收率并及时排查浸出、吸附或浮选环节的金属损失。"
   },
   {
@@ -8722,7 +8722,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "贵液",
     "category": "processing",
-    "defEn": "A hydrometallurgical process liquid that has dissolved target metals during leaching or carbon elution and carries them forward to metal recovery stages such as carbon adsorption, solvent extraction, or electrowinning. Once the valuable metal has been stripped out, the depleted return liquid is termed barren solution.",
+    "defEn": "A hydrometallurgical process liquid that carries dissolved target metals from leaching or carbon elution to metal recovery stages such as carbon adsorption, solvent extraction, or electrowinning. Once the valuable metal has been stripped out, the depleted return liquid is termed barren solution.",
     "defZh": "湿法冶金中经浸出或活性炭解吸后含有已溶解目标金属、正待送往活性炭吸附、溶剂萃取或电积等回收工序的工艺溶液。经提取目标金属后金属浓度显著降低的回用液体则相应称为贫液。"
   },
   {
