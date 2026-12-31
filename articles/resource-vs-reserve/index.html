@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is the Difference Between Mineral Resources and Ore Reserves? JORC Guide | Zhi (Alex) Yang</title>
+  <meta name="description" content="Learn the difference between Mineral Resources and Ore Reserves under the JORC Code: Inferred, Indicated &amp; Measured vs. Probable &amp; Proved, Modifying Factors, why reserves are usually smaller, a fictional 10.0 Mt → 6.0 Mt worked example, common misconceptions, and FAQ.">
+  <meta name="author" content="Zhi (Alex) Yang">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0E1012">
+  <link rel="canonical" href="https://zhialexyang.com/articles/resource-vs-reserve/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Zhi (Alex) Yang">
+  <meta property="og:url" content="https://zhialexyang.com/articles/resource-vs-reserve/">
+  <meta property="og:title" content="What is the Difference Between Mineral Resources and Ore Reserves? JORC Guide | Zhi (Alex) Yang">
+  <meta property="og:description" content="Learn the difference between Mineral Resources and Ore Reserves under the JORC Code: Inferred, Indicated &amp; Measured vs. Probable &amp; Proved, Modifying Factors, why reserves are usually smaller, a fictional 10.0 Mt → 6.0 Mt worked example, common misconceptions, and FAQ.">
+  <meta property="og:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="article:author" content="Zhi (Alex) Yang">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta property="article:modified_time" content="2026-12-31">
+  <meta property="article:section" content="Mining Geology &amp; Engineering">
+  <meta property="article:tag" content="Mineral Resources">
+  <meta property="article:tag" content="Ore Reserves">
+  <meta property="article:tag" content="JORC Code">
+  <meta property="article:tag" content="Modifying Factors">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://zhialexyang.com/articles/resource-vs-reserve/">
+  <meta name="twitter:title" content="What is the Difference Between Mineral Resources and Ore Reserves? JORC Guide | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Textbook JORC guide to Mineral Resources vs. Ore Reserves: Inferred/Indicated/Measured vs. Probable/Proved, Modifying Factors, fictional 10.0 Mt → 6.0 Mt conversion example, misconceptions, and FAQ.">
+  <meta name="twitter:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="./article-rvr.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://zhialexyang.com/articles/resource-vs-reserve/#article",
+          "headline": "What is the Difference Between Mineral Resources and Ore Reserves?",
+          "alternativeHeadline": "矿产资源量与矿石储量有什么区别？JORC 分类、转换因素与算例详解",
+          "description": "A textbook-grounded bilingual guide to Mineral Resources vs. Ore Reserves under the public JORC Code framework: geological confidence tiers (Inferred, Indicated, Measured) vs. Reserve classes (Probable, Proved), Modifying Factors, why Reserves are usually smaller, a fictional 10.0 Mt to 6.0 Mt conversion example, five misconceptions, and FAQs.",
+          "url": "https://zhialexyang.com/articles/resource-vs-reserve/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://zhialexyang.com/articles/resource-vs-reserve/"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://zhialexyang.com/assets/images/og-cover.png",
+            "width": 1200,
+            "height": 630
+          },
+          "inLanguage": ["en-AU", "zh-Hans"],
+          "datePublished": "2026-12-31",
+          "dateModified": "2026-12-31",
+          "articleSection": "Mining Geology & Engineering",
+          "keywords": [
+            "Mineral Resource",
+            "Ore Reserve",
+            "Resource vs Reserve",
+            "JORC Code",
+            "Inferred Mineral Resource",
+            "Indicated Mineral Resource",
+            "Measured Mineral Resource",
+            "Probable Ore Reserve",
+            "Proved Ore Reserve",
+            "Modifying Factors",
+            "Cut-off Grade",
+            "矿产资源量",
+            "矿石储量",
+            "JORC 规范",
+            "转换因素"
+          ],
+          "author": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang",
+            "alternateName": "杨志",
+            "jobTitle": "Senior Geotechnical Engineer",
+            "url": "https://zhialexyang.com/about.html"
+          },
+          "publisher": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang"
+          },
+          "isPartOf": {
+            "@id": "https://zhialexyang.com/#website"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://zhialexyang.com/articles/resource-vs-reserve/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zhialexyang.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Mining Terms Masterclass",
+              "item": "https://zhialexyang.com/mining-terms.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mineral Resources vs. Ore Reserves",
+              "item": "https://zhialexyang.com/articles/resource-vs-reserve/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://zhialexyang.com/articles/resource-vs-reserve/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the main difference between a Mineral Resource and an Ore Reserve?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A Mineral Resource is a geological estimate of mineralised material in the ground with reasonable prospects for eventual economic extraction, grouped by geological confidence (Inferred, Indicated, Measured). An Ore Reserve is the economically mineable part of a Measured and/or Indicated Mineral Resource, demonstrated by at least a Pre-Feasibility or Feasibility Study after applying Modifying Factors including mining dilution and mining losses."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why cannot an Inferred Mineral Resource be converted directly into an Ore Reserve?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Under the JORC Code, an Inferred Mineral Resource has the lowest level of geological confidence — sufficient to imply, but not verify, geological and grade continuity. Because that uncertainty is too high to support mine planning or economic viability evaluations, Inferred material must first be upgraded through further drilling and geological confirmation to Indicated or Measured status before any Ore Reserve conversion can be assessed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are Ore Reserves always a subset of reported Mineral Resources?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Conceptually, Ore Reserves are derived from Measured and Indicated Mineral Resources, but public reporting conventions differ: under the JORC Code, Mineral Resources may be reported either inclusive of Ore Reserves or additional to (exclusive of) Ore Reserves, provided the reporting basis is stated clearly. In addition, Ore Reserves incorporate diluting waste rock added during mining, so Reserve tonnes are not always a pure mathematical subset of in-situ Resource tonnes without accounting for dilution."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do Ore Reserves already account for mining dilution, mining losses, and metallurgical recovery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Under the JORC Code, Ore Reserve tonnes and grade already include allowances for mining losses (such as pillars and unrecovered ore) and mining dilution, representing material as delivered to the processing plant. Metallurgical recovery is used in economic evaluation and cut-off grade determination to demonstrate viability, rather than reducing the reported Ore Reserve tonnage itself."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-title-key="meta.title.articleRvr" data-desc-key="meta.desc.articleRvr">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home" data-i18n-aria="a11y.brandHome">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation" data-i18n-aria="a11y.primaryNav">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link is-active" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
+          <a class="nav-link" href="../../calculators/" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation" data-i18n-aria="a11y.mobileNav">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link is-active" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
+      <a class="mobile-nav-link" href="../../calculators/" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Article Hero Intro -->
+    <section class="page-intro article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria="artRvr.bc.aria">
+          <ol class="breadcrumb-list">
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link" href="../../index.html" data-i18n="artRvr.bc.home">Home</a>
+              <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            </li>
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link" href="../../mining-terms.html" data-i18n="artRvr.bc.series">Mining Terms Masterclass</a>
+              <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            </li>
+            <li class="breadcrumb-item">
+              <span class="breadcrumb-current" aria-current="page" data-i18n="artRvr.bc.current">Mineral Resources vs. Ore Reserves</span>
+            </li>
+          </ol>
+        </nav>
+
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="artRvr.hero.kicker">Technical Guide · Companion to Episode 04</div>
+          <h1 class="page-title" data-i18n="artRvr.hero.title">What is the Difference Between Mineral Resources and Ore Reserves?</h1>
+          <p class="page-lead" data-i18n="artRvr.hero.lead">
+            A textbook-grounded guide to Mineral Resources and Ore Reserves under the public JORC Code framework — unpacking Inferred, Indicated, and Measured Resources vs. Probable and Proved Reserves, how Modifying Factors filter geology into mineable plans, why Reserves are usually smaller, a fictional 10.0 Mt → 6.0 Mt worked illustration, five misconceptions, and FAQs.
+          </p>
+        </div>
+
+        <div class="article-meta-bar">
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artRvr.meta.authorLabel">Author</span>
+            <span class="article-meta-val" data-i18n="artRvr.meta.authorVal">Zhi (Alex) Yang · Senior Geotechnical Engineer</span>
+          </div>
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artRvr.meta.updatedLabel">Published</span>
+            <time class="article-meta-val" datetime="2026-12-31" data-i18n="artRvr.meta.updatedVal">December 2026</time>
+          </div>
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artRvr.meta.readLabel">Reading Time</span>
+            <span class="article-meta-val" data-i18n="artRvr.meta.readVal">~10 min read</span>
+          </div>
+          <a class="article-meta-badge" href="#episode-04" data-i18n="artRvr.meta.companion">EP 04 · Resources vs. Reserves</a>
+        </div>
+
+        <!-- Prominent Educational / Public-Framework Disclaimer -->
+        <div class="article-disclaimer" role="note" aria-label="Educational disclaimer" data-i18n-aria="a11y.disclaimer">
+          <svg class="article-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+          </svg>
+          <p class="article-disclaimer-text" data-i18n="artRvr.disclaimer">
+            Independent educational guide based strictly on the public JORC Code (2012) framework and mining textbooks. All schematics are not to scale and all worked tonnages and grades are fictional teaching numbers — not a Competent Person statement, public report, or investment/engineering advice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Article Layout (Prose + Sticky Sidebar) -->
+    <section class="section article-body-section">
+      <div class="container">
+        <!-- Mobile / Tablet Collapsible TOC -->
+        <details class="mobile-toc">
+          <summary class="mobile-toc-summary">
+            <span data-i18n="artRvr.toc.mobileLabel">Jump to section</span>
+            <span class="mobile-toc-chevron" aria-hidden="true">→</span>
+          </summary>
+          <div class="mobile-toc-body">
+            <ol class="toc-list">
+              <li><a class="toc-link" href="#core-difference"><span class="toc-num">01</span><span data-i18n="artRvr.toc.01">Resource vs. Reserve Defined</span></a></li>
+              <li><a class="toc-link" href="#jorc-framework"><span class="toc-num">02</span><span data-i18n="artRvr.toc.02">JORC Classification &amp; Conversion</span></a></li>
+              <li><a class="toc-link" href="#modifying-factors"><span class="toc-num">03</span><span data-i18n="artRvr.toc.03">Modifying Factors &amp; Why Reserves Shrink</span></a></li>
+              <li><a class="toc-link" href="#worked-example"><span class="toc-num">04</span><span data-i18n="artRvr.toc.04">Fictional Example (10.0 → 6.0 Mt)</span></a></li>
+              <li><a class="toc-link" href="#misconceptions"><span class="toc-num">05</span><span data-i18n="artRvr.toc.05">Common Misconceptions</span></a></li>
+              <li><a class="toc-link" href="#faq"><span class="toc-num">06</span><span data-i18n="artRvr.toc.06">Frequently Asked Questions</span></a></li>
+              <li><a class="toc-link" href="#episode-04"><span class="toc-num">07</span><span data-i18n="artRvr.toc.07">Episode 04 &amp; References</span></a></li>
+            </ol>
+          </div>
+        </details>
+
+        <div class="article-layout">
+          <!-- Left / Main Monograph Prose Column -->
+          <article class="article-main">
+            <!-- Section 01: Core Difference -->
+            <section id="core-difference" class="article-section" aria-labelledby="h-core-difference">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artRvr.s1.kicker">Section 01 · Core Definitions</div>
+                <h2 id="h-core-difference" class="article-h2" data-i18n="artRvr.s1.title">Mineral Resource vs. Ore Reserve: What Is the Core Difference?</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artRvr.s1.p1">
+                In mining reports and technical studies, two terms sound almost interchangeable to newcomers yet carry sharply different technical and commercial meaning: <strong><a href="../../mining-terms.html#term-mineral-resource">Mineral Resource</a></strong> and <strong><a href="../../mining-terms.html#term-ore-reserve">Ore Reserve</a></strong>. Under Australia’s public <strong><a href="../../mining-terms.html#term-jorc-code">JORC Code (2012 Edition)</a></strong> — and aligned CRIRSCO-family international standards such as Canada’s CIM/NI 43-101 and South Africa’s SAMREC — the boundary between them separates <em>what geology indicates is in the ground</em> from <em>what engineering and economic studies show can actually be mined profitably</em>.
+              </p>
+
+              <p class="article-p" data-i18n-html="artRvr.s1.p2">
+                A <strong><a href="../../mining-terms.html#term-mineral-resource">Mineral Resource</a></strong> is a concentration or occurrence of solid material of economic interest in or on the Earth’s crust in such form, grade (or quality), and quantity that there are <em>reasonable prospects for eventual economic extraction</em> (often abbreviated <strong>RPEEE</strong>). It is estimated primarily from geological sampling, drilling, assaying, and 3D <a href="../../mining-terms.html#term-block-model">block model</a> interpretation above a resource <a href="../../mining-terms.html#term-cut-off-grade">cut-off grade</a>. Simply having <a href="../../mining-terms.html#term-mineralisation">mineralisation</a> is not enough, yet a Mineral Resource does <strong>not</strong> prove that a mine can be built or operated economically today.
+              </p>
+
+              <p class="article-p" data-i18n-html="artRvr.s1.p3">
+                An <strong><a href="../../mining-terms.html#term-ore-reserve">Ore Reserve</a></strong> goes a decisive step further: it is the <strong>economically mineable part</strong> of a Measured and/or Indicated Mineral Resource, demonstrated by at least a Pre-Feasibility Study (PFS) or <a href="../../mining-terms.html#term-feasibility-study">Feasibility Study</a>. Converting Resources to Reserves requires applying real-world <strong><a href="../../mining-terms.html#term-modifying-factors">Modifying Factors</a></strong> — mining, processing, economic, marketing, infrastructure, environmental, legal, social, and governmental considerations — and explicitly including diluting materials and allowances for mining losses. Both estimates must be signed off by a qualified <strong><a href="../../mining-terms.html#term-competent-person">Competent Person</a></strong> under JORC governance.
+              </p>
+
+              <!-- Core Comparison Formula/Logic Card -->
+              <div class="formula-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artRvr.s1.cardHeader">Conceptual Conversion Logic — JORC Framework</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artRvr.s1.cardBadge">GEOLOGY → MINEABILITY</span>
+                  </span>
+                </div>
+                <div class="formula-card-body">
+                  <div class="formula-equation-grid">
+                    <div class="formula-tile">
+                      <span class="formula-tile-label" data-i18n="artRvr.s1.tileResLabel">Mineral Resource · Geological Inventory</span>
+                      <div class="formula-math" data-i18n="artRvr.s1.tileResMath">In-Situ Geology + RPEEE</div>
+                    </div>
+                    <div class="formula-tile is-primary">
+                      <span class="formula-tile-label" data-i18n="artRvr.s1.tileRsvLabel">Ore Reserve · Mineable Plan</span>
+                      <div class="formula-math" data-i18n="artRvr.s1.tileRsvMath">(Indicated / Measured) + Modifying Factors</div>
+                    </div>
+                  </div>
+                  <dl class="formula-vars">
+                    <div class="formula-var-row">
+                      <dt>RPEEE</dt>
+                      <dd data-i18n="artRvr.s1.varRpeee">Reasonable Prospects for Eventual Economic Extraction — required threshold for any Mineral Resource</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>PFS / FS</dt>
+                      <dd data-i18n="artRvr.s1.varStudy">Minimum engineering study depth (Pre-Feasibility or Feasibility Study) required to declare an Ore Reserve</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>MF</dt>
+                      <dd data-i18n="artRvr.s1.varMf">Modifying Factors: mining, processing, economic, marketing, infrastructure, environmental, legal, social &amp; governmental</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>CP</dt>
+                      <dd data-i18n="artRvr.s1.varCp">Competent Person: qualified professional belonging to a recognised body taking public responsibility under JORC</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <!-- Table 1: Side-by-side comparison -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artRvr.s1.t1Header">Table 1 · Mineral Resource vs. Ore Reserve at a Glance</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artRvr.s1.t1Badge">JORC CODE (2012)</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artRvr.s1.colDim">Dimension</th>
+                        <th scope="col" data-i18n="artRvr.s1.colRes">Mineral Resource</th>
+                        <th scope="col" data-i18n="artRvr.s1.colRsv">Ore Reserve</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s1.r1Dim">Core question</strong></td>
+                        <td data-i18n="artRvr.s1.r1Res">What mineralised rock is in the ground, and how confident is the geology?</td>
+                        <td data-i18n="artRvr.s1.r1Rsv">What portion can be mined and processed economically under real constraints?</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s1.r2Dim">Categories</strong></td>
+                        <td data-i18n="artRvr.s1.r2Res">Inferred · Indicated · Measured</td>
+                        <td class="val-gold" data-i18n="artRvr.s1.r2Rsv">Probable · Proved</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s1.r3Dim">Economic bar</strong></td>
+                        <td data-i18n="artRvr.s1.r3Res">Reasonable prospects for eventual economic extraction (RPEEE)</td>
+                        <td data-i18n="artRvr.s1.r3Rsv">Demonstrated economically viable at the time of reporting</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s1.r4Dim">Minimum study level</strong></td>
+                        <td data-i18n="artRvr.s1.r4Res">Geological modelling &amp; RPEEE assessment (Scoping or conceptual level)</td>
+                        <td data-i18n="artRvr.s1.r4Rsv">At least a Pre-Feasibility Study (PFS) or Feasibility Study (FS/DFS)</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td><strong data-i18n="artRvr.s1.r5Dim">Dilution &amp; mining loss</strong></td>
+                        <td data-i18n="artRvr.s1.r5Res">In-situ estimate (not yet adjusted for full mine design dilution/losses)</td>
+                        <td data-i18n="artRvr.s1.r5Rsv">Explicitly includes diluting waste rock and mining recovery losses</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artRvr.s1.t1Note">
+                  Summarised from public definitions in the JORC Code (2012 Edition). Equivalent terminology exists in CRIRSCO-aligned codes (e.g., “Mineral Reserve” and “Proven” in CIM/NI 43-101).
+                </p>
+              </div>
+            </section>
+
+            <!-- Section 02: JORC Classification Hierarchy & Conversion Rules -->
+            <section id="jorc-framework" class="article-section" aria-labelledby="h-jorc">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artRvr.s2.kicker">Section 02 · JORC Classification Hierarchy</div>
+                <h2 id="h-jorc" class="article-h2" data-i18n="artRvr.s2.title">Inferred, Indicated &amp; Measured vs. Probable &amp; Proved</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artRvr.s2.p1">
+                Within the JORC framework, classification works along two axes: <strong>geological confidence</strong> moving downward across the three Resource classes, and <strong>Modifying Factor confidence</strong> moving horizontally from Resources to Reserves. Understanding which arrows are allowed — and which path is strictly blocked — is essential for reading any public mining statement.
+              </p>
+
+              <!-- Figure 01: Inline Engineering Schematic SVG (JORC Classification Matrix) -->
+              <figure class="figure-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artRvr.s2.figHeader">Figure 01 · JORC Resource-to-Reserve Classification &amp; Conversion Pathways</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artRvr.s2.figScale">SCHEMATIC — NOT TO SCALE</span>
+                  </span>
+                </div>
+                <div class="figure-stage">
+                  <svg class="figure-svg" viewBox="0 0 760 416" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig1-svg-title">
+                    <title id="fig1-svg-title" data-i18n="artRvr.s2.figSvgTitle">Schematic (not to scale) of the JORC Code relationship between Mineral Resources (Inferred, Indicated, Measured) and Ore Reserves (Probable, Proved) via Modifying Factors</title>
+                    <defs>
+                      <pattern id="grid-rvr-1" width="32" height="32" patternUnits="userSpaceOnUse">
+                        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D222C" stroke-width="1"/>
+                      </pattern>
+                      <marker id="rvr-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                        <path d="M 1 1 L 9 5 L 1 9 Z" fill="#E8A317"/>
+                      </marker>
+                      <marker id="rvr-arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                        <path d="M 1 1 L 9 5 L 1 9 Z" fill="#B4BCC9"/>
+                      </marker>
+                      <marker id="rvr-arr-down" viewBox="0 0 10 10" refX="5" refY="8" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                        <path d="M 1 1 L 5 9 L 9 1 Z" fill="#E8A317"/>
+                      </marker>
+                    </defs>
+
+                    <rect width="760" height="416" fill="#0E1116"/>
+                    <rect width="760" height="416" fill="url(#grid-rvr-1)"/>
+                    <rect x="14" y="14" width="732" height="388" fill="none" stroke="#252B35" stroke-width="1.2"/>
+
+                    <!-- Top Blueprint Label -->
+                    <text x="34" y="40" fill="#949EAD" font-family="Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.7" data-i18n="artRvr.s2.svgTopLabel">JORC FRAMEWORK · GEOLOGICAL CONFIDENCE &amp; MODIFYING FACTOR CONVERSION</text>
+
+                    <!-- Column Headers -->
+                    <text x="182" y="72" text-anchor="middle" fill="#D5DCE6" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6" data-i18n="artRvr.s2.svgColRes">MINERAL RESOURCES</text>
+                    <text x="398" y="72" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" data-i18n="artRvr.s2.svgColPath">CONVERSION RULES</text>
+                    <text x="614" y="72" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6" data-i18n="artRvr.s2.svgColRsv">ORE RESERVES</text>
+
+                    <!-- Left Vertical Confidence Axis -->
+                    <text x="54" y="84" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" font-weight="600" data-i18n="artRvr.s2.svgLow">LOW</text>
+                    <line x1="54" y1="94" x2="54" y2="306" stroke="#E8A317" stroke-width="2" marker-end="url(#rvr-arr-down)"/>
+                    <text x="54" y="326" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="9.5" font-weight="700" data-i18n="artRvr.s2.svgHigh">HIGH</text>
+                    <text x="34" y="204" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="10" font-weight="600" transform="rotate(-90 34 204)" data-i18n="artRvr.s2.svgAxis">Geological Knowledge &amp; Confidence</text>
+
+                    <!-- Row 1: Inferred (Blocked) -->
+                    <rect x="78" y="88" width="208" height="64" rx="4" fill="#14171C" stroke="#475063" stroke-width="1.6" stroke-dasharray="6,4"/>
+                    <text x="182" y="114" text-anchor="middle" fill="#D5DCE6" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="600" data-i18n="artRvr.s2.svgInf">Inferred Resource</text>
+                    <text x="182" y="135" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10" data-i18n="artRvr.s2.svgInfSub">Implied continuity only</text>
+
+                    <!-- Blocked Path -->
+                    <line x1="292" y1="120" x2="366" y2="120" stroke="#D96B52" stroke-width="1.8" stroke-dasharray="5,4"/>
+                    <circle cx="398" cy="120" r="14" fill="#1B1517" stroke="#D96B52" stroke-width="1.6"/>
+                    <text x="398" y="125" text-anchor="middle" fill="#E27D60" font-family="Consolas, monospace" font-size="14" font-weight="700">✕</text>
+                    <line x1="430" y1="120" x2="504" y2="120" stroke="#D96B52" stroke-width="1.8" stroke-dasharray="5,4"/>
+                    <text x="398" y="100" text-anchor="middle" fill="#E27D60" font-family="Consolas, monospace" font-size="9.5" font-weight="600" data-i18n="artRvr.s2.svgNoConv">Cannot convert directly</text>
+
+                    <!-- Right Row 1: Not Eligible Box -->
+                    <rect x="510" y="88" width="208" height="64" rx="4" fill="#121418" stroke="#D96B52" stroke-opacity="0.48" stroke-width="1.4" stroke-dasharray="5,4"/>
+                    <text x="614" y="114" text-anchor="middle" fill="#E27D60" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="600" data-i18n="artRvr.s2.svgNotRsv">No Direct Reserve Class</text>
+                    <text x="614" y="135" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.8" data-i18n="artRvr.s2.svgNotRsvSub">Upgrade via infill drilling first</text>
+
+                    <!-- Row 2: Indicated -> Probable -->
+                    <rect x="78" y="172" width="208" height="64" rx="4" fill="#14171C" stroke="#8590A3" stroke-width="1.8"/>
+                    <text x="182" y="198" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="600" data-i18n="artRvr.s2.svgInd">Indicated Resource</text>
+                    <text x="182" y="219" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10" data-i18n="artRvr.s2.svgIndSub">Supports mine planning &amp; PFS</text>
+
+                    <line x1="292" y1="204" x2="500" y2="204" stroke="#B4BCC9" stroke-width="2" marker-end="url(#rvr-arr-slate)"/>
+                    <rect x="338" y="182" width="120" height="17" rx="3" fill="#0E1116"/>
+                    <text x="398" y="194" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s2.svgIndArrow">Apply Modifying Factors</text>
+
+                    <rect x="510" y="172" width="208" height="64" rx="4" fill="#14171C" stroke="#949EAD" stroke-width="1.8"/>
+                    <text x="614" y="198" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="600" data-i18n="artRvr.s2.svgProb">Probable Ore Reserve</text>
+                    <text x="614" y="219" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10" data-i18n="artRvr.s2.svgProbSub">Lower-confidence Reserve tier</text>
+
+                    <!-- Row 3: Measured -> Proved (and Diagonal -> Probable) -->
+                    <rect x="78" y="256" width="208" height="64" rx="4" fill="#14171C" stroke="#E8A317" stroke-width="2"/>
+                    <text x="182" y="282" text-anchor="middle" fill="#E8A317" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="700" data-i18n="artRvr.s2.svgMeas">Measured Resource</text>
+                    <text x="182" y="303" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="10" data-i18n="artRvr.s2.svgMeasSub">Confirmed geological continuity</text>
+
+                    <!-- Diagonal Downgrade Path: Measured -> Probable -->
+                    <path d="M 292 272 L 500 222" stroke="#949EAD" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#rvr-arr-slate)"/>
+                    <rect x="316" y="236" width="164" height="20" rx="3" fill="#14171C" stroke="#2D3545" stroke-width="1"/>
+                    <text x="398" y="249" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.2" data-i18n="artRvr.s2.svgDiag">If factor confidence is lower</text>
+
+                    <!-- Direct Path: Measured -> Proved -->
+                    <line x1="292" y1="296" x2="500" y2="296" stroke="#E8A317" stroke-width="2.4" marker-end="url(#rvr-arr-gold)"/>
+                    <rect x="328" y="302" width="140" height="16" rx="3" fill="#0E1116"/>
+                    <text x="398" y="314" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="9.5" font-weight="600" data-i18n="artRvr.s2.svgMeasArrow">High confidence in all factors</text>
+
+                    <rect x="510" y="256" width="208" height="64" rx="4" fill="#14171C" stroke="#E8A317" stroke-width="2.2"/>
+                    <text x="614" y="282" text-anchor="middle" fill="#E8A317" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="700" data-i18n="artRvr.s2.svgProv">Proved Ore Reserve</text>
+                    <text x="614" y="303" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s2.svgProvSub">High geology + factor confidence</text>
+
+                    <!-- Bottom Modifying Factors Foundation Bar -->
+                    <rect x="78" y="338" width="640" height="36" rx="4" fill="#161A22" stroke="#E8A317" stroke-opacity="0.55"/>
+                    <text x="398" y="360" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.4" data-i18n="artRvr.s2.svgMfBar">MODIFYING FACTORS: MINING · PROCESSING · ECONOMIC · MARKETING · INFRASTRUCTURE · ENV · LEGAL · SOCIAL</text>
+
+                    <!-- Footer Strip -->
+                    <text x="380" y="394" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.8" letter-spacing="0.6" data-i18n="artRvr.s2.svgFooter">SCHEMATIC — NOT TO SCALE · BASED ON PUBLIC JORC CODE (2012) FRAMEWORK</text>
+                  </svg>
+                </div>
+                <figcaption class="figure-caption" data-i18n="artRvr.s2.figCap">
+                  Figure 1 (schematic, not to scale): Relationship between Mineral Resource categories (Inferred, Indicated, Measured) and Ore Reserve categories (Probable, Proved) under the JORC Code. Inferred material cannot convert directly to an Ore Reserve; Measured Resources convert to Proved Reserves only when Modifying Factor confidence is also high, otherwise downgrading to Probable Reserves.
+                </figcaption>
+              </figure>
+
+              <ul class="article-list">
+                <li data-i18n-html="artRvr.s2.li1">
+                  <strong><a href="../../mining-terms.html#term-inferred-resource">Inferred Mineral Resource</a> (lowest geological confidence):</strong> Estimated from limited geological evidence and sampling — sufficient to imply, but not verify, geological and grade continuity. Under JORC, Inferred Resources <strong>cannot be converted directly</strong> into Ore Reserves.
+                </li>
+                <li data-i18n-html="artRvr.s2.li2">
+                  <strong><a href="../../mining-terms.html#term-indicated-resource">Indicated Mineral Resource</a> (moderate geological confidence):</strong> Known in sufficient detail to assume geological and grade continuity between observation points and support mine planning and economic viability evaluation. After applying Modifying Factors, Indicated material can convert to a <strong><a href="../../mining-terms.html#term-probable-reserve">Probable Ore Reserve</a></strong> (never directly to Proved).
+                </li>
+                <li data-i18n-html="artRvr.s2.li3">
+                  <strong><a href="../../mining-terms.html#term-measured-resource">Measured Mineral Resource</a> (highest geological confidence):</strong> Closely spaced sampling confirms geological and grade continuity for detailed mine planning. Where confidence in all Modifying Factors is also high, Measured material converts to a <strong><a href="../../mining-terms.html#term-proved-reserve">Proved Ore Reserve</a></strong>; where uncertainty remains in any Modifying Factor (such as metallurgy, geotechnical performance, or permitting), it downgrades to a <strong>Probable Ore Reserve</strong>.
+                </li>
+              </ul>
+
+              <div class="insight-box">
+                <h3 class="insight-title" data-i18n="artRvr.s2.insightTitle">Key Rule — The Weakest-Link Principle</h3>
+                <p class="insight-text" data-i18n-html="artRvr.s2.insightBody">
+                  An Ore Reserve category can never carry higher confidence than its underlying geology <em>or</em> its Modifying Factors. Dense grade-control drilling alone can produce a <strong>Measured Resource</strong>, yet if metallurgical recovery, stope stability, or permitting carries material uncertainty, the resulting Reserve is classified as <strong>Probable</strong> rather than <strong>Proved</strong>.
+                </p>
+              </div>
+            </section>
+
+            <!-- Section 03: Modifying Factors & Why Reserves Are Usually Smaller -->
+            <section id="modifying-factors" class="article-section" aria-labelledby="h-modifying">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artRvr.s3.kicker">Section 03 · Modifying Factors</div>
+                <h2 id="h-modifying" class="article-h2" data-i18n="artRvr.s3.title">How Modifying Factors Convert Resources into Reserves — and Why Reserves Are Usually Smaller</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artRvr.s3.p1">
+                In the JORC Code, <strong><a href="../../mining-terms.html#term-modifying-factors">Modifying Factors</a></strong> are the practical engineering, commercial, environmental, legal, and social realities applied when testing whether an Indicated or Measured Resource can become an Ore Reserve. They turn an abstract geological <a href="../../mining-terms.html#term-block-model">block model</a> into a buildable mine plan:
+              </p>
+
+              <!-- Table 2: Modifying Factors Breakdown -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artRvr.s3.t2Header">Table 2 · Core JORC Modifying Factors &amp; Practical Impact on Conversion</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artRvr.s3.t2Badge">SIX DISCIPLINE GROUPS</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artRvr.s3.colFactor">Modifying Factor</th>
+                        <th scope="col" data-i18n="artRvr.s3.colScope">What It Evaluates</th>
+                        <th scope="col" data-i18n="artRvr.s3.colImpact">How It Shapes Ore Reserves</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="row-highlight">
+                        <td><strong data-i18n="artRvr.s3.f1Name">Mining &amp; Geotechnical</strong></td>
+                        <td data-i18n="artRvr.s3.f1Scope">Mining method, pit slope or stope design, pillars, minimum mining width, stripping ratio, ground support</td>
+                        <td data-i18n="artRvr.s3.f1Impact">Sets mining recovery (&lt; 100%) and planned/unplanned dilution entering the mined ore stream</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s3.f2Name">Processing &amp; Metallurgical</strong></td>
+                        <td data-i18n="artRvr.s3.f2Scope">Metallurgical recovery, ore hardness, deleterious elements, free-milling vs. refractory behaviour, tailings</td>
+                        <td data-i18n="artRvr.s3.f2Impact">Determines payable metal recovery and processing cost, shifting economic cut-off grade</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s3.f3Name">Economic &amp; Marketing</strong></td>
+                        <td data-i18n="artRvr.s3.f3Scope">Commodity price assumptions, exchange rates, CAPEX/OPEX, royalties, transport &amp; refining terms</td>
+                        <td data-i18n="artRvr.s3.f3Impact">Defines the economic cut-off grade and excludes sub-economic margins or deep high-cost lenses</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s3.f4Name">Infrastructure</strong></td>
+                        <td data-i18n="artRvr.s3.f4Scope">Power, water supply, haul roads, hoisting/ventilation capacity, processing plant throughput</td>
+                        <td data-i18n="artRvr.s3.f4Impact">Caps production rates and adds capital or haulage costs to remote mineralisation</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s3.f5Name">Environmental</strong></td>
+                        <td data-i18n="artRvr.s3.f5Scope">Waste rock &amp; tailings management, acid rock drainage, dewatering, rehabilitation &amp; closure obligations</td>
+                        <td data-i18n="artRvr.s3.f5Impact">Imposes buffer zones, water-management costs, and closure liabilities into project economics</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s3.f6Name">Legal, Social &amp; Governmental</strong></td>
+                        <td data-i18n="artRvr.s3.f6Scope">Mining tenure &amp; leases, statutory approvals, heritage/community agreements, sovereign &amp; regulatory compliance</td>
+                        <td data-i18n="artRvr.s3.f6Impact">Excludes rock outside granted tenure, protected heritage zones, or areas lacking realistic approval pathways</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artRvr.s3.t2Note">
+                  Grouped from the Modifying Factors list in the public JORC Code (2012 Edition). All factors must be evaluated realistically at PFS or Feasibility Study depth before an Ore Reserve is reported.
+                </p>
+              </div>
+
+              <p class="article-p" data-i18n-html="artRvr.s3.p2">
+                Notice how geotechnical engineering sits directly inside the <strong>Mining Modifying Factor</strong> — linking straight back to the first three episodes of <strong>Mining Terms Masterclass</strong>. In underground open-stope mines, <a href="../what-is-hydraulic-radius/">Hydraulic Radius (HR) &amp; ERF</a> (Episode 01) and <a href="../what-is-stability-number/">Modified Stability Number (N′)</a> (Episode 02) govern feasible stope spans and the pillars left behind (reducing <a href="../../mining-terms.html#term-mining-recovery">mining recovery</a>), while <a href="../what-is-elos/">ELOS &amp; Stope Dilution</a> (Episode 03) govern unplanned host-rock <a href="../../mining-terms.html#term-dilution">dilution</a> that lowers delivered <a href="../../mining-terms.html#term-head-grade">head grade</a>. Similarly, in open pits, overall slope angles govern the <a href="../../mining-terms.html#term-stripping-ratio">stripping ratio</a> and economic pit limit.
+              </p>
+
+              <h3 class="article-h3" data-i18n="artRvr.s3.subWhy">Why Are Ore Reserves Usually Smaller Than Mineral Resources?</h3>
+
+              <p class="article-p" data-i18n-html="artRvr.s3.p3">
+                Across most deposits, reported Ore Reserve tonnes and contained metal are noticeably smaller than total Mineral Resources for four practical reasons:
+              </p>
+
+              <ul class="article-list">
+                <li data-i18n-html="artRvr.s3.w1">
+                  <strong>Inferred Resources are screened out first:</strong> Every tonne in the <a href="../../mining-terms.html#term-inferred-resource">Inferred</a> category is automatically excluded from Reserve conversion until further drilling upgrades it to Indicated or Measured.
+                </li>
+                <li data-i18n-html="artRvr.s3.w2">
+                  <strong>Economic cut-off and full-cost filtering:</strong> A Mineral Resource uses broader RPEEE assumptions, whereas an Ore Reserve must pay for full mine development, haulage, <a href="../../mining-terms.html#term-metallurgical-recovery">metallurgical</a> losses, <a href="../../mining-terms.html#term-tailings">tailings</a> storage, sustaining capital, and closure — pushing marginal, deep, or isolated lenses below the economic <a href="../../mining-terms.html#term-cut-off-grade">cut-off grade</a> (as illustrated on a deposit’s <a href="../../mining-terms.html#term-grade-tonnage-curve">grade-tonnage curve</a>).
+                </li>
+                <li data-i18n-html="artRvr.s3.w3">
+                  <strong>Geometric and mining recovery losses:</strong> Real pit shells and underground stope shapes cannot carve out every irregular block of <a href="../../mining-terms.html#term-ore">ore</a>. Permanent crown/rib pillars, stope access limits, and practical extraction losses keep <a href="../../mining-terms.html#term-mining-recovery">mining recovery</a> below 100%.
+                </li>
+                <li data-i18n-html="artRvr.s3.w4">
+                  <strong>Tenure, environmental, and infrastructure constraints:</strong> Lease boundaries, environmental setbacks, surface infrastructure footprints, or heritage buffers can sterilise parts of a geological resource that cannot legally or socially be mined.
+                </li>
+              </ul>
+
+              <p class="article-p" data-i18n-html="artRvr.s3.p4">
+                <em>Nuance worth noting:</em> Because an Ore Reserve also adds planned and unplanned <a href="../../mining-terms.html#term-waste-rock">waste rock</a> (<a href="../../mining-terms.html#term-dilution">dilution</a>) into the mined parcel, in narrow or bulk-mined zones with high conversion and high dilution, Reserve <em>tonnage</em> can occasionally approach or slightly exceed the corresponding Measured + Indicated portion’s in-situ tonnage at a lower grade. Even then, total Mineral Resources (especially including Inferred) are typically larger than Ore Reserves in both tonnage and contained metal.
+              </p>
+            </section>
+
+            <!-- Section 04: Fictional Worked Example (10.0 Mt -> 6.0 Mt) -->
+            <section id="worked-example" class="article-section" aria-labelledby="h-worked-example">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artRvr.s4.kicker">Section 04 · Fictional Worked Example</div>
+                <h2 id="h-worked-example" class="article-h2" data-i18n="artRvr.s4.title">How 10.0 Mt of Resource Becomes 6.0 Mt of Reserve (Fictional Teaching Numbers)</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artRvr.s4.p1">
+                To make Modifying Factors concrete, consider a <strong>purely fictional teaching deposit</strong> (not based on any real company, mine, or project). Suppose geological modelling estimates a total <strong>Mineral Resource of 10.0 Mt at 2.50 g/t</strong> (containing <strong>25.00 t</strong> of gold): <strong>2.5 Mt @ 3.00 g/t Measured</strong> (7.50 t metal), <strong>5.0 Mt @ 2.70 g/t Indicated</strong> (13.50 t metal), and <strong>2.5 Mt @ 1.60 g/t Inferred</strong> (4.00 t metal). Watch both <em>tonnage</em> and <em>average grade</em> step through four textbook conversion filters:
+              </p>
+
+              <!-- Figure 02: Inline SVG Conversion Funnel & Grade Shift -->
+              <figure class="figure-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artRvr.s4.figHeader">Figure 02 · Fictional Resource-to-Reserve Funnel (10.0 Mt → 6.0 Mt) &amp; Grade Shift</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artRvr.s4.figScale">FICTIONAL · SCHEMATIC — NOT TO SCALE</span>
+                  </span>
+                </div>
+                <div class="figure-stage">
+                  <svg class="figure-svg" viewBox="0 0 760 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig2-svg-title">
+                    <title id="fig2-svg-title" data-i18n="artRvr.s4.figSvgTitle">Schematic (not to scale) illustrating a fictional instructional conversion funnel from 10.0 Mt Mineral Resource at 2.50 g/t down to 6.0 Mt Ore Reserve at 2.70 g/t through Inferred exclusion, economic design filtering, 10% mining loss, and barren mining dilution</title>
+                    <defs>
+                      <pattern id="grid-rvr-2" width="32" height="32" patternUnits="userSpaceOnUse">
+                        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D222C" stroke-width="1"/>
+                      </pattern>
+                      <pattern id="hatch-loss" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+                        <line x1="0" y1="0" x2="0" y2="7" stroke="#D96B52" stroke-width="1.5" stroke-opacity="0.78"/>
+                      </pattern>
+                      <pattern id="hatch-dil" width="7" height="7" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+                        <line x1="0" y1="0" x2="0" y2="7" stroke="#C9A85C" stroke-width="1.5" stroke-opacity="0.82"/>
+                      </pattern>
+                    </defs>
+
+                    <rect width="760" height="420" fill="#0E1116"/>
+                    <rect width="760" height="420" fill="url(#grid-rvr-2)"/>
+                    <rect x="14" y="14" width="732" height="392" fill="none" stroke="#252B35" stroke-width="1.2"/>
+
+                    <!-- Top Blueprint Label -->
+                    <text x="34" y="40" fill="#949EAD" font-family="Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.6" data-i18n="artRvr.s4.svgTopLabel">FICTIONAL TEACHING EXAMPLE · TONNAGE FUNNEL &amp; GRADE SHIFT (10.0 Mt → 6.0 Mt)</text>
+
+                    <!-- Column Subheaders -->
+                    <text x="34" y="62" fill="#949EAD" font-family="Consolas, monospace" font-size="9.8" font-weight="600" data-i18n="artRvr.s4.svgColStage">CONVERSION STAGE</text>
+                    <text x="386" y="62" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.8" font-weight="600" data-i18n="artRvr.s4.svgColBar">RELATIVE TONNAGE (BAR WIDTH: 10.0 Mt SCALE)</text>
+                    <text x="642" y="62" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="9.8" font-weight="700" data-i18n="artRvr.s4.svgColOut">TONNES · GRADE · METAL</text>
+
+                    <!-- Row 01: Total Resource (10.0 Mt = 300 px: Meas 75 + Ind 150 + Inf 75) -->
+                    <g transform="translate(34, 72)">
+                      <rect x="0" y="0" width="692" height="46" rx="4" fill="#14171C" stroke="#252B35"/>
+                      <text x="12" y="20" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" data-i18n="artRvr.s4.svgR1">01 · Total Resource</text>
+                      <text x="12" y="36" fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR1Sub">Meas + Ind + Inf</text>
+
+                      <!-- Segmented 300px Bar -->
+                      <rect x="202" y="10" width="75" height="26" rx="2" fill="#E8A317" fill-opacity="0.78"/>
+                      <rect x="277" y="10" width="150" height="26" fill="#6F7D94"/>
+                      <rect x="427" y="10" width="75" height="26" rx="2" fill="#2A313E" stroke="#6E788A" stroke-dasharray="4,3"/>
+                      <text x="239.5" y="27" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="9.5" font-weight="700">2.5</text>
+                      <text x="352" y="27" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10" font-weight="700">5.0 Mt</text>
+                      <text x="464.5" y="27" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.5">2.5</text>
+
+                      <text x="608" y="21" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">10.0 Mt · 2.50 g/t</text>
+                      <text x="608" y="37" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR1Meta">25.0 t metal (100%)</text>
+                    </g>
+
+                    <!-- Row 02: Exclude Inferred (7.5 Mt = 225 px; -2.5 Mt = 75 px hatched) -->
+                    <g transform="translate(34, 128)">
+                      <rect x="0" y="0" width="692" height="46" rx="4" fill="#14171C" stroke="#252B35"/>
+                      <text x="12" y="20" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" data-i18n="artRvr.s4.svgR2">02 · Drop Inferred</text>
+                      <text x="12" y="36" fill="#E27D60" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR2Sub">−2.5 Mt @ 1.60 g/t</text>
+
+                      <rect x="202" y="10" width="225" height="26" rx="2" fill="#5E6E87"/>
+                      <rect x="427" y="10" width="75" height="26" rx="2" fill="url(#hatch-loss)" stroke="#D96B52" stroke-width="1.2"/>
+                      <text x="314.5" y="27" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artRvr.s4.svgBarMi">7.5 Mt (M + I)</text>
+                      <text x="464.5" y="27" text-anchor="middle" fill="#E27D60" font-family="Consolas, monospace" font-size="9.5" font-weight="700">−2.5</text>
+
+                      <text x="608" y="21" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">7.5 Mt · 2.80 g/t</text>
+                      <text x="608" y="37" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR2Meta">21.0 t · Grade ↑</text>
+                    </g>
+
+                    <!-- Row 03: Design & Cut-off Envelope (6.0 Mt = 180 px; -1.5 Mt = 45 px hatched) -->
+                    <g transform="translate(34, 184)">
+                      <rect x="0" y="0" width="692" height="46" rx="4" fill="#14171C" stroke="#252B35"/>
+                      <text x="12" y="20" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" data-i18n="artRvr.s4.svgR3">03 · Design &amp; COG</text>
+                      <text x="12" y="36" fill="#E27D60" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR3Sub">−1.5 Mt @ 2.00 g/t</text>
+
+                      <rect x="202" y="10" width="180" height="26" rx="2" fill="#7D8CA3"/>
+                      <rect x="382" y="10" width="45" height="26" rx="2" fill="url(#hatch-loss)" stroke="#D96B52" stroke-width="1.2"/>
+                      <text x="292" y="27" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.5" font-weight="700">6.0 Mt</text>
+                      <text x="404.5" y="27" text-anchor="middle" fill="#E27D60" font-family="Consolas, monospace" font-size="9.2" font-weight="700">−1.5</text>
+
+                      <text x="608" y="21" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">6.0 Mt · 3.00 g/t</text>
+                      <text x="608" y="37" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR3Meta">18.0 t · Grade ↑</text>
+                    </g>
+
+                    <!-- Row 04: Mining Recovery 90% (5.4 Mt = 162 px; -0.6 Mt = 18 px hatched) -->
+                    <g transform="translate(34, 240)">
+                      <rect x="0" y="0" width="692" height="46" rx="4" fill="#14171C" stroke="#252B35"/>
+                      <text x="12" y="20" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" data-i18n="artRvr.s4.svgR4">04 · Mining Loss</text>
+                      <text x="12" y="36" fill="#E27D60" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR4Sub">−0.6 Mt (10% pillars)</text>
+
+                      <rect x="202" y="10" width="162" height="26" rx="2" fill="#B68B30"/>
+                      <rect x="364" y="10" width="18" height="26" rx="2" fill="url(#hatch-loss)" stroke="#D96B52" stroke-width="1.2"/>
+                      <text x="283" y="27" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.5" font-weight="700">5.4 Mt (90%)</text>
+                      <text x="410" y="27" fill="#E27D60" font-family="Consolas, monospace" font-size="9.2">−0.6 Mt</text>
+
+                      <text x="608" y="21" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">5.4 Mt · 3.00 g/t</text>
+                      <text x="608" y="37" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR4Meta">16.2 t · Undiluted</text>
+                    </g>
+
+                    <!-- Row 05: Add Barren Dilution (+0.6 Mt -> 6.0 Mt = 180 px) -->
+                    <g transform="translate(34, 296)">
+                      <rect x="0" y="0" width="692" height="50" rx="4" fill="#171A1F" stroke="#E8A317" stroke-width="1.8"/>
+                      <text x="12" y="21" fill="#E8A317" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" data-i18n="artRvr.s4.svgR5">05 · Ore Reserve</text>
+                      <text x="12" y="38" fill="#C9A85C" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR5Sub">+0.6 Mt barren waste</text>
+
+                      <rect x="202" y="12" width="162" height="26" rx="2" fill="#E8A317"/>
+                      <rect x="364" y="12" width="18" height="26" rx="2" fill="url(#hatch-dil)" stroke="#E8A317" stroke-width="1.2"/>
+                      <text x="283" y="29" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artRvr.s4.svgBarOre">5.4 Mt Ore</text>
+                      <text x="412" y="29" fill="#E8A317" font-family="Consolas, monospace" font-size="9.5" font-weight="700">+0.6 Mt</text>
+
+                      <text x="608" y="22" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="12.5" font-weight="700">6.0 Mt · 2.70 g/t</text>
+                      <text x="608" y="39" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.5" data-i18n="artRvr.s4.svgR5Meta">16.2 t · Diluted (60% t)</text>
+                    </g>
+
+                    <!-- Compact Legend -->
+                    <g transform="translate(34, 362)">
+                      <rect x="0" y="0" width="12" height="10" rx="1" fill="#E8A317"/>
+                      <text x="17" y="9" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artRvr.s4.svgLegOre">Ore / Reserve</text>
+                      <rect x="108" y="0" width="12" height="10" rx="1" fill="url(#hatch-loss)" stroke="#D96B52" stroke-width="1"/>
+                      <text x="125" y="9" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artRvr.s4.svgLegLoss">Excluded / Loss</text>
+                      <rect x="234" y="0" width="12" height="10" rx="1" fill="url(#hatch-dil)" stroke="#E8A317" stroke-width="1"/>
+                      <text x="251" y="9" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artRvr.s4.svgLegDil">Dilution (0.00 g/t)</text>
+                      <text x="692" y="9" text-anchor="end" fill="#E8A317" font-family="Consolas, monospace" font-size="9.5" font-weight="600" data-i18n="artRvr.s4.svgGradeArc">Grade: 2.50 → 2.80 → 3.00 → 2.70 g/t</text>
+                    </g>
+
+                    <!-- Footer Strip -->
+                    <text x="380" y="396" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.8" letter-spacing="0.6" data-i18n="artRvr.s4.svgFooter">FICTIONAL TEACHING NUMBERS · SCHEMATIC — NOT TO SCALE · NOT FROM ANY REAL MINE</text>
+                  </svg>
+                </div>
+                <figcaption class="figure-caption" data-i18n="artRvr.s4.figCap">
+                  Figure 2 (fictional teaching example, schematic — not to scale): Step-by-step conversion from 10.0 Mt @ 2.50 g/t Mineral Resource (25.0 t metal) to 6.0 Mt @ 2.70 g/t Ore Reserve (16.2 t metal). Excluding lower-grade Inferred and marginal blocks raises average grade to 3.00 g/t, before adding 0.6 Mt of barren mining dilution lowers the delivered Reserve grade to 2.70 g/t.
+                </figcaption>
+              </figure>
+
+              <!-- Step-by-Step Worked Card -->
+              <div class="worked-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artRvr.s4.workedHeader">Fictional Worked Calculation — 10.0 Mt Resource to 6.0 Mt Reserve</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artRvr.s4.workedBadge">FICTIONAL ILLUSTRATION</span>
+                  </span>
+                </div>
+
+                <div class="worked-steps">
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artRvr.s4.step1Tag">Step 01</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artRvr.s4.step1Title">Exclude Inferred Mineral Resource (JORC rule)</h3>
+                      <p class="worked-step-eq" data-i18n-html="artRvr.s4.step1Eq">10.0 Mt (25.00 t) − 2.5 Mt @ 1.60 g/t (4.00 t) = <span class="eq-result">7.5 Mt @ 2.80 g/t</span> (21.00 t M + I)</p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artRvr.s4.step2Tag">Step 02</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artRvr.s4.step2Title">Apply mine design, economic cut-off &amp; buffer exclusions</h3>
+                      <p class="worked-step-eq" data-i18n-html="artRvr.s4.step2Eq">7.5 Mt (21.00 t) − 1.5 Mt @ 2.00 g/t (3.00 t) = <span class="eq-result">6.0 Mt @ 3.00 g/t</span> (18.00 t designed)</p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artRvr.s4.step3Tag">Step 03</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artRvr.s4.step3Title">Deduct 10% mining recovery losses (pillars &amp; unrecovered ore)</h3>
+                      <p class="worked-step-eq" data-i18n-html="artRvr.s4.step3Eq">6.0 Mt × 90% recovery = <span class="eq-result">5.4 Mt @ 3.00 g/t</span> (16.20 t recovered undiluted ore)</p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artRvr.s4.step4Tag">Step 04</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artRvr.s4.step4Title">Add 0.6 Mt barren mining dilution (0.00 g/t waste rock)</h3>
+                      <p class="worked-step-eq" data-i18n-html="artRvr.s4.step4Eq">5.4 Mt + 0.6 Mt = <span class="eq-result">6.0 Mt @ 2.70 g/t</span> (16.20 t ÷ 6.0 Mt; 11.1% waste÷ore / 10.0% waste÷total)</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="worked-summary-strip">
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artRvr.s4.mRes">Mineral Resource</span>
+                    <span class="worked-metric-val">10.0 Mt · 2.50 g/t</span>
+                  </div>
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artRvr.s4.mMi">Eligible M + I</span>
+                    <span class="worked-metric-val">7.5 Mt · 2.80 g/t</span>
+                  </div>
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artRvr.s4.mUndil">Undiluted Mined</span>
+                    <span class="worked-metric-val">5.4 Mt · 3.00 g/t</span>
+                  </div>
+                  <div class="worked-metric is-gold">
+                    <span class="worked-metric-label" data-i18n="artRvr.s4.mRsv">Ore Reserve</span>
+                    <span class="worked-metric-val">6.0 Mt · 2.70 g/t</span>
+                  </div>
+                </div>
+
+                <p class="worked-note" data-i18n-html="artRvr.s4.workedNote">
+                  <strong>Fictional example note:</strong> In this illustration, Proved + Probable Ore Reserves might split into 2.0 Mt @ 2.90 g/t Proved (5.80 t) and 4.0 Mt @ 2.60 g/t Probable (10.40 t) — totalling 6.0 Mt @ 2.70 g/t (16.20 t metal delivered to the plant). Downstream <a href="../../mining-terms.html#term-metallurgical-recovery">metallurgical recovery</a> (say, 90% → 14.58 t recovered metal) tests economic viability without shrinking the reported Reserve tonnage. Explore how mining dilution changes head grade in the <a href="../../calculators/elos-dilution/">ELOS &amp; Dilution Calculator</a>.
+                </p>
+              </div>
+
+              <!-- Table 3: Full Conversion Ledger -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artRvr.s4.t3Header">Table 3 · Fictional Conversion Ledger (10.0 Mt Resource → 6.0 Mt Reserve)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artRvr.s4.t3Badge">60% TONNES · 64.8% METAL</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artRvr.s4.colStage">Stage</th>
+                        <th scope="col" data-i18n="artRvr.s4.colTon">Tonnes (Mt)</th>
+                        <th scope="col" data-i18n="artRvr.s4.colGrade">Grade (g/t)</th>
+                        <th scope="col" data-i18n="artRvr.s4.colMetal">Contained Metal (t)</th>
+                        <th scope="col" data-i18n="artRvr.s4.colDriver">Primary Effect</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s4.g1Name">01 · Total Mineral Resource</strong></td>
+                        <td class="num-col">10.0 Mt</td>
+                        <td class="num-col">2.50 g/t</td>
+                        <td class="num-col">25.00 t</td>
+                        <td data-i18n="artRvr.s4.g1Note">Measured 2.5 + Indicated 5.0 + Inferred 2.5 Mt</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s4.g2Name">02 · Eligible M + I Resource</strong></td>
+                        <td class="num-col">7.5 Mt</td>
+                        <td class="num-col">2.80 g/t</td>
+                        <td class="num-col">21.00 t</td>
+                        <td data-i18n="artRvr.s4.g2Note">Inferred (2.5 Mt @ 1.60 g/t) excluded</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s4.g3Name">03 · Designed Mineable Envelope</strong></td>
+                        <td class="num-col">6.0 Mt</td>
+                        <td class="num-col">3.00 g/t</td>
+                        <td class="num-col">18.00 t</td>
+                        <td data-i18n="artRvr.s4.g3Note">Marginal / inaccessible / buffer blocks excluded</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artRvr.s4.g4Name">04 · Recovered Undiluted Ore</strong></td>
+                        <td class="num-col">5.4 Mt</td>
+                        <td class="num-col">3.00 g/t</td>
+                        <td class="num-col">16.20 t</td>
+                        <td data-i18n="artRvr.s4.g4Note">90% mining recovery (10% left in pillars/losses)</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td><strong data-i18n="artRvr.s4.g5Name">05 · Reported Ore Reserve</strong></td>
+                        <td class="num-col val-gold">6.0 Mt</td>
+                        <td class="num-col val-gold">2.70 g/t</td>
+                        <td class="num-col"><strong>16.20 t</strong></td>
+                        <td data-i18n="artRvr.s4.g5Note">+0.6 Mt barren waste dilution (0.00 g/t) added</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artRvr.s4.t3Note">
+                  Purely fictional educational numbers invented for clarity. Real conversion ratios vary widely by deposit geometry, commodity, mining method, cut-off grade, and economic conditions.
+                </p>
+              </div>
+            </section>
+
+            <!-- Section 05: Common Misconceptions -->
+            <section id="misconceptions" class="article-section" aria-labelledby="h-misconceptions">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artRvr.s5.kicker">Section 05 · Pitfalls to Avoid</div>
+                <h2 id="h-misconceptions" class="article-h2" data-i18n="artRvr.s5.title">Five Common Misconceptions About Resources &amp; Reserves</h2>
+              </div>
+
+              <div class="misconception-stack">
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">01</span>
+                    <h3 class="misconception-title" data-i18n="artRvr.s5.m1Title">Treating a Mineral Resource as “ore ready to mine”</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artRvr.s5.m1Body">
+                    A <a href="../../mining-terms.html#term-mineral-resource">Mineral Resource</a> only indicates mineralised rock with reasonable prospects for eventual economic extraction (RPEEE). It has not passed full mine design, cost modelling, permitting, and <a href="../../mining-terms.html#term-modifying-factors">Modifying Factor</a> scrutiny. Treating Resource tonnes as guaranteed mineable inventory overstates what can economically be extracted.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">02</span>
+                    <h3 class="misconception-title" data-i18n="artRvr.s5.m2Title">Assuming Inferred Resources can be converted directly into Ore Reserves</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artRvr.s5.m2Body">
+                    Under the <a href="../../mining-terms.html#term-jorc-code">JORC Code</a>, geological confidence in an <a href="../../mining-terms.html#term-inferred-resource">Inferred Mineral Resource</a> is too low to apply Modifying Factors for Reserve reporting. Inferred material cannot become a Probable or Proved Reserve until further drilling, sampling, and geological confirmation upgrade it to <a href="../../mining-terms.html#term-indicated-resource">Indicated</a> or <a href="../../mining-terms.html#term-measured-resource">Measured</a> status.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">03</span>
+                    <h3 class="misconception-title" data-i18n="artRvr.s5.m3Title">Misreading whether Resources are reported inclusive or exclusive of Reserves — or treating Reserves as a strict mathematical subset</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artRvr.s5.m3Body">
+                    A frequent source of debate and arithmetic error is how Resource and Reserve tables relate. Under JORC (Clause 24), public reports may state Mineral Resources either <strong>inclusive of</strong> Ore Reserves or <strong>additional to (exclusive of)</strong> Ore Reserves — provided the basis is declared explicitly. Adding Resources and Reserves together when Resources are reported <em>inclusive</em> double-counts the deposit. Just as importantly, describing Reserves as a simple mathematical subset of in-situ Resources can be imprecise: Reserves are derived from Measured and Indicated Resources, yet also incorporate planned and unplanned <a href="../../mining-terms.html#term-dilution">dilution</a> waste not originally counted inside the in-situ Resource. Always read the reporting basis footnote first.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">04</span>
+                    <h3 class="misconception-title" data-i18n="artRvr.s5.m4Title">Assuming Reserve grade is always lower (or always higher) than Resource grade</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artRvr.s5.m4Body">
+                    Two opposing forces act during conversion, as our fictional 10.0 Mt → 6.0 Mt example demonstrated: excluding lower-grade Inferred and marginal blocks raises average grade (<code>2.50 → 3.00 g/t</code>), while adding barren mining <a href="../../mining-terms.html#term-dilution">dilution</a> lowers it (<code>3.00 → 2.70 g/t</code>). Depending on deposit geometry, <a href="../../mining-terms.html#term-cut-off-grade">cut-off grade</a>, and mining selectivity, a deposit’s Ore Reserve grade can end up either higher or lower than its Mineral Resource grade.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">05</span>
+                    <h3 class="misconception-title" data-i18n="artRvr.s5.m5Title">Treating Resources and Reserves as fixed geological constants once published</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artRvr.s5.m5Body">
+                    Neither figure is permanent. Even though the rock underground has not changed, changes in commodity price, operating cost, <a href="../../mining-terms.html#term-metallurgical-recovery">metallurgical recovery</a>, geotechnical stability, permitting, or ongoing <a href="../../mining-terms.html#term-mine-reconciliation">mine reconciliation</a> can move material into or out of Ore Reserves and Mineral Resources from one reporting period to the next.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 06: FAQ (4 Items) -->
+            <section id="faq" class="article-section" aria-labelledby="h-faq">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artRvr.s6.kicker">Section 06 · Quick Answers</div>
+                <h2 id="h-faq" class="article-h2" data-i18n="artRvr.s6.title">Frequently Asked Questions</h2>
+              </div>
+
+              <div class="faq-list">
+                <details class="faq-item" open>
+                  <summary class="faq-question">
+                    <span data-i18n="artRvr.s6.q1">What is the main difference between a Mineral Resource and an Ore Reserve?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artRvr.s6.a1">
+                    A <a href="../../mining-terms.html#term-mineral-resource">Mineral Resource</a> is a geological estimate of mineralised material in the ground with reasonable prospects for eventual economic extraction, grouped by geological confidence (Inferred, Indicated, Measured). An <a href="../../mining-terms.html#term-ore-reserve">Ore Reserve</a> is the economically mineable part of a Measured and/or Indicated Mineral Resource, demonstrated by at least a Pre-Feasibility or <a href="../../mining-terms.html#term-feasibility-study">Feasibility Study</a> after applying <a href="../../mining-terms.html#term-modifying-factors">Modifying Factors</a> including mining dilution and mining losses.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artRvr.s6.q2">Why cannot an Inferred Mineral Resource be converted directly into an Ore Reserve?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artRvr.s6.a2">
+                    Under the <a href="../../mining-terms.html#term-jorc-code">JORC Code</a>, an <a href="../../mining-terms.html#term-inferred-resource">Inferred Mineral Resource</a> has the lowest level of geological confidence — sufficient to imply, but not verify, geological and grade continuity. Because that uncertainty is too high to support mine planning or economic viability evaluations, Inferred material must first be upgraded through further drilling and geological confirmation to <a href="../../mining-terms.html#term-indicated-resource">Indicated</a> or <a href="../../mining-terms.html#term-measured-resource">Measured</a> status before any Ore Reserve conversion can be assessed.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artRvr.s6.q3">Are Ore Reserves always a subset of reported Mineral Resources?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artRvr.s6.a3">
+                    Conceptually, Ore Reserves are derived from Measured and Indicated Mineral Resources, but public reporting conventions differ: under the JORC Code, Mineral Resources may be reported either <strong>inclusive of</strong> Ore Reserves or <strong>additional to (exclusive of)</strong> Ore Reserves, provided the reporting basis is stated clearly. In addition, Ore Reserves incorporate diluting <a href="../../mining-terms.html#term-waste-rock">waste rock</a> added during mining, so Reserve tonnes are not always a pure mathematical subset of in-situ Resource tonnes without accounting for <a href="../../mining-terms.html#term-dilution">dilution</a>.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artRvr.s6.q4">Do Ore Reserves already account for mining dilution, mining losses, and metallurgical recovery?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artRvr.s6.a4">
+                    Under the JORC Code, Ore Reserve tonnes and grade already include allowances for <a href="../../mining-terms.html#term-mining-recovery">mining losses</a> (such as pillars and unrecovered ore) and mining <a href="../../mining-terms.html#term-dilution">dilution</a>, representing material as delivered to the processing plant. <a href="../../mining-terms.html#term-metallurgical-recovery">Metallurgical recovery</a> is used in economic evaluation and <a href="../../mining-terms.html#term-cut-off-grade">cut-off grade</a> determination to demonstrate viability, rather than reducing the reported Ore Reserve tonnage itself.
+                  </p>
+                </details>
+              </div>
+            </section>
+          </article>
+
+          <!-- Right Sticky Sidebar (Desktop) -->
+          <aside class="article-sidebar" aria-label="Article navigation and tools" data-i18n-aria="artRvr.aside.navAria">
+            <!-- TOC Card -->
+            <div class="sidebar-card sidebar-toc-card">
+              <div class="spec-card-header">
+                <span data-i18n="artRvr.toc.header">On This Page</span>
+              </div>
+              <div class="sidebar-card-body">
+                <ol class="toc-list">
+                  <li><a class="toc-link" href="#core-difference"><span class="toc-num">01</span><span data-i18n="artRvr.toc.01">Resource vs. Reserve Defined</span></a></li>
+                  <li><a class="toc-link" href="#jorc-framework"><span class="toc-num">02</span><span data-i18n="artRvr.toc.02">JORC Classification &amp; Conversion</span></a></li>
+                  <li><a class="toc-link" href="#modifying-factors"><span class="toc-num">03</span><span data-i18n="artRvr.toc.03">Modifying Factors &amp; Why Reserves Shrink</span></a></li>
+                  <li><a class="toc-link" href="#worked-example"><span class="toc-num">04</span><span data-i18n="artRvr.toc.04">Fictional Example (10.0 → 6.0 Mt)</span></a></li>
+                  <li><a class="toc-link" href="#misconceptions"><span class="toc-num">05</span><span data-i18n="artRvr.toc.05">Common Misconceptions</span></a></li>
+                  <li><a class="toc-link" href="#faq"><span class="toc-num">06</span><span data-i18n="artRvr.toc.06">Frequently Asked Questions</span></a></li>
+                  <li><a class="toc-link" href="#episode-04"><span class="toc-num">07</span><span data-i18n="artRvr.toc.07">Episode 04 &amp; References</span></a></li>
+                </ol>
+              </div>
+            </div>
+
+            <!-- Quick Reference Card -->
+            <div class="sidebar-card">
+              <div class="spec-card-header">
+                <span data-i18n="artRvr.side.refHeader">Quick Reference</span>
+                <span class="spec-status">
+                  <span class="spec-dot" aria-hidden="true"></span>
+                  <span data-i18n="artRvr.side.refStatus">EP 04</span>
+                </span>
+              </div>
+              <div class="sidebar-card-body">
+                <div class="quick-formula-line" data-i18n="artRvr.side.refLine">Resource + Factors → Reserve</div>
+                <p class="quick-formula-note" data-i18n="artRvr.side.refNote">
+                  JORC paths: Inferred ✕ · Indicated → Probable · Measured → Proved (or Probable). Fictional illustration: 10.0 Mt @ 2.50 g/t → 6.0 Mt @ 2.70 g/t.
+                </p>
+                <a class="btn btn-primary btn-sm" href="../../calculators/" data-i18n="artRvr.side.calcCta">Explore All 5 Geotechnical Calculators →</a>
+              </div>
+            </div>
+
+            <!-- Quick Glossary Chips Card -->
+            <div class="sidebar-card">
+              <div class="spec-card-header">
+                <span data-i18n="artRvr.side.glossaryHeader">Related Glossary Terms</span>
+              </div>
+              <div class="sidebar-card-body">
+                <div class="sidebar-glossary-list">
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-mineral-resource">Resource</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-ore-reserve">Reserve</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-jorc-code">JORC</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-modifying-factors">Modifying Factors</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-cut-off-grade">COG</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-competent-person">CP</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-dilution">Dilution</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-mining-recovery">Recovery</a>
+                </div>
+                <a class="sidebar-more-link" href="../../mining-terms.html#glossary" data-i18n="artRvr.side.glossaryAll">Browse all 500 glossary terms →</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07: Companion Episode 04, Related Guides, Related Glossary & References -->
+    <section id="episode-04" class="section article-companion-section" aria-labelledby="h-companion">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="artRvr.s7.kicker">Section 07 · Companion Video &amp; Glossary</div>
+            <h2 id="h-companion" class="section-title" data-i18n="artRvr.s7.title">Episode 04 Video, Related Guides, Glossary &amp; References</h2>
+          </div>
+          <a class="section-link" href="../../mining-terms.html#episode-expansion" data-i18n="artRvr.ep.seriesBtn">Explore Mining Terms Masterclass →</a>
+        </div>
+
+        <!-- Episode 04 Feature Card (hydrates embed & links directly from SITE_CONFIG) -->
+        <article class="featured-episode" aria-labelledby="ep04-companion-title">
+          <div class="episode-media" data-embed-key="ep04" data-embed-title="Episode 04: Mineral Resources vs. Ore Reserves">
+            <img src="../../assets/images/ep04-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="artRvr.ep.imgAlt" alt="Episode 04 schematic (not to scale) illustrating JORC Mineral Resources (Inferred, Indicated, Measured) converting via Modifying Factors into Probable and Proved Ore Reserves, plus a fictional 10.0 Mt to 6.0 Mt conversion funnel">
+          </div>
+
+          <div class="episode-body">
+            <div class="episode-meta">
+              <span class="episode-badge" data-i18n="artRvr.ep.badge">EP 04</span>
+              <span class="episode-date-pill" data-ep04-status>Coming in 2027</span>
+              <span data-i18n="artRvr.ep.meta">~6 min · English · JORC &amp; Mine Planning</span>
+            </div>
+            <h3 id="ep04-companion-title" class="episode-title" data-i18n="artRvr.ep.title">Mineral Resources vs. Ore Reserves — JORC Classification &amp; Modifying Factors</h3>
+            <p class="episode-summary" data-i18n-html="artRvr.ep.summary">
+              Companion episode in the <strong>Mining Terms Masterclass</strong> series — visually walking through the JORC Resource-to-Reserve classification pathways (Inferred, Indicated, Measured → Probable, Proved), Modifying Factors, and why Reserves are usually smaller than Resources.
+            </p>
+            <div class="episode-links">
+              <a class="btn btn-primary btn-sm is-coming-soon" data-link-key="ep04Youtube" data-label-active="btn.youtube" data-label-soon="artRvr.ep.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Coming in 2027</a>
+              <a class="btn btn-secondary btn-sm is-coming-soon" data-link-key="ep04Linkedin" data-label-active="btn.linkedin" data-label-soon="artRvr.ep.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming in 2027</a>
+              <a class="btn btn-secondary btn-sm" href="../../mining-terms.html#episode-expansion" data-i18n="artRvr.ep.seriesBtn">Explore Mining Terms Masterclass →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Related Technical Guides (Episodes 01–03 & Calculators) -->
+        <div class="article-refs-card article-gloss-card">
+          <div class="section-header article-gloss-header">
+            <div>
+              <h3 class="article-refs-title article-gloss-title" data-i18n="artRvr.guides.title">Previous Guides in Mining Terms Masterclass</h3>
+              <p class="article-p article-gloss-lead" data-i18n="artRvr.guides.lead">See how underground geotechnical and dilution parameters feed into Mining Modifying Factors:</p>
+            </div>
+            <a class="section-link" href="../../calculators/" data-i18n="artRvr.guides.calcAll">All 5 Interactive Calculators →</a>
+          </div>
+
+          <div class="related-glossary-grid">
+            <a class="related-term-link" href="../what-is-hydraulic-radius/">
+              <div>
+                <span class="related-term-name" data-i18n="artRvr.guides.ep01En">EP 01 · What is Hydraulic Radius (HR) &amp; ERF?</span>
+                <span class="related-term-zh" data-i18n="artRvr.guides.ep01Sub">Stope wall geometry, spans &amp; pillar sizing</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../what-is-stability-number/">
+              <div>
+                <span class="related-term-name" data-i18n="artRvr.guides.ep02En">EP 02 · What is Stability Number (N′)?</span>
+                <span class="related-term-zh" data-i18n="artRvr.guides.ep02Sub">Rock mass competency Q′, stress, joint &amp; gravity factors</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../what-is-elos/">
+              <div>
+                <span class="related-term-name" data-i18n="artRvr.guides.ep03En">EP 03 · What is ELOS &amp; Stope Dilution?</span>
+                <span class="related-term-zh" data-i18n="artRvr.guides.ep03Sub">Wall overbreak, dilution denominators &amp; head grade impact</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../calculators/elos-dilution/">
+              <div>
+                <span class="related-term-name" data-i18n="artRvr.guides.calcEn">Tool · ELOS &amp; Dilution Calculator</span>
+                <span class="related-term-zh" data-i18n="artRvr.guides.calcSub">Interactive head grade &amp; dilution sensitivity check</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Related Glossary Entries (All IDs verified in assets/js/glossary-data.js) -->
+        <div class="article-refs-card article-gloss-card">
+          <div class="section-header article-gloss-header">
+            <div>
+              <h3 class="article-refs-title article-gloss-title" data-i18n="artRvr.gloss.title">Related Glossary Entries</h3>
+              <p class="article-p article-gloss-lead" data-i18n="artRvr.gloss.lead">Jump straight to concise bilingual definitions in the 500-term glossary:</p>
+            </div>
+            <a class="section-link" href="../../mining-terms.html#glossary" data-i18n="artRvr.gloss.allBtn">Explore Full 500-Term Glossary →</a>
+          </div>
+
+          <div class="related-glossary-grid">
+            <a class="related-term-link" href="../../mining-terms.html#term-mineral-resource">
+              <div>
+                <span class="related-term-name">Mineral Resource</span>
+                <span class="related-term-zh">矿产资源量</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-ore-reserve">
+              <div>
+                <span class="related-term-name">Ore Reserve</span>
+                <span class="related-term-zh">矿石储量</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-jorc-code">
+              <div>
+                <span class="related-term-name">JORC Code <span class="term-abbr">JORC</span></span>
+                <span class="related-term-zh">JORC 规范</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-modifying-factors">
+              <div>
+                <span class="related-term-name">Modifying Factors</span>
+                <span class="related-term-zh">转换因素</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-inferred-resource">
+              <div>
+                <span class="related-term-name">Inferred Mineral Resource</span>
+                <span class="related-term-zh">推断资源量</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-indicated-resource">
+              <div>
+                <span class="related-term-name">Indicated Mineral Resource</span>
+                <span class="related-term-zh">控制资源量</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-measured-resource">
+              <div>
+                <span class="related-term-name">Measured Mineral Resource</span>
+                <span class="related-term-zh">探明资源量</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-probable-reserve">
+              <div>
+                <span class="related-term-name">Probable Ore Reserve</span>
+                <span class="related-term-zh">可信储量</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-proved-reserve">
+              <div>
+                <span class="related-term-name">Proved Ore Reserve</span>
+                <span class="related-term-zh">证实储量</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-cut-off-grade">
+              <div>
+                <span class="related-term-name">Cut-off Grade <span class="term-abbr">COG</span></span>
+                <span class="related-term-zh">截止品位</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-competent-person">
+              <div>
+                <span class="related-term-name">Competent Person</span>
+                <span class="related-term-zh">合资格人</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-feasibility-study">
+              <div>
+                <span class="related-term-name">Feasibility Study</span>
+                <span class="related-term-zh">可行性研究</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Public Textbook & Framework References -->
+        <div class="article-refs-card">
+          <div class="section-kicker" data-i18n="artRvr.refs.kicker">Public Reporting Codes &amp; Textbook References</div>
+          <h3 class="article-refs-title" data-i18n="artRvr.refs.title">Further Reading</h3>
+          <ol class="article-refs-list">
+            <li>
+              Joint Ore Reserves Committee (JORC). (2012).
+              <em>Australasian Code for Reporting of Exploration Results, Mineral Resources and Ore Reserves (The JORC Code), 2012 Edition</em>.
+              AusIMM, AIG &amp; Minerals Council of Australia (MCA), Melbourne.
+            </li>
+            <li>
+              Committee for Mineral Reserves International Reporting Standards (CRIRSCO). (2019).
+              <em>International Reporting Template for the Public Reporting of Exploration Targets, Exploration Results, Mineral Resources and Mineral Reserves</em>.
+            </li>
+            <li>
+              Rossi, M. E., &amp; Deutsch, C. V. (2014).
+              <em>Mineral Resource Estimation</em>.
+              Springer, Dordrecht.
+            </li>
+            <li>
+              Sinclair, A. J., &amp; Blackwell, G. H. (2002).
+              <em>Applied Mineral Inventory Estimation</em>.
+              Cambridge University Press, Cambridge.
+            </li>
+            <li>
+              Hartman, H. L., &amp; Mutmansky, J. M. (2002).
+              <em>Introductory Mining Engineering</em> (2nd ed.).
+              John Wiley &amp; Sons, Hoboken, NJ.
+            </li>
+          </ol>
+
+          <p class="article-footer-disclaimer" data-i18n="artRvr.refs.disclaimer">
+            Disclaimer: This guide is an independent educational resource summarising public concepts from the JORC Code (2012) framework and mining engineering textbooks. All schematics are not to scale and all worked figures are fictional teaching examples. It contains no company, mine, or proprietary data and does not constitute a JORC Public Report, Competent Person statement, engineering design, or investment advice.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Launching 7 Jan 2027</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Launching 7 Jan 2027</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
