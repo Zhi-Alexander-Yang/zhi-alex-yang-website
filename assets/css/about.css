@@ -325,7 +325,7 @@ html[lang="zh-Hans"] .about-portrait-name .name-en {
 }
 
 /* --------------------------------------------------------------------------
-   4. Glossary Entry Banner + 4 Interactive Calculators Grid
+   4. Glossary Entry Banner + 6 Interactive Calculators Grid
    -------------------------------------------------------------------------- */
 .glossary-feature-card {
   display: grid;
@@ -407,17 +407,26 @@ html[lang="zh-Hans"] .glossary-feature-title {
   color: var(--text-muted);
 }
 
-/* 4-Calculator 2x2 Grid (aligned with calculators/index.html) */
+/* 6-Calculator Grid (3+3 desktop, 2+2+2 tablet, 1-col mobile — aligned with calculators/index.html) */
 .about-calc-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 20px;
+}
+
+@media (max-width: 979px) {
+  .about-calc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .about-calc-card {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  height: 100%;
+  min-width: 0;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
@@ -486,6 +495,7 @@ html[lang="zh-Hans"] .about-calc-title {
 .about-calc-formula {
   display: inline-block;
   align-self: flex-start;
+  max-width: 100%;
   margin-bottom: 12px;
   padding: 3px 9px;
   font-family: var(--font-mono);

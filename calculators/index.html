@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Geotechnical Calculators | Zhi (Alex) Yang</title>
-  <meta name="description" content="Interactive educational geotechnical and mining calculators paired with the Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS &amp; Dilution (Ep03), Q / Q′ &amp; RMR (Ep05), and Backfill (Ep08).">
+  <meta name="description" content="Six interactive educational geotechnical and mining calculators paired with the Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS &amp; Dilution (Ep03), Q / Q′ &amp; RMR (Ep05), Cable Bolt (Ep06), and Backfill (Ep08).">
   <link rel="canonical" href="https://zhialexyang.com/calculators/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zhialexyang.com/calculators/">
   <meta property="og:title" content="Geotechnical Calculators | Zhi (Alex) Yang">
-  <meta property="og:description" content="Interactive educational calculators for stope geometry (HR/ERF), Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR rock mass classification, and underground backfill (CRF / Paste Fill).">
+  <meta property="og:description" content="Six interactive educational calculators for stope geometry (HR/ERF), Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR rock mass classification, cable bolting, and underground backfill (CRF / Paste Fill).">
   <meta property="og:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Geotechnical Calculators | Zhi (Alex) Yang">
-  <meta name="twitter:description" content="Interactive educational calculators for HR/ERF, Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR, and Backfill (CRF / Paste Fill).">
+  <meta name="twitter:description" content="Six interactive educational calculators for HR/ERF, Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR, Cable Bolt, and Backfill (CRF / Paste Fill).">
   <meta name="twitter:image" content="https://zhi-alexander-yang.github.io/zhi-alex-yang-website/assets/images/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="stylesheet" href="../assets/css/styles.css">
@@ -208,41 +208,21 @@
       outline-offset: 3px;
     }
 
-    /* Tablet (769px–979px): balanced 2-column grid with centered last card */
+    /* Tablet (769px–979px): 2+2+2 equal-width, equal-height grid */
     @media (min-width: 769px) and (max-width: 979px) {
       .calc-hub-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-rows: 1fr;
         gap: 20px;
       }
-
-      .calc-hub-card {
-        grid-column: span 2;
-      }
-
-      .calc-hub-card:nth-child(odd):last-child {
-        grid-column: 2 / span 2;
-      }
     }
 
-    /* Desktop (>= 980px): balanced 3+2 centered grid with equal-width, equal-height cards */
+    /* Desktop (>= 980px): 3+3 equal-width, equal-height grid */
     @media (min-width: 980px) {
       .calc-hub-grid {
-        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         grid-auto-rows: 1fr;
         gap: 24px;
-      }
-
-      .calc-hub-card {
-        grid-column: span 2;
-      }
-
-      .calc-hub-card:nth-child(3n + 1):nth-last-child(2) {
-        grid-column: 2 / span 2;
-      }
-
-      .calc-hub-card:nth-child(3n + 1):last-child {
-        grid-column: 3 / span 2;
       }
     }
 
@@ -328,7 +308,7 @@
           <div class="section-kicker" data-i18n="calcHub.intro.kicker">Interactive Tools · Mining Terms Masterclass</div>
           <h1 class="page-title" data-i18n="calcHub.intro.title">Geotechnical Calculators</h1>
           <p class="page-lead" data-i18n="calcHub.intro.lead">
-            Hands-on educational calculators paired with the Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, and underground backfill interactively.
+            Six hands-on educational calculators paired with the Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, cable bolting, and underground backfill interactively.
           </p>
         </div>
 
@@ -350,7 +330,7 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker" data-i18n="calcHub.list.kicker">5 Companion Tools</div>
+            <div class="section-kicker" data-i18n="calcHub.list.kicker">6 Companion Tools</div>
             <h2 id="calculators-grid-heading" class="section-title" data-i18n="calcHub.list.title">Interactive Calculators</h2>
           </div>
           <a class="section-link" href="../mining-terms.html" data-i18n="calcHub.list.seriesLink">View Mining Terms Masterclass →</a>
@@ -441,17 +421,38 @@
             </div>
           </a>
 
+          <!-- Ep06: Cable Bolt Length & Geometry Calculator -->
+          <a id="calc-card-cable-bolt" class="calc-hub-card" href="cable-bolt/">
+            <div>
+              <div class="calc-hub-card-head">
+                <span class="calc-hub-ep-badge" data-i18n="calcHub.c5.ep">Ep06</span>
+                <span class="calc-hub-domain" data-i18n="calcHub.c5.domain">Cable Bolting</span>
+              </div>
+              <div class="calc-hub-card-body">
+                <h3 class="calc-hub-title" data-i18n="calcHub.c5.title">Cable Bolt Length &amp; Geometry Calculator</h3>
+                <span class="calc-hub-formula">L = (d + a) / cos θ + t</span>
+                <p class="calc-hub-desc" data-i18n="calcHub.c5.desc">
+                  Cable length geometry, support bands and span splitting, grout volume, and pattern-density arithmetic.
+                </p>
+              </div>
+            </div>
+            <div class="calc-hub-card-foot">
+              <span data-i18n="calcHub.cta">Open Calculator</span>
+              <span class="calc-hub-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
           <!-- Ep08: Backfill (CRF / Paste Fill) Calculator -->
           <a id="calc-card-backfill" class="calc-hub-card" href="backfill/">
             <div>
               <div class="calc-hub-card-head">
-                <span class="calc-hub-ep-badge" data-i18n="calcHub.c5.ep">Ep08</span>
-                <span class="calc-hub-domain" data-i18n="calcHub.c5.domain">Backfill</span>
+                <span class="calc-hub-ep-badge" data-i18n="calcHub.c6.ep">Ep08</span>
+                <span class="calc-hub-domain" data-i18n="calcHub.c6.domain">Backfill</span>
               </div>
               <div class="calc-hub-card-body">
-                <h3 class="calc-hub-title" data-i18n="calcHub.c5.title">Backfill (CRF / Paste Fill) Calculator</h3>
+                <h3 class="calc-hub-title" data-i18n="calcHub.c6.title">Backfill (CRF / Paste Fill) Calculator</h3>
                 <span class="calc-hub-formula"><span class="calc-hub-formula-eq">UCS<sub>req</sub> = γH / (1 + H/L)</span> <span class="calc-hub-formula-ref">(Mitchell et al. 1982)</span></span>
-                <p class="calc-hub-desc" data-i18n="calcHub.c5.desc">
+                <p class="calc-hub-desc" data-i18n="calcHub.c6.desc">
                   Stope sequence, fill tonnage and binder, Mitchell exposed-face strength, and fresh-fill liquid pressure.
                 </p>
               </div>
@@ -497,11 +498,11 @@
             <div>
               <div class="project-top">
                 <span class="project-code" data-i18n="calcHub.ref2.code">GLOSSARY</span>
-                <span class="project-format" data-i18n="calcHub.ref2.format">460 TERMS · EN / 中文</span>
+                <span class="project-format" data-i18n="calcHub.ref2.format">500 TERMS · EN / 中文</span>
               </div>
               <h3 class="project-title" data-i18n="calcHub.ref2.title">Mining &amp; Geotechnical Glossary</h3>
               <p class="project-desc" data-i18n="calcHub.ref2.desc">
-                Search 460 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.
+                Search 500 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.
               </p>
             </div>
             <div class="project-cta">
@@ -534,12 +535,12 @@
       var CALC_HUB_I18N = {
         en: {
           "meta.title.calculators": "Geotechnical Calculators | Zhi (Alex) Yang",
-          "meta.desc.calculators": "Interactive educational geotechnical and mining calculators paired with the Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS & Dilution (Ep03), Q / Q′ & RMR (Ep05), and Backfill (Ep08).",
+          "meta.desc.calculators": "Six interactive educational geotechnical and mining calculators paired with the Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS & Dilution (Ep03), Q / Q′ & RMR (Ep05), Cable Bolt (Ep06), and Backfill (Ep08).",
           "calcHub.intro.kicker": "Interactive Tools · Mining Terms Masterclass",
           "calcHub.intro.title": "Geotechnical Calculators",
-          "calcHub.intro.lead": "Hands-on educational calculators paired with the Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, and underground backfill interactively.",
+          "calcHub.intro.lead": "Six hands-on educational calculators paired with the Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, cable bolting, and underground backfill interactively.",
           "calcHub.disclaimer": "Schematic educational tools only — not for site-specific engineering design.",
-          "calcHub.list.kicker": "5 Companion Tools",
+          "calcHub.list.kicker": "6 Companion Tools",
           "calcHub.list.title": "Interactive Calculators",
           "calcHub.list.seriesLink": "View Mining Terms Masterclass →",
           "calcHub.cta": "Open Calculator",
@@ -564,10 +565,15 @@
           "calcHub.c4.title": "Q / Q′ & RMR Calculator",
           "calcHub.c4.desc": "Evaluate Barton’s Q-value, Modified Q′ (Jw = SRF = 1), and Bieniawski’s basic RMR₈₉ rating side by side with live classification scales and textbook reference tables.",
 
-          "calcHub.c5.ep": "Ep08",
-          "calcHub.c5.domain": "Backfill",
-          "calcHub.c5.title": "Backfill (CRF / Paste Fill) Calculator",
-          "calcHub.c5.desc": "Stope sequence, fill tonnage and binder, Mitchell exposed-face strength, and fresh-fill liquid pressure.",
+          "calcHub.c5.ep": "Ep06",
+          "calcHub.c5.domain": "Cable Bolting",
+          "calcHub.c5.title": "Cable Bolt Length & Geometry Calculator",
+          "calcHub.c5.desc": "Cable length geometry, support bands and span splitting, grout volume, and pattern-density arithmetic.",
+
+          "calcHub.c6.ep": "Ep08",
+          "calcHub.c6.domain": "Backfill",
+          "calcHub.c6.title": "Backfill (CRF / Paste Fill) Calculator",
+          "calcHub.c6.desc": "Stope sequence, fill tonnage and binder, Mitchell exposed-face strength, and fresh-fill liquid pressure.",
 
           "calcHub.ref.kicker": "Companion Resources",
           "calcHub.ref.title": "Videos & Bilingual Glossary",
@@ -577,21 +583,21 @@
           "calcHub.ref1.desc": "Watch concise English video walkthroughs explaining the geotechnical intuition behind each calculator — from stope geometry to rock mass classification.",
           "calcHub.ref1.cta": "View Episodes",
           "calcHub.ref2.code": "GLOSSARY",
-          "calcHub.ref2.format": "460 TERMS · EN / 中文",
+          "calcHub.ref2.format": "500 TERMS · EN / 中文",
           "calcHub.ref2.title": "Mining & Geotechnical Glossary",
-          "calcHub.ref2.desc": "Search 460 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.",
+          "calcHub.ref2.desc": "Search 500 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.",
           "calcHub.ref2.cta": "Browse Glossary"
         },
         "zh-Hans": {
           "meta.title.calculators": "互动计算器 | 杨志 Zhi (Alex) Yang",
-          "meta.desc.calculators": "矿业术语精讲配套互动计算器入口：HR / ERF（Ep01）、稳定数 N′（Ep02）、ELOS 与贫化率（Ep03）、Q / Q′ 与 RMR 岩体分级（Ep05）、充填（Ep08）。",
-          "calcHub.intro.kicker": "互动工具 · 矿业术语精讲",
+          "meta.desc.calculators": "《矿业术语精讲》六款配套互动计算器入口：HR / ERF（Ep01）、稳定数 N′（Ep02）、ELOS 与贫化率（Ep03）、Q / Q′ 与 RMR 岩体分级（Ep05）、锚索支护（Ep06）、充填（Ep08）。",
+          "calcHub.intro.kicker": "互动工具 · 《矿业术语精讲》",
           "calcHub.intro.title": "矿山与岩土互动计算器",
-          "calcHub.intro.lead": "Mining Terms 矿山术语视频系列配套互动工具，通过直观的参数调节与可视化图解，动手理解采场几何、经验稳定性、超挖贫化、岩体质量分级与矿山充填。",
+          "calcHub.intro.lead": "《矿业术语精讲》六款配套互动工具，通过直观的参数调节与可视化图解，动手理解采场几何、经验稳定性、超挖贫化、岩体质量分级、锚索支护与矿山充填。",
           "calcHub.disclaimer": "所有计算器仅作原理演示与教学科普用途，不构成现场工程设计依据。",
-          "calcHub.list.kicker": "五款配套工具",
+          "calcHub.list.kicker": "六款配套工具",
           "calcHub.list.title": "计算器列表",
-          "calcHub.list.seriesLink": "查看矿业术语精讲 →",
+          "calcHub.list.seriesLink": "查看《矿业术语精讲》→",
           "calcHub.cta": "打开计算器",
 
           "calcHub.c1.ep": "配套 Ep01",
@@ -614,10 +620,15 @@
           "calcHub.c4.title": "Q / Q′ 与 RMR 计算器",
           "calcHub.c4.desc": "同屏计算 Barton Q 值、修正 Q′（Jw = SRF = 1）与 Bieniawski 基础 RMR₈₉ 评分，提供岩体分级刻度尺与经典教材评分表对照。",
 
-          "calcHub.c5.ep": "配套 Ep08",
-          "calcHub.c5.domain": "矿山充填",
-          "calcHub.c5.title": "充填（CRF / 膏体充填）计算器",
-          "calcHub.c5.desc": "采场回采顺序、充填量与胶结剂、Mitchell 暴露面所需强度、鲜充填液态压力。",
+          "calcHub.c5.ep": "配套 Ep06",
+          "calcHub.c5.domain": "锚索支护",
+          "calcHub.c5.title": "锚索长度与几何速查计算器",
+          "calcHub.c5.desc": "锚索长度几何、支护带与跨度拆分、注浆量、布置密度算术。",
+
+          "calcHub.c6.ep": "配套 Ep08",
+          "calcHub.c6.domain": "矿山充填",
+          "calcHub.c6.title": "充填（CRF / 膏体充填）计算器",
+          "calcHub.c6.desc": "采场回采顺序、充填量与胶结剂、Mitchell 暴露面所需强度、鲜充填液态压力。",
 
           "calcHub.ref.kicker": "配套学习资源",
           "calcHub.ref.title": "系列视频与双语术语表",
@@ -627,9 +638,9 @@
           "calcHub.ref1.desc": "配合各期英文长视频讲解，串联采场几何、经验稳定性、超挖贫化与岩体质量分级背后的工程直觉。",
           "calcHub.ref1.cta": "查看视频集数",
           "calcHub.ref2.code": "双语术语表",
-          "calcHub.ref2.format": "460 条术语 · 中英双语",
+          "calcHub.ref2.format": "500 条术语 · 中英双语",
           "calcHub.ref2.title": "矿山与岩土术语表",
-          "calcHub.ref2.desc": "实时搜索 460 条露天与地下矿山、岩体与支护常用术语，支持中英文、缩写与别名检索。",
+          "calcHub.ref2.desc": "实时搜索 500 条露天与地下矿山、岩体与支护常用术语，支持中英文、缩写与别名检索。",
           "calcHub.ref2.cta": "浏览术语表"
         }
       };
