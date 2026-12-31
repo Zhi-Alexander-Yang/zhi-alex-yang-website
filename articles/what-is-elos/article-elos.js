@@ -56,7 +56,7 @@
       "artElos.side.calcCta": "Open ELOS & Dilution Calculator →",
 
       "artElos.side.glossaryHeader": "Related Glossary Terms",
-      "artElos.side.glossaryAll": "Browse all 500 glossary terms →",
+      "artElos.side.glossaryAll": "Browse all 540 glossary terms →",
 
       // Section 01: Definition & Formula
       "artElos.s1.kicker": "Section 01 · Definition & Formula",
@@ -227,8 +227,8 @@
       "artElos.ep.seriesBtn": "View Episode 3 on Mining Terms Masterclass →",
 
       "artElos.gloss.title": "Related Glossary Entries",
-      "artElos.gloss.lead": "Jump straight to concise bilingual definitions in the 500-term glossary:",
-      "artElos.gloss.allBtn": "Explore Full 500-Term Glossary →",
+      "artElos.gloss.lead": "Jump straight to concise bilingual definitions in the 540-term glossary:",
+      "artElos.gloss.allBtn": "Explore Full 540-Term Glossary →",
 
       "artElos.refs.kicker": "Public Textbook & Literature References",
       "artElos.refs.title": "Further Reading",
@@ -280,7 +280,7 @@
       "artElos.side.calcCta": "打开 ELOS 与贫化率计算器 →",
 
       "artElos.side.glossaryHeader": "关联术语词条",
-      "artElos.side.glossaryAll": "浏览全部 500 条双语术语 →",
+      "artElos.side.glossaryAll": "浏览全部 540 条双语术语 →",
 
       // Section 01: Definition & Formula
       "artElos.s1.kicker": "第 01 节 · 定义与公式",
@@ -451,8 +451,8 @@
       "artElos.ep.seriesBtn": "前往《矿业术语精讲》查看第 03 集 →",
 
       "artElos.gloss.title": "相关双语术语词条",
-      "artElos.gloss.lead": "点击下方词条，直接跳转至 500 词双语术语表对应条目：",
-      "artElos.gloss.allBtn": "浏览完整 500 条双语术语表 →",
+      "artElos.gloss.lead": "点击下方词条，直接跳转至 540 词双语术语表对应条目：",
+      "artElos.gloss.allBtn": "浏览完整 540 条双语术语表 →",
 
       "artElos.refs.kicker": "公开教材与经典文献",
       "artElos.refs.title": "延伸阅读与参考文献",

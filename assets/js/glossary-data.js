@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (500 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (540 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -8048,5 +8048,700 @@ window.GLOSSARY_TERMS = [
     "category": "geology",
     "defEn": "A deterministic spatial interpolation method used in block modelling that estimates an unknown block grade as a weighted average of surrounding drillhole composites, giving closer samples higher weight according to an inverse power of distance. Because it is transparent and does not require a fitted variogram, IDW is widely used for early-stage estimates and as an independent cross-check against kriging.",
     "defZh": "块体模型品位估值中常用的确定性空间插值方法，按周边钻孔组合样到目标块体距离的倒数幂次分配权重，距离越近的样品权重越高。由于原理直观且不依赖拟合变异函数，反距离加权法常用于早期资源估算或作为克里金法估值的独立交叉校核。"
+  },
+
+  // =========================================================================
+  // Batch 12 Expansion — Long-Form Ep09–18 Core Concepts, Shorts Day 58–267
+  // Field Terms, and Australian Hard-Rock Gold Mining (40 terms)
+  // =========================================================================
+  {
+    "id": "stope-optimisation",
+    "en": "Stope Optimisation",
+    "abbr": "",
+    "aliases": [
+      "stope optimization",
+      "stope optimiser",
+      "stope optimizer",
+      "Mineable Shape Optimizer",
+      "MSO",
+      "采场形态优化",
+      "可采形态优化",
+      "采场边界优化"
+    ],
+    "zh": "采场优化",
+    "category": "underground",
+    "defEn": "A computer-based mine-planning process that evaluates a geological block model under defined cut-off grade, minimum mining width, and geometric rules to generate economically favourable underground stope shapes — widely performed with commercial stope-optimisation tools such as Mineable Shape Optimizer (MSO). Optimised shapes serve as an initial economic framework and still require geotechnical stability checks, access layout, and scheduling before becoming an approved stope design.",
+    "defZh": "在给定截止品位、最小开采宽度和几何约束条件下，利用计算机对地质块体模型进行分析以生成经济合理地下采场形态的规划过程，行业内常使用 Mineable Shape Optimizer（MSO）等商业软件完成。优化输出的采场形态仅构成初步经济方案，仍需结合岩土稳定性校核、开拓通道布置与生产排程后才能形成获批的采场设计。"
+  },
+  {
+    "id": "stope-slot",
+    "en": "Stope Slot",
+    "abbr": "",
+    "aliases": [
+      "open stope slot",
+      "slot opening",
+      "slot blasting",
+      "切割槽",
+      "拉槽",
+      "采场拉槽"
+    ],
+    "zh": "采场切割槽",
+    "category": "underground",
+    "defEn": "An initial narrow void blasted across the full height and width of an underground stope — typically opened outwards from a raise — to create the first free face and expansion space for broken rock before main production rings are fired. Establishing a clean stope slot is critical in open stoping because subsequent production rings cannot break reliably without sufficient void volume.",
+    "defZh": "在地下采场主排生产炮孔起爆之前，沿采场全高与全宽先行爆破形成的窄长初始空腔（通常依托切割天井向外扩槽形成），为后续矿石爆破提供首个自由面和碎胀补偿空间。在空场采矿法中，能否顺利拉通采场切割槽至关重要，若补偿空间不足，后续生产排孔将难以有效崩矿。"
+  },
+  {
+    "id": "decline-gradient",
+    "en": "Decline Gradient",
+    "abbr": "",
+    "aliases": [
+      "ramp gradient",
+      "decline grade",
+      "decline slope",
+      "haulage gradient",
+      "斜坡道纵坡",
+      "斜坡道坡率"
+    ],
+    "zh": "斜坡道坡度",
+    "category": "underground",
+    "defEn": "The steepness of an underground decline, commonly expressed as a vertical-to-horizontal ratio, percentage, or inclination angle, governing how quickly the tunnel gains depth relative to its driven length. Steeper gradients reduce total development length, whereas flatter gradients ease loaded haul-truck travel, reduce heat and wear, and depend on site fleet and design standards.",
+    "defZh": "地下斜坡道的倾斜陡缓程度，通常以垂直高差与水平距离之比、百分比或倾角表示，决定了巷道每掘进单位长度所能延深的垂高。较陡的斜坡道坡度可缩短矿山开拓总长度，较缓的坡度则更利于重车爬坡、降低设备发热与损耗，具体限值取决于矿山车型与设计标准。"
+  },
+  {
+    "id": "developed-ore",
+    "en": "Developed Ore",
+    "abbr": "",
+    "aliases": [
+      "developed ore inventory",
+      "developed stocks",
+      "ready-to-mine ore",
+      "已开拓矿量",
+      "备采矿量"
+    ],
+    "zh": "采准矿量",
+    "category": "underground",
+    "defEn": "Underground ore blocks that have already been accessed by mine development headings — such as declines, level accesses, and ore drives — and prepared to the point where production drilling and stoping can follow. Maintaining an adequate developed ore buffer gives an underground mine scheduling flexibility when ground conditions, water, or equipment delays slow new development.",
+    "defZh": "已由斜坡道、中段通道及沿脉采准巷道等矿山开拓工程揭露并完成前期准备、可供后续生产凿岩与采场回采的地下矿块储备。保持合理的采准矿量缓冲，有助于地下矿山在遇到围岩条件变化、涌水或设备延误导致掘进放缓时维持生产排程弹性。"
+  },
+  {
+    "id": "shotcrete-early-strength",
+    "en": "Shotcrete Early Strength",
+    "abbr": "",
+    "aliases": [
+      "early-age shotcrete strength",
+      "shotcrete re-entry strength",
+      "early strength gain",
+      "喷砼早期强度",
+      "喷射混凝土早强",
+      "喷浆早期强度"
+    ],
+    "zh": "喷射混凝土早期强度",
+    "category": "rockmass",
+    "defEn": "The strength developed by freshly sprayed shotcrete during its initial curing period after application, which is influenced by mix design, accelerator dosing, rock temperature, and layer thickness. Underground mines typically verify early strength using site-approved testing methods rather than elapsed time alone before releasing a freshly sprayed heading for re-entry, with minimum requirements set by site ground-support procedures.",
+    "defZh": "新喷射混凝土在施工后初期养护阶段所增长的强度，受配合比、速凝剂掺量、围岩温度及喷层厚度等因素影响。地下矿山通常依据现场认可的检测方法而非仅凭等待时间来核验早期强度，并在达到现场支护规程规定的要求后方允许人员返回新喷掘进工作面。"
+  },
+  {
+    "id": "core-discing",
+    "en": "Core Discing",
+    "abbr": "",
+    "aliases": [
+      "core disking",
+      "discing",
+      "disking",
+      "stress discing",
+      "岩芯饼化",
+      "岩心圆盘化",
+      "饼化岩心"
+    ],
+    "zh": "岩心饼化",
+    "category": "rockmass",
+    "defEn": "A drilling phenomenon in which intact diamond drill core fractures naturally into a stack of thin, closely spaced, often saddle-shaped discs as it is cut from the rock mass. Core discing is commonly recognised by geotechnical engineers as a qualitative indicator of high in-situ stress relative to intact rock strength, though drilling practices can also contribute.",
+    "defZh": "金刚石钻探取心过程中，完整岩石岩心在钻取卸荷时自然断裂成一叠厚薄较均匀、常呈马鞍状薄饼片的现象。岩土工程师通常将岩心饼化视为高原岩应力相对岩石强度偏大的定性警示信号，但具体成因亦需排除钻进操作因素的影响。"
+  },
+  {
+    "id": "stress-concentration",
+    "en": "Stress Concentration",
+    "abbr": "",
+    "aliases": [
+      "stress concentration factor",
+      "excavation stress concentration",
+      "hoop stress concentration",
+      "应力集中系数",
+      "围岩应力集中"
+    ],
+    "zh": "应力集中",
+    "category": "rockmass",
+    "defEn": "The localised build-up of rock stress around the boundary of an excavation, sharp corner, borehole, or geological irregularity as regional stresses divert around the opening. High stress concentration can initiate slabbing, spalling, or rockbursting where local stresses approach or exceed rock mass strength, making opening geometry and alignment important geotechnical considerations.",
+    "defZh": "区域地应力绕过地下开挖空间、尖角、钻孔或地质不连续部位发生重分布时，在局部边界区域产生高于原岩应力的应力集聚现象。当局部集中应力接近或超过围岩强度时，可能诱发板裂、剥落甚至岩爆，因此巷道断面形态与布置方位是岩土设计的重要考量。"
+  },
+  {
+    "id": "brazilian-test",
+    "en": "Brazilian Test",
+    "abbr": "",
+    "aliases": [
+      "Brazilian tensile test",
+      "indirect tensile test",
+      "splitting tensile test",
+      "巴西圆盘劈裂试验",
+      "间接抗拉试验",
+      "岩石劈裂试验"
+    ],
+    "zh": "巴西劈裂试验",
+    "category": "rockmass",
+    "defEn": "A standard laboratory rock-mechanics test in which a thin cylindrical disc cut from drill core is compressed diametrically across its curved edge until it splits along the loaded diameter. Because direct tension testing of brittle rock is difficult, the Brazilian test is widely used to estimate indirect tensile strength for intact rock characterisation.",
+    "defZh": "岩石力学室内常用标准试验之一，将钻孔岩心切割成的圆盘试件沿直径方向施加径向压缩荷载，直至试件沿受压直径方向劈裂破坏。由于脆性岩石直接拉伸试验操作困难，工程上广泛采用巴西劈裂试验间接测定完整岩石的抗拉强度。"
+  },
+  {
+    "id": "geological-structure",
+    "en": "Geological Structure",
+    "abbr": "",
+    "aliases": [
+      "structural geology",
+      "rock structure",
+      "structural feature",
+      "构造特征",
+      "岩体构造",
+      "地质构造面"
+    ],
+    "zh": "地质构造",
+    "category": "geology",
+    "defEn": "Naturally occurring geometric features and planes of weakness formed in rock by tectonic deformation or deposition — including joints, faults, shear zones, folds, foliation, and bedding. In mining, the location, orientation, and infill condition of geological structures strongly influence both orebody geometry and the stability of open-pit slopes and underground excavations.",
+    "defZh": "岩石在构造变形或沉积作用过程中天然形成的几何形态与软弱面特征，包括节理、断层、剪切带、褶皱、面理和层理等。在矿山工程中，地质构造的位置、产状与充填物特征既控制矿体形态，也深刻影响露天边坡与地下开挖空间的稳定性。"
+  },
+  {
+    "id": "fault-gouge",
+    "en": "Fault Gouge",
+    "abbr": "",
+    "aliases": [
+      "gouge",
+      "clay gouge",
+      "fault clay",
+      "断层黏土",
+      "断层泥带"
+    ],
+    "zh": "断层泥",
+    "category": "geology",
+    "defEn": "Very fine-grained, soft, clay-rich crushed rock formed by grinding and chemical alteration along a fault plane during rock displacement. Fault gouge typically has very low shear strength and can act as a low-permeability barrier that traps groundwater behind a rock face until intersected by excavation.",
+    "defZh": "岩体沿断层面相对错动研磨并伴随化学蚀变所形成的极细粒、松软富黏土碎裂物质。断层泥通常抗剪强度很低，且常呈低渗透性阻水带，易在岩体后方滞留地下水直至开挖揭露。"
+  },
+  {
+    "id": "face-mapping",
+    "en": "Face Mapping",
+    "abbr": "",
+    "aliases": [
+      "underground face mapping",
+      "heading mapping",
+      "geological face mapping",
+      "掌子面编录",
+      "工作面编录",
+      "巷道素描"
+    ],
+    "zh": "工作面地质编录",
+    "category": "geology",
+    "defEn": "The systematic underground observation and sketching — or digital photogrammetric capture — of rock types, mineralised veins, alteration, faults, and joint orientations on an exposed, supported development heading face. Carried out by mine geologists and geotechnical engineers before shotcrete obscures the rock, face mapping informs grade control, geological models, and ground-support reviews.",
+    "defZh": "在地下掘进工作面完成支护且喷射混凝土覆盖岩面之前，由矿山地质师或岩土工程师系统观察并绘制（或通过摄影测量记录）暴露岩面的岩性、矿脉、蚀变、断层及节理产状的工作。工作面地质编录为品位控制、地质模型更新及围岩支护评估提供关键一手资料。"
+  },
+  {
+    "id": "xrf",
+    "en": "X-Ray Fluorescence",
+    "abbr": "XRF",
+    "aliases": [
+      "pXRF",
+      "portable XRF",
+      "handheld XRF",
+      "XRF analyser",
+      "XRF analyzer",
+      "X射线荧光光谱",
+      "便携式XRF",
+      "手持XRF"
+    ],
+    "zh": "X 射线荧光分析",
+    "category": "geology",
+    "defEn": "An analytical technique that irradiates a sample with X-rays and measures the characteristic secondary X-rays emitted to identify and estimate elemental concentrations. Both laboratory and portable X-ray fluorescence (XRF) analysers are widely used for rapid pathfinder-element screening and lithological logging, though shallow penetration depth and detection limits mean portable units do not replace accredited laboratory assays for gold grade reporting.",
+    "defZh": "用 X 射线激发样品并检测其发射的特征次级 X 射线，从而识别元素种类并估算含量的分析技术。室内及便携式 X 射线荧光分析仪广泛用于快速伴生指示元素筛查与岩性编录，但受探测深度较浅和检出限限制，手持设备不能替代具备资质实验室的规范化验用于金品位报告。"
+  },
+  {
+    "id": "break-even-cut-off-grade",
+    "en": "Break-Even Cut-off Grade",
+    "abbr": "",
+    "aliases": [
+      "breakeven cut-off grade",
+      "break-even cutoff grade",
+      "full cut-off grade",
+      "保本截止品位",
+      "全成本截止品位"
+    ],
+    "zh": "盈亏平衡截止品位",
+    "category": "production",
+    "defEn": "The minimum ore grade at which expected recoverable metal revenue just equals all applicable costs of mining, processing, administration, and selling that rock. Which cost lines are included — such as development or sustaining capital — varies by mine and planning purpose, so the cost basis must always be stated alongside the grade.",
+    "defZh": "预期可回收金属销售收入恰好抵消开采、选矿、管理及销售等全部相关成本所需的最低矿石品位。不同矿山和规划阶段纳入的成本项目（如矿山开拓费或维持性资本支出）可能不同，因此引用盈亏平衡截止品位时必须明确其成本口径。"
+  },
+  {
+    "id": "marginal-cut-off-grade",
+    "en": "Marginal Cut-off Grade",
+    "abbr": "",
+    "aliases": [
+      "marginal cutoff grade",
+      "incremental cut-off grade",
+      "operational cut-off grade",
+      "增量截止品位",
+      "运营截止品位"
+    ],
+    "zh": "边际截止品位",
+    "category": "production",
+    "defEn": "A lower cut-off grade that counts only the remaining incremental costs still to be incurred — such as haulage, processing, and selling — when earlier costs like mine development or blasting have already been spent or are unavoidable. It is commonly applied to already-broken ore or development rock when spare processing plant capacity is available, though exact terminology varies between mines.",
+    "defZh": "在矿山开拓或爆破等前期成本已经发生或不可避免时，仅计入后续尚未发生的增量成本（如运输、选矿与销售费用）所算得的较低截止品位。当选矿厂存在富余处理能力时，边际截止品位常用于判断已爆落矿岩或掘进副产矿石的去向，但各矿山对相关术语的叫法可能有所差异。"
+  },
+  {
+    "id": "high-grading",
+    "en": "High-Grading",
+    "abbr": "",
+    "aliases": [
+      "high grading",
+      "cherry-picking ore",
+      "采富弃贫开采",
+      "高品位选采"
+    ],
+    "zh": "采富弃贫",
+    "category": "production",
+    "defEn": "In mine planning, the practice of selectively extracting only the highest-grade portions of a deposit for short-term financial gain while leaving lower-grade economic ore behind without a viable plan to recover it later, potentially sterilising resources. It is distinct from a planned life-of-mine cut-off strategy, and in site slang the term can also refer to the theft of high-grade ore specimens.",
+    "defZh": "在采矿规划中，指为追求短期收益而只挑采矿床中品位最高的部分、却缺乏合理后续回收方案而丢弃仍具经济价值的低品位矿石的做法，常导致剩余资源呆滞损失。它区别于基于全矿服务年限统筹制定的高截止品位策略；在矿区俗语中，英文 high-grading 有时也指盗窃高品位矿石标本。"
+  },
+  {
+    "id": "ring-drilling",
+    "en": "Ring Drilling",
+    "abbr": "",
+    "aliases": [
+      "production ring",
+      "stope ring",
+      "fan drilling",
+      "longhole ring",
+      "扇形孔凿岩",
+      "采场排孔",
+      "扇形炮孔"
+    ],
+    "zh": "扇形中深孔凿岩",
+    "category": "production",
+    "defEn": "An underground production drilling method in which a longhole drill rig drills fans or complete rings of radiating blastholes across an orebody cross-section from a supported sublevel drill drive. Each ring is charged and fired in sequence into an open stope slot, with ring burden, toe spacing, and hole angles engineered for the site's rock mass and stope geometry.",
+    "defZh": "在已支护的地下分段凿岩巷道内，使用深孔凿岩台车沿矿体横断面按扇形或环形布置钻凿一排排放射状生产炮孔的凿岩方式。各排炮孔依次装药并向采场切割槽方向起爆，具体排距、孔底距及倾角均需结合矿山岩体条件与采场几何形态设计。"
+  },
+  {
+    "id": "drillhole-deviation",
+    "en": "Drillhole Deviation",
+    "abbr": "",
+    "aliases": [
+      "borehole deviation",
+      "hole deviation",
+      "blasthole deviation",
+      "钻孔弯曲",
+      "炮孔偏斜",
+      "深孔偏斜"
+    ],
+    "zh": "钻孔偏斜",
+    "category": "production",
+    "defEn": "The unintended drift of an exploration or production borehole away from its planned collar azimuth, inclination, and trajectory as hole length increases, driven by collar alignment errors, drill-string bending, and dipping rock foliation or contacts. In longhole stoping, excessive drillhole deviation causes uneven fragmentation, ore loss, and hangingwall or footwall dilution, and is one factor that limits practical sublevel spacing.",
+    "defZh": "勘探钻孔或生产炮孔在钻进过程中因开孔定位误差、钻具弯曲以及倾斜岩层面理或矿岩界面影响，随孔深增加而逐渐偏离设计方位角、倾角与轨迹的现象。在深孔空场法中，严重的钻孔偏斜会导致爆破块度不均、矿石损失及上下盘贫化，也是制约分段高度设置的重要因素之一。"
+  },
+  {
+    "id": "cash-cost",
+    "en": "Cash Cost",
+    "abbr": "",
+    "aliases": [
+      "C1 cash cost",
+      "total cash cost",
+      "direct cash cost",
+      "C1成本",
+      "单位现金成本",
+      "生产现金成本"
+    ],
+    "zh": "现金成本",
+    "category": "production",
+    "defEn": "A direct mine-level unit cost metric — often reported as C1 or total cash cost per ounce or tonne of payable metal — capturing ongoing operating costs such as mining, processing, site administration, and refining charges, sometimes net of by-product credits. Because cash cost excludes sustaining capital, corporate overheads, and many non-operating expenses, it represents a narrower cost view than all-in sustaining cost (AISC), and exact inclusions vary between companies.",
+    "defZh": "衡量矿山现场直接生产支出的单位成本指标（常以每盎司或每吨计价金属的 C1 现金成本或总现金成本表示），涵盖采矿、选矿、矿区管理及精炼等日常运营费用，有时会扣除副产品抵扣。由于现金成本通常不含维持性资本支出、总部管理费及多项非生产性费用，其口径窄于全维持成本（AISC），且各企业具体计入项目可能存在差异。"
+  },
+  {
+    "id": "by-product-credit",
+    "en": "By-Product Credit",
+    "abbr": "",
+    "aliases": [
+      "byproduct credit",
+      "co-product credit",
+      "by-product revenue",
+      "副产品收益抵扣",
+      "副产品冲减成本",
+      "伴生金属抵扣"
+    ],
+    "zh": "副产品抵扣",
+    "category": "production",
+    "defEn": "An accounting adjustment used in mining cost reporting — such as cash cost and all-in sustaining cost (AISC) — in which revenue earned from secondary metals like copper or silver is subtracted from total costs before dividing by primary metal output. Large by-product credits can substantially lower a mine's reported unit cost per ounce of gold and can even make the reported figure negative without changing underlying mining costs.",
+    "defZh": "在现金成本与全维持成本（AISC）等矿业单位成本核算中，将铜、银等伴生副产品金属的销售收入从总成本中扣减后再除以主金属产量的成本核算处理。当伴生金属收入较高时，副产品抵扣会显著拉低主金属的账面单位成本，甚至出现负值，但这并不代表采选实际支出为零。"
+  },
+  {
+    "id": "ore-loss",
+    "en": "Ore Loss",
+    "abbr": "",
+    "aliases": [
+      "mining ore loss",
+      "unrecovered ore",
+      "mining loss",
+      "开采损失",
+      "矿石损失率",
+      "贫损"
+    ],
+    "zh": "矿石损失",
+    "category": "production",
+    "defEn": "Economically mineable ore that is left unextracted underground, abandoned in pillars or blasted muckpiles, or mistakenly sent to a waste rock dump instead of the processing plant. Unlike dilution, which shows up quickly as lower head grade at the mill, ore loss often leaves mill feed grade unchanged and can go unnoticed without careful stope surveys and mine reconciliation.",
+    "defZh": "在采矿作业中未能采出、遗留在矿柱或爆堆内，或因误判而被运往排土场的经济可采矿石。与会直接拉低选厂入选品位的矿石贫化不同，矿石损失往往不会改变入磨品位，若不结合空区扫描和生产对账往往更难被及时察觉。"
+  },
+  {
+    "id": "delay-blasting",
+    "en": "Delay Blasting",
+    "abbr": "",
+    "aliases": [
+      "millisecond delay blasting",
+      "short-delay blasting",
+      "blast timing",
+      "delay timing",
+      "毫秒微差爆破",
+      "延期爆破",
+      "分段延期爆破"
+    ],
+    "zh": "微差爆破",
+    "category": "production",
+    "defEn": "A blasting technique in which individual blastholes or rows are initiated in a planned sequence separated by very short time intervals using non-electric or electronic delay detonators. Firing charges sequentially rather than simultaneously creates progressive free faces, improves rock fragmentation, and helps control ground vibration and wall damage.",
+    "defZh": "利用导爆管延期雷管或电子雷管，使各炮孔或各排炮孔按设计起爆顺序以极短时间间隔依次起爆的爆破技术。与齐发爆破相比，微差爆破能够逐次形成新的自由面、改善爆破块度，并有助于控制爆破振动和减轻对保留岩壁的损伤。"
+  },
+  {
+    "id": "fly-in-fly-out",
+    "en": "Fly-In Fly-Out",
+    "abbr": "FIFO",
+    "aliases": [
+      "FIFO roster",
+      "FIFO mining",
+      "FIFO worker",
+      "fly in fly out",
+      "远程通勤轮班",
+      "飞进飞出",
+      "矿区轮班通勤"
+    ],
+    "zh": "飞进飞出轮班制",
+    "category": "production",
+    "defEn": "A remote-site workforce arrangement widely used in Australian mining in which employees fly from residential cities or regional hubs to a mine site, live in on-site camp accommodation for a scheduled block of shifts (a swing), and fly home for rest days. Roster patterns vary widely by operation and role and are managed alongside fatigue-management and health-and-safety programmes.",
+    "defZh": "澳大利亚等偏远矿区广泛采用的用工与通勤模式，员工乘飞机往返居住城市与偏远矿区，在矿区营地集中住宿连续工作一个轮班周期后，再飞回家休整。具体排班周期因矿山与岗位而异，并需配套疲劳管理及职业健康安全计划共同运行。"
+  },
+  {
+    "id": "insar",
+    "en": "Interferometric Synthetic Aperture Radar",
+    "abbr": "InSAR",
+    "aliases": [
+      "satellite InSAR",
+      "radar interferometry",
+      "satellite deformation monitoring",
+      "合成孔径雷达干涉",
+      "星载雷达监测",
+      "卫星形变监测"
+    ],
+    "zh": "合成孔径雷达干涉测量",
+    "category": "openpit",
+    "defEn": "A satellite-based remote-sensing technique that compares phase differences between repeated radar passes over the same area to detect millimetre-scale ground-surface movement across wide footprints. Mining operations use InSAR alongside ground-based monitoring to track regional subsidence, open-pit highwall movement, waste rock dumps, and tailings embankments over time, though revisit intervals and vegetation or rapid disturbance can limit coverage.",
+    "defZh": "通过对比卫星对同一区域多次雷达过境回波的相位差，在大范围内监测毫米级地表位移变化的遥感技术。矿山常将合成孔径雷达干涉测量与地面监测手段配合使用，用于长期跟踪区域地表沉陷、露天采场高帮变形、排土场及尾矿坝体沉降，但其监测效果受重访周期、植被覆盖及地表剧烈扰动影响。"
+  },
+  {
+    "id": "inverse-velocity-method",
+    "en": "Inverse Velocity Method",
+    "abbr": "",
+    "aliases": [
+      "inverse velocity",
+      "Fukuzono method",
+      "slope failure forecasting",
+      "倒数速度法",
+      "边坡临滑预报",
+      "反速度曲线"
+    ],
+    "zh": "反速度法",
+    "category": "openpit",
+    "defEn": "A geotechnical slope-monitoring analysis technique — originating from Fukuzono's creep-rupture model — that plots the reciprocal of measured surface displacement velocity against time during accelerating slope movement. As velocity rises towards failure, the inverse-velocity trend approaches the horizontal time axis, helping geotechnical teams assess accelerating trends alongside site trigger action response plans (TARPs), though it cannot predict failure timing with certainty.",
+    "defZh": "源于 Fukuzono 蠕变破坏模型的边坡监测分析方法，在边坡出现加速变形阶段，将实测位移速度的倒数随时间绘制成曲线。随着变形速率加快，反速度曲线趋向横轴时间轴，可辅助岩土团队结合现场触发行动响应计划（TARP）研判加速趋势，但该方法不能确定性地精确预测失稳时刻。"
+  },
+  {
+    "id": "blast-movement",
+    "en": "Blast Movement",
+    "abbr": "",
+    "aliases": [
+      "blast heave",
+      "ore movement",
+      "blast movement monitor",
+      "BMM",
+      "爆破抛掷位移",
+      "矿体爆破位移",
+      "爆破移位"
+    ],
+    "zh": "爆破位移",
+    "category": "openpit",
+    "defEn": "The three-dimensional horizontal and vertical shift of rock and ore during open-pit bench blasting as explosive energy heaves and throws the rock mass into a muckpile. Measuring or modelling blast movement allows mine geologists to translate pre-blast ore–waste boundaries to their post-blast positions so excavators can reduce ore loss and dilution.",
+    "defZh": "露天台阶爆破过程中，矿岩在炸药能量作用下产生隆起与抛掷并最终形成爆堆时所发生的三维水平及垂向位移。通过实测或模拟爆破位移，矿山地质师可将爆前圈定的矿岩界线校正至爆后实际位置，帮助挖掘机减少矿石损失与贫化。"
+  },
+  {
+    "id": "catchment-ditch",
+    "en": "Catchment Ditch",
+    "abbr": "",
+    "aliases": [
+      "rockfall catch ditch",
+      "rockfall ditch",
+      "catch trench",
+      "落石沟",
+      "防落石沟",
+      "截石沟"
+    ],
+    "zh": "落石拦截沟",
+    "category": "openpit",
+    "defEn": "An excavated trench or shaped depression — often paired with a low rockfill bund — positioned at the toe of a steep rock slope, open-pit highwall, or haul road cut to trap falling, bouncing, or rolling rocks before they reach active work areas or traffic lanes. Ditch width, depth, and clean-out frequency depend on slope height, bench geometry, and site rockfall assessments.",
+    "defZh": "开挖在陡峭岩坡、露天采场高帮或运输道路切坡坡脚处的沟槽（常配合低矮碎石挡墙），用于在落石进入作业区或行车道前拦截坠落、弹跳或滚落的岩块。落石拦截沟的宽度、深度及清渣频次取决于边坡高度、台阶几何形态和现场落石风险评估。"
+  },
+  {
+    "id": "dig-block",
+    "en": "Dig Block",
+    "abbr": "",
+    "aliases": [
+      "dig polygon",
+      "ore mark-up",
+      "digging block",
+      "flitch polygon",
+      "采矿块段",
+      "铲装块段",
+      "品位圈定块段"
+    ],
+    "zh": "采掘块段",
+    "category": "openpit",
+    "defEn": "A three-dimensional ore or waste parcel designed by mine geologists from grade-control drilling and blasting data on an open-pit bench or flitch, assigning each polygon a specific destination such as high-grade ore, low-grade stockpile, or waste rock dump. Dig blocks are marked out on the muckpile or loaded into excavator guidance screens so operators separate ore from waste accurately during loading.",
+    "defZh": "矿山地质师依据露天台阶或采掘分层上的品位控制钻探与爆破数据圈定的三维矿岩块段，明确标示各块段的去向（如高品位矿石、低品位矿堆或排土场）。采掘块段通常通过现场撒线插旗或导入挖掘机导航系统进行标识，指导铲装作业准确实现矿岩分采。"
+  },
+  {
+    "id": "trim-blasting",
+    "en": "Trim Blasting",
+    "abbr": "",
+    "aliases": [
+      "trim blast",
+      "wall control blasting",
+      "limit blasting",
+      "buffer blasting",
+      "修帮爆破",
+      "临帮控制爆破",
+      "靠帮控制爆破"
+    ],
+    "zh": "靠帮爆破",
+    "category": "openpit",
+    "defEn": "A controlled open-pit blasting practice used along the final bench perimeter — typically employing narrower patterns, lighter explosive loads, and carefully timed delays — to excavate the last strip of rock beside a final pit wall while limiting blast-induced backbreak. Often used alongside pre-split blasting, trim blasting helps preserve the design bench face angle and catch berm width.",
+    "defZh": "在露天矿最终边帮边界附近实施的控制爆破作业，通常采用较密孔网、较轻装药量及合理微差延期起爆，以采出紧邻最终边帮的最后一条矿岩并减轻爆破后裂损伤。靠帮爆破常与预裂爆破配合使用，有助于保持设计的台阶坡面角与安全平台宽度。"
+  },
+  {
+    "id": "photogrammetry",
+    "en": "Photogrammetry",
+    "abbr": "",
+    "aliases": [
+      "drone photogrammetry",
+      "UAV photogrammetry",
+      "aerial photogrammetry",
+      "3D photogrammetry",
+      "无人机航测",
+      "三维摄影测量",
+      "数字摄影测量"
+    ],
+    "zh": "摄影测量",
+    "category": "openpit",
+    "defEn": "A remote-measurement technique that reconstructs scaled three-dimensional surface models from overlapping digital photographs captured by drones, aircraft, or handheld cameras. In open-pit and underground mines, photogrammetry is widely used for topographic surveying, stockpile volume checks, and geotechnical mapping of discontinuity orientations on highwalls and faces without placing personnel beneath exposed rock.",
+    "defZh": "利用无人机、航空平台或手持相机拍摄多角度重叠影像，经解算重建具有真实尺度的三维地表或岩面模型的测量技术。在露天矿和地下矿中，摄影测量广泛用于地形测绘、矿堆方量核查，以及在人员不进入暴露岩面下方的情况下开展采场高帮与工作面结构面产状编录。"
+  },
+  {
+    "id": "low-grade-stockpile",
+    "en": "Low-Grade Stockpile",
+    "abbr": "LGS",
+    "aliases": [
+      "marginal stockpile",
+      "low-grade ore stockpile",
+      "marginal ore stockpile",
+      "低品位矿石堆",
+      "边际品位矿堆",
+      "表外矿堆"
+    ],
+    "zh": "低品位矿堆",
+    "category": "openpit",
+    "defEn": "A dedicated surface stockpile where mineralised rock that sits above marginal economic value — yet below the current preferred mill feed cut-off grade — is stored separately from barren waste rock during mining. Keeping low-grade ore segregated allows an operation to prioritise higher-grade ore through the processing plant while preserving the option to reclaim and process the stockpiled material later in the mine life or under more favourable economics.",
+    "defZh": "用于将品位高于边际经济门槛、但低于当前选矿厂优先入选截止品位的低品位矿石与废石分开堆存的专用地表矿堆。单独堆存低品位矿石可使选矿厂优先处理高品位矿石，同时保留在矿山服务中后期或经济条件改善时重新装运入选的选择权。"
+  },
+  {
+    "id": "starter-embankment",
+    "en": "Starter Embankment",
+    "abbr": "",
+    "aliases": [
+      "starter dam",
+      "initial embankment",
+      "starter wall",
+      "初期子坝",
+      "尾矿初期坝",
+      "起步坝"
+    ],
+    "zh": "初期坝",
+    "category": "processing",
+    "defEn": "The initial engineered earthfill or rockfill dam constructed before tailings deposition begins, establishing the first storage capacity and foundation geometry of a tailings storage facility (TSF). Subsequent staged embankment raises — whether upstream, downstream, or centreline — are built progressively ahead of rising tailings levels throughout the mine life.",
+    "defZh": "在尾矿排放投用之前先行修筑的工程化土石坝体，为尾矿库（TSF）提供初始库容及基础断面形态。在矿山运营期间，后续各期上游式、下游式或中线式加高子坝均需随尾矿面上升而超前分期筑高。"
+  },
+  {
+    "id": "consequence-category",
+    "en": "Consequence Category",
+    "abbr": "",
+    "aliases": [
+      "TSF consequence category",
+      "dam consequence classification",
+      "hazard category",
+      "GISTM consequence",
+      "尾矿库后果分类",
+      "溃坝后果等级",
+      "尾矿库等别"
+    ],
+    "zh": "后果等级",
+    "category": "processing",
+    "defEn": "A classification assigned to a tailings storage facility (TSF) or water dam based on the potential severity of harm to people, communities, infrastructure, and the environment if a failure were to occur. Importantly, consequence category reflects potential impact rather than the likelihood of failure, and determines the required design, monitoring, and governance standards under applicable regulatory or industry frameworks.",
+    "defZh": "依据尾矿库（TSF）或蓄水坝一旦失事可能对人员生命、周边社区、基础设施及生态环境造成的潜在影响严重程度所划分的级别。需要明确的是，后果等级衡量的是潜在破坏后果而非失事概率，并决定该设施在法规或行业框架下须满足的设计、监测与治理标准。"
+  },
+  {
+    "id": "underdrainage",
+    "en": "Underdrainage",
+    "abbr": "",
+    "aliases": [
+      "TSF underdrainage",
+      "underdrain system",
+      "basal drainage",
+      "filter drain",
+      "排渗系统",
+      "坝基排渗",
+      "尾矿库排渗系统"
+    ],
+    "zh": "库底排渗",
+    "category": "processing",
+    "defEn": "An engineered network of permeable aggregate layers, geotextile filters, and perforated collection pipes installed beneath a tailings storage facility (TSF) or embankment base to collect seepage water safely. Effective underdrainage helps lower the phreatic surface inside the tailings mass, accelerates consolidation, improves embankment stability, and returns recovered water to the process water circuit.",
+    "defZh": "铺设在尾矿库（TSF）库底或坝基下方的工程化排渗网络，通常由透水碎石料层、反滤土工布与打孔集水管组成，用于安全导排渗水。良好的库底排渗有助于降低尾矿坝内浸润线、促进尾砂固结、提升坝体稳定性，并将收集的渗水回输至工艺水循环系统。"
+  },
+  {
+    "id": "mill-critical-speed",
+    "en": "Mill Critical Speed",
+    "abbr": "",
+    "aliases": [
+      "critical speed",
+      "ball mill critical speed",
+      "centrifuging speed",
+      "球磨机临界转速",
+      "临界转速"
+    ],
+    "zh": "磨机临界转速",
+    "category": "processing",
+    "defEn": "The theoretical rotational speed of a tumbling grinding mill — such as a ball mill or semi-autogenous grinding (SAG) mill — at which centrifugal force pins the outermost grinding media and ore against the inner shell liner instead of letting them cascade or cataract. Grinding mills are operated below critical speed so media continually lift and fall to break ore efficiently, with exact operating speeds tailored to mill diameter and liner design.",
+    "defZh": "球磨机或半自磨机（SAG）等筒式磨机在理论上使最外层钢球和矿石因离心力紧贴筒壁衬板随筒体整周旋转、不再发生泻落或抛落冲击时的转速。生产中磨机均需在低于临界转速的区间运行，使磨矿介质持续提升跌落以有效破岩，具体工作转速取决于磨机直径与衬板设计。"
+  },
+  {
+    "id": "sensor-based-ore-sorting",
+    "en": "Sensor-Based Ore Sorting",
+    "abbr": "",
+    "aliases": [
+      "ore sorting",
+      "optical sorting",
+      "XRT sorting",
+      "pre-concentration sorting",
+      "光电选矿",
+      "智能矿石分选",
+      "传感器分选",
+      "矿石预选"
+    ],
+    "zh": "传感器矿石分选",
+    "category": "processing",
+    "defEn": "An automated pre-concentration process in which crushed rock particles pass beneath sensors — such as optical cameras, X-ray transmission, laser, or electromagnetic detectors — and high-pressure air jets or mechanical diverters eject barren waste rock in mid-flight before grinding. Rejecting waste ahead of the grinding circuit can lift mill head grade and reduce grinding energy, water, and tailings volumes where ore mineralogy provides a measurable sensor contrast.",
+    "defZh": "利用光学成像、X 射线透射、激光或电磁等传感器识别破碎矿块的特征差异，并通过高压气流喷嘴或机械分流装置在矿石进磨前将无矿废石精准抛出的自动化预选工艺。当矿石与脉石具备可识别的物理特征差异时，采用传感器矿石分选可提高入磨品位，并减少磨矿能耗、用水量与尾矿排量。"
+  },
+  {
+    "id": "autogenous-grinding-mill",
+    "en": "Autogenous Grinding Mill",
+    "abbr": "AG",
+    "aliases": [
+      "AG mill",
+      "autogenous mill",
+      "autogenous grinding",
+      "自磨",
+      "无介质磨机"
+    ],
+    "zh": "自磨机",
+    "category": "processing",
+    "defEn": "A large-diameter rotating tumbling mill that breaks coarse ore solely through rock-on-rock impact and abrasion without adding steel grinding balls. Compared with a semi-autogenous grinding (SAG) mill, an autogenous grinding (AG) mill avoids steel-ball consumption but is more sensitive to variations in ore hardness and feed size distribution.",
+    "defZh": "不添加钢球等外部磨矿介质、完全依靠粗大矿块自身在大型旋转筒体内相互冲击和研磨来粉碎矿石的磨矿设备。与半自磨机（SAG）相比，自磨机可省去钢球消耗，但对入选矿石硬度与给矿粒度分布变化的敏感度更高。"
+  },
+  {
+    "id": "tailings-retreatment",
+    "en": "Tailings Retreatment",
+    "abbr": "",
+    "aliases": [
+      "tailings reprocessing",
+      "tailings remining",
+      "tailings re-mining",
+      "historical tailings retreatment",
+      "尾矿再处理",
+      "老尾矿再选",
+      "尾矿二次回收"
+    ],
+    "zh": "尾矿再选",
+    "category": "processing",
+    "defEn": "The excavation or hydraulic reclamation and reprocessing of previously deposited historical tailings to recover residual gold or other metals that earlier processing technology left behind or that have become economic under modern metal prices. Tailings retreatment can also allow legacy tailings to be re-deposited into modern, engineered tailings storage facilities (TSFs) with improved environmental controls.",
+    "defZh": "对历史上已堆存的老尾矿进行重新采掘或水力回采并再次选冶加工，以回收早期选矿工艺未能充分提取或在当前金属价格下具备经济价值的残留金或其他金属的作业。尾矿再选往往还能将历史遗留尾矿转存至符合现代工程与环保标准的新建尾矿库（TSF）中。"
+  },
+  {
+    "id": "tailings-grade",
+    "en": "Tailings Grade",
+    "abbr": "",
+    "aliases": [
+      "tails grade",
+      "residue grade",
+      "tailings assay",
+      "尾砂品位",
+      "浸渣品位",
+      "尾矿含金品位"
+    ],
+    "zh": "尾矿品位",
+    "category": "processing",
+    "defEn": "The concentration of valuable metal remaining in the final tailings stream leaving a processing plant after recovery circuits have finished. Tracking tailings grade — split where applicable into solid residue and solution components — alongside head grade allows metallurgists to monitor metallurgical recovery and detect leach, adsorption, or flotation losses promptly.",
+    "defZh": "选矿厂完成全部回收工序后，随最终尾矿排出的物料中所残留的有用金属含量。选矿工程师将尾矿品位（必要时分别监测固体浸渣品位与液相可溶金含量）与入选品位对照分析，可实时掌握选矿回收率并及时排查浸出、吸附或浮选环节的金属损失。"
+  },
+  {
+    "id": "pregnant-solution",
+    "en": "Pregnant Solution",
+    "abbr": "PLS",
+    "aliases": [
+      "pregnant leach solution",
+      "pregnant liquor",
+      "gold-bearing solution",
+      "富液",
+      "含金浸出液",
+      "浸出贵液"
+    ],
+    "zh": "贵液",
+    "category": "processing",
+    "defEn": "A hydrometallurgical process liquid that has dissolved target metals during leaching or carbon elution and carries them forward to metal recovery stages such as carbon adsorption, solvent extraction, or electrowinning. Once the valuable metal has been stripped out, the depleted return liquid is termed barren solution.",
+    "defZh": "湿法冶金中经浸出或载金炭解吸后富含已溶解目标金属、正待送往活性炭吸附、溶剂萃取或电积等回收工序的工艺溶液。经提金或提取目标金属后金属浓度显著降低的回用液体则相应称为贫液。"
+  },
+  {
+    "id": "roasting",
+    "en": "Roasting",
+    "abbr": "",
+    "aliases": [
+      "ore roasting",
+      "sulphide roasting",
+      "sulfide roasting",
+      "fluidised bed roasting",
+      "fluidized bed roasting",
+      "氧化焙烧",
+      "硫化物焙烧",
+      "难处理金矿焙烧"
+    ],
+    "zh": "焙烧",
+    "category": "processing",
+    "defEn": "A high-temperature thermal pre-treatment process in which refractory sulphide gold ore or flotation concentrate is heated in air or oxygen — commonly in a fluidised-bed roaster — to oxidise encapsulating sulphide minerals and carbonaceous matter into porous calcine prior to cyanide leaching. Because roasting generates sulphur dioxide and potentially arsenic-bearing off-gases, modern roasters require dedicated gas-cleaning and environmental control systems.",
+    "defZh": "难处理金矿石或浮选金精矿的一种高温热预处理工艺，通常在沸腾焙烧炉等设备内通入空气或氧气加热，将包裹金粒的硫化物矿物及碳质物氧化分解为多孔焙砂，以利后续氰化浸出提金。由于焙烧会产生二氧化硫及可能含砷的烟气，现代焙烧设施必须配套专门的烟气净化与环保治理系统。"
   }
 ];

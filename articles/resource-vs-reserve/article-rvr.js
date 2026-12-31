@@ -56,7 +56,7 @@
       "artRvr.side.calcCta": "Explore All 5 Geotechnical Calculators →",
 
       "artRvr.side.glossaryHeader": "Related Glossary Terms",
-      "artRvr.side.glossaryAll": "Browse all 500 glossary terms →",
+      "artRvr.side.glossaryAll": "Browse all 540 glossary terms →",
 
       // Section 01: Core Difference
       "artRvr.s1.kicker": "Section 01 · Core Definitions",
@@ -266,8 +266,8 @@
       "artRvr.guides.calcSub": "Interactive head grade & dilution sensitivity check",
 
       "artRvr.gloss.title": "Related Glossary Entries",
-      "artRvr.gloss.lead": "Jump straight to concise bilingual definitions in the 500-term glossary:",
-      "artRvr.gloss.allBtn": "Explore Full 500-Term Glossary →",
+      "artRvr.gloss.lead": "Jump straight to concise bilingual definitions in the 540-term glossary:",
+      "artRvr.gloss.allBtn": "Explore Full 540-Term Glossary →",
 
       "artRvr.refs.kicker": "Public Reporting Codes & Textbook References",
       "artRvr.refs.title": "Further Reading",
@@ -319,7 +319,7 @@
       "artRvr.side.calcCta": "浏览全部 5 款岩土互动计算器 →",
 
       "artRvr.side.glossaryHeader": "相关术语词条",
-      "artRvr.side.glossaryAll": "浏览全部 500 条双语术语 →",
+      "artRvr.side.glossaryAll": "浏览全部 540 条双语术语 →",
 
       // Section 01: Core Difference
       "artRvr.s1.kicker": "第一节 · 核心定义",
@@ -529,8 +529,8 @@
       "artRvr.guides.calcSub": "在线试算贫化废石对入选品位的影响",
 
       "artRvr.gloss.title": "相关双语术语词条",
-      "artRvr.gloss.lead": "点击下方词条，直接跳转至 500 词双语术语表对应条目：",
-      "artRvr.gloss.allBtn": "浏览完整 500 条双语术语表 →",
+      "artRvr.gloss.lead": "点击下方词条，直接跳转至 540 词双语术语表对应条目：",
+      "artRvr.gloss.allBtn": "浏览完整 540 条双语术语表 →",
 
       "artRvr.refs.kicker": "公开报告规范与经典教材",
       "artRvr.refs.title": "延伸阅读与参考文献",

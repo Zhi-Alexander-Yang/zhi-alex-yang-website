@@ -56,7 +56,7 @@
       "artSn.side.calcCta": "Open Stability Number (N′) Calculator →",
 
       "artSn.side.glossaryHeader": "Related Glossary Terms",
-      "artSn.side.glossaryAll": "Browse all 500 glossary terms →",
+      "artSn.side.glossaryAll": "Browse all 540 glossary terms →",
 
       // Section 01: Definition & Formula
       "artSn.s1.kicker": "Section 01 · Definition & Formula",
@@ -200,8 +200,8 @@
       "artSn.ep.seriesBtn": "View Episode 2 on Mining Terms Masterclass →",
 
       "artSn.gloss.title": "Related Glossary Entries",
-      "artSn.gloss.lead": "Jump straight to concise bilingual definitions in the 500-term glossary:",
-      "artSn.gloss.allBtn": "Explore Full 500-Term Glossary →",
+      "artSn.gloss.lead": "Jump straight to concise bilingual definitions in the 540-term glossary:",
+      "artSn.gloss.allBtn": "Explore Full 540-Term Glossary →",
 
       "artSn.refs.kicker": "Public Textbook & Literature References",
       "artSn.refs.title": "Further Reading",
@@ -253,7 +253,7 @@
       "artSn.side.calcCta": "打开稳定数（N′）计算器 →",
 
       "artSn.side.glossaryHeader": "关联术语词条",
-      "artSn.side.glossaryAll": "浏览全部 500 条双语术语 →",
+      "artSn.side.glossaryAll": "浏览全部 540 条双语术语 →",
 
       // Section 01: Definition & Formula
       "artSn.s1.kicker": "第 01 节 · 定义与公式",
@@ -397,8 +397,8 @@
       "artSn.ep.seriesBtn": "前往《矿业术语精讲》查看第 02 集 →",
 
       "artSn.gloss.title": "相关双语术语词条",
-      "artSn.gloss.lead": "点击下方词条，直接跳转至 500 词双语术语表对应条目：",
-      "artSn.gloss.allBtn": "浏览完整 500 条双语术语表 →",
+      "artSn.gloss.lead": "点击下方词条，直接跳转至 540 词双语术语表对应条目：",
+      "artSn.gloss.allBtn": "浏览完整 540 条双语术语表 →",
 
       "artSn.refs.kicker": "公开教材与经典文献",
       "artSn.refs.title": "延伸阅读与参考文献",
