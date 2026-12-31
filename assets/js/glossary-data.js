@@ -3559,7 +3559,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "噪声性听力损失",
     "category": "production",
-    "defEn": "Permanent hearing damage caused by repeated or prolonged exposure to high noise levels from mining equipment such as drills, fans, crushers, and mobile fleets. Allowable exposure limits and hearing-conservation programs are set by local regulations and site standards.",
+    "defEn": "Permanent hearing damage caused by repeated or prolonged exposure to high noise levels from mining equipment such as drills, fans, crushers, and mobile fleets. Allowable exposure limits and hearing-conservation programmes are set by local regulations and site standards.",
     "defZh": "因长期或反复暴露在凿岩机、风机、破碎机及矿用设备等高噪声环境中造成的不可逆听力损伤。职业噪声接触限值及听力保护计划由当地法规与矿山标准规定。"
   },
   {
@@ -5893,8 +5893,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "冲击气浪",
     "category": "underground",
-    "defEn": "A violent, high-velocity surge of compressed air expelled through underground drives when a large rock mass collapses suddenly into an open void, such as a major stope collapse or caving hang-up release. Airblasts can generate destructive overpressures capable of damaging ventilation structures, overturning equipment, and injuring personnel well away from the collapse zone.",
-    "defZh": "大体积岩体突然垮落坠入采空区（如大型空场顶板冒落或崩落法悬顶突然失稳）时，急剧压缩并沿井下巷道高速喷射而出的强烈气浪。冲击气浪可产生破坏性超压，足以摧毁通风构筑物、掀翻设备并危及远离垮落区的人员安全。"
+    "defEn": "In underground mining, a violent, high-velocity surge of compressed air expelled through underground drives when a large rock mass collapses suddenly into an open void, such as a major stope collapse or caving hang-up release. Airblasts can generate destructive overpressures capable of damaging ventilation structures, overturning equipment, and injuring personnel well away from the collapse zone.",
+    "defZh": "在地下矿山中，大体积岩体突然垮落坠入采空区（如大型空场顶板冒落或崩落法悬顶突然失稳）时，急剧压缩并沿井下巷道高速喷射而出的强烈气浪。冲击气浪可产生破坏性超压，足以摧毁通风构筑物、掀翻设备并危及远离垮落区的人员安全。"
   },
   {
     "id": "fire-suppression-system",
@@ -5911,7 +5911,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "灭火系统",
     "category": "production",
-    "defEn": "An automatic or manually activated extinguishing system — commonly using dry chemical powder, foam, or water mist — installed on mining mobile equipment, fuel bays, workshops, and electrical rooms to control fires rapidly at their source. In underground mines, fast fire suppression is vital because smoke can spread quickly through the ventilation circuit.",
+    "defEn": "An automatic or manually activated extinguishing system — commonly using dry chemical powder, foam, or water mist — installed on mining mobile equipment and in fuel bays, workshops, and electrical rooms to control fires rapidly at their source. In underground mines, fast fire suppression is vital because smoke can spread quickly through the ventilation circuit.",
     "defZh": "安装在矿用移动设备、加油站、维修车间或硐室及配电室等处的自动或手动灭火装置，常用干粉、泡沫或水雾介质在火源初期快速控火。在地下矿山中，及时灭火尤为关键，因为火灾烟气会迅速随通风回路蔓延。"
   },
   {
@@ -5951,7 +5951,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "装药台车",
     "category": "production",
-    "defEn": "A mobile, rubber-tyred underground vehicle fitted with an elevating work basket and bulk-explosive pumping system for loading blastholes in development headings and production stopes. Mechanised charging improves placement consistency and keeps crews further from unsupported faces during blast preparation.",
+    "defEn": "A mobile, rubber-tyred underground vehicle fitted with an elevating work basket and bulk-explosive pumping system for loading blastholes in development headings and production stopes. Mechanised charging improves loading efficiency and placement consistency while supporting safer blast preparation from beneath supported ground.",
     "defZh": "配备升降作业平台与散装炸药泵送系统的井下无轨自行式设备，用于在掘进工作面和采场炮孔中开展装药作业。机械化装药可提高装药效率与一致性，并改善爆破准备阶段的作业安全性。"
   },
   {
@@ -6042,7 +6042,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "井架",
     "category": "underground",
-    "defEn": "The tall structural steel or concrete tower erected directly over a mine shaft to support the top sheave wheels and guide hoisting ropes between the surface winder and underground skips or cages. Alongside bearing hoisting loads, the headframe typically houses ore-dumping scrolls and shaft collar infrastructure.",
+    "defEn": "The tall structural steel or concrete tower erected directly over a mine shaft to support the top sheave wheels and guide hoisting ropes between the surface winder and underground skips or cages. Alongside bearing hoisting loads, the headframe typically houses skip-dumping facilities and shaft collar infrastructure.",
     "defZh": "矗立在矿山竖井井口上方的高耸钢结构或混凝土构筑物，用于支承天轮并导向连接地表提升机与井下箕斗或罐笼的提升钢丝绳。井架不仅承担提升荷载，通常还集成卸载设施与井口作业结构。"
   },
   {
@@ -6076,7 +6076,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "放矿漏斗",
     "category": "underground",
-    "defEn": "A funnel-shaped void excavated above extraction drawpoints in block caving, panel caving, or open stoping to channel broken ore smoothly toward loading drives. Well-formed drawbells help promote uniform ore flow, limit hang-ups, and protect the surrounding extraction-level pillars.",
+    "defEn": "A funnel-shaped void excavated above extraction drawpoints in block caving, panel caving, or open stoping to channel broken ore smoothly towards loading drives. Well-formed drawbells help promote uniform ore flow, limit hang-ups, and protect the surrounding extraction-level pillars.",
     "defZh": "在自然崩落法、盘区崩落法或空场法出矿口上方爆破形成的漏斗状空间，用于将上部崩落或爆破的矿石顺畅导入出矿巷道。形状规整的放矿漏斗有助于保持均匀放矿、减少卡堵并保护出矿水平矿柱稳定。"
   },
   {
@@ -6251,7 +6251,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "拉铲挖掘机",
     "category": "openpit",
-    "defEn": "A massive surface excavating machine featuring a long lattice boom and a large bucket suspended on hoist and drag wire ropes, commonly moved on walking shoes across strip-mining benches. Draglines strip thick overburden efficiently at low unit cost by pulling material toward the machine and casting it directly across the active pit into the mined-out strip.",
+    "defEn": "A massive surface excavating machine featuring a long lattice boom and a large bucket suspended on hoist and drag wire ropes, commonly moved on walking shoes across strip-mining benches. Draglines strip thick overburden efficiently at low unit cost by pulling material towards the machine and casting it directly across the active pit into the mined-out strip.",
     "defZh": "配备超长桁架臂架及由提升绳和牵引绳悬吊大型铲斗的超大型露天剥离设备，多采用步履式行走机构在条带式露天矿作业。拉铲挖掘机通过向机身方向拖挖覆盖层并直接跨坑抛卸至已采空条带，实现高效率、低单耗的大规模剥离。"
   },
   {
@@ -6303,7 +6303,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "矿物单体解离",
     "category": "processing",
-    "defEn": "The physical detachment of valuable ore minerals from surrounding gangue minerals into discrete particles during crushing and grinding. Achieving sufficient mineral liberation is essential so separation processes such as gravity concentration, froth flotation, or leaching can expose and recover the target minerals.",
+    "defEn": "The physical detachment of valuable ore minerals from surrounding gangue minerals into discrete particles during crushing and grinding. Achieving sufficient mineral liberation exposes the target minerals so downstream processes such as gravity separation, froth flotation, or leaching can recover them effectively.",
     "defZh": "在破碎与磨矿过程中，将有用矿石矿物从伴生脉石矿物中机械剥离出来、使其成为相互独立单体颗粒的过程。达到充分的矿物单体解离，是重选、浮选或浸出等后续选冶工序有效回收有用矿物的前提。"
   },
   {
@@ -6373,7 +6373,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "加压氧化",
     "category": "processing",
-    "defEn": "A hydrometallurgical pre-treatment process in which refractory sulphide gold ore or concentrate is oxidised in high-temperature, high-pressure autoclaves injected with oxygen. Breaking down the encapsulating sulphide matrix liberates microscopic gold particles so conventional cyanide leaching can achieve high recovery.",
+    "defEn": "A hydrometallurgical pre-treatment process in which refractory sulphide gold ore or concentrate is oxidised in high-temperature, high-pressure autoclaves injected with oxygen. Breaking down the encapsulating sulphide matrix liberates microscopic gold particles so conventional cyanide leaching can achieve substantially higher recovery.",
     "defZh": "在高温高压釜内通入氧气，将难处理硫化金矿石或金精矿中的硫化物矿物彻底氧化分解的湿法预处理工艺。通过破坏包裹金粒的硫化物晶格，使微细粒金充分暴露，从而大幅提高后续氰化浸出的选矿回收率。"
   },
   {
@@ -6408,7 +6408,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "破氰处理",
     "category": "processing",
-    "defEn": "Chemical treatment of gold-plant tailings slurry or process water prior to discharge into a tailings storage facility to oxidise toxic free and weak-acid-dissociable cyanide into far less hazardous compounds. Effective cyanide detoxification protects wildlife, groundwater, and site environmental compliance.",
+    "defEn": "Chemical treatment of gold-plant tailings slurry or process water prior to discharge into a tailings storage facility to oxidise toxic free and weak-acid-dissociable cyanide into far less hazardous compounds. Effective cyanide detoxification protects wildlife and groundwater while supporting site environmental compliance.",
     "defZh": "在金矿选厂尾矿浆或工艺水排入尾矿库之前，采用化学氧化等工艺将有毒游离氰化物及弱酸解离氰化物转化为低毒或无害产物的环保处理过程。规范的破氰处理是保护野生动物、地下水安全及满足矿山环保合规的重要措施。"
   },
   {
@@ -6478,7 +6478,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "地球化学勘查",
     "category": "geology",
-    "defEn": "The systematic collection and laboratory analysis of soil, stream sediment, rock chip, vegetation, or water samples across an exploration area to detect elevated trace-element concentrations. Plotting these geochemical anomalies helps geologists narrow large tenements down to priority drill targets.",
+    "defEn": "The systematic collection and laboratory analysis of soil, stream sediment, rock chip, vegetation, or water samples across an exploration area to detect elevated concentrations of target or pathfinder elements. Plotting these geochemical anomalies helps geologists narrow large tenements down to priority drill targets.",
     "defZh": "在勘查区内系统采集土壤、水系沉积物、岩石碎块、植物或水样并进行化学分析，以圈定成矿元素或伴生指示元素异常的找矿方法。结合地质填图解析地球化学异常，可帮助地质人员将大范围矿权区逐步缩小至重点钻探靶区。"
   },
   {
@@ -6496,7 +6496,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "空气岩心钻探",
     "category": "geology",
-    "defEn": "A rapid, cost-effective shallow exploration drilling technique using dual-tube rods, a steel or tungsten blade bit, and compressed air to return relatively clean weathered rock chips and core-like pieces from unconsolidated cover and regolith. It is widely used in early-stage exploration to test geochemical anomalies down to fresh bedrock refusal before deeper RC or diamond drilling.",
+    "defEn": "A rapid, cost-effective shallow exploration drilling technique using dual-tube rods, a steel or tungsten-carbide blade bit, and compressed air to return relatively clean weathered rock chips and core-like pieces from unconsolidated cover and regolith. It is widely used in early-stage exploration to test geochemical anomalies down to fresh bedrock refusal before deeper reverse circulation (RC) or diamond drilling.",
     "defZh": "使用双壁钻杆、刮刀钻头与压缩空气将松散覆盖层和风化壳中的岩屑及柱状岩心样返送至地表的快速、低成本浅层勘探钻进方法。空气岩心钻探常用于早期找矿阶段，在开展更深的反循环或金刚石钻探前，钻至新鲜基岩遇阻为止以检验地球化学异常。"
   },
   {
@@ -6513,7 +6513,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "岩心采取率",
     "category": "geology",
-    "defEn": "The percentage of solid rock core actually recovered from a diamond drill core barrel compared with the total interval length drilled in a run. Monitoring core recovery helps geologists judge assay sample reliability and alerts geotechnical engineers to heavily fractured, weathered, or cavity-prone ground.",
+    "defEn": "The total length of rock core actually recovered from a diamond drill core barrel, expressed as a percentage of the total interval length drilled in a run. Monitoring core recovery helps geologists judge assay sample reliability and alerts geotechnical engineers to heavily fractured, weathered, or cavity-prone ground.",
     "defZh": "金刚石钻探单回次实际从岩心管中取出的岩心总长度占该回次钻进进尺长度的百分比。核查岩心采取率既可评估化验样品的代表性与可靠性，也能提示岩土工程师关注强破碎、强风化或溶蚀空洞发育地段。"
   },
   {
@@ -6530,7 +6530,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "定向岩心",
     "category": "geology",
-    "defEn": "Diamond drill core marked at the bottom of the hole with a physical reference line before being broken off so its exact three-dimensional position in the rock mass can be reconstructed at surface. Oriented core allows geologists and geotechnical engineers to measure the true dip and dip direction of veins, faults, and joint sets.",
+    "defEn": "Diamond drill core marked at the bottom of the hole with a physical reference mark before being broken off so its original three-dimensional orientation in the rock mass can be reconstructed at surface. Oriented core allows geologists and geotechnical engineers to measure the true dip and dip direction of veins, faults, and joint sets.",
     "defZh": "在井底折断提取前利用定向工具标定基准参考线的金刚石钻探岩心，回到地表后可还原其在地下岩体中的原始三维空间方位。借助定向岩心，地质与岩土工程师能够准确量测矿脉、断层及节理组的真实倾角与倾向。"
   },
   {
@@ -6583,7 +6583,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "刻槽取样",
     "category": "geology",
-    "defEn": "A geological sampling method that cuts a continuous, uniform-cross-section groove across an exposed rock face — such as a surface trench, outcrop, or underground development face — to collect all rock material along a defined interval. When cut perpendicular to mineralisation, channel sampling provides an unbiased sample comparable in quality to drill core for grade estimation and grade control.",
+    "defEn": "A geological sampling method that cuts a continuous, uniform-cross-section groove across an exposed rock face — such as a surface trench, outcrop, or underground development face — to collect all rock material along a defined interval. When cut carefully perpendicular to mineralisation, channel sampling provides a representative sample for grade estimation and grade control.",
     "defZh": "在探槽、地表露头或井下掘进工作面等暴露岩面上，按一定规格连续刻凿均匀沟槽并收集全部碎屑的地质取样方法。沿垂直矿化走向布置的刻槽取样能够提供代表性良好的样品，常用于品位估算与生产品位控制。"
   },
   {
@@ -6760,7 +6760,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "支承应力",
     "category": "rockmass",
-    "defEn": "Elevated compressive stress transferred onto unmined rock walls, pillars, and development headings flanking an active stope, longwall face, or caving front as load is shed from the extracted void. Managing abutment stress through careful stope sequencing and enhanced support helps prevent squeezing ground, slabbing, and strainbursts.",
+    "defEn": "Elevated compressive stress transferred onto unmined rock walls, pillars, and development headings flanking an active stope, longwall face, or caving front as load is shed from the extracted void. Managing abutment stress through careful stope sequencing and enhanced support helps prevent squeezing ground, slabbing, and rockbursts.",
     "defZh": "矿体采出后原岩荷载向采空区周边转移，并集中作用于采场端壁、矿柱、长壁工作面前方或崩落边界未采岩体上的高应力。通过优化采场回采顺序与加强支护来管控支承应力，可有效降低挤压大变形、板裂及岩爆风险。"
   },
   {
@@ -6827,7 +6827,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "台阶空场采矿法",
     "category": "underground",
-    "defEn": "A mechanised underground open-stoping method for steep, narrow orebodies in which horizontal ore benches between closely spaced sublevels are drilled and blasted in retreat into an open slot. Broken ore is bogged from the lower sill drive, and waste rock backfill may be tipped progressively from the upper sublevel to limit open wall spans.",
+    "defEn": "A mechanised underground open-stoping method for steep, narrow orebodies in which ore blocks (benches) between closely spaced sublevels are drilled and blasted in retreat along strike into an open slot. Broken ore is bogged from the lower sill drive, and waste rock backfill may be tipped progressively from the upper sublevel to limit open wall spans.",
     "defZh": "适用于急倾斜窄矿体的机械化地下空场采矿方法，在间距较小的相邻分段之间布置炮孔，向切割槽方向后退式爆破回采矿石台阶。爆落矿石由下部分段巷道铲运出矿，必要时可从上分段持续溜放废石充填以控制暴露壁面跨度。"
   },
   {
@@ -7012,8 +7012,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "承压含水层",
     "category": "geology",
-    "defEn": "A fully saturated aquifer bounded above and below by low-permeability confining layers so that its groundwater is held under hydrostatic pressure above atmospheric pressure. Excavating near or breaching a confined aquifer without advance depressurisation can trigger artesian inflows, pit-floor heave, or sudden underground water inrushes.",
-    "defZh": "顶底板均受低渗透性隔水层或弱透水层约束、层内地下水承受高于大气压静水压力的饱水含水层。若未提前疏干降压便在承压含水层附近开挖或将其揭露，易引发自流涌水、露天坑底隆起甚至井下突水事故。"
+    "defEn": "A fully saturated aquifer bounded above and below by low-permeability confining layers so that its groundwater is pressurised above the top of the aquifer, causing water levels in penetrating bores to rise above the aquifer roof. Excavating near or breaching a confined aquifer without advance depressurisation can trigger artesian inflows, pit-floor heave, or sudden underground water inrushes.",
+    "defZh": "顶底板均受低渗透性隔水层或弱透水层约束、层内地下水水头高于含水层顶板、钻孔揭露时水位会上升至顶板以上的饱水含水层。若未提前疏干降压便在承压含水层附近开挖或将其揭露，易引发自流涌水、露天坑底隆起甚至井下突水事故。"
   },
   {
     "id": "hydraulic-gradient",
@@ -7099,7 +7099,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "酸碱平衡测试",
     "category": "geology",
-    "defEn": "A suite of static geochemical laboratory tests that compares a rock or tailings sample's maximum acid-generating potential from sulphide minerals against its natural acid-neutralising capacity from carbonates. Acid-base accounting classifies waste materials as potentially acid forming or non-acid forming so mines can design selective placement and drainage controls.",
+    "defEn": "A suite of static geochemical laboratory tests that compares a rock or tailings sample's maximum acid-generating potential from sulphide minerals against its natural acid-neutralising capacity (primarily from carbonate minerals). Acid-base accounting helps classify waste materials as potentially acid forming or non-acid forming so mines can design selective placement and drainage controls.",
     "defZh": "通过一组静态地球化学室内试验，对比岩石或尾矿样品中硫化物氧化的最大产酸潜能与碳酸盐矿物固有的中和能力的方法。酸碱平衡测试可将废石与尾矿划分为潜在产酸岩石和非产酸岩石，为分类排土与酸性矿山排水防控提供依据。"
   },
   {
@@ -7172,7 +7172,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "职业接触限值",
     "category": "production",
-    "defEn": "The statutory or guideline upper limit on the airborne concentration of a hazardous substance — such as respirable dust, diesel particulate matter, or toxic gas — to which workers may be exposed over a defined period without adverse health effects. Occupational hygienists measure worker exposure against these limits to verify whether ventilation, dust suppression, and respiratory controls are adequate.",
+    "defEn": "The statutory or guideline upper limit on the airborne concentration of a hazardous substance — such as respirable dust, diesel particulate matter, or toxic gas — to which most workers may be exposed over a defined period without generally suffering adverse health effects. Occupational hygienists measure worker exposure against these limits to verify whether ventilation, dust suppression, and respiratory controls are adequate.",
     "defZh": "法规或标准规定的作业场所空气中有害物质（如呼吸性粉尘、柴油颗粒物或有毒气体）浓度上限，人员在规定接触时间内处于该限值以下通常不会造成职业健康损害。职业卫生人员通过将现场检测结果与职业接触限值对比，验证通风、抑尘与呼吸防护措施是否有效。"
   },
   {
@@ -7225,8 +7225,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "疲劳管理",
     "category": "production",
-    "defEn": "A structured workplace safety approach to recognising and controlling reduced alertness caused by extended shifts, night work, disrupted sleep cycles, or long remote-site rosters. Effective fatigue management combines sensible roster design, rest-hour limits, operator alertness monitoring, and a supportive reporting culture before tiredness leads to an incident.",
-    "defZh": "针对长班次、夜班倒班、昼夜节律紊乱及偏远矿区轮班制度导致的警觉性下降，系统性识别与管控作业疲劳的安全管理方法。有效的疲劳管理结合合理排班、合理休息时长限制、操作人员警觉性监测及鼓励提前报备疲倦的职场文化，防止疲劳引发事故。"
+    "defEn": "A structured workplace safety approach to recognising and controlling reduced alertness caused by extended shifts, night work, disrupted sleep cycles, or long remote-site rosters. Effective fatigue management combines sensible roster design, work-hour limits and minimum rest periods, operator alertness monitoring, and a supportive reporting culture before tiredness leads to an incident.",
+    "defZh": "针对长班次、夜班倒班、昼夜节律紊乱及偏远矿区轮班制度导致的警觉性下降，系统性识别与管控作业疲劳的安全管理方法。有效的疲劳管理结合合理排班、工作时长限制与最低休息保障、操作人员警觉性监测及鼓励提前报备疲倦的职场文化，防止疲劳引发事故。"
   },
   {
     "id": "hydrogen-sulphide",
@@ -7243,7 +7243,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "硫化氢",
     "category": "underground",
-    "defEn": "A colourless, flammable, and acutely toxic mine gas with a characteristic rotten-egg odour at low concentrations, generated by decaying organic matter, stagnant mine water, or chemical reactions involving sulphide minerals and acid. Because higher concentrations rapidly dull the sense of smell, electronic gas detection and positive ventilation are essential controls.",
+    "defEn": "A colourless, flammable, and acutely toxic mine gas with a characteristic rotten-egg odour at low concentrations, generated by decaying organic matter, stagnant mine water, or chemical reactions involving sulphide minerals and acid. Because higher concentrations rapidly dull the sense of smell, electronic gas detection and reliable ventilation are essential controls.",
     "defZh": "一种无色、易燃且具有剧毒的矿井有害气体，低浓度时带有典型臭鸡蛋气味，可由有机物腐败、老空区积水或硫化物与酸性水反应产生。由于高浓度硫化氢会迅速麻痹人的嗅觉神经，井下必须依靠电子气体检测仪与可靠通风加以防控。"
   },
   {
@@ -7584,7 +7584,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "活性炭再生",
     "category": "processing",
-    "defEn": "The process of restoring the gold-adsorption activity of barren activated carbon after elution by removing accumulated inorganic scale and heating the carbon in a controlled, low-oxygen regeneration kiln to drive off organic foulants. Effective carbon regeneration keeps gold adsorption kinetics strong across CIL and CIP circuits and lowers soluble gold losses to tailings.",
+    "defEn": "The process of restoring the gold-adsorption activity of barren activated carbon after elution by removing accumulated inorganic scale and heating the carbon in a controlled, low-oxygen regeneration kiln to drive off organic foulants. Effective carbon regeneration keeps gold adsorption kinetics strong across carbon-in-leach (CIL) and carbon-in-pulp (CIP) circuits and lowers soluble gold losses to tailings.",
     "defZh": "载金炭完成解吸后，通过酸洗除垢并在低氧再生窑中受控加热去除有机污染物，以恢复贫炭吸附活性的选厂工序。良好的活性炭再生可维持炭浸法（CIL）或炭浆法（CIP）流程的吸金速率，减少尾矿中的可溶金损失。"
   },
   {
@@ -7603,7 +7603,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "生物氧化",
     "category": "processing",
-    "defEn": "A biological pretreatment process for refractory gold ores and flotation concentrates in which specialised acid-loving bacteria oxidise iron and arsenic sulphide minerals in aerated, agitated tanks. Breaking down the encapsulating sulphide matrix exposes microscopic gold particles so they can be recovered efficiently in downstream cyanide leaching.",
+    "defEn": "A biological pre-treatment process for refractory gold ores and flotation concentrates in which specialised acid-loving bacteria oxidise iron and arsenic sulphide minerals in aerated, agitated tanks. Breaking down the encapsulating sulphide matrix exposes microscopic gold particles so they can be recovered efficiently in downstream cyanide leaching.",
     "defZh": "针对难处理金矿石或浮选金精矿的一种生物预处理工艺，利用嗜酸氧化菌在充气搅拌槽内分解包裹金粒的黄铁矿、毒砂等硫化物矿物。硫化物晶格被氧化破坏后，微细粒金得以充分暴露，从而在后续氰化浸出工序中获得较高回收率。"
   },
   {
@@ -7620,7 +7620,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "熔炼",
     "category": "processing",
-    "defEn": "A high-temperature pyrometallurgical process in which metal-bearing concentrates, precipitates, or electrowon gold sludge are melted with chemical fluxes in a furnace to separate molten metal from lighter waste slag. In gold processing plants, gold-room smelting produces poured doré bars ready for shipment to a commercial refinery.",
+    "defEn": "A high-temperature pyrometallurgical process in which metal-bearing concentrates, precipitates, or electrowon gold sludge are heated and chemically reduced or melted with fluxes in a furnace to separate molten metal (or matte) from lighter waste slag. In gold processing plants, gold-room smelting produces poured doré bars ready for shipment to a commercial refinery.",
     "defZh": "在高温炉内将金属精矿、沉淀物或电积金泥与熔剂共同熔融，利用密度与化学性质差异使熔融金属与熔渣分离的火法冶金过程。在金矿选厂中，冶炼室通过熔炼浇铸产出合质金锭，再送往精炼厂进一步提纯。"
   },
   {
@@ -7638,7 +7638,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "压滤机",
     "category": "processing",
-    "defEn": "A mechanical solid-liquid separation unit that pumps slurry under pressure into chambers lined with filter cloth to squeeze out filtrate water and leave behind a low-moisture solid filter cake. Filter presses are widely used in mining to dewater flotation concentrates, prepare tailings for paste fill plants, and produce dry-stack tailings.",
+    "defEn": "A mechanical solid-liquid separation unit in which slurry is pumped under pressure into chambers lined with filter cloth to squeeze out filtrate water and leave behind a low-moisture solid filter cake. Filter presses are widely used in mining to dewater flotation concentrates, prepare tailings for paste fill plants, and produce dry-stack tailings.",
     "defZh": "通过高压将矿浆或尾矿浆泵入覆有滤布的滤室，挤出滤液并截留低含水率滤饼的机械固液分离设备。压滤机广泛用于矿山精矿脱水、膏体充填站尾砂过滤以及干排尾矿制备。"
   },
   {
@@ -7656,7 +7656,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "分散放矿",
     "category": "processing",
-    "defEn": "The controlled discharge of tailings slurry through multiple small-diameter branch pipes (spigots) spaced along a tailings dam embankment crest. Rotating active spigots promotes even tailings deposition, builds a wide, well-drained tailings beach against the wall, and pushes the decant pond away from the embankment for improved stability.",
+    "defEn": "The controlled discharge of tailings slurry through multiple small-diameter branch pipes (spigots) spaced along a tailings dam embankment crest. Rotating active spigots promotes even tailings deposition, builds a wide, well-drained tailings beach against the wall, and shifts the decant pond away from the embankment for improved stability.",
     "defZh": "沿尾矿坝坝顶布设多个小口径放矿支管并轮换开启，使尾矿浆均匀排入库内的尾矿排放方式。分散放矿有利于形成宽阔、排水良好的尾矿干滩，并将澄清水池推离坝体，从而提升尾矿坝运行稳定性。"
   },
   {
@@ -7673,7 +7673,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "溢洪道",
     "category": "processing",
-    "defEn": "An engineered overflow channel or hydraulic structure constructed around or through a tailings storage facility or water dam to safely discharge excess stormwater during extreme rainfall events. Properly sized spillways work alongside adequate freeboard to prevent uncontrolled water overtopping and erosion of the dam crest.",
+    "defEn": "An engineered overflow channel or hydraulic structure constructed around the perimeter or at an abutment of a tailings storage facility or water dam to safely discharge excess stormwater during extreme rainfall events. Properly sized spillways work alongside adequate freeboard to prevent uncontrolled water overtopping and erosion of the dam crest.",
     "defZh": "修建于尾矿库或蓄水坝周边或坝端的工程泄流通道，用于在极端强降雨工况下安全排泄库内超额洪水。合理设计的溢洪道与安全超高共同保障水体不会漫顶冲刷坝体。"
   },
   {
@@ -7744,7 +7744,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "总溶解固体",
     "category": "processing",
-    "defEn": "A measure of the combined concentration of all inorganic salts, minerals, and small organic molecules dissolved in a water sample that pass through a fine laboratory filter. Monitoring TDS is critical at mines with saline groundwater because high salinity affects equipment corrosion, reagent consumption, reverse osmosis performance, and environmental discharge limits.",
+    "defEn": "A measure of the combined concentration of all inorganic salts, minerals, and small organic molecules dissolved in a water sample that pass through a fine laboratory filter. Monitoring TDS is critical at mines with saline groundwater because high salinity affects equipment corrosion, reagent consumption, reverse osmosis performance, and environmental discharge compliance.",
     "defZh": "表征水样中能够通过微孔滤膜的全部溶解性无机盐类、矿物质及少量溶解有机物总浓度的水质指标。在高盐地下水矿区，监测总溶解固体对评估设备腐蚀、选矿药剂消耗、反渗透脱盐负荷及环保排放合规十分关键。"
   },
   {
@@ -7779,8 +7779,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "炮孔超深",
     "category": "production",
-    "defEn": "The additional vertical length drilled below the planned bench floor elevation in open-pit or bench blastholes so explosive energy breaks cleanly through the rock toe. Insufficient sub-drill leaves hard, uneven toe humps that hinder loading, whereas excessive sub-drill wastes explosives and damages the crest of the bench below.",
-    "defZh": "露天台阶或地下台阶爆破穿孔时，炮孔底部特意超出设计台阶底盘标高向下多钻的附加深度，以确保底部矿岩充分破碎。炮孔超深不足易残留难挖的根底，超深过大则会浪费炸药并损伤下部台阶顶板与坡顶岩体。"
+    "defEn": "The additional hole length drilled below the planned bench floor elevation in open-pit or bench blastholes so explosive energy breaks cleanly through the rock toe. Insufficient sub-drill leaves hard, uneven toe humps that hinder loading, whereas excessive sub-drill wastes explosives and damages the top rock and crest of the bench below.",
+    "defZh": "露天台阶或地下台阶爆破穿孔时，炮孔底部特意超出设计台阶底盘标高向下多钻的附加深度，以确保底部矿岩充分破碎。炮孔超深不足易残留难挖的根底，超深过大则会浪费炸药并损伤下部台阶上部岩体与坡顶。"
   },
   {
     "id": "peak-particle-velocity",
@@ -7831,7 +7831,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "爆堆",
     "category": "production",
-    "defEn": "The heap of fragmented ore or waste rock formed on a bench or underground heading floor immediately after a blast. Muckpile shape, looseness, and horizontal throw directly influence excavator or LHD digging productivity, bucket fill factors, and ore-waste dilution control.",
+    "defEn": "The heap of fragmented ore or waste rock formed on a bench or underground heading floor immediately after a blast. Muckpile shape, looseness, and horizontal throw directly influence excavator or load-haul-dump (LHD) loader digging productivity, bucket fill factors, and ore-waste dilution control.",
     "defZh": "爆破后在露天台阶或地下掘进工作面底板上形成的爆落矿岩堆积体。爆堆的形态、松散程度及前冲抛掷距离直接影响挖掘机或铲运机的铲装效率、满斗率以及矿石贫化控制。"
   },
   {
@@ -7848,7 +7848,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "运输循环时间",
     "category": "production",
-    "defEn": "The total time required for a haul truck or LHD to complete one full production loop — including spotting, loading, hauling loaded, queuing and tipping, and returning empty to the loading face. Shortening haul cycle times through well-maintained haul roads, efficient dispatch, and balanced loader-truck matching directly increases mine haulage capacity.",
+    "defEn": "The total time required for a haul truck or load-haul-dump (LHD) loader to complete one full production loop — including spotting, loading, hauling loaded, queuing and tipping, and returning empty to the loading face. Shortening haul cycle times through well-maintained haul roads, efficient dispatch, and balanced loader-truck matching directly increases mine haulage capacity.",
     "defZh": "矿用卡车或铲运机完成一次完整装运作业循环所需的总时间，涵盖调车对位、装车、重车运行、排队卸载及空车返回等环节。通过改善道路维护、优化调度与合理车铲配比来缩短运输循环时间，可直接提升矿山运能。"
   },
   {
@@ -7883,7 +7883,7 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "设备可用率",
     "category": "production",
-    "defEn": "The proportion of scheduled calendar or operating time that a mining machine — such as a drill rig, excavator, LHD, or haul truck — is mechanically fit and ready for work rather than down for planned maintenance or unplanned breakdowns. Availability is tracked alongside equipment utilisation to measure fleet reliability and plan mine production schedules.",
+    "defEn": "The proportion of total calendar or scheduled time that a mining machine — such as a drill rig, excavator, load-haul-dump (LHD) loader, or haul truck — is mechanically fit and ready for work rather than down for planned maintenance or unplanned breakdowns. Availability is tracked alongside equipment utilisation to measure fleet reliability and plan mine production schedules.",
     "defZh": "在计划日历时间或排班时间内，凿岩台车、挖掘机、铲运机或矿用卡车等矿山设备处于机械完好、随时可投入作业状态（未因计划检修或故障停机）的时间占比。现场常将设备可用率与设备利用率结合跟踪，以衡量车队可靠性并编制生产计划。"
   },
   {
@@ -8028,8 +8028,8 @@ window.GLOSSARY_TERMS = [
     ],
     "zh": "样品组合",
     "category": "geology",
-    "defEn": "The mathematical combination of raw drillhole assay intervals of varying lengths into regular, equal-length sample intervals using length-weighted (and, where needed, density-weighted) averaging before resource modelling. Compositing gives every data point equal volumetric support so statistical summaries, variograms, and kriging weights are not biased by irregular sampling intervals.",
-    "defZh": "在开展资源量建模之前，将原始钻孔中长短不一的化验样段按样长加权（必要时结合体积密度加权）合并为等长规则样段的数学处理步骤。样品组合可确保各数据点具有一致的体积支撑尺度，避免不均匀采样长度对统计分析、变异函数及克里金估值权重产生偏差。"
+    "defEn": "The mathematical combination of raw drillhole assay intervals of varying lengths into regular, equal-length sample intervals using length-weighted (and, where needed, density-weighted) averaging before resource modelling. Compositing gives every data point consistent sample-length support so statistical summaries, variograms, and kriging weights are not biased by irregular sampling intervals.",
+    "defZh": "在开展资源量建模之前，将原始钻孔中长短不一的化验样段按样长加权（必要时结合体积密度加权）合并为等长规则样段的数学处理步骤。样品组合可确保各数据点具有一致的样长支撑尺度，避免不均匀采样长度对统计分析、变异函数及克里金估值权重产生偏差。"
   },
   {
     "id": "inverse-distance-weighting",
