@@ -1817,6 +1817,22 @@ html[lang="zh-Hans"] .launch-unit-label {
   overflow-wrap: break-word;
 }
 
+.term-example {
+  margin: 0 0 14px;
+  padding-left: 12px;
+  border-left: 2px solid var(--gold);
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+}
+
+.term-example-label {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--gold);
+}
+
 .term-footer {
   display: flex;
   align-items: center;

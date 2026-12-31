@@ -743,7 +743,7 @@
       var en = normalizeSearch(item.en);
       var zh = normalizeSearch(item.zh);
       var aliases = (item.aliases || []).map(normalizeSearch);
-      var defs = normalizeSearch([item.defEn, item.defZh, item.episode || ""].join(" "));
+      var defs = normalizeSearch([item.defEn, item.defZh, item.exEn || "", item.exZh || "", item.episode || ""].join(" "));
       var haystack = normalizeSearch([
         item.en,
         item.abbr,
@@ -751,6 +751,8 @@
         (item.aliases || []).join(" "),
         item.defEn,
         item.defZh,
+        item.exEn || "",
+        item.exZh || "",
         item.episode || ""
       ].join(" "));
       entries[i] = {
@@ -958,6 +960,18 @@
       var bodyWrap = document.createElement("div");
       bodyWrap.appendChild(top);
       bodyWrap.appendChild(def);
+
+      var exampleText = currentLang === "zh-Hans" ? t.exZh : t.exEn;
+      if (exampleText) {
+        var example = document.createElement("p");
+        example.className = "term-example";
+        var exampleLabel = document.createElement("span");
+        exampleLabel.className = "term-example-label";
+        exampleLabel.textContent = currentLang === "zh-Hans" ? "例句：" : "Example: ";
+        example.appendChild(exampleLabel);
+        example.appendChild(document.createTextNode(exampleText));
+        bodyWrap.appendChild(example);
+      }
 
       card.appendChild(bodyWrap);
       card.appendChild(footer);
