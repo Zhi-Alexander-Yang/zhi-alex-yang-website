@@ -30,6 +30,8 @@ window.SITE_CONFIG = {
     ep04Linkedin: "",
     ep05Youtube: "",
     ep05Linkedin: "",
+    ep06Youtube: "",
+    ep06Linkedin: "",
 
     // Shorts — Mining Terms (English, YouTube)
     shortsEnYoutube: "",
@@ -51,7 +53,8 @@ window.SITE_CONFIG = {
     ep02: "",
     ep03: "",
     ep04: "",
-    ep05: ""
+    ep05: "",
+    ep06: ""
   },
 
   // Mining Terms Masterclass — Config-driven episode lineup (mining-terms.html).
