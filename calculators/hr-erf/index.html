@@ -33,6 +33,7 @@
   <script src="../../assets/js/site-config.js" defer></script>
   <script src="../../assets/js/i18n.js" defer></script>
   <script src="../../assets/js/calculator-hr-erf.js" defer></script>
+  <script src="../../assets/js/dxf-hr-erf.js" defer></script>
   <script src="../../assets/js/main.js" defer></script>
   <script type="application/ld+json">
     {
@@ -112,7 +113,7 @@
           <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
           <a class="nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
           <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
-          <a class="nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link is-active" href="../" data-i18n="nav.calculators">Tools</a>
           <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
         </nav>
 
@@ -138,7 +139,7 @@
       <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
       <a class="mobile-nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
       <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
-      <a class="mobile-nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link is-active" href="../" data-i18n="nav.calculators">Tools</a>
       <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
     </nav>
   </div>
@@ -166,11 +167,23 @@
             Schematic educational tool only — not for design.
           </p>
         </div>
+
+        <!-- Quick Mode Jump Bar -->
+        <div class="mode-jump-bar" role="navigation" aria-label="Calculator modes">
+          <button type="button" id="mode-jump-manual" class="mode-jump-btn is-primary">
+            <span class="mode-jump-tag">01</span>
+            <span data-i18n="calc.mode.manual">Manual Rectangle</span>
+          </button>
+          <button type="button" id="mode-jump-dxf" class="mode-jump-btn">
+            <span class="mode-jump-tag">02</span>
+            <span data-i18n="calc.mode.dxf">DXF Stope Import (Local)</span>
+          </button>
+        </div>
       </div>
     </section>
 
     <!-- Main Interactive Calculator Workspace -->
-    <section class="section calc-workspace-section" aria-labelledby="workspace-heading">
+    <section id="manual-workspace" class="section calc-workspace-section" aria-labelledby="workspace-heading">
       <div class="container">
         <h2 id="workspace-heading" class="sr-only" data-i18n="calc.workspace.heading">Interactive HR and ERF Calculator</h2>
 
@@ -431,6 +444,277 @@
                 Center ERF (Radius Factor, RF) and Hydraulic Radius (HR) are similar in magnitude for compact rectangles, but they are not equal. As aspect ratio increases, the gap becomes more pronounced: for near-square surfaces RF is slightly larger than HR, whereas for long slender surfaces (such as 100 × 20 m) RF becomes smaller than HR because HR approaches W/2 while RF approaches approximately 0.39 W.
               </p>
             </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Local DXF Stope Face HR / ERF Analyzer -->
+    <section id="dxf-workspace-section" class="section dxf-workspace-section" aria-labelledby="dxf-heading">
+      <div class="container">
+        <div class="section-header dxf-section-header">
+          <div>
+            <div class="section-kicker" data-i18n="dxf.section.kicker">Local CAD Import · Arbitrary Stope Geometry</div>
+            <h2 id="dxf-heading" class="section-title" data-i18n="dxf.section.title">DXF Stope Face HR / ERF Analyzer</h2>
+            <p class="dxf-section-lead" data-i18n="dxf.section.lead">
+              Upload an ASCII DXF stope outline to inspect real irregular faces, pick any closed contour, and calculate Hydraulic Radius (HR) and 5° ray-casting ERF / Radius Factor (RF) directly beside manual rectangle mode.
+            </p>
+          </div>
+        </div>
+
+        <div class="dxf-privacy-bar" role="note">
+          <svg class="dxf-privacy-icon" width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <rect x="4" y="9" width="12" height="8" rx="1.8" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M6.8 9V6.8C6.8 5.03 8.23 3.6 10 3.6C11.77 3.6 13.2 5.03 13.2 6.8V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <p class="dxf-privacy-text" data-i18n="dxf.privacy">
+            100% browser-local parsing — your DXF file never leaves your device. Schematic educational tool only — not for design.
+          </p>
+        </div>
+
+        <div class="dxf-grid">
+          <!-- Left Column: Upload, Detected Faces & Selected Face Metrics -->
+          <div class="dxf-sidebar">
+            <!-- Upload Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="dxf.upload.header">DXF File Input (Local Only)</span>
+                <span class="spec-status">
+                  <span class="spec-dot" aria-hidden="true"></span>
+                  <span data-i18n="dxf.upload.badge">ASCII .DXF</span>
+                </span>
+              </div>
+
+              <div class="calc-card-body">
+                <div id="dxf-dropzone" class="dxf-dropzone">
+                  <input type="file" id="dxf-file-input" class="sr-only" accept=".dxf,.DXF">
+                  <svg class="dxf-drop-icon" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" focusable="false">
+                    <rect x="3" y="4" width="22" height="20" rx="3" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M14 18V10M14 10L10.5 13.5M14 10L17.5 13.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <p class="dxf-drop-title" data-i18n="dxf.upload.dropTitle">Drop a .dxf file here, or choose from device</p>
+                  <p class="dxf-drop-sub" data-i18n="dxf.upload.dropSub">
+                    Supports LWPOLYLINE, POLYLINE (2D/3D/Polyface), LINE, ARC, CIRCLE, and 3DFACE. Unsupported entities are skipped safely.
+                  </p>
+                  <div class="dxf-upload-actions">
+                    <button type="button" id="dxf-choose-btn" class="btn btn-primary btn-sm" data-i18n="dxf.upload.chooseBtn">Choose DXF File</button>
+                    <button type="button" id="dxf-sample-btn" class="tool-btn" data-i18n="dxf.upload.sampleBtn">Load Sample DXF</button>
+                    <button type="button" id="dxf-clear-btn" class="tool-btn" disabled data-i18n="dxf.upload.clearBtn">Clear</button>
+                  </div>
+                </div>
+
+                <div class="dxf-upload-meta-row">
+                  <label class="dxf-unit-control" for="dxf-unit-select">
+                    <span class="dxf-unit-label" data-i18n="dxf.upload.unitsLabel">DXF Units</span>
+                    <select id="dxf-unit-select" class="dxf-select">
+                      <option value="1" selected data-i18n="dxf.upload.unitM">Metres (1×)</option>
+                      <option value="0.001" data-i18n="dxf.upload.unitMM">Millimetres → m (0.001×)</option>
+                      <option value="0.01" data-i18n="dxf.upload.unitCM">Centimetres → m (0.01×)</option>
+                      <option value="0.3048" data-i18n="dxf.upload.unitFT">Feet → m (0.3048×)</option>
+                    </select>
+                  </label>
+
+                  <a class="dxf-sample-link" href="./sample-stope.dxf" download="sample-stope.dxf" data-i18n="dxf.upload.downloadSample">Download sample-stope.dxf</a>
+                </div>
+
+                <div id="dxf-status-banner" class="dxf-notice" role="status" aria-live="polite" hidden></div>
+                <div id="dxf-warn-banner" class="dxf-notice dxf-notice-warn" role="note" hidden></div>
+              </div>
+            </div>
+
+            <!-- Detected Closed Faces Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="dxf.faces.header">Detected Closed Faces</span>
+                <span class="dxf-count-pill" id="dxf-face-count">0</span>
+              </div>
+              <div class="calc-card-body dxf-faces-body">
+                <p class="dxf-faces-hint" data-i18n="dxf.faces.selectHint">
+                  Click any face chip below or click directly inside a closed contour on the canvas.
+                </p>
+                <div id="dxf-face-list" class="dxf-face-list" role="group" aria-label="Detected DXF stope faces"></div>
+              </div>
+            </div>
+
+            <!-- Selected DXF Face Output Card -->
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="dxf.results.header">Selected DXF Face Results</span>
+                <span class="formula-tag" id="dxf-out-face-tag">No face selected</span>
+              </div>
+              <div class="calc-card-body">
+                <div class="dxf-primary-metrics">
+                  <div class="dxf-primary-box">
+                    <div class="metric-label" data-i18n="dxf.results.hrLabel">Hydraulic Radius (HR)</div>
+                    <div class="metric-sub" data-i18n="dxf.results.hrSub">Area / Perimeter</div>
+                    <div class="metric-value" id="dxf-out-hr">—</div>
+                  </div>
+                  <div class="dxf-primary-box dxf-primary-box-gold">
+                    <div class="metric-label" data-i18n="dxf.results.rfLabel">Radius Factor (RF)</div>
+                    <div class="metric-sub" data-i18n="dxf.results.rfSub">Peak 5° ERF inside face</div>
+                    <div class="metric-value metric-value-gold" id="dxf-out-rf">—</div>
+                  </div>
+                </div>
+
+                <div class="dxf-sub-metrics-grid">
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="dxf.results.area">Area (A)</span>
+                    <span class="sub-metric-val" id="dxf-out-area">—</span>
+                  </div>
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="dxf.results.perimeter">Perimeter (P)</span>
+                    <span class="sub-metric-val" id="dxf-out-perimeter">—</span>
+                  </div>
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="dxf.results.bounds">Face Span (Δu × Δv)</span>
+                    <span class="sub-metric-val" id="dxf-out-bounds">—</span>
+                  </div>
+                  <div class="sub-metric">
+                    <span class="sub-metric-label" data-i18n="dxf.results.meta">Layer / Source / Vertices</span>
+                    <span class="sub-metric-val dxf-meta-val" id="dxf-out-meta">—</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Proportion-Preserving Interactive DXF Canvas Viewer -->
+          <div class="calc-card diagram-card dxf-viewer-card">
+            <div class="diagram-header">
+              <div class="diagram-title-wrap">
+                <span class="diagram-title" data-i18n="dxf.viewer.title">DXF Stope Viewer — 1:1 Scale</span>
+                <label id="dxf-plane-wrap" class="dxf-plane-control" hidden>
+                  <span class="sr-only" data-i18n="dxf.viewer.planeLabel">View</span>
+                  <select id="dxf-plane-select" class="dxf-select dxf-select-compact">
+                    <option value="xy" selected data-i18n="dxf.viewer.planeXY">Plan XY</option>
+                    <option value="xz" data-i18n="dxf.viewer.planeXZ">Section XZ</option>
+                    <option value="yz" data-i18n="dxf.viewer.planeYZ">Section YZ</option>
+                    <option value="true" data-i18n="dxf.viewer.planeTrue">True Face</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="diagram-actions dxf-toolbar">
+                <button type="button" id="dxf-zoom-out" class="tool-btn tool-btn-icon" aria-label="Zoom out" data-i18n-aria="dxf.viewer.zoomOutAria">−</button>
+                <button type="button" id="dxf-zoom-in" class="tool-btn tool-btn-icon" aria-label="Zoom in" data-i18n-aria="dxf.viewer.zoomInAria">+</button>
+                <button type="button" id="dxf-fit-btn" class="tool-btn" data-i18n="dxf.viewer.fitBtn">Fit All</button>
+                <button type="button" id="dxf-focus-btn" class="tool-btn" data-i18n="dxf.viewer.focusBtn">Focus Face</button>
+                <button type="button" id="dxf-peak-btn" class="tool-btn" data-i18n="dxf.viewer.peakBtn">Peak RF</button>
+                <button type="button" id="dxf-heatmap-toggle" class="heatmap-switch" role="switch" aria-checked="false">
+                  <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+                  <span data-i18n="dxf.viewer.heatmapLabel">Heatmap</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="canvas-stage">
+              <canvas
+                id="dxf-canvas"
+                class="plan-canvas dxf-canvas"
+                tabindex="0"
+                role="application"
+                aria-label="Interactive DXF stope viewer. Click a closed contour to select it, scroll to zoom, drag background to pan, or drag the gold probe inside the selected face."
+                aria-describedby="dxf-viewer-hint"
+                data-i18n-aria="dxf.viewer.canvasAria"
+              ></canvas>
+            </div>
+
+            <!-- DXF Heatmap Legend -->
+            <div id="dxf-heatmap-legend" class="heatmap-legend is-hidden" aria-live="polite">
+              <div class="legend-top">
+                <span class="legend-title" data-i18n="calc.heatmap.legendTitle">ERF Color Scale (m)</span>
+                <span class="legend-note" data-i18n="calc.heatmap.legendNote">Darkest at boundary · Brightest at peak RF</span>
+              </div>
+              <div class="legend-bar" aria-hidden="true"></div>
+              <div class="legend-ticks">
+                <span id="dxf-legend-min">Min: 0.00 m</span>
+                <span id="dxf-legend-mid">—</span>
+                <span id="dxf-legend-max">—</span>
+              </div>
+            </div>
+
+            <!-- Live DXF Probe HUD -->
+            <div class="probe-hud" aria-live="polite">
+              <div class="probe-item">
+                <span class="probe-label" data-i18n="dxf.results.probeCoords">Probe Coordinates</span>
+                <div class="probe-val" id="dxf-out-probe-coords">—</div>
+              </div>
+              <div class="probe-item probe-item-highlight">
+                <span class="probe-label" data-i18n="dxf.results.pointErf">Probe Point ERF (n = 72, Δθ = 5°)</span>
+                <div class="probe-val probe-val-gold" id="dxf-out-point-erf">—</div>
+              </div>
+              <div class="probe-item probe-item-formula">
+                <span class="probe-label" data-i18n="calc.probe.formulaLabel">Ray-Casting Formula</span>
+                <div class="probe-formula">ERF = 0.5 / [ (1/72) Σ (1 / r<sub>θ</sub>) ]</div>
+              </div>
+            </div>
+
+            <div id="dxf-viewer-hint" class="diagram-hint" data-i18n="dxf.viewer.hint">
+              Click any closed face to compute HR &amp; RF · Drag background to pan · Scroll or +/− to zoom · Click or drag the gold probe inside the selected face (Home resets to peak RF).
+            </div>
+          </div>
+        </div>
+
+        <!-- Side-by-Side Comparison: Manual Rectangle Mode vs. Selected DXF Face -->
+        <section class="calc-card dxf-compare-card" aria-labelledby="dxf-compare-heading">
+          <div class="spec-card-header">
+            <span id="dxf-compare-heading" data-i18n="dxf.compare.header">Side-by-Side Comparison: Manual Rectangle vs. Selected DXF Face</span>
+            <span class="formula-tag">HR = A / P · ERF (Δθ = 5°)</span>
+          </div>
+
+          <div class="dxf-compare-body">
+            <p id="cmp-waiting-note" class="dxf-compare-waiting" data-i18n="dxf.compare.waiting">
+              Select a DXF face to compare live against your current manual rectangle settings.
+            </p>
+
+            <div class="dxf-compare-table-wrap">
+              <table class="dxf-compare-table">
+                <thead>
+                  <tr>
+                    <th scope="col" data-i18n="dxf.compare.metricCol">Metric</th>
+                    <th scope="col">
+                      <span data-i18n="dxf.compare.manualCol">Manual Rectangle Mode</span>
+                      <span class="dxf-compare-th-sub" id="cmp-manual-sub">30 × 20 m</span>
+                    </th>
+                    <th scope="col">
+                      <span data-i18n="dxf.compare.dxfCol">Selected DXF Face</span>
+                      <span class="dxf-compare-th-sub" id="cmp-dxf-sub">—</span>
+                    </th>
+                    <th scope="col" data-i18n="dxf.compare.deltaCol">Difference (DXF − Manual)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row" data-i18n="dxf.compare.metricHR">Hydraulic Radius (HR)</th>
+                    <td class="dxf-cmp-num" id="cmp-manual-hr">6.00 m</td>
+                    <td class="dxf-cmp-num dxf-cmp-accent" id="cmp-dxf-hr">—</td>
+                    <td class="dxf-cmp-delta" id="cmp-delta-hr">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="dxf.compare.metricRF">Radius Factor (RF = max ERF)</th>
+                    <td class="dxf-cmp-num" id="cmp-manual-rf">6.53 m</td>
+                    <td class="dxf-cmp-num dxf-cmp-gold" id="cmp-dxf-rf">—</td>
+                    <td class="dxf-cmp-delta" id="cmp-delta-rf">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="dxf.compare.metricArea">Surface Area (A)</th>
+                    <td class="dxf-cmp-num" id="cmp-manual-area">600.00 m²</td>
+                    <td class="dxf-cmp-num" id="cmp-dxf-area">—</td>
+                    <td class="dxf-cmp-delta" id="cmp-delta-area">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="dxf.compare.metricPerim">Perimeter (P)</th>
+                    <td class="dxf-cmp-num" id="cmp-manual-perim">100.00 m</td>
+                    <td class="dxf-cmp-num" id="cmp-dxf-perim">—</td>
+                    <td class="dxf-cmp-delta" id="cmp-delta-perim">—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="dxf-compare-footnote" data-i18n="dxf.compare.formulaNote">
+              Identical formulas in both modes: HR = A / P and ERF = 0.5 / [(1/72) Σ (1/rθ)] at 5° ray intervals. Schematic educational tool only — not for design.
+            </p>
           </div>
         </section>
       </div>

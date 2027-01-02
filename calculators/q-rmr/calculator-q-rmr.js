@@ -237,7 +237,7 @@
       "qrmr.ep.badge": "EP 05",
       "qrmr.ep.status": "2027 即将上线",
       "qrmr.ep.title": "矿业术语精讲 — 第 05 集",
-      "qrmr.ep.desc": "Mining Terms 第 05 集配套互动计算器，聚焦岩体质量分级体系，直观展示 Q、Q′ 与 RMR 如何将岩心编录与现场地质素描转化为可对比的岩体分级指标。",
+      "qrmr.ep.desc": "《矿业术语精讲》第 05 集配套互动计算器，聚焦岩体质量分级体系，直观展示 Q、Q′ 与 RMR 如何将岩心编录与现场地质素描转化为可对比的岩体分级指标。",
       "qrmr.ep.cta": "浏览矿业术语精讲与双语术语表",
 
       "qrmr.refs.kicker": "参考文献",
@@ -247,10 +247,10 @@
 
   if (window.I18N) {
     if (!window.I18N.en["nav.calculators"]) {
-      window.I18N.en["nav.calculators"] = "Calculators";
+      window.I18N.en["nav.calculators"] = "Tools";
     }
     if (window.I18N["zh-Hans"] && !window.I18N["zh-Hans"]["nav.calculators"]) {
-      window.I18N["zh-Hans"]["nav.calculators"] = "计算器";
+      window.I18N["zh-Hans"]["nav.calculators"] = "工具";
     }
     Object.keys(CALC_I18N.en).forEach(function (k) {
       window.I18N.en[k] = CALC_I18N.en[k];

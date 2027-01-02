@@ -188,8 +188,8 @@
       "sn.guide.c3Title": "示意分区与无锚索前提",
       "sn.guide.c3Body": "图中示意边界划分为稳定区、过渡区与无锚索垮落区（caved without cable bolts）。实际矿山采场设计必须结合现场结构面编录、地应力分析、支护设计与实测复盘标定。",
 
-      "sn.ep.title": "矿业术语精讲 — 第 02 集",
-      "sn.ep.desc": "前往站内「矿业术语精讲」页面查看第 02 集稳定数（N′）配套英文视频介绍，或打开 HR / ERF 计算器测算采场暴露面几何尺度。",
+      "sn.ep.title": "《矿业术语精讲》— 第 02 集",
+      "sn.ep.desc": "前往站内《矿业术语精讲》页面查看第 02 集稳定数（N′）配套英文视频介绍，或打开 HR / ERF 计算器测算采场暴露面几何尺度。",
       "sn.ep.cta": "观看第 02 集：Stability Number N′",
       "sn.ep.hrCta": "打开 HR / ERF 计算器 →",
 
@@ -200,10 +200,10 @@
 
   if (window.I18N) {
     if (!window.I18N.en["nav.calculators"]) {
-      window.I18N.en["nav.calculators"] = "Calculators";
+      window.I18N.en["nav.calculators"] = "Tools";
     }
     if (window.I18N["zh-Hans"] && !window.I18N["zh-Hans"]["nav.calculators"]) {
-      window.I18N["zh-Hans"]["nav.calculators"] = "计算器";
+      window.I18N["zh-Hans"]["nav.calculators"] = "工具";
     }
     Object.keys(CALC_I18N.en).forEach(function (k) {
       window.I18N.en[k] = CALC_I18N.en[k];

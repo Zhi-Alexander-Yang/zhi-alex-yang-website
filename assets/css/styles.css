@@ -231,7 +231,7 @@ html[lang="zh-Hans"] .hero-name .name-en {
   border-left: 1px solid var(--border-subtle);
 }
 
-@media (min-width: 1120px) {
+@media (min-width: 1200px) {
   .brand-sub {
     display: inline-block;
   }
@@ -247,7 +247,8 @@ html[lang="zh-Hans"] .hero-name .name-en {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 18px;
+  flex-wrap: nowrap;
+  gap: 10px;
 }
 
 .nav-link {
@@ -260,26 +261,36 @@ html[lang="zh-Hans"] .hero-name .name-en {
   font-size: 0.92rem;
   font-weight: 500;
   color: var(--text-secondary);
-  padding: 8px 6px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
   white-space: nowrap;
-  transition: color var(--ease);
+  transition: color var(--ease), background-color var(--ease);
 }
 
 .nav-link:hover {
   color: var(--text-primary);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.nav-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+  border-radius: var(--radius-sm);
 }
 
 .nav-link.is-active {
   color: var(--text-primary);
+  font-weight: 600;
 }
 
 .nav-link.is-active::after {
   content: "";
   position: absolute;
-  left: 6px;
-  right: 6px;
+  left: 10px;
+  right: 10px;
   bottom: 6px;
   height: 2px;
+  border-radius: 1px;
   background-color: var(--gold);
 }
 
@@ -2633,6 +2644,43 @@ a.footer-link:hover {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+@media (min-width: 769px) and (max-width: 1040px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .header-inner {
+    gap: 12px;
+  }
+
+  .brand {
+    font-size: 0.9rem;
+    gap: 8px;
+  }
+
+  html[lang="zh-Hans"] .brand-name .name-en {
+    font-size: 0.8em;
+  }
+
+  .header-right {
+    gap: 10px;
+  }
+
+  .main-nav {
+    gap: 2px;
+  }
+
+  .nav-link {
+    font-size: 0.84rem;
+    padding: 8px 6px;
+  }
+
+  .nav-link.is-active::after {
+    left: 6px;
+    right: 6px;
+  }
+}
+
 @media (max-width: 960px) {
   .hero-grid,
   .featured-episode,

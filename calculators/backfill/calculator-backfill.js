@@ -22,7 +22,7 @@
       "meta.title.calcBackfill": "Backfill (CRF / Paste Fill) Calculator — Stope Sequence, Binder, Mitchell UCS & Fresh Fill Pressure | Zhi (Alex) Yang",
       "meta.desc.calcBackfill": "Interactive educational underground mine backfill calculator (CRF / Paste Fill) paired with Mining Terms Masterclass Episode 8 — stope volume & primary/secondary extraction sequence, fill tonnage & binder savings, Mitchell et al. (1982) exposed-face UCS, and fresh liquid backfill pressure.",
 
-      "bf.intro.kicker": "Interactive Calculator · Mining Terms Episode 8",
+      "bf.intro.kicker": "Interactive Calculator · Mining Terms Masterclass Episode 8",
       "bf.intro.title": "Backfill (CRF / Paste Fill) Calculator",
       "bf.intro.lead": "Explore why underground mines backfill stopes: trace primary–secondary ore recovery across a five-stope row, estimate backfill and binder tonnage, evaluate Mitchell’s exposed-face strength model, and visualize fresh liquid backfill pressure on barricades.",
 
@@ -190,12 +190,12 @@
       "bf.safety.p2": "Required fill strength, curing schedules, filling rates, barricade structures, and exclusion zones are all site-specific and must be determined and signed off by a qualified competent person in accordance with site procedures.",
 
       "bf.ep.badge": "EP 08",
-      "bf.ep.series": "MINING TERMS SERIES",
+      "bf.ep.series": "MINING TERMS MASTERCLASS",
       "bf.ep.title": "Mining Terms Masterclass — Episode 8",
       "bf.ep.desc": "Companion interactive calculator for Episode 8 on the Mining Terms Masterclass page — covering CRF and paste fill, primary–secondary extraction, binder trade-offs, Mitchell exposed-face strength, and barricade safety.",
       "bf.ep.cta": "Explore Mining Terms Masterclass (Episode 8: Backfill)",
 
-      "bf.related.kicker": "Related Calculators",
+      "bf.related.kicker": "Related Tools",
       "bf.related.hrTitle": "HR / ERF Calculator",
       "bf.related.hrDesc": "Episode 1 · Hydraulic Radius & Effective Radius Factor",
       "bf.related.elosTitle": "ELOS & Dilution Calculator",
@@ -209,7 +209,7 @@
       "meta.title.calcBackfill": "充填（CRF / 膏体充填）互动计算器 | 杨志 Zhi (Alex) Yang",
       "meta.desc.calcBackfill": "配套《矿业术语精讲》第 08 集的地下矿山充填（胶结废石充填 CRF / 膏体充填 Paste Fill）互动教学计算器：演示采场体积与一期/二期回采顺序、充填吨数与胶结剂配比对比、Mitchell (1982) 暴露面所需强度及鲜充填液态静水压力。",
 
-      "bf.intro.kicker": "互动计算器 · Mining Terms 第 08 集",
+      "bf.intro.kicker": "互动计算器 · 《矿业术语精讲》第 08 集",
       "bf.intro.title": "充填（CRF / 膏体充填）计算器",
       "bf.intro.lead": "动手理解地下矿山为何充填：通过五采场一排对比一期/二期回采率、估算充填量与胶结剂（binder）消耗、用 Mitchell 公式分析暴露面所需强度，并直观查看鲜充填液态静水压力与充填挡墙安全警示。",
 
@@ -373,16 +373,16 @@
       // Bottom & References
       "bf.safety.kicker": "适用边界与安全声明",
       "bf.safety.title": "仅作教学示意 — 充填与挡墙须由现场专业工程设计",
-      "bf.safety.p1": "本计算器全部采用公开教材与文献公式（不含任何具体矿山或公司内部参数），仅配合 Mining Terms 第 08 集进行原理教学，绝不可直接用于采场充填强度指标制定、胶结剂配比或挡墙设计。",
+      "bf.safety.p1": "本计算器全部采用公开教材与文献公式（不含任何具体矿山或公司内部参数），仅配合《矿业术语精讲》第 08 集进行原理教学，绝不可直接用于采场充填强度指标制定、胶结剂配比或挡墙设计。",
       "bf.safety.p2": "充填体强度要求、养护龄期、充填速率、充填挡墙结构及禁入区管理均为矿山现场特定（site-specific）工程事项，必须依据现场安全规程并由具资质专业人员（competent person）审核确认。",
 
       "bf.ep.badge": "第 08 集",
-      "bf.ep.series": "MINING TERMS 系列",
-      "bf.ep.title": "矿业术语精讲 — 第 08 集",
-      "bf.ep.desc": "前往站内「矿业术语精讲」页面浏览配套第 08 集内容，系统梳理胶结废石充填（CRF）与膏体充填（Paste Fill）、一期/二期回采、胶结剂原则、Mitchell 暴露面强度与充填挡墙安全。",
-      "bf.ep.cta": "查看矿业术语精讲（第 08 集：充填 Backfill）",
+      "bf.ep.series": "矿业术语精讲",
+      "bf.ep.title": "《矿业术语精讲》— 第 08 集",
+      "bf.ep.desc": "前往站内《矿业术语精讲》页面浏览配套第 08 集内容，系统梳理胶结废石充填（CRF）与膏体充填（Paste Fill）、一期/二期回采、胶结剂原则、Mitchell 暴露面强度与充填挡墙安全。",
+      "bf.ep.cta": "查看《矿业术语精讲》（第 08 集：充填 Backfill）",
 
-      "bf.related.kicker": "相关互动计算器",
+      "bf.related.kicker": "相关互动工具",
       "bf.related.hrTitle": "HR / ERF 互动计算器",
       "bf.related.hrDesc": "第 01 集 · 水力半径与有效半径系数",
       "bf.related.elosTitle": "ELOS 与贫化率计算器",
@@ -395,10 +395,10 @@
 
   if (window.I18N) {
     if (!window.I18N.en["nav.calculators"]) {
-      window.I18N.en["nav.calculators"] = "Calculators";
+      window.I18N.en["nav.calculators"] = "Tools";
     }
     if (window.I18N["zh-Hans"] && !window.I18N["zh-Hans"]["nav.calculators"]) {
-      window.I18N["zh-Hans"]["nav.calculators"] = "计算器";
+      window.I18N["zh-Hans"]["nav.calculators"] = "工具";
     }
     Object.keys(CALC_I18N.en).forEach(function (k) {
       window.I18N.en[k] = CALC_I18N.en[k];

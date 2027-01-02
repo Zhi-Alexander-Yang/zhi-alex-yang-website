@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Geotechnical Calculators | Zhi (Alex) Yang</title>
-  <meta name="description" content="Interactive educational geotechnical and mining calculators paired with the Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS &amp; Dilution (Ep03), Q / Q′ &amp; RMR (Ep05), and Backfill (Ep08).">
+  <title>Geotechnical Tools | Zhi (Alex) Yang</title>
+  <meta name="description" content="Five interactive educational geotechnical and mining tools paired with Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS &amp; Dilution (Ep03), Q / Q′ &amp; RMR (Ep05), and Backfill (Ep08).">
   <meta name="author" content="Zhi (Alex) Yang">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0E1012">
@@ -12,8 +12,8 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Zhi (Alex) Yang">
   <meta property="og:url" content="https://zhialexyang.com/calculators/">
-  <meta property="og:title" content="Geotechnical Calculators | Zhi (Alex) Yang">
-  <meta property="og:description" content="Interactive educational calculators paired with the Mining Terms Masterclass for stope geometry (HR/ERF), Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR rock mass classification, and underground backfill (CRF / Paste Fill).">
+  <meta property="og:title" content="Geotechnical Tools | Zhi (Alex) Yang">
+  <meta property="og:description" content="Five interactive educational tools for stope geometry (HR/ERF), Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR rock mass classification, and underground backfill (CRF / Paste Fill).">
   <meta property="og:image" content="https://zhialexyang.com/assets/images/og-cover.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -23,8 +23,8 @@
   <meta property="og:locale:alternate" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://zhialexyang.com/calculators/">
-  <meta name="twitter:title" content="Geotechnical Calculators | Zhi (Alex) Yang">
-  <meta name="twitter:description" content="Interactive educational calculators paired with the Mining Terms Masterclass for HR/ERF, Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR, and Backfill (CRF / Paste Fill).">
+  <meta name="twitter:title" content="Geotechnical Tools | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Five interactive educational tools for HR/ERF, Stability Number (N′), ELOS &amp; dilution, Q / Q′ &amp; RMR, and Backfill (CRF / Paste Fill).">
   <meta name="twitter:image" content="https://zhialexyang.com/assets/images/og-cover.png">
   <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
@@ -380,7 +380,7 @@
           <a class="nav-link" href="../index.html" data-i18n="nav.home">Home</a>
           <a class="nav-link" href="../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
           <a class="nav-link" href="../shorts.html" data-i18n="nav.shorts">In a Minute</a>
-          <a class="nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Tools</a>
           <a class="nav-link" href="../about.html" data-i18n="nav.about">About</a>
         </nav>
 
@@ -389,34 +389,37 @@
           <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
         </div>
 
-        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
             <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
           </svg>
         </button>
       </div>
     </div>
   </header>
 
-  <div id="mobile-drawer" class="mobile-drawer">
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
     <nav class="mobile-nav-list" aria-label="Mobile Navigation" data-i18n-aria="a11y.mobileNav">
       <a class="mobile-nav-link" href="../index.html" data-i18n="nav.home">Home</a>
       <a class="mobile-nav-link" href="../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
       <a class="mobile-nav-link" href="../shorts.html" data-i18n="nav.shorts">In a Minute</a>
-      <a class="mobile-nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link is-active" href="./" aria-current="page" data-i18n="nav.calculators">Tools</a>
       <a class="mobile-nav-link" href="../about.html" data-i18n="nav.about">About</a>
     </nav>
   </div>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
     <!-- Page Intro -->
     <section class="page-intro calc-hub-intro">
       <div class="container">
         <div class="page-intro-inner">
           <div class="section-kicker" data-i18n="calcHub.intro.kicker">Interactive Tools · Mining Terms Masterclass</div>
-          <h1 class="page-title" data-i18n="calcHub.intro.title">Geotechnical Calculators</h1>
+          <h1 class="page-title" data-i18n="calcHub.intro.title">Geotechnical Tools</h1>
           <p class="page-lead" data-i18n="calcHub.intro.lead">
-            Hands-on educational calculators paired with the Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, and underground backfill interactively.
+            Five hands-on educational tools paired with Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, and underground backfill interactively.
           </p>
         </div>
 
@@ -433,13 +436,13 @@
       </div>
     </section>
 
-    <!-- Calculators Directory Grid -->
+    <!-- Tools Directory Grid -->
     <section class="section" aria-labelledby="calculators-grid-heading">
       <div class="container">
         <div class="section-header">
           <div>
             <div class="section-kicker" data-i18n="calcHub.list.kicker">5 Companion Tools</div>
-            <h2 id="calculators-grid-heading" class="section-title" data-i18n="calcHub.list.title">Interactive Calculators</h2>
+            <h2 id="calculators-grid-heading" class="section-title" data-i18n="calcHub.list.title">Interactive Tools</h2>
           </div>
           <a class="section-link" href="../mining-terms.html" data-i18n="calcHub.list.seriesLink">View Mining Terms Masterclass →</a>
         </div>
@@ -456,12 +459,12 @@
                 <h3 class="calc-hub-title" data-i18n="calcHub.c1.title">Hydraulic Radius (HR) &amp; ERF Calculator</h3>
                 <span class="calc-hub-formula">HR = A / P · ERF · RF</span>
                 <p class="calc-hub-desc" data-i18n="calcHub.c1.desc">
-                  Compare Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular stope wall with live 5° ray casting and spatial ERF mapping.
+                  Compare Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular stope wall with live 5° ray casting, spatial ERF mapping, and local DXF stope import.
                 </p>
               </div>
             </div>
             <div class="calc-hub-card-foot">
-              <span data-i18n="calcHub.cta">Open Calculator</span>
+              <span data-i18n="calcHub.cta">Open Tool</span>
               <span class="calc-hub-arrow" aria-hidden="true">→</span>
             </div>
           </a>
@@ -482,7 +485,7 @@
               </div>
             </div>
             <div class="calc-hub-card-foot">
-              <span data-i18n="calcHub.cta">Open Calculator</span>
+              <span data-i18n="calcHub.cta">Open Tool</span>
               <span class="calc-hub-arrow" aria-hidden="true">→</span>
             </div>
           </a>
@@ -503,7 +506,7 @@
               </div>
             </div>
             <div class="calc-hub-card-foot">
-              <span data-i18n="calcHub.cta">Open Calculator</span>
+              <span data-i18n="calcHub.cta">Open Tool</span>
               <span class="calc-hub-arrow" aria-hidden="true">→</span>
             </div>
           </a>
@@ -524,7 +527,7 @@
               </div>
             </div>
             <div class="calc-hub-card-foot">
-              <span data-i18n="calcHub.cta">Open Calculator</span>
+              <span data-i18n="calcHub.cta">Open Tool</span>
               <span class="calc-hub-arrow" aria-hidden="true">→</span>
             </div>
           </a>
@@ -545,7 +548,7 @@
               </div>
             </div>
             <div class="calc-hub-card-foot">
-              <span data-i18n="calcHub.cta">Open Calculator</span>
+              <span data-i18n="calcHub.cta">Open Tool</span>
               <span class="calc-hub-arrow" aria-hidden="true">→</span>
             </div>
           </a>
@@ -567,12 +570,12 @@
           <a class="project-card" href="../mining-terms.html">
             <div>
               <div class="project-top">
-                <span class="project-code" data-i18n="calcHub.ref1.code">VIDEO SERIES</span>
+                <span class="project-code" data-i18n="calcHub.ref1.code">LONG-FORM SERIES</span>
                 <span class="project-format" data-i18n="calcHub.ref1.format">ENGLISH · 2027</span>
               </div>
               <h3 class="project-title" data-i18n="calcHub.ref1.title">Mining Terms Masterclass</h3>
               <p class="project-desc" data-i18n="calcHub.ref1.desc">
-                Watch concise English video walkthroughs explaining the geotechnical intuition behind each calculator — from stope geometry to rock mass classification.
+                Watch concise English video walkthroughs explaining the geotechnical intuition behind each tool — from stope geometry to rock mass classification.
               </p>
             </div>
             <div class="project-cta">
@@ -585,11 +588,11 @@
             <div>
               <div class="project-top">
                 <span class="project-code" data-i18n="calcHub.ref2.code">GLOSSARY</span>
-                <span class="project-format" data-i18n="calcHub.ref2.format">460 TERMS · EN / 中文</span>
+                <span class="project-format" data-i18n="calcHub.ref2.format">540 TERMS · EN / 中文</span>
               </div>
               <h3 class="project-title" data-i18n="calcHub.ref2.title">Mining &amp; Geotechnical Glossary</h3>
               <p class="project-desc" data-i18n="calcHub.ref2.desc">
-                Search 460 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.
+                Search 540 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.
               </p>
             </div>
             <div class="project-cta">
@@ -621,21 +624,21 @@
       "use strict";
       var CALC_HUB_I18N = {
         en: {
-          "meta.title.calculators": "Geotechnical Calculators | Zhi (Alex) Yang",
-          "meta.desc.calculators": "Interactive educational geotechnical and mining calculators paired with the Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS & Dilution (Ep03), Q / Q′ & RMR (Ep05), and Backfill (Ep08).",
+          "meta.title.calculators": "Geotechnical Tools | Zhi (Alex) Yang",
+          "meta.desc.calculators": "Five interactive educational geotechnical and mining tools paired with Mining Terms Masterclass — HR / ERF (Ep01), Stability Number N′ (Ep02), ELOS & Dilution (Ep03), Q / Q′ & RMR (Ep05), and Backfill (Ep08).",
           "calcHub.intro.kicker": "Interactive Tools · Mining Terms Masterclass",
-          "calcHub.intro.title": "Geotechnical Calculators",
-          "calcHub.intro.lead": "Hands-on educational calculators paired with the Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, and underground backfill interactively.",
+          "calcHub.intro.title": "Geotechnical Tools",
+          "calcHub.intro.lead": "Five hands-on educational tools paired with Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, and underground backfill interactively.",
           "calcHub.disclaimer": "Schematic educational tools only — not for site-specific engineering design.",
           "calcHub.list.kicker": "5 Companion Tools",
-          "calcHub.list.title": "Interactive Calculators",
+          "calcHub.list.title": "Interactive Tools",
           "calcHub.list.seriesLink": "View Mining Terms Masterclass →",
-          "calcHub.cta": "Open Calculator",
+          "calcHub.cta": "Open Tool",
 
           "calcHub.c1.ep": "Ep01",
           "calcHub.c1.domain": "Stope Geometry",
           "calcHub.c1.title": "Hydraulic Radius (HR) & ERF Calculator",
-          "calcHub.c1.desc": "Compare Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular stope wall with live 5° ray casting and spatial ERF mapping.",
+          "calcHub.c1.desc": "Compare Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) on a rectangular stope wall with live 5° ray casting, spatial ERF mapping, and local DXF stope import.",
 
           "calcHub.c2.ep": "Ep02",
           "calcHub.c2.domain": "Empirical Stability",
@@ -659,33 +662,33 @@
 
           "calcHub.ref.kicker": "Companion Resources",
           "calcHub.ref.title": "Videos & Bilingual Glossary",
-          "calcHub.ref1.code": "VIDEO SERIES",
+          "calcHub.ref1.code": "LONG-FORM SERIES",
           "calcHub.ref1.format": "ENGLISH · 2027",
           "calcHub.ref1.title": "Mining Terms Masterclass",
-          "calcHub.ref1.desc": "Watch concise English video walkthroughs explaining the geotechnical intuition behind each calculator — from stope geometry to rock mass classification.",
+          "calcHub.ref1.desc": "Watch concise English video walkthroughs explaining the geotechnical intuition behind each tool — from stope geometry to rock mass classification.",
           "calcHub.ref1.cta": "View Episodes",
           "calcHub.ref2.code": "GLOSSARY",
-          "calcHub.ref2.format": "460 TERMS · EN / 中文",
+          "calcHub.ref2.format": "540 TERMS · EN / 中文",
           "calcHub.ref2.title": "Mining & Geotechnical Glossary",
-          "calcHub.ref2.desc": "Search 460 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.",
+          "calcHub.ref2.desc": "Search 540 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.",
           "calcHub.ref2.cta": "Browse Glossary"
         },
         "zh-Hans": {
-          "meta.title.calculators": "互动计算器 | 杨志 Zhi (Alex) Yang",
-          "meta.desc.calculators": "《矿业术语精讲》配套互动计算器入口：HR / ERF（Ep01）、稳定数 N′（Ep02）、ELOS 与贫化率（Ep03）、Q / Q′ 与 RMR 岩体分级（Ep05）、充填（Ep08）。",
+          "meta.title.calculators": "矿山与岩土工具 | 杨志 Zhi (Alex) Yang",
+          "meta.desc.calculators": "《矿业术语精讲》配套 5 款互动工具入口：HR / ERF（Ep01）、稳定数 N′（Ep02）、ELOS 与贫化率（Ep03）、Q / Q′ 与 RMR 岩体分级（Ep05）、充填（Ep08）。",
           "calcHub.intro.kicker": "互动工具 · 矿业术语精讲",
-          "calcHub.intro.title": "矿山与岩土互动计算器",
-          "calcHub.intro.lead": "Mining Terms 矿山术语视频系列配套互动工具，通过直观的参数调节与可视化图解，动手理解采场几何、经验稳定性、超挖贫化、岩体质量分级与矿山充填。",
-          "calcHub.disclaimer": "所有计算器仅作原理演示与教学科普用途，不构成现场工程设计依据。",
-          "calcHub.list.kicker": "五款配套工具",
-          "calcHub.list.title": "计算器列表",
+          "calcHub.intro.title": "矿山与岩土互动工具",
+          "calcHub.intro.lead": "《矿业术语精讲》配套 5 款互动工具，通过直观的参数调节与可视化图解，动手理解采场几何、经验稳定性、超挖贫化、岩体质量分级与矿山充填。",
+          "calcHub.disclaimer": "所有工具仅作原理演示与教学科普用途，不构成现场工程设计依据。",
+          "calcHub.list.kicker": "5 款配套工具",
+          "calcHub.list.title": "互动工具列表",
           "calcHub.list.seriesLink": "查看矿业术语精讲 →",
-          "calcHub.cta": "打开计算器",
+          "calcHub.cta": "打开工具",
 
           "calcHub.c1.ep": "配套 Ep01",
           "calcHub.c1.domain": "采场几何",
           "calcHub.c1.title": "水力半径（HR）与有效半径系数（ERF）计算器",
-          "calcHub.c1.desc": "在矩形采场暴露面上实时对比水力半径（HR）、有效半径系数（ERF）与半径系数（RF），支持每 5° 射线法测算与热力图可视化。",
+          "calcHub.c1.desc": "在矩形采场暴露面上实时对比水力半径（HR）、有效半径系数（ERF）与半径系数（RF），支持每 5° 射线法测算、热力图可视化与本地 DXF 采场轮廓导入。",
 
           "calcHub.c2.ep": "配套 Ep02",
           "calcHub.c2.domain": "经验稳定性",
@@ -709,15 +712,15 @@
 
           "calcHub.ref.kicker": "配套学习资源",
           "calcHub.ref.title": "系列视频与双语术语表",
-          "calcHub.ref1.code": "视频系列",
+          "calcHub.ref1.code": "长视频系列",
           "calcHub.ref1.format": "英文长视频 · 2027",
           "calcHub.ref1.title": "矿业术语精讲",
           "calcHub.ref1.desc": "配合各期英文长视频讲解，串联采场几何、经验稳定性、超挖贫化与岩体质量分级背后的工程直觉。",
           "calcHub.ref1.cta": "查看视频集数",
           "calcHub.ref2.code": "双语术语表",
-          "calcHub.ref2.format": "460 条术语 · 中英双语",
+          "calcHub.ref2.format": "540 条术语 · 中英双语",
           "calcHub.ref2.title": "矿山与岩土术语表",
-          "calcHub.ref2.desc": "实时搜索 460 条露天与地下矿山、岩体与支护常用术语，支持中英文、缩写与别名检索。",
+          "calcHub.ref2.desc": "实时搜索 540 条露天与地下矿山、岩体与支护常用术语，支持中英文、缩写与别名检索。",
           "calcHub.ref2.cta": "浏览术语表"
         }
       };
@@ -726,10 +729,10 @@
       document.addEventListener("DOMContentLoaded", function () {
         if (window.I18N) {
           if (!window.I18N.en["nav.calculators"]) {
-            window.I18N.en["nav.calculators"] = "Calculators";
+            window.I18N.en["nav.calculators"] = "Tools";
           }
           if (window.I18N["zh-Hans"] && !window.I18N["zh-Hans"]["nav.calculators"]) {
-            window.I18N["zh-Hans"]["nav.calculators"] = "计算器";
+            window.I18N["zh-Hans"]["nav.calculators"] = "工具";
           }
           Object.keys(CALC_HUB_I18N.en).forEach(function (k) {
             window.I18N.en[k] = CALC_HUB_I18N.en[k];

@@ -594,7 +594,7 @@
         ref.upcomingVisual.dur.classList.toggle("is-hidden", !durText);
         ref.upcomingVisual.title.textContent = pickLocalized(ep.title, lang);
         ref.upcomingVisual.topic.textContent = pickLocalized(ep.topic, lang);
-        ref.upcomingVisual.footer.textContent = dict["embed.upcomingFooter"] || "MINING TERMS SERIES · ZHI (ALEX) YANG";
+        ref.upcomingVisual.footer.textContent = dict["embed.upcomingFooter"] || "MINING TERMS MASTERCLASS · ZHI (ALEX) YANG";
       }
 
       if (ref.videoId && ref.facadeOpts) {
@@ -661,7 +661,7 @@
         frame.setAttribute("data-fallback-schematic", fallbackSrc);
       }
 
-      var baseTitle = frame.getAttribute("data-embed-title") || "Mining Terms Video";
+      var baseTitle = frame.getAttribute("data-embed-title") || "Mining Terms Masterclass";
       var matchedEp = null;
       var episodes = (window.SITE_CONFIG && window.SITE_CONFIG.episodes) || [];
       for (var e = 0; e < episodes.length; e++) {
@@ -1567,13 +1567,13 @@
     if (isValidHttpUrl(links.shortsEnYoutube)) {
       entries.push({
         url: links.shortsEnYoutube.trim(),
-        label: dict["launch.watch.shortsEnYoutube"] || "English Shorts · YouTube ↗",
+        label: dict["launch.watch.shortsEnYoutube"] || "Mining Terms (EN) · YouTube ↗",
         primary: false
       });
     } else {
       entries.push({
         url: "",
-        label: dict["launch.watch.shortsEnPending"] || "English Shorts · Link updating",
+        label: dict["launch.watch.shortsEnPending"] || "Mining Terms (EN) · Link updating",
         primary: false
       });
     }
@@ -1582,25 +1582,25 @@
     if (isValidHttpUrl(links.shortsZhYoutube)) {
       entries.push({
         url: links.shortsZhYoutube.trim(),
-        label: dict["launch.watch.shortsZhYoutube"] || "Chinese Shorts · YouTube ↗",
+        label: dict["launch.watch.shortsZhYoutube"] || "矿业术语说 · YouTube ↗",
         primary: false
       });
     } else if (isValidHttpUrl(links.shortsZhXiaohongshu)) {
       entries.push({
         url: links.shortsZhXiaohongshu.trim(),
-        label: dict["launch.watch.shortsZhXiaohongshu"] || "Chinese Shorts · 小红书 ↗",
+        label: dict["launch.watch.shortsZhXiaohongshu"] || "矿业术语说 · 小红书 ↗",
         primary: false
       });
     } else if (isValidHttpUrl(links.shortsZhBilibili)) {
       entries.push({
         url: links.shortsZhBilibili.trim(),
-        label: dict["launch.watch.shortsZhBilibili"] || "Chinese Shorts · Bilibili ↗",
+        label: dict["launch.watch.shortsZhBilibili"] || "矿业术语说 · Bilibili ↗",
         primary: false
       });
     } else {
       entries.push({
         url: "",
-        label: dict["launch.watch.shortsZhPending"] || "Chinese Shorts · Link updating",
+        label: dict["launch.watch.shortsZhPending"] || "矿业术语说 · Link updating",
         primary: false
       });
     }
