@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is the Q-System and RMR? Q / Q′ &amp; RMR89 Guide | Zhi (Alex) Yang</title>
+  <meta name="description" content="Textbook guide to Barton's Q-System, Modified Q′ (Jw = SRF = 1), and Bieniawski's RMR89: six Q parameters, 0.001–1000 log scale, five basic RMR parameters + orientation adjustment, Class I–V table, RMR ≈ 9 ln Q + 44 correlation limits, fictional Q = 2.5 / RMR = 54 worked example, and FAQ.">
+  <meta name="author" content="Zhi (Alex) Yang">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0E1012">
+  <link rel="canonical" href="https://zhialexyang.com/articles/what-is-q-system-and-rmr/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Zhi (Alex) Yang">
+  <meta property="og:url" content="https://zhialexyang.com/articles/what-is-q-system-and-rmr/">
+  <meta property="og:title" content="What is the Q-System and RMR? Q / Q′ &amp; RMR89 Guide | Zhi (Alex) Yang">
+  <meta property="og:description" content="Textbook guide to Barton's Q-System, Modified Q′ (Jw = SRF = 1), and Bieniawski's RMR89: six Q parameters, 0.001–1000 log scale, five basic RMR parameters + orientation adjustment, Class I–V table, RMR ≈ 9 ln Q + 44 correlation limits, fictional Q = 2.5 / RMR = 54 worked example, and FAQ.">
+  <meta property="og:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="article:author" content="Zhi (Alex) Yang">
+  <meta property="article:published_time" content="2027-01-02">
+  <meta property="article:modified_time" content="2027-01-02">
+  <meta property="article:section" content="Geotechnical Engineering &amp; Rock Mechanics">
+  <meta property="article:tag" content="Q-System">
+  <meta property="article:tag" content="Modified Q-Prime">
+  <meta property="article:tag" content="RMR89">
+  <meta property="article:tag" content="Rock Mass Classification">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://zhialexyang.com/articles/what-is-q-system-and-rmr/">
+  <meta name="twitter:title" content="What is the Q-System and RMR? Q / Q′ &amp; RMR89 Guide | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Textbook guide to Barton's Q-System, Modified Q′, and Bieniawski's RMR89: formulas, log/linear classes, RMR ≈ 9 ln Q + 44 scatter limits, fictional Q = 2.5 / RMR = 54 worked example, and FAQ.">
+  <meta name="twitter:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="./article-q-rmr.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://zhialexyang.com/articles/what-is-q-system-and-rmr/#article",
+          "headline": "What is the Q-System and RMR?",
+          "alternativeHeadline": "什么是 Q 系统与 RMR？Q / Q′ 与 RMR89 岩体质量分级完整指南",
+          "description": "A textbook-grounded bilingual guide to Barton's Q-System, Modified Q′ (Jw = 1, SRF = 1), and Bieniawski's RMR89 rock mass classification: six Q parameters on the 0.001–1000 logarithmic scale, five basic RMR parameters plus discontinuity orientation adjustment (Classes I–V), wide-scatter limits of the RMR ≈ 9 ln Q + 44 empirical correlation, a fictional Q = Q′ = 2.5 / RMR = 54 worked example, five misconceptions, and FAQs.",
+          "url": "https://zhialexyang.com/articles/what-is-q-system-and-rmr/",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://zhialexyang.com/articles/what-is-q-system-and-rmr/"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://zhialexyang.com/assets/images/og-cover.png",
+            "width": 1200,
+            "height": 630
+          },
+          "inLanguage": ["en-AU", "zh-Hans"],
+          "datePublished": "2027-01-02",
+          "dateModified": "2027-01-02",
+          "articleSection": "Geotechnical Engineering & Rock Mechanics",
+          "keywords": [
+            "Q-System",
+            "Barton Q-value",
+            "Modified Q-prime",
+            "RMR",
+            "RMR89",
+            "Rock Mass Rating",
+            "Bieniawski",
+            "Rock Mass Classification",
+            "RQD",
+            "Q to RMR correlation",
+            "9 ln Q + 44",
+            "Q 系统",
+            "修正 Q′",
+            "岩体质量分级",
+            "RMR89 评分"
+          ],
+          "author": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang",
+            "alternateName": "杨志",
+            "jobTitle": "Senior Geotechnical Engineer",
+            "url": "https://zhialexyang.com/about.html"
+          },
+          "publisher": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang"
+          },
+          "isPartOf": {
+            "@id": "https://zhialexyang.com/#website"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://zhialexyang.com/articles/what-is-q-system-and-rmr/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zhialexyang.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Mining Terms Masterclass",
+              "item": "https://zhialexyang.com/mining-terms.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Q-System & RMR",
+              "item": "https://zhialexyang.com/articles/what-is-q-system-and-rmr/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://zhialexyang.com/articles/what-is-q-system-and-rmr/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the difference between Barton’s Q-value and Modified Q′?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Full Barton Q multiplies three quotients: Q = (RQD / Jn) × (Jr / Ja) × (Jw / SRF), capturing block size, joint shear friction, groundwater pressure, and active stress. Modified Q′ fixes Jw = 1.0 and SRF = 1.0 to leave Q′ = (RQD / Jn) × (Jr / Ja), representing intrinsic rock mass quality before excavation stress and water are applied. In the Mathews/Potvin open-stope Stability Graph Method, Q′ is used inside N′ = Q′ × A × B × C so that mining-induced stress is evaluated once via Factor A rather than double-counted through SRF."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are the five basic parameters of Bieniawski’s RMR89 system and why is an orientation adjustment added?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Basic RMR89 sums five field parameters on a linear 0–100 point scale: intact rock uniaxial compressive strength (UCS, 0–15), drill core quality (RQD, 3–20), discontinuity spacing (5–20), condition of discontinuities (0–30), and groundwater conditions (0–15). A sixth rating adjustment (A6) is then deducted based on how the strike and dip of dominant discontinuities intersect the specific tunnel, mine opening, foundation, or slope — because the same rock mass behaves differently depending on excavation orientation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you convert Q directly to RMR using RMR ≈ 9 ln Q + 44?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No — RMR ≈ 9 ln Q + 44 (Bieniawski, 1976) is a widely scattered empirical correlation, not an exact unit conversion. Published rock mass databases routinely show ±15 to ±20 RMR points of scatter around the trend line because the two systems weight different geological features: RMR explicitly scores intact UCS, joint spacing, and orientation while omitting active stress, whereas Q scores joint set number and SRF while not assigning a standalone intact UCS score. Always log and classify Q and RMR independently in the field."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why can the same rock mass classify as “Poor” in the Q-System yet “Fair” in RMR89?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Class labels such as Poor and Fair are calibrated differently across the six-decade logarithmic Q scale and the 0–100 linear RMR89 scale, and each system penalises parameters differently. In our fictional worked example, three joint sets plus random joints (Jn = 12) and low-friction clay coatings (Jr = 1.5, Ja = 4) pull Q = Q′ down to 2.50 (Poor: 1–4), whereas strong intact rock (UCS = 120 MPa → 12 pts), RQD = 80% (17 pts), 0.40 m spacing (10 pts), and damp conditions (10 pts) keep Basic RMR89 at 59 and orientation-adjusted RMR89 at 54 (Class III · Fair: 41–60)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-title-key="meta.title.articleQRmr" data-desc-key="meta.desc.articleQRmr">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home" data-i18n-aria="a11y.brandHome">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation" data-i18n-aria="a11y.primaryNav">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link is-active" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
+          <a class="nav-link" href="../../calculators/" data-i18n="nav.calculators">Tools</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation" data-i18n-aria="a11y.mobileNav">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link is-active" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
+      <a class="mobile-nav-link" href="../../calculators/" data-i18n="nav.calculators">Tools</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Article Hero Intro -->
+    <section class="page-intro article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria="artQRmr.bc.aria">
+          <ol class="breadcrumb-list">
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link" href="../../index.html" data-i18n="artQRmr.bc.home">Home</a>
+              <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            </li>
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link" href="../../mining-terms.html" data-i18n="artQRmr.bc.series">Mining Terms Masterclass</a>
+              <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            </li>
+            <li class="breadcrumb-item">
+              <span class="breadcrumb-current" aria-current="page" data-i18n="artQRmr.bc.current">Q-System &amp; RMR</span>
+            </li>
+          </ol>
+        </nav>
+
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="artQRmr.hero.kicker">Technical Guide · Companion to Episode 05</div>
+          <h1 class="page-title" data-i18n="artQRmr.hero.title">What is the Q-System and RMR?</h1>
+          <p class="page-lead" data-i18n="artQRmr.hero.lead">
+            A textbook-grounded guide to the two classic rock mass classification systems used in mining and tunnelling — unpacking Barton’s Q and Modified Q′ (0.001–1000 logarithmic scale), Bieniawski’s five-parameter RMR₈₉ plus orientation adjustment (Classes I–V), why the empirical correlation RMR ≈ 9 ln Q + 44 is never an exact conversion, a fictional Q = 2.5 / RMR = 54 worked example, five misconceptions, and FAQs.
+          </p>
+        </div>
+
+        <div class="article-meta-bar">
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artQRmr.meta.authorLabel">Author</span>
+            <span class="article-meta-val" data-i18n="artQRmr.meta.authorVal">Zhi (Alex) Yang · Senior Geotechnical Engineer</span>
+          </div>
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artQRmr.meta.updatedLabel">Published</span>
+            <time class="article-meta-val" datetime="2027-01-02" data-i18n="artQRmr.meta.updatedVal">January 2027</time>
+          </div>
+          <div class="article-meta-item">
+            <span class="article-meta-label" data-i18n="artQRmr.meta.readLabel">Reading Time</span>
+            <span class="article-meta-val" data-i18n="artQRmr.meta.readVal">~11 min read</span>
+          </div>
+          <a class="article-meta-badge" href="#episode-05" data-i18n="artQRmr.meta.companion">EP 05 · Q / Q′ &amp; RMR</a>
+        </div>
+
+        <!-- Prominent Educational / Public-Textbook Disclaimer -->
+        <div class="article-disclaimer" role="note" aria-label="Educational disclaimer" data-i18n-aria="a11y.disclaimer">
+          <svg class="article-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+          </svg>
+          <p class="article-disclaimer-text" data-i18n="artQRmr.disclaimer">
+            Independent educational guide based strictly on published Barton Q-System (Barton et al., 1974; NGI, 2015) and Bieniawski RMR89 (1989) textbook literature. All schematics are not to scale and all worked numbers are fictional teaching illustrations — containing no company or mine data, and not constituting site-specific geotechnical design or ground support advice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Article Layout (Prose + Sticky Sidebar) -->
+    <section class="section article-body-section">
+      <div class="container">
+        <!-- Mobile / Tablet Collapsible TOC -->
+        <details class="mobile-toc">
+          <summary class="mobile-toc-summary">
+            <span data-i18n="artQRmr.toc.mobileLabel">Jump to section</span>
+            <span class="mobile-toc-chevron" aria-hidden="true">→</span>
+          </summary>
+          <div class="mobile-toc-body">
+            <ol class="toc-list">
+              <li><a class="toc-link" href="#q-system"><span class="toc-num">01</span><span data-i18n="artQRmr.toc.01">Barton’s Q-System &amp; Modified Q′</span></a></li>
+              <li><a class="toc-link" href="#rmr89"><span class="toc-num">02</span><span data-i18n="artQRmr.toc.02">Bieniawski’s RMR₈₉ &amp; Classes I–V</span></a></li>
+              <li><a class="toc-link" href="#q-rmr-correlation"><span class="toc-num">03</span><span data-i18n="artQRmr.toc.03">Q vs. RMR &amp; RMR ≈ 9 ln Q + 44</span></a></li>
+              <li><a class="toc-link" href="#worked-example"><span class="toc-num">04</span><span data-i18n="artQRmr.toc.04">Fictional Example (Q = 2.5 / RMR = 54)</span></a></li>
+              <li><a class="toc-link" href="#misconceptions"><span class="toc-num">05</span><span data-i18n="artQRmr.toc.05">Common Misconceptions</span></a></li>
+              <li><a class="toc-link" href="#faq"><span class="toc-num">06</span><span data-i18n="artQRmr.toc.06">Frequently Asked Questions</span></a></li>
+              <li><a class="toc-link" href="#episode-05"><span class="toc-num">07</span><span data-i18n="artQRmr.toc.07">Episode 05 &amp; References</span></a></li>
+            </ol>
+          </div>
+        </details>
+
+        <div class="article-layout">
+          <!-- Left / Main Monograph Prose Column -->
+          <article class="article-main">
+            <!-- Section 01: Barton's Q-System & Modified Q' -->
+            <section id="q-system" class="article-section" aria-labelledby="h-q-system">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artQRmr.s1.kicker">Section 01 · Barton’s Q-System &amp; Q′</div>
+                <h2 id="h-q-system" class="article-h2" data-i18n="artQRmr.s1.title">What Is Barton’s Q-System — and How Does Modified Q′ Differ?</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artQRmr.s1.p1">
+                In underground mining and civil tunnelling, geotechnical engineers rarely design around intact laboratory cores alone; they design around the fractured <strong><a href="../../mining-terms.html#term-rock-mass">rock mass</a></strong> — intact rock blocks cut by joints, bedding, shears, and faults. Two landmark empirical classification frameworks turn field <a href="../../mining-terms.html#term-core-logging">core logging</a> and face mapping into structured ratings: Barton’s <strong><a href="../../mining-terms.html#term-q-system">Q-System</a></strong> (Norwegian Geotechnical Institute, 1974) and Bieniawski’s <strong><a href="../../mining-terms.html#term-rmr">Rock Mass Rating (RMR)</a></strong> (1973, updated to RMR<sub>89</sub> in 1989).
+              </p>
+
+              <p class="article-p" data-i18n-html="artQRmr.s1.p2">
+                Developed by Barton, Lien &amp; Lunde (1974) and maintained in the NGI (2015) handbook, the <strong>Q-System</strong> multiplies three physically meaningful quotients across a six-decade logarithmic scale from <code>0.001</code> to <code>1000</code>: relative block size (<code><a href="../../mining-terms.html#term-rqd">RQD</a> / J<sub>n</sub></code>, where NGI convention substitutes a nominal <code>RQD = 10</code> whenever core RQD is below 10% so <code>Q</code> never collapses to zero), inter-block <a href="../../mining-terms.html#term-shear-strength">shear strength</a> (<code>J<sub>r</sub> / J<sub>a</sub></code>), and active <a href="../../mining-terms.html#term-groundwater">groundwater</a> and <a href="../../mining-terms.html#term-in-situ-stress">stress</a> (<code>J<sub>w</sub> / SRF</code>).
+              </p>
+
+              <p class="article-p" data-i18n-html="artQRmr.s1.p3">
+                In underground open-stope design, you will often see a closely related quantity written with a prime: <strong>Modified Q′</strong>. Introduced inside the Mathews et al. (1981) / Potvin (1988) Stability Graph Method, <code>Q′</code> sets <code>J<sub>w</sub> = 1.0</code> and <code>SRF = 1.0</code>, leaving <code>Q′ = (RQD / J<sub>n</sub>) × (J<sub>r</sub> / J<sub>a</sub>)</code>. That stripped-back version isolates intrinsic rock mass competency so that when <code>Q′</code> feeds into <a href="../what-is-stability-number/">Modified Stability Number (N′ = Q′ × A × B × C)</a>, mining-induced <a href="../../mining-terms.html#term-stope">stope</a> stress is counted once through Factor <code>A</code> rather than double-counted through <code>SRF</code>.
+              </p>
+
+              <!-- Core Formula Card -->
+              <div class="formula-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s1.cardHeader">Barton’s Q-System &amp; Modified Q′ Equations</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s1.cardBadge">LOG SCALE · 0.001–1000</span>
+                  </span>
+                </div>
+                <div class="formula-card-body">
+                  <div class="formula-equation-grid">
+                    <div class="formula-tile">
+                      <span class="formula-tile-label" data-i18n="artQRmr.s1.tileQLabel">Full Q-Value · Tunnelling &amp; Support</span>
+                      <div class="formula-math">Q = (RQD / J<sub>n</sub>) × (J<sub>r</sub> / J<sub>a</sub>) × (J<sub>w</sub> / SRF)</div>
+                    </div>
+                    <div class="formula-tile is-primary">
+                      <span class="formula-tile-label" data-i18n="artQRmr.s1.tileQpLabel">Modified Q′ · Intrinsic Rock Quality</span>
+                      <div class="formula-math">Q′ = (RQD / J<sub>n</sub>) × (J<sub>r</sub> / J<sub>a</sub>)  [J<sub>w</sub> = 1, SRF = 1]</div>
+                    </div>
+                  </div>
+                  <dl class="formula-vars">
+                    <div class="formula-var-row">
+                      <dt>RQD</dt>
+                      <dd data-i18n="artQRmr.s1.varRqd">Rock Quality Designation (%): percentage of intact core pieces ≥ 100 mm (nominal 10 used if RQD &lt; 10%)</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>J<sub>n</sub></dt>
+                      <dd data-i18n="artQRmr.s1.varJn">Joint set number (0.5 massive to 20 crushed rock) — higher Jn means smaller relative block size</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>J<sub>r</sub></dt>
+                      <dd data-i18n="artQRmr.s1.varJr">Joint roughness number (0.5 slickensided planar to 4 discontinuous) — captures surface friction &amp; dilation</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>J<sub>a</sub></dt>
+                      <dd data-i18n="artQRmr.s1.varJa">Joint alteration number (0.75 tightly healed to 20 thick swelling clay) — captures wall weathering &amp; infill</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>J<sub>w</sub></dt>
+                      <dd data-i18n="artQRmr.s1.varJw">Joint water reduction factor (1.0 dry/minor inflow down to 0.05 extreme sustained inflow &amp; pressure)</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>SRF</dt>
+                      <dd data-i18n="artQRmr.s1.varSrf">Stress Reduction Factor (0.5–1.0 favourable medium stress up to 20+ squeezing/weakness zones or severe rockburst)</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <!-- Figure 01: Inline Engineering Schematic SVG (Q Logarithmic Scale) -->
+              <figure class="figure-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s1.figHeader">Figure 01 · Barton Q-System Logarithmic Classification Scale (0.001 – 1000)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s1.figScale">SCHEMATIC — NOT TO SCALE</span>
+                  </span>
+                </div>
+                <div class="figure-stage">
+                  <svg class="figure-svg" viewBox="0 0 760 416" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig1-svg-title">
+                    <title id="fig1-svg-title" data-i18n="artQRmr.s1.figSvgTitle">Schematic (not to scale) of Barton's Q-system six-decade logarithmic rock mass classification scale from 0.001 (Exceptionally Poor) to 1000 (Exceptionally Good), with three physical quotients and fictional example marker at Q = Q′ = 2.5 (Poor)</title>
+                    <defs>
+                      <pattern id="grid-qrmr-1" width="32" height="32" patternUnits="userSpaceOnUse">
+                        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D222C" stroke-width="1"/>
+                      </pattern>
+                    </defs>
+
+                    <rect width="760" height="416" fill="#0E1116"/>
+                    <rect width="760" height="416" fill="url(#grid-qrmr-1)"/>
+                    <rect x="14" y="14" width="732" height="388" fill="none" stroke="#252B35" stroke-width="1.2"/>
+
+                    <!-- Top Blueprint Label -->
+                    <text x="34" y="40" fill="#949EAD" font-family="Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6" data-i18n="artQRmr.s1.svgTopLabel">BARTON Q-SYSTEM · LOGARITHMIC ROCK MASS QUALITY SCALE (0.001 – 1000)</text>
+
+                    <!-- Fictional Worked Example Marker Callout (Q = 2.5 -> x = 424.3) -->
+                    <rect x="294" y="54" width="260" height="44" rx="4" fill="#171B22" stroke="#E8A317" stroke-width="1.6"/>
+                    <text x="424" y="72" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="10.8" font-weight="700" data-i18n="artQRmr.s1.svgPinTop">Fictional Example · Q = Q′ = 2.50</text>
+                    <text x="424" y="89" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.5" data-i18n="artQRmr.s1.svgPinSub">Poor Rock Mass Band (1 ≤ Q &lt; 4)</text>
+                    <line x1="424.3" y1="98" x2="424.3" y2="120" stroke="#E8A317" stroke-width="1.8" stroke-dasharray="3,2"/>
+                    <polygon points="424.3,124 418.8,115 429.8,115" fill="#E8A317"/>
+
+                    <!-- 9 Logarithmic Quality Segments (x = 46 to 714, W = 668px = 6 log decades) -->
+                    <g>
+                      <rect x="46.0" y="126" width="111.3" height="44" rx="2" fill="#7B2F2F"/>
+                      <rect x="157.3" y="126" width="111.4" height="44" fill="#9C3F3B"/>
+                      <rect x="268.7" y="126" width="111.3" height="44" fill="#BA5349"/>
+                      <rect x="380.0" y="126" width="67.0" height="44" fill="#C9722E" stroke="#E8A317" stroke-width="1.8"/>
+                      <rect x="447.0" y="126" width="44.3" height="44" fill="#C98D18"/>
+                      <rect x="491.3" y="126" width="67.1" height="44" fill="#3C8E78"/>
+                      <rect x="558.4" y="126" width="44.3" height="44" fill="#2A9D7A"/>
+                      <rect x="602.7" y="126" width="67.0" height="44" fill="#2BB686"/>
+                      <rect x="669.7" y="126" width="44.3" height="44" rx="2" fill="#34D399"/>
+
+                      <!-- Segment Divider Hairlines -->
+                      <line x1="157.3" y1="126" x2="157.3" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="268.7" y1="126" x2="268.7" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="380.0" y1="126" x2="380.0" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="447.0" y1="126" x2="447.0" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="491.3" y1="126" x2="491.3" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="558.4" y1="126" x2="558.4" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="602.7" y1="126" x2="602.7" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="669.7" y1="126" x2="669.7" y2="174" stroke="#0E1116" stroke-width="1.2"/>
+
+                      <!-- Vertical Marker Inside Bar for Q = 2.5 -->
+                      <line x1="424.3" y1="124" x2="424.3" y2="174" stroke="#F2F4F7" stroke-width="2.2"/>
+                      <circle cx="424.3" cy="126" r="4" fill="#E8A317" stroke="#0E1116" stroke-width="1.4"/>
+
+                      <!-- Segment Short Labels -->
+                      <text x="101.7" y="152" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s1.svgB1">Ex. Poor</text>
+                      <text x="213.0" y="152" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s1.svgB2">Ext. Poor</text>
+                      <text x="324.3" y="152" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s1.svgB3">Very Poor</text>
+                      <text x="399.5" y="152" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.2" font-weight="700" data-i18n="artQRmr.s1.svgB4">Poor</text>
+                      <text x="469.2" y="152" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s1.svgB5">Fair</text>
+                      <text x="524.9" y="152" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10.2" font-weight="700" data-i18n="artQRmr.s1.svgB6">Good</text>
+                      <text x="580.5" y="152" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="9.8" font-weight="700" data-i18n="artQRmr.s1.svgB7">VG</text>
+                      <text x="636.2" y="152" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="9.8" font-weight="700" data-i18n="artQRmr.s1.svgB8">Ext. G</text>
+                      <text x="691.9" y="152" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="9.5" font-weight="700" data-i18n="artQRmr.s1.svgB9">Ex.G</text>
+                    </g>
+
+                    <!-- Logarithmic Axis Ticks -->
+                    <g fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.6" text-anchor="middle">
+                      <text x="46.0" y="190" text-anchor="start">0.001</text>
+                      <text x="157.3" y="190">0.01</text>
+                      <text x="268.7" y="190">0.1</text>
+                      <text x="380.0" y="190" fill="#F2F4F7" font-weight="700">1</text>
+                      <text x="447.0" y="190" fill="#E8A317" font-weight="700">4</text>
+                      <text x="491.3" y="190">10</text>
+                      <text x="558.4" y="190">40</text>
+                      <text x="602.7" y="190">100</text>
+                      <text x="669.7" y="190">400</text>
+                      <text x="714.0" y="190" text-anchor="end">1000</text>
+                    </g>
+
+                    <!-- Direction Caption -->
+                    <text x="46" y="212" fill="#D96B52" font-family="Consolas, monospace" font-size="9.4" data-i18n="artQRmr.s1.svgDirLeft">← Exceptionally Poor (heavily crushed / squeezing)</text>
+                    <text x="714" y="212" text-anchor="end" fill="#34D399" font-family="Consolas, monospace" font-size="9.4" data-i18n="artQRmr.s1.svgDirRight">Exceptionally Good (massive, intact) →</text>
+
+                    <!-- Three Physical Quotients Cards -->
+                    <g transform="translate(34, 232)">
+                      <!-- Quotient 1 -->
+                      <rect x="0" y="0" width="218" height="92" rx="4" fill="#14171C" stroke="#E8A317" stroke-opacity="0.65" stroke-width="1.5"/>
+                      <text x="109" y="22" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="12.5" font-weight="700">1 · RQD / Jn</text>
+                      <text x="109" y="42" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" data-i18n="artQRmr.s1.svgQ1Title">Relative Block Size</text>
+                      <text x="109" y="61" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.4" data-i18n="artQRmr.s1.svgQ1Sub">Core quality ÷ joint sets</text>
+                      <text x="109" y="80" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.8" data-i18n="artQRmr.s1.svgQ1Ex">Example: 80 / 12 = 6.67</text>
+
+                      <!-- Multiply Sign -->
+                      <text x="228" y="51" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="16" font-weight="700">×</text>
+
+                      <!-- Quotient 2 -->
+                      <rect x="237" y="0" width="218" height="92" rx="4" fill="#14171C" stroke="#E8A317" stroke-opacity="0.65" stroke-width="1.5"/>
+                      <text x="346" y="22" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="12.5" font-weight="700">2 · Jr / Ja</text>
+                      <text x="346" y="42" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" data-i18n="artQRmr.s1.svgQ2Title">Joint Shear Strength</text>
+                      <text x="346" y="61" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.4" data-i18n="artQRmr.s1.svgQ2Sub">Roughness ÷ alteration/infill</text>
+                      <text x="346" y="80" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.8" data-i18n="artQRmr.s1.svgQ2Ex">Example: 1.5 / 4 = 0.375</text>
+
+                      <!-- Multiply Sign -->
+                      <text x="465" y="51" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="16" font-weight="700">×</text>
+
+                      <!-- Quotient 3 -->
+                      <rect x="474" y="0" width="218" height="92" rx="4" fill="#14171C" stroke="#475063" stroke-width="1.5" stroke-dasharray="5,3"/>
+                      <text x="583" y="22" text-anchor="middle" fill="#D5DCE6" font-family="Consolas, monospace" font-size="12.5" font-weight="700">3 · Jw / SRF</text>
+                      <text x="583" y="42" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" data-i18n="artQRmr.s1.svgQ3Title">Active Stress &amp; Water</text>
+                      <text x="583" y="61" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.4" data-i18n="artQRmr.s1.svgQ3Sub">Water factor ÷ stress factor</text>
+                      <text x="583" y="80" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.8" data-i18n="artQRmr.s1.svgQ3Ex">Example: 1.0 / 1.0 = 1.00</text>
+                    </g>
+
+                    <!-- Q' vs Q Scope Indicator Bar -->
+                    <rect x="34" y="336" width="455" height="28" rx="4" fill="#171A1F" stroke="#E8A317" stroke-opacity="0.7"/>
+                    <text x="261.5" y="354" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s1.svgQpBar">MODIFIED Q′ = (RQD / Jn) × (Jr / Ja) · INTRINSIC ROCK MASS QUALITY</text>
+
+                    <rect x="508" y="336" width="218" height="28" rx="4" fill="#14171C" stroke="#3B4354"/>
+                    <text x="617" y="354" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" data-i18n="artQRmr.s1.svgQOnly">Set to 1.0 / 1.0 in Q′</text>
+
+                    <!-- Footer Strip -->
+                    <text x="380" y="392" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.5" letter-spacing="0.6" data-i18n="artQRmr.s1.svgFooter">SCHEMATIC — NOT TO SCALE · BARTON, LIEN &amp; LUNDE (1974) / NGI (2015)</text>
+                  </svg>
+                </div>
+                <figcaption class="figure-caption" data-i18n="artQRmr.s1.figCap">
+                  Figure 1 (schematic, not to scale): Barton’s Q-System nine rock mass quality classes across six logarithmic decades (0.001–1000) and the three physical quotients forming Q and Modified Q′. The fictional worked example (Q = Q′ = 2.50) sits inside the Poor (1–4) band.
+                </figcaption>
+              </figure>
+
+              <!-- Table 1: Q-System 9 Classes -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s1.t1Header">Table 1 · Barton Q-System Rock Mass Quality Classes (0.001 – 1000)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s1.t1Badge">NGI · 9 CLASSES</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artQRmr.s1.colRange">Q / Q′ Range</th>
+                        <th scope="col" data-i18n="artQRmr.s1.colClass">Rock Mass Quality Class</th>
+                        <th scope="col" data-i18n="artQRmr.s1.colDesc">Typical Geological Character (Textbook Context)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="num-col">400 – 1000</td>
+                        <td><strong data-i18n="artQRmr.s1.c1Name">Exceptionally Good</strong></td>
+                        <td data-i18n="artQRmr.s1.c1Desc">Massive, unjointed or tightly healed hard rock under favourable stress</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">100 – 400</td>
+                        <td><strong data-i18n="artQRmr.s1.c2Name">Extremely Good</strong></td>
+                        <td data-i18n="artQRmr.s1.c2Desc">Very sparse, rough, unaltered joints with high intact block interlock</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">40 – 100</td>
+                        <td><strong data-i18n="artQRmr.s1.c3Name">Very Good</strong></td>
+                        <td data-i18n="artQRmr.s1.c3Desc">Widely spaced, clean rough discontinuities in competent host rock</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">10 – 40</td>
+                        <td><strong data-i18n="artQRmr.s1.c4Name">Good</strong></td>
+                        <td data-i18n="artQRmr.s1.c4Desc">Moderately jointed rock mass with clean or slightly stained joint walls</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">4 – 10</td>
+                        <td><strong data-i18n="artQRmr.s1.c5Name">Fair</strong></td>
+                        <td data-i18n="artQRmr.s1.c5Desc">Multiple joint sets or moderate wall alteration / stress conditions</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td class="num-col val-gold">1 – 4</td>
+                        <td><strong class="val-gold" data-i18n="artQRmr.s1.c6Name">Poor (Fictional example: Q = 2.5)</strong></td>
+                        <td data-i18n="artQRmr.s1.c6Desc">Blocky multi-set jointing, low-friction coatings, or elevated stress/water</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">0.1 – 1</td>
+                        <td><strong data-i18n="artQRmr.s1.c7Name">Very Poor</strong></td>
+                        <td data-i18n="artQRmr.s1.c7Desc">Heavily jointed rock, clay-filled shears, high inflow, or high stress</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">0.01 – 0.1</td>
+                        <td><strong data-i18n="artQRmr.s1.c8Name">Extremely Poor</strong></td>
+                        <td data-i18n="artQRmr.s1.c8Desc">Closely fractured weak zones, thick clay gouge, or squeezing behaviour</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col">0.001 – 0.01</td>
+                        <td><strong data-i18n="artQRmr.s1.c9Name">Exceptionally Poor</strong></td>
+                        <td data-i18n="artQRmr.s1.c9Desc">Crushed fault cores, swelling gouge, or severe squeezing / bursting ground</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artQRmr.s1.t1Note">
+                  Standard nine-class boundaries from Barton, Lien &amp; Lunde (1974) and NGI (2015). Because the scale is logarithmic, each order-of-magnitude step reflects a major shift in rock mass structure, joint shear resistance, or stress/water severity.
+                </p>
+              </div>
+            </section>
+
+            <!-- Section 02: Bieniawski RMR89 -->
+            <section id="rmr89" class="article-section" aria-labelledby="h-rmr89">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artQRmr.s2.kicker">Section 02 · Bieniawski RMR₈₉</div>
+                <h2 id="h-rmr89" class="article-h2" data-i18n="artQRmr.s2.title">Bieniawski’s RMR₈₉: Five Basic Parameters, Orientation Adjustment &amp; Classes I–V</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artQRmr.s2.p1">
+                Whereas Barton’s Q-System multiplies ratios on a logarithmic axis, Bieniawski’s <strong><a href="../../mining-terms.html#term-rmr">Rock Mass Rating (RMR)</a></strong> — first introduced in 1973 and revised most widely in the <strong>1989 edition (RMR<sub>89</sub>)</strong> — adds point scores on a linear <strong>0 to 100</strong> scale. Five measurable field parameters (<code>A1</code> through <code>A5</code>) sum to give the <strong>Basic RMR<sub>89</sub></strong>, representing the rock mass before accounting for the direction of a specific excavation.
+              </p>
+
+              <p class="article-p" data-i18n-html="artQRmr.s2.p2">
+                Once the excavation axis is known, a sixth term — the <strong>rating adjustment for <a href="../../mining-terms.html#term-discontinuity">discontinuity</a> orientation (<code>A6</code>)</strong> — subtracts a negative penalty based on how dominant joint <a href="../../mining-terms.html#term-strike">strike</a> and <a href="../../mining-terms.html#term-dip">dip</a> intersect the opening. In Bieniawski’s (1989) table for tunnels and mines, <code>A6</code> ranges from <code>0</code> (very favourable), <code>−2</code> (favourable), <code>−5</code> (fair), and <code>−10</code> (unfavourable) down to <code>−12</code> (very unfavourable), with separate adjustment tables published for foundations and slopes.
+              </p>
+
+              <!-- Table 2: RMR89 Five Basic Parameters + Orientation Adjustment -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s2.t2Header">Table 2 · Bieniawski RMR₈₉ Parameters &amp; Rating Weights</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s2.t2Badge">5 BASIC + A6 ADJUSTMENT</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artQRmr.s2.colCode">Code</th>
+                        <th scope="col" data-i18n="artQRmr.s2.colParam">RMR₈₉ Parameter</th>
+                        <th scope="col" data-i18n="artQRmr.s2.colWeight">Rating Range</th>
+                        <th scope="col" data-i18n="artQRmr.s2.colMeasure">What Field Logging Measures</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="num-col"><strong>A1</strong></td>
+                        <td><strong data-i18n="artQRmr.s2.p1Name">Intact Rock Strength (UCS)</strong></td>
+                        <td class="num-col">0 – 15</td>
+                        <td data-i18n="artQRmr.s2.p1Desc">Uniaxial compressive strength (&lt; 1 MPa to &gt; 250 MPa) or Point Load Index of intact rock</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col"><strong>A2</strong></td>
+                        <td><strong data-i18n="artQRmr.s2.p2Name">Drill Core Quality (RQD)</strong></td>
+                        <td class="num-col">3 – 20</td>
+                        <td data-i18n="artQRmr.s2.p2Desc">Rock Quality Designation across five bands (&lt; 25% → 3 pts up to 90–100% → 20 pts)</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col"><strong>A3</strong></td>
+                        <td><strong data-i18n="artQRmr.s2.p3Name">Spacing of Discontinuities</strong></td>
+                        <td class="num-col">5 – 20</td>
+                        <td data-i18n="artQRmr.s2.p3Desc">Average spacing between joints (&lt; 60 mm → 5 pts up to &gt; 2.0 m → 20 pts)</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td class="num-col val-gold"><strong>A4</strong></td>
+                        <td><strong data-i18n="artQRmr.s2.p4Name">Condition of Discontinuities</strong></td>
+                        <td class="num-col val-gold">0 – 30</td>
+                        <td data-i18n="artQRmr.s2.p4Desc">Heaviest-weighted item: persistence, aperture, roughness, infilling/gouge, and wall weathering</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col"><strong>A5</strong></td>
+                        <td><strong data-i18n="artQRmr.s2.p5Name">Groundwater Conditions</strong></td>
+                        <td class="num-col">0 – 15</td>
+                        <td data-i18n="artQRmr.s2.p5Desc">Inflow per 10 m tunnel length, joint water pressure ratio, or general state (completely dry 15 → flowing 0)</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col"><strong>A6</strong></td>
+                        <td><strong data-i18n="artQRmr.s2.p6Name">Orientation Adjustment</strong></td>
+                        <td class="num-col">0 to −12*</td>
+                        <td data-i18n="artQRmr.s2.p6Desc">Deduction for joint strike/dip relative to excavation axis (*tunnels &amp; mines: 0, −2, −5, −10, −12)</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artQRmr.s2.t2Note">
+                  Basic RMR₈₉ = A1 + A2 + A3 + A4 + A5 (maximum 100). Adjusted RMR₈₉ = Basic RMR₈₉ + A6. Larger negative A6 penalties apply in Bieniawski’s (1989) foundation (0 to −25) and slope (0 to −60) tables.
+                </p>
+              </div>
+
+              <!-- Figure 02: Inline Engineering Schematic SVG (RMR Parameter Composition) -->
+              <figure class="figure-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s2.figHeader">Figure 02 · RMR₈₉ Parameter Composition &amp; Fictional Worked Score Breakdown</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s2.figScale">FICTIONAL · SCHEMATIC — NOT TO SCALE</span>
+                  </span>
+                </div>
+                <div class="figure-stage">
+                  <svg class="figure-svg" viewBox="0 0 760 424" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig2-svg-title">
+                    <title id="fig2-svg-title" data-i18n="artQRmr.s2.figSvgTitle">Schematic (not to scale) comparing the 100-point maximum RMR89 parameter weighting (A1 UCS 15, A2 RQD 20, A3 Spacing 20, A4 Condition 30, A5 Groundwater 15) against the fictional worked rock mass (Basic RMR 59 minus A6 orientation adjustment 5 equals 54, Class III Fair)</title>
+                    <defs>
+                      <pattern id="grid-qrmr-2" width="32" height="32" patternUnits="userSpaceOnUse">
+                        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1D222C" stroke-width="1"/>
+                      </pattern>
+                      <marker id="rmr-arr-left" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                        <path d="M 9 1 L 1 5 L 9 9 Z" fill="#E27D60"/>
+                      </marker>
+                    </defs>
+
+                    <rect width="760" height="424" fill="#0E1116"/>
+                    <rect width="760" height="424" fill="url(#grid-qrmr-2)"/>
+                    <rect x="14" y="14" width="732" height="396" fill="none" stroke="#252B35" stroke-width="1.2"/>
+
+                    <!-- Top Blueprint Label -->
+                    <text x="34" y="38" fill="#949EAD" font-family="Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6" data-i18n="artQRmr.s2.svgTopLabel">BIENIAWSKI RMR₈₉ · FIVE-PARAMETER COMPOSITION (0–100) + ORIENTATION ADJUSTMENT</text>
+
+                    <!-- Row A: Max 100-pt Weighting Bar (x = 46..714, W = 668px = 6.68px/pt) -->
+                    <text x="46" y="64" fill="#B4BCC9" font-family="Consolas, monospace" font-size="9.8" font-weight="600" data-i18n="artQRmr.s2.svgMaxLabel">MAX BASIC RMR₈₉ BUDGET (100 POINTS TOTAL)</text>
+                    <g>
+                      <rect x="46.0" y="72" width="100.2" height="34" rx="2" fill="#4E79A7"/>
+                      <rect x="146.2" y="72" width="133.6" height="34" fill="#3C8E78"/>
+                      <rect x="279.8" y="72" width="133.6" height="34" fill="#C98D18"/>
+                      <rect x="413.4" y="72" width="200.4" height="34" fill="#E8A317"/>
+                      <rect x="613.8" y="72" width="100.2" height="34" rx="2" fill="#7D8CA3"/>
+
+                      <line x1="146.2" y1="72" x2="146.2" y2="106" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="279.8" y1="72" x2="279.8" y2="106" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="413.4" y1="72" x2="413.4" y2="106" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="613.8" y1="72" x2="613.8" y2="106" stroke="#0E1116" stroke-width="1.2"/>
+
+                      <text x="96.1" y="93" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10.2" font-weight="700" data-i18n="artQRmr.s2.svgMaxA1">A1 · 15</text>
+                      <text x="213.0" y="93" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10.2" font-weight="700" data-i18n="artQRmr.s2.svgMaxA2">A2 · 20</text>
+                      <text x="346.6" y="93" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.2" font-weight="700" data-i18n="artQRmr.s2.svgMaxA3">A3 · 20</text>
+                      <text x="513.6" y="93" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artQRmr.s2.svgMaxA4">A4 · 30 (Max Weight)</text>
+                      <text x="663.9" y="93" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.2" font-weight="700" data-i18n="artQRmr.s2.svgMaxA5">A5 · 15</text>
+                    </g>
+
+                    <!-- Row B: Fictional Worked Example (Basic = 59 pts -> x = 440.12; A6 = -5 -> x = 406.72) -->
+                    <text x="46" y="136" fill="#E8A317" font-family="Consolas, monospace" font-size="9.8" font-weight="700" data-i18n="artQRmr.s2.svgExLabel">FICTIONAL WORKED EXAMPLE · BASIC 59 − 5 (A6) = 54 (CLASS III · FAIR)</text>
+                    <g>
+                      <!-- 100-pt Track -->
+                      <rect x="46.0" y="144" width="668.0" height="34" rx="2" fill="#14171C" stroke="#2C3341"/>
+
+                      <!-- 59-pt Filled Segments (6.68 px/pt) -->
+                      <rect x="46.0" y="144" width="80.2" height="34" rx="2" fill="#4E79A7"/>
+                      <rect x="126.2" y="144" width="113.5" height="34" fill="#3C8E78"/>
+                      <rect x="239.7" y="144" width="66.8" height="34" fill="#C98D18"/>
+                      <rect x="306.5" y="144" width="66.8" height="34" fill="#E8A317"/>
+                      <rect x="373.3" y="144" width="66.8" height="34" rx="2" fill="#7D8CA3"/>
+
+                      <line x1="126.2" y1="144" x2="126.2" y2="178" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="239.7" y1="144" x2="239.7" y2="178" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="306.5" y1="144" x2="306.5" y2="178" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="373.3" y1="144" x2="373.3" y2="178" stroke="#0E1116" stroke-width="1.2"/>
+
+                      <text x="86.1" y="165" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10.5" font-weight="700">12</text>
+                      <text x="182.9" y="165" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10.5" font-weight="700">17</text>
+                      <text x="273.1" y="165" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.5" font-weight="700">10</text>
+                      <text x="339.9" y="165" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.5" font-weight="700">10</text>
+                      <text x="406.7" y="165" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.5" font-weight="700">10</text>
+
+                      <!-- Basic = 59 Callout to right of filled bar -->
+                      <text x="454" y="165" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10.8" font-weight="700" data-i18n="artQRmr.s2.svgBasicVal">Basic RMR₈₉ = 59 / 100</text>
+                    </g>
+
+                    <!-- A6 Orientation Deduction Step (-5: from 59 at x=440.1 back to 54 at x=406.7) -->
+                    <line x1="440.1" y1="178" x2="440.1" y2="202" stroke="#949EAD" stroke-width="1.4" stroke-dasharray="3,2"/>
+                    <line x1="440.1" y1="196" x2="412.0" y2="196" stroke="#E27D60" stroke-width="2" marker-end="url(#rmr-arr-left)"/>
+                    <text x="454" y="200" fill="#E27D60" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s2.svgA6Val">A6 = −5 pts (Fair orientation) → 54</text>
+
+                    <!-- Class V..I Linear Scale Ruler (y = 218..254; each 20 pts = 133.6 px) -->
+                    <g>
+                      <rect x="46.0" y="218" width="133.6" height="34" rx="2" fill="#8E3B3B"/>
+                      <rect x="179.6" y="218" width="133.6" height="34" fill="#B86429"/>
+                      <rect x="313.2" y="218" width="133.6" height="34" fill="#C98D18" stroke="#E8A317" stroke-width="1.8"/>
+                      <rect x="446.8" y="218" width="133.6" height="34" fill="#3C8E78"/>
+                      <rect x="580.4" y="218" width="133.6" height="34" rx="2" fill="#2BB686"/>
+
+                      <line x1="179.6" y1="218" x2="179.6" y2="256" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="313.2" y1="218" x2="313.2" y2="256" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="446.8" y1="218" x2="446.8" y2="256" stroke="#0E1116" stroke-width="1.2"/>
+                      <line x1="580.4" y1="218" x2="580.4" y2="256" stroke="#0E1116" stroke-width="1.2"/>
+
+                      <text x="112.8" y="239" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s2.svgC5">V · Very Poor</text>
+                      <text x="246.4" y="239" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s2.svgC4">IV · Poor</text>
+                      <text x="356.0" y="239" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10.2" font-weight="700" data-i18n="artQRmr.s2.svgC3">III · Fair</text>
+                      <text x="513.6" y="239" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s2.svgC2">II · Good</text>
+                      <text x="647.2" y="239" text-anchor="middle" fill="#0E1012" font-family="Consolas, monospace" font-size="10" font-weight="700" data-i18n="artQRmr.s2.svgC1">I · Very Good</text>
+
+                      <!-- Drop Pin for Final Adjusted RMR = 54 (x = 406.7) -->
+                      <line x1="406.7" y1="196" x2="406.7" y2="262" stroke="#F2F4F7" stroke-width="2.2"/>
+                      <circle cx="406.7" cy="252" r="4.2" fill="#E8A317" stroke="#0E1116" stroke-width="1.4"/>
+                    </g>
+
+                    <!-- Scale Ticks 0..100 -->
+                    <g fill="#949EAD" font-family="Consolas, monospace" font-size="9.5" text-anchor="middle">
+                      <text x="46.0" y="272" text-anchor="start">0</text>
+                      <text x="179.6" y="272">20</text>
+                      <text x="313.2" y="272">40</text>
+                      <text x="406.7" y="274" fill="#E8A317" font-weight="700" font-size="10.5">54</text>
+                      <text x="446.8" y="272">60</text>
+                      <text x="580.4" y="272">80</text>
+                      <text x="714.0" y="272" text-anchor="end">100</text>
+                    </g>
+
+                    <!-- 5-Parameter Individual Breakdown Cards (y = 294..366) -->
+                    <g transform="translate(34, 294)">
+                      <rect x="0" y="0" width="132" height="72" rx="4" fill="#14171C" stroke="#4E79A7" stroke-width="1.4"/>
+                      <text x="66" y="20" text-anchor="middle" fill="#8FB8E3" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artQRmr.s2.svgK1Top">A1 · UCS</text>
+                      <text x="66" y="40" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">12 / 15</text>
+                      <text x="66" y="58" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artQRmr.s2.svgK1Sub">120 MPa intact</text>
+
+                      <rect x="140" y="0" width="132" height="72" rx="4" fill="#14171C" stroke="#3C8E78" stroke-width="1.4"/>
+                      <text x="206" y="20" text-anchor="middle" fill="#6CC4AB" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artQRmr.s2.svgK2Top">A2 · RQD</text>
+                      <text x="206" y="40" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">17 / 20</text>
+                      <text x="206" y="58" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artQRmr.s2.svgK2Sub">80% drill core</text>
+
+                      <rect x="280" y="0" width="132" height="72" rx="4" fill="#14171C" stroke="#C98D18" stroke-width="1.4"/>
+                      <text x="346" y="20" text-anchor="middle" fill="#E8B95B" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artQRmr.s2.svgK3Top">A3 · Spacing</text>
+                      <text x="346" y="40" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">10 / 20</text>
+                      <text x="346" y="58" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artQRmr.s2.svgK3Sub">0.40 m (0.2–0.6)</text>
+
+                      <rect x="420" y="0" width="132" height="72" rx="4" fill="#14171C" stroke="#E8A317" stroke-width="1.4"/>
+                      <text x="486" y="20" text-anchor="middle" fill="#E8A317" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artQRmr.s2.svgK4Top">A4 · Condition</text>
+                      <text x="486" y="40" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">10 / 30</text>
+                      <text x="486" y="58" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artQRmr.s2.svgK4Sub">Clay-coated joints</text>
+
+                      <rect x="560" y="0" width="132" height="72" rx="4" fill="#14171C" stroke="#7D8CA3" stroke-width="1.4"/>
+                      <text x="626" y="20" text-anchor="middle" fill="#B4BCC9" font-family="Consolas, monospace" font-size="10.5" font-weight="700" data-i18n="artQRmr.s2.svgK5Top">A5 · Water</text>
+                      <text x="626" y="40" text-anchor="middle" fill="#F2F4F7" font-family="Consolas, monospace" font-size="12" font-weight="700">10 / 15</text>
+                      <text x="626" y="58" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="9.2" data-i18n="artQRmr.s2.svgK5Sub">Damp (&lt;10 L/min)</text>
+                    </g>
+
+                    <!-- Footer Strip -->
+                    <text x="380" y="396" text-anchor="middle" fill="#949EAD" font-family="Consolas, monospace" font-size="10.5" letter-spacing="0.6" data-i18n="artQRmr.s2.svgFooter">FICTIONAL TEACHING NUMBERS · SCHEMATIC — NOT TO SCALE · BIENIAWSKI (1989)</text>
+                  </svg>
+                </div>
+                <figcaption class="figure-caption" data-i18n="artQRmr.s2.figCap">
+                  Figure 2 (fictional teaching example, schematic — not to scale): Maximum 100-point Basic RMR₈₉ weighting compared with the fictional worked rock mass (A1 = 12, A2 = 17, A3 = 10, A4 = 10, A5 = 10 → Basic RMR₈₉ = 59), followed by a −5 orientation adjustment (A6) to give Adjusted RMR₈₉ = 54 in Class III (Fair, 41–60).
+                </figcaption>
+              </figure>
+
+              <!-- Table 3: RMR89 Classes I–V -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s2.t3Header">Table 3 · Bieniawski RMR₈₉ Rock Mass Classification (Classes I–V)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s2.t3Badge">BIENIAWSKI (1989)</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artQRmr.s2.colCls">Class</th>
+                        <th scope="col" data-i18n="artQRmr.s2.colScore">RMR₈₉ Score</th>
+                        <th scope="col" data-i18n="artQRmr.s2.colDescName">Description</th>
+                        <th scope="col" data-i18n="artQRmr.s2.colMeaning">General Textbook Rock Mass Character</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="num-col"><strong data-i18n="artQRmr.s2.r1Cls">Class I</strong></td>
+                        <td class="num-col">81 – 100</td>
+                        <td><strong data-i18n="artQRmr.s2.r1Desc">Very Good Rock</strong></td>
+                        <td data-i18n="artQRmr.s2.r1Note">Strong intact rock, wide spacing, tight rough unweathered joints, dry conditions</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col"><strong data-i18n="artQRmr.s2.r2Cls">Class II</strong></td>
+                        <td class="num-col">61 – 80</td>
+                        <td><strong data-i18n="artQRmr.s2.r2Desc">Good Rock</strong></td>
+                        <td data-i18n="artQRmr.s2.r2Note">Competent jointed rock with good block interlock and limited weathering or seepage</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td class="num-col val-gold"><strong data-i18n="artQRmr.s2.r3Cls">Class III</strong></td>
+                        <td class="num-col val-gold">41 – 60</td>
+                        <td><strong class="val-gold" data-i18n="artQRmr.s2.r3Desc">Fair Rock (Example: 54)</strong></td>
+                        <td data-i18n="artQRmr.s2.r3Note">Moderately fractured rock mass where joint coatings, spacing, or orientation control stability</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col"><strong data-i18n="artQRmr.s2.r4Cls">Class IV</strong></td>
+                        <td class="num-col">21 – 40</td>
+                        <td><strong data-i18n="artQRmr.s2.r4Desc">Poor Rock</strong></td>
+                        <td data-i18n="artQRmr.s2.r4Note">Closely spaced weathered/clay-bearing discontinuities or significant groundwater inflow</td>
+                      </tr>
+                      <tr>
+                        <td class="num-col"><strong data-i18n="artQRmr.s2.r5Cls">Class V</strong></td>
+                        <td class="num-col">0 – 20</td>
+                        <td><strong data-i18n="artQRmr.s2.r5Desc">Very Poor Rock</strong></td>
+                        <td data-i18n="artQRmr.s2.r5Note">Heavily sheared, weak, or gouge-dominated ground with very short stand-up time</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artQRmr.s2.t3Note">
+                  Classes I–V follow Bieniawski (1989). Textbook guidelines also relate RMR classes conceptually to stand-up time and indicative cohesion/friction ranges, but actual excavation support always requires site-specific geotechnical design.
+                </p>
+              </div>
+            </section>
+
+            <!-- Section 03: Q vs RMR & Empirical Correlation -->
+            <section id="q-rmr-correlation" class="article-section" aria-labelledby="h-correlation">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artQRmr.s3.kicker">Section 03 · Cross-System Comparison</div>
+                <h2 id="h-correlation" class="article-h2" data-i18n="artQRmr.s3.title">Comparing Q and RMR — and the Limits of RMR ≈ 9 ln Q + 44</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artQRmr.s3.p1">
+                Because many mining operations log both <a href="../../mining-terms.html#term-q-system">Q</a> and <a href="../../mining-terms.html#term-rmr">RMR</a> (and often derive <a href="../../mining-terms.html#term-gsi">GSI</a> for Hoek-Brown rock mass strength modelling), engineers frequently compare the two indices. The best-known published empirical correlation is <strong>Bieniawski (1976)</strong>, <code>RMR ≈ 9 ln Q + 44</code> (with <strong>Barton, 1995</strong> later proposing <code>RMR ≈ 15 log₁₀ Q + 50</code> as an alternative fit).
+              </p>
+
+              <!-- Empirical Correlation Formula Card -->
+              <div class="formula-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s3.cardHeader">Published Empirical Q–RMR Correlation (Wide Scatter)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s3.cardBadge">APPROXIMATE ONLY</span>
+                  </span>
+                </div>
+                <div class="formula-card-body">
+                  <div class="formula-equation-grid">
+                    <div class="formula-tile is-primary">
+                      <span class="formula-tile-label" data-i18n="artQRmr.s3.tileB76">Bieniawski (1976) · Classic Fit</span>
+                      <div class="formula-math">RMR ≈ 9 ln(Q) + 44</div>
+                    </div>
+                    <div class="formula-tile">
+                      <span class="formula-tile-label" data-i18n="artQRmr.s3.tileB95">Barton (1995) · Log₁₀ Variant</span>
+                      <div class="formula-math">RMR ≈ 15 log₁₀(Q) + 50</div>
+                    </div>
+                  </div>
+                  <dl class="formula-vars">
+                    <div class="formula-var-row">
+                      <dt>ln</dt>
+                      <dd data-i18n="artQRmr.s3.varLn">Natural logarithm (base e) — e.g., ln(2.5) ≈ 0.9163, giving 9 × 0.9163 + 44 ≈ 52.2</dd>
+                    </div>
+                    <div class="formula-var-row">
+                      <dt>±15–20</dt>
+                      <dd data-i18n="artQRmr.s3.varScatter">Typical wide scatter band in published case histories — equivalent to roughly an order of magnitude in Q</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <div class="insight-box">
+                <h3 class="insight-title" data-i18n="artQRmr.s3.insightTitle">Critical Caveat — Wide-Scatter Empirical Correlation, Never an Exact Conversion</h3>
+                <p class="insight-text" data-i18n-html="artQRmr.s3.insightBody">
+                  <strong><code>RMR ≈ 9 ln Q + 44</code> is NOT a unit conversion</strong> like metres to feet. Published case-history plots show huge scatter — routinely <strong>±15 to ±20 RMR points</strong> (or an entire order of magnitude in <code>Q</code>) around the best-fit line. The mismatch is structural: RMR explicitly scores <a href="../../mining-terms.html#term-intact-rock">intact rock</a> <a href="../../mining-terms.html#term-ucs">UCS</a>, <a href="../../mining-terms.html#term-joint-spacing">joint spacing</a>, and excavation orientation (<code>A6</code>) while omitting an explicit active stress parameter, whereas Q explicitly scores <a href="../../mining-terms.html#term-joint-set">joint set</a> number (<code>J<sub>n</sub></code>) and active stress (<code>SRF</code>) without a standalone intact UCS score. Use the correlation only as a rough cross-check — never substitute it for independent field logging and rating.
+                </p>
+              </div>
+
+              <!-- Table 4: Side-by-side comparison Q vs Q' vs RMR89 -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s3.t4Header">Table 4 · Q-System vs. Modified Q′ vs. Bieniawski RMR₈₉</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s3.t4Badge">STRUCTURAL COMPARISON</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artQRmr.s3.colFeat">Feature</th>
+                        <th scope="col" data-i18n="artQRmr.s3.colQ">Barton Q</th>
+                        <th scope="col" data-i18n="artQRmr.s3.colQp">Modified Q′</th>
+                        <th scope="col" data-i18n="artQRmr.s3.colRmr">Bieniawski RMR₈₉</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong data-i18n="artQRmr.s3.f1Name">Scale &amp; math</strong></td>
+                        <td data-i18n="artQRmr.s3.f1Q">Logarithmic 0.001–1000 (multiplicative)</td>
+                        <td data-i18n="artQRmr.s3.f1Qp">Logarithmic (multiplicative, 4 params)</td>
+                        <td data-i18n="artQRmr.s3.f1Rmr">Linear 0–100 (additive points)</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artQRmr.s3.f2Name">Intact UCS</strong></td>
+                        <td data-i18n="artQRmr.s3.f2Q">Indirect (via σc/σ1 inside SRF)</td>
+                        <td data-i18n="artQRmr.s3.f2Qp">Not inside Q′ (in Factor A of N′)</td>
+                        <td class="val-gold" data-i18n="artQRmr.s3.f2Rmr">Explicit (A1: 0–15 pts)</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artQRmr.s3.f3Name">Block / jointing</strong></td>
+                        <td data-i18n="artQRmr.s3.f3Q">RQD / Jn (joint set count)</td>
+                        <td data-i18n="artQRmr.s3.f3Qp">RQD / Jn (joint set count)</td>
+                        <td data-i18n="artQRmr.s3.f3Rmr">RQD (A2) + Spacing (A3)</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artQRmr.s3.f4Name">Joint surface</strong></td>
+                        <td data-i18n="artQRmr.s3.f4Q">Jr / Ja (roughness &amp; alteration)</td>
+                        <td data-i18n="artQRmr.s3.f4Qp">Jr / Ja (roughness &amp; alteration)</td>
+                        <td data-i18n="artQRmr.s3.f4Rmr">Discontinuity condition (A4: 0–30 pts)</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td><strong data-i18n="artQRmr.s3.f5Name">Stress &amp; water</strong></td>
+                        <td class="val-gold" data-i18n="artQRmr.s3.f5Q">Both explicit (Jw / SRF)</td>
+                        <td data-i18n="artQRmr.s3.f5Qp">Fixed: Jw = 1, SRF = 1</td>
+                        <td data-i18n="artQRmr.s3.f5Rmr">Water explicit (A5); no stress term</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artQRmr.s3.f6Name">Orientation</strong></td>
+                        <td data-i18n="artQRmr.s3.f6Q">Not explicitly rated</td>
+                        <td data-i18n="artQRmr.s3.f6Qp">Not in Q′ (in Factor B of N′)</td>
+                        <td class="val-gold" data-i18n="artQRmr.s3.f6Rmr">Explicit deduction (A6: 0 to −12*)</td>
+                      </tr>
+                      <tr>
+                        <td><strong data-i18n="artQRmr.s3.f7Name">Typical mining use</strong></td>
+                        <td data-i18n="artQRmr.s3.f7Q">Development ground support (Q-chart)</td>
+                        <td data-i18n="artQRmr.s3.f7Qp">Open-stope Stability Number N′</td>
+                        <td data-i18n="artQRmr.s3.f7Rmr">General classification, GSI &amp; span estimates</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artQRmr.s3.t4Note">
+                  *Tunnels and underground mines A6 range (0 to −12). Both systems connect directly into broader mine planning — feeding ground support patterns, feasible stope spans, and geotechnical Modifying Factors.
+                </p>
+              </div>
+
+              <p class="article-p" data-i18n-html="artQRmr.s3.p2">
+                In practice, rock mass classification sits at the base of the entire underground geotechnical workflow covered across <strong>Mining Terms Masterclass</strong>: <code>Q</code> guides development <a href="../../mining-terms.html#term-ground-support">ground support</a> (<a href="../../mining-terms.html#term-rock-bolt">rock bolts</a>, <a href="../../mining-terms.html#term-shotcrete">shotcrete</a>, and <a href="../../mining-terms.html#term-cable-bolt">cable bolts</a>), <code>Q′</code> feeds directly into <a href="../what-is-stability-number/">Modified Stability Number (N′)</a> (Episode 02) paired with <a href="../what-is-hydraulic-radius/">Hydraulic Radius (HR) &amp; ERF</a> (Episode 01) to evaluate feasible stope spans, those spans govern post-mining overbreak tracked by <a href="../what-is-elos/">ELOS &amp; Stope Dilution</a> (Episode 03), and all of these geotechnical constraints enter the <a href="../../mining-terms.html#term-modifying-factors">Modifying Factors</a> governing <a href="../resource-vs-reserve/">Mineral Resources vs. Ore Reserves</a> (Episode 04).
+              </p>
+            </section>
+
+            <!-- Section 04: Fictional Worked Example -->
+            <section id="worked-example" class="article-section" aria-labelledby="h-worked-example">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artQRmr.s4.kicker">Section 04 · Fictional Worked Example</div>
+                <h2 id="h-worked-example" class="article-h2" data-i18n="artQRmr.s4.title">Same Rock Mass, Two Systems: Q = Q′ = 2.5 (Poor) vs. RMR₈₉ = 54 (Fair)</h2>
+              </div>
+
+              <p class="article-p" data-i18n-html="artQRmr.s4.p1">
+                To see how both systems score the exact same rock mass, consider a <strong>purely fictional teaching example</strong> (not drawn from any real mine, orebody, or project). Imagine a hard-rock underground drive intersecting strong intact host rock (<code><a href="../../mining-terms.html#term-ucs">UCS</a> = 120 MPa</code>) with good core recovery (<code><a href="../../mining-terms.html#term-rqd">RQD</a> = 80%</code>), cut by three <a href="../../mining-terms.html#term-joint-set">joint sets</a> plus random joints (<code>J<sub>n</sub> = 12</code>) spaced around <code>0.40 m</code> apart. The planar, slightly rough joints carry thin low-friction clay/chlorite coatings (<code>J<sub>r</sub> = 1.5</code>, <code>J<sub>a</sub> = 4</code>; RMR <code>A4 = 10</code>). Ground conditions are damp with minor local seepage (<code>J<sub>w</sub> = 1.0</code>; RMR <code>A5 = 10</code>), stress is medium and favourable (<code>SRF = 1.0</code>), and dominant joint orientation relative to the drive axis is <em>fair</em> (<code>A6 = −5</code>).
+              </p>
+
+              <!-- Step-by-Step Worked Card -->
+              <div class="worked-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s4.workedHeader">Fictional Worked Calculation — Q / Q′ vs. RMR₈₉ (Same Rock Mass)</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s4.workedBadge">FICTIONAL ILLUSTRATION</span>
+                  </span>
+                </div>
+
+                <div class="worked-steps">
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artQRmr.s4.step1Tag">Step 01</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artQRmr.s4.step1Title">Compute Q′ from Block Size (RQD / Jn) and Joint Shear (Jr / Ja)</h3>
+                      <p class="worked-step-eq" data-i18n-html="artQRmr.s4.step1Eq">RQD / J<sub>n</sub> = 80 ÷ 12 = 6.67 · J<sub>r</sub> / J<sub>a</sub> = 1.5 ÷ 4 = 0.375 → Q′ = (80 / 12) × (1.5 / 4) = <span class="eq-result">2.50</span></p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artQRmr.s4.step2Tag">Step 02</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artQRmr.s4.step2Title">Multiply by Active Water &amp; Stress Quotient (Jw / SRF) for Full Q</h3>
+                      <p class="worked-step-eq" data-i18n-html="artQRmr.s4.step2Eq">J<sub>w</sub> / SRF = 1.0 ÷ 1.0 = 1.00 → Q = 2.50 × 1.00 = <span class="eq-result">2.50 (Poor: 1–4)</span></p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artQRmr.s4.step3Tag">Step 03</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artQRmr.s4.step3Title">Sum Basic RMR₈₉ (A1–A5) and Apply Orientation Adjustment (A6)</h3>
+                      <p class="worked-step-eq" data-i18n-html="artQRmr.s4.step3Eq">Basic = 12 (A1) + 17 (A2) + 10 (A3) + 10 (A4) + 10 (A5) = 59 → Adjusted = 59 − 5 = <span class="eq-result">54 (Class III · Fair)</span></p>
+                    </div>
+                  </div>
+                  <div class="worked-step">
+                    <span class="worked-step-tag" data-i18n="artQRmr.s4.step4Tag">Step 04</span>
+                    <div class="worked-step-content">
+                      <h3 class="worked-step-title" data-i18n="artQRmr.s4.step4Title">Check Empirical Correlation (RMR ≈ 9 ln Q + 44) Against Direct Rating</h3>
+                      <p class="worked-step-eq" data-i18n-html="artQRmr.s4.step4Eq">9 × ln(2.5) + 44 = 9 × 0.9163 + 44 = <span class="eq-result">52.2</span> (≈ 52 vs. direct Basic 59 / Adjusted 54 — showing empirical spread)</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="worked-summary-strip">
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artQRmr.s4.mQp">Modified Q′</span>
+                    <span class="worked-metric-val" data-i18n="artQRmr.s4.mQpVal">2.50 · Poor</span>
+                  </div>
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artQRmr.s4.mQ">Barton Q</span>
+                    <span class="worked-metric-val" data-i18n="artQRmr.s4.mQVal">2.50 · Poor</span>
+                  </div>
+                  <div class="worked-metric">
+                    <span class="worked-metric-label" data-i18n="artQRmr.s4.mBasic">Basic RMR₈₉</span>
+                    <span class="worked-metric-val">59 / 100</span>
+                  </div>
+                  <div class="worked-metric is-gold">
+                    <span class="worked-metric-label" data-i18n="artQRmr.s4.mAdj">Adjusted RMR₈₉</span>
+                    <span class="worked-metric-val" data-i18n="artQRmr.s4.mAdjVal">54 · Fair (III)</span>
+                  </div>
+                </div>
+
+                <p class="worked-note" data-i18n-html="artQRmr.s4.workedNote">
+                  <strong>Stress-contrast note (fictional):</strong> Why did <code>Q = Q′ = 2.50</code> here? Only because <code>J<sub>w</sub> = 1</code> and <code>SRF = 1</code>. If deeper mining elevated stress to <code>SRF = 5.0</code> (moderate <a href="../../mining-terms.html#term-slabbing">slabbing</a>) and increased water inflow to <code>J<sub>w</sub> = 0.66</code>, intrinsic <strong><code>Q′</code> would remain 2.50</strong> while full <strong><code>Q</code> would plunge to <code>2.50 × (0.66 / 5.0) = 0.33</code> (Very Poor)</strong> — immediately flagging heavier <a href="../../mining-terms.html#term-ground-support">ground support</a> needs.
+                </p>
+              </div>
+
+              <!-- Table 5: Complete Fictional Audit Ledger -->
+              <div class="table-card">
+                <div class="spec-card-header">
+                  <span data-i18n="artQRmr.s4.t5Header">Table 5 · Fictional Worked Example Parameter Audit Ledger</span>
+                  <span class="spec-status">
+                    <span class="spec-dot" aria-hidden="true"></span>
+                    <span data-i18n="artQRmr.s4.t5Badge">FICTIONAL · VERIFIABLE</span>
+                  </span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" data-i18n="artQRmr.s4.colSys">System</th>
+                        <th scope="col" data-i18n="artQRmr.s4.colInput">Parameter &amp; Fictional Field Observation</th>
+                        <th scope="col" data-i18n="artQRmr.s4.colVal">Rating / Value</th>
+                        <th scope="col" data-i18n="artQRmr.s4.colContrib">Resulting Quotient / Subtotal</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>Q / Q′</strong></td>
+                        <td data-i18n="artQRmr.s4.l1Input">RQD = 80% (good core) · Jn = 12 (three joint sets + random)</td>
+                        <td class="num-col">80 / 12</td>
+                        <td class="num-col">6.67 (20/3)</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Q / Q′</strong></td>
+                        <td data-i18n="artQRmr.s4.l2Input">Jr = 1.5 (rough planar) · Ja = 4 (low-friction clay coating)</td>
+                        <td class="num-col">1.5 / 4</td>
+                        <td class="num-col">0.375 (3/8) → Q′ = 2.50</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td><strong class="val-gold">Q</strong></td>
+                        <td data-i18n="artQRmr.s4.l3Input">Jw = 1.0 (minor inflow &lt; 5 L/min) · SRF = 1.0 (medium favourable stress)</td>
+                        <td class="num-col val-gold">1.0 / 1.0</td>
+                        <td class="num-col val-gold" data-i18n="artQRmr.s4.l3Out">Q = Q′ = 2.50 (Poor)</td>
+                      </tr>
+                      <tr>
+                        <td><strong>RMR₈₉</strong></td>
+                        <td data-i18n="artQRmr.s4.l4Input">A1 Intact UCS = 120 MPa (100–250 MPa band)</td>
+                        <td class="num-col">12 / 15</td>
+                        <td class="num-col" data-i18n="artQRmr.s4.l4Out">Running sum: 12</td>
+                      </tr>
+                      <tr>
+                        <td><strong>RMR₈₉</strong></td>
+                        <td data-i18n="artQRmr.s4.l5Input">A2 Drill core RQD = 80% (75–90% band)</td>
+                        <td class="num-col">17 / 20</td>
+                        <td class="num-col" data-i18n="artQRmr.s4.l5Out">Running sum: 29</td>
+                      </tr>
+                      <tr>
+                        <td><strong>RMR₈₉</strong></td>
+                        <td data-i18n="artQRmr.s4.l6Input">A3 Discontinuity spacing = 0.40 m (0.2–0.6 m band)</td>
+                        <td class="num-col">10 / 20</td>
+                        <td class="num-col" data-i18n="artQRmr.s4.l6Out">Running sum: 39</td>
+                      </tr>
+                      <tr>
+                        <td><strong>RMR₈₉</strong></td>
+                        <td data-i18n="artQRmr.s4.l7Input">A4 Joint condition: clay-coated / gouge &lt; 5 mm or 1–5 mm continuous</td>
+                        <td class="num-col">10 / 30</td>
+                        <td class="num-col" data-i18n="artQRmr.s4.l7Out">Running sum: 49</td>
+                      </tr>
+                      <tr>
+                        <td><strong>RMR₈₉</strong></td>
+                        <td data-i18n="artQRmr.s4.l8Input">A5 Groundwater: damp conditions (&lt; 10 L/min local seepage)</td>
+                        <td class="num-col">10 / 15</td>
+                        <td class="num-col" data-i18n="artQRmr.s4.l8Out">Basic RMR₈₉ = 59</td>
+                      </tr>
+                      <tr class="row-highlight">
+                        <td><strong class="val-gold">RMR₈₉</strong></td>
+                        <td data-i18n="artQRmr.s4.l9Input">A6 Discontinuity orientation adjustment: Fair orientation for mine drive</td>
+                        <td class="num-col val-gold" data-i18n="artQRmr.s4.l9Val">−5 pts</td>
+                        <td class="num-col val-gold" data-i18n="artQRmr.s4.l9Out">Adjusted RMR₈₉ = 54 (Fair)</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="table-footnote" data-i18n="artQRmr.s4.t5Note">
+                  All parameters are purely fictional educational numbers aligned with the default “Episode 5 Example” preset in the interactive Q / Q′ &amp; RMR Calculator so you can test parameter sensitivity interactively.
+                </p>
+              </div>
+
+              <!-- Inline Companion Calculator CTA Banner -->
+              <div class="calc-cta-banner">
+                <div class="calc-cta-copy">
+                  <div class="calc-cta-kicker" data-i18n="artQRmr.s4.ctaKicker">Interactive Companion Tool · Episode 05 Preset Loaded</div>
+                  <h3 class="calc-cta-title" data-i18n="artQRmr.s4.ctaTitle">Test Q = 2.50 &amp; Basic RMR₈₉ = 59 Live in the Q / Q′ &amp; RMR Calculator</h3>
+                  <p class="calc-cta-desc" data-i18n="artQRmr.s4.ctaDesc">
+                    Adjust RQD, Jn, Jr, Ja, Jw, SRF, and Bieniawski A1–A5 sliders side by side to watch Q, Q′, Basic RMR₈₉, and empirical correlations respond in real time.
+                  </p>
+                </div>
+                <a class="btn btn-primary" href="../../calculators/q-rmr/" data-i18n="artQRmr.s4.ctaBtn">Open Q / Q′ &amp; RMR Calculator →</a>
+              </div>
+            </section>
+
+            <!-- Section 05: Common Misconceptions -->
+            <section id="misconceptions" class="article-section" aria-labelledby="h-misconceptions">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artQRmr.s5.kicker">Section 05 · Pitfalls to Avoid</div>
+                <h2 id="h-misconceptions" class="article-h2" data-i18n="artQRmr.s5.title">Five Common Misconceptions About the Q-System &amp; RMR</h2>
+              </div>
+
+              <div class="misconception-stack">
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">01</span>
+                    <h3 class="misconception-title" data-i18n="artQRmr.s5.m1Title">Plugging full Q instead of Modified Q′ into Stability Number (N′)</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artQRmr.s5.m1Body">
+                    In the <a href="../what-is-stability-number/">Modified Stability Number (N′ = Q′ × A × B × C)</a>, mining-induced stress is already captured through Factor <code>A</code>. Substituting full <a href="../../mining-terms.html#term-q-system">Q</a> (which includes <code>SRF</code>) double-counts stress and artificially suppresses <code>N′</code>. Always set <code>J<sub>w</sub> = 1</code> and <code>SRF = 1</code> when computing <code>Q′</code> for open-stope stability graphs.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">02</span>
+                    <h3 class="misconception-title" data-i18n="artQRmr.s5.m2Title">Treating RMR ≈ 9 ln Q + 44 as an exact conversion formula</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artQRmr.s5.m2Body">
+                    Converting a single <code>Q</code> value into <code>RMR</code> (or vice versa) with <code>RMR ≈ 9 ln Q + 44</code> hides large geological scatter because intact <a href="../../mining-terms.html#term-ucs">UCS</a>, <a href="../../mining-terms.html#term-joint-spacing">joint spacing</a>, <a href="../../mining-terms.html#term-in-situ-stress">in-situ stress</a>, and orientation enter the two systems differently. Always log core and rock faces directly into each rating table rather than back-calculating design inputs through an empirical trend line.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">03</span>
+                    <h3 class="misconception-title" data-i18n="artQRmr.s5.m3Title">Evaluating RQD = 0% literally as zero inside the Q equation</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artQRmr.s5.m3Body">
+                    In heavily fractured <a href="../../mining-terms.html#term-fault">fault</a> or <a href="../../mining-terms.html#term-shear-zone">shear zones</a> where core pieces are all shorter than 100 mm, measured <a href="../../mining-terms.html#term-rqd">RQD</a> can be 0%. Under NGI (1974 / 2015) convention, any <code>RQD &lt; 10%</code> is entered as a nominal value of <strong>10</strong> so <code>Q</code> remains a non-zero number on the logarithmic scale (0.001–1000) rather than collapsing to zero regardless of <code>J<sub>n</sub></code>, <code>J<sub>r</sub></code>, or <code>J<sub>a</sub></code>.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">04</span>
+                    <h3 class="misconception-title" data-i18n="artQRmr.s5.m4Title">Confusing Basic RMR₈₉ with Orientation-Adjusted RMR₈₉ (or mixing RMR₇₆ and RMR₈₉)</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artQRmr.s5.m4Body">
+                    Reports and databases frequently quote <strong>Basic RMR₈₉</strong> (the sum of <code>A1–A5</code>, useful for domain characterization and estimating <a href="../../mining-terms.html#term-gsi">GSI</a>) alongside <strong>Adjusted RMR₈₉</strong> (which includes <code>A6</code> for a specific drive or slope). Mixing the two — or mixing Bieniawski’s older 1976 rating weights with the 1989 table (where maximum groundwater shifted from 10 to 15 and discontinuity condition from 25 to 30) — creates silent 5-to-12-point discrepancies.
+                  </p>
+                </div>
+
+                <div class="misconception-card">
+                  <div class="misconception-top">
+                    <span class="misconception-num">05</span>
+                    <h3 class="misconception-title" data-i18n="artQRmr.s5.m5Title">Assuming a single Q or RMR score replaces kinematic and stress design</h3>
+                  </div>
+                  <p class="misconception-body" data-i18n-html="artQRmr.s5.m5Body">
+                    Classification numbers summarise average rock mass quality, not every local failure mechanism. Even a “Good” rock mass can drop discrete gravity wedges if unfavourable joints intersect a drive roof (<a href="../../mining-terms.html#term-kinematic-analysis">kinematic analysis</a> / <a href="../../mining-terms.html#term-wedge-failure">wedge failure</a>), and deep high-stress headings can experience <a href="../../mining-terms.html#term-rockburst">rockburst</a> or <a href="../../mining-terms.html#term-squeezing-ground">squeezing ground</a> that requires numerical modelling, site calibration, and dedicated <a href="../../mining-terms.html#term-ground-support">ground support</a> engineering.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 06: FAQ (4 Items — 1-to-1 with JSON-LD FAQPage) -->
+            <section id="faq" class="article-section" aria-labelledby="h-faq">
+              <div class="article-section-head">
+                <div class="article-section-kicker" data-i18n="artQRmr.s6.kicker">Section 06 · Quick Answers</div>
+                <h2 id="h-faq" class="article-h2" data-i18n="artQRmr.s6.title">Frequently Asked Questions</h2>
+              </div>
+
+              <div class="faq-list">
+                <details class="faq-item" open>
+                  <summary class="faq-question">
+                    <span data-i18n="artQRmr.s6.q1">What is the difference between Barton’s Q-value and Modified Q′?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artQRmr.s6.a1">
+                    Full Barton <a href="../../mining-terms.html#term-q-system">Q</a> multiplies three quotients: <code>Q = (RQD / J<sub>n</sub>) × (J<sub>r</sub> / J<sub>a</sub>) × (J<sub>w</sub> / SRF)</code>, capturing block size, joint shear friction, <a href="../../mining-terms.html#term-groundwater">groundwater</a> pressure, and active <a href="../../mining-terms.html#term-in-situ-stress">stress</a>. Modified <strong>Q′</strong> fixes <code>J<sub>w</sub> = 1.0</code> and <code>SRF = 1.0</code> to leave <code>Q′ = (RQD / J<sub>n</sub>) × (J<sub>r</sub> / J<sub>a</sub>)</code>, representing intrinsic rock mass quality before excavation stress and water are applied. In the Mathews/Potvin open-stope Stability Graph Method, <code>Q′</code> is used inside <a href="../what-is-stability-number/">N′ = Q′ × A × B × C</a> so that mining-induced stress is evaluated once via Factor <code>A</code> rather than double-counted through <code>SRF</code>.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artQRmr.s6.q2">What are the five basic parameters of Bieniawski’s RMR89 system and why is an orientation adjustment added?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artQRmr.s6.a2">
+                    Basic <a href="../../mining-terms.html#term-rmr">RMR<sub>89</sub></a> sums five field parameters on a linear 0–100 point scale: intact rock <a href="../../mining-terms.html#term-ucs">uniaxial compressive strength</a> (UCS, 0–15), drill core quality (<a href="../../mining-terms.html#term-rqd">RQD</a>, 3–20), <a href="../../mining-terms.html#term-joint-spacing">discontinuity spacing</a> (5–20), condition of <a href="../../mining-terms.html#term-discontinuity">discontinuities</a> (0–30), and <a href="../../mining-terms.html#term-groundwater">groundwater</a> conditions (0–15). A sixth rating adjustment (<code>A6</code>) is then deducted based on how the <a href="../../mining-terms.html#term-strike">strike</a> and <a href="../../mining-terms.html#term-dip">dip</a> of dominant discontinuities intersect the specific tunnel, mine opening, foundation, or slope — because the same rock mass behaves differently depending on excavation orientation.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artQRmr.s6.q3">Can you convert Q directly to RMR using RMR ≈ 9 ln Q + 44?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artQRmr.s6.a3">
+                    No — <code>RMR ≈ 9 ln Q + 44</code> (Bieniawski, 1976) is a widely scattered empirical correlation, not an exact unit conversion. Published rock mass databases routinely show <strong>±15 to ±20 RMR points</strong> of scatter around the trend line because the two systems weight different geological features: <a href="../../mining-terms.html#term-rmr">RMR</a> explicitly scores intact <a href="../../mining-terms.html#term-ucs">UCS</a>, <a href="../../mining-terms.html#term-joint-spacing">joint spacing</a>, and orientation while omitting active stress, whereas <a href="../../mining-terms.html#term-q-system">Q</a> scores <a href="../../mining-terms.html#term-joint-set">joint set</a> number and <code>SRF</code> while not assigning a standalone intact UCS score. Always log and classify Q and RMR independently in the field.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary class="faq-question">
+                    <span data-i18n="artQRmr.s6.q4">Why can the same rock mass classify as “Poor” in the Q-System yet “Fair” in RMR89?</span>
+                    <span class="faq-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-answer" data-i18n-html="artQRmr.s6.a4">
+                    Class labels such as <em>Poor</em> and <em>Fair</em> are calibrated differently across the six-decade logarithmic Q scale and the 0–100 linear RMR<sub>89</sub> scale, and each system penalises parameters differently. In our fictional worked example, three <a href="../../mining-terms.html#term-joint-set">joint sets</a> plus random joints (<code>J<sub>n</sub> = 12</code>) and low-friction clay coatings (<code>J<sub>r</sub> = 1.5</code>, <code>J<sub>a</sub> = 4</code>) pull <code>Q = Q′</code> down to <strong>2.50</strong> (Poor: 1–4), whereas strong <a href="../../mining-terms.html#term-intact-rock">intact rock</a> (<code>UCS = 120 MPa → 12 pts</code>), <code>RQD = 80%</code> (17 pts), <code>0.40 m</code> spacing (10 pts), and damp conditions (10 pts) keep Basic RMR<sub>89</sub> at <strong>59</strong> and orientation-adjusted RMR<sub>89</sub> at <strong>54</strong> (Class III · Fair: 41–60).
+                  </p>
+                </details>
+              </div>
+            </section>
+          </article>
+
+          <!-- Right Sticky Sidebar (Desktop) -->
+          <aside class="article-sidebar" aria-label="Article navigation and tools" data-i18n-aria="artQRmr.aside.navAria">
+            <!-- TOC Card -->
+            <div class="sidebar-card sidebar-toc-card">
+              <div class="spec-card-header">
+                <span data-i18n="artQRmr.toc.header">On This Page</span>
+              </div>
+              <div class="sidebar-card-body">
+                <ol class="toc-list">
+                  <li><a class="toc-link" href="#q-system"><span class="toc-num">01</span><span data-i18n="artQRmr.toc.01">Barton’s Q-System &amp; Modified Q′</span></a></li>
+                  <li><a class="toc-link" href="#rmr89"><span class="toc-num">02</span><span data-i18n="artQRmr.toc.02">Bieniawski’s RMR₈₉ &amp; Classes I–V</span></a></li>
+                  <li><a class="toc-link" href="#q-rmr-correlation"><span class="toc-num">03</span><span data-i18n="artQRmr.toc.03">Q vs. RMR &amp; RMR ≈ 9 ln Q + 44</span></a></li>
+                  <li><a class="toc-link" href="#worked-example"><span class="toc-num">04</span><span data-i18n="artQRmr.toc.04">Fictional Example (Q = 2.5 / RMR = 54)</span></a></li>
+                  <li><a class="toc-link" href="#misconceptions"><span class="toc-num">05</span><span data-i18n="artQRmr.toc.05">Common Misconceptions</span></a></li>
+                  <li><a class="toc-link" href="#faq"><span class="toc-num">06</span><span data-i18n="artQRmr.toc.06">Frequently Asked Questions</span></a></li>
+                  <li><a class="toc-link" href="#episode-05"><span class="toc-num">07</span><span data-i18n="artQRmr.toc.07">Episode 05 &amp; References</span></a></li>
+                </ol>
+              </div>
+            </div>
+
+            <!-- Quick Reference Card -->
+            <div class="sidebar-card">
+              <div class="spec-card-header">
+                <span data-i18n="artQRmr.side.refHeader">Quick Reference</span>
+                <span class="spec-status">
+                  <span class="spec-dot" aria-hidden="true"></span>
+                  <span data-i18n="artQRmr.side.refStatus">EP 05</span>
+                </span>
+              </div>
+              <div class="sidebar-card-body">
+                <div class="quick-formula-line">Q = (RQD/J<sub>n</sub>)·(J<sub>r</sub>/J<sub>a</sub>)·(J<sub>w</sub>/SRF)</div>
+                <p class="quick-formula-note" data-i18n="artQRmr.side.refNote">
+                  Q′ sets Jw = SRF = 1. RMR₈₉ sums A1–A5 + A6. Fictional example: Q = Q′ = 2.50 (Poor); Basic RMR 59 − 5 = 54 (Fair).
+                </p>
+                <a class="btn btn-primary btn-sm" href="../../calculators/q-rmr/" data-i18n="artQRmr.side.calcCta">Open Q / Q′ &amp; RMR Calculator →</a>
+              </div>
+            </div>
+
+            <!-- Quick Glossary Chips Card -->
+            <div class="sidebar-card">
+              <div class="spec-card-header">
+                <span data-i18n="artQRmr.side.glossaryHeader">Related Glossary Terms</span>
+              </div>
+              <div class="sidebar-card-body">
+                <div class="sidebar-glossary-list">
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-q-system">Q-System</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-rmr">RMR</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-rqd">RQD</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-ucs">UCS</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-gsi">GSI</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-joint-set">Joint Set</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-discontinuity">Discontinuity</a>
+                  <a class="sidebar-glossary-chip" href="../../mining-terms.html#term-n-prime">N′</a>
+                </div>
+                <a class="sidebar-more-link" href="../../mining-terms.html#glossary" data-i18n="artQRmr.side.glossaryAll">Browse all 800 glossary terms →</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07: Companion Episode 05, Related Guides, Related Glossary & References -->
+    <section id="episode-05" class="section article-companion-section" aria-labelledby="h-companion">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="artQRmr.s7.kicker">Section 07 · Companion Video &amp; Glossary</div>
+            <h2 id="h-companion" class="section-title" data-i18n="artQRmr.s7.title">Episode 05 Video, Related Guides, Glossary &amp; References</h2>
+          </div>
+          <a class="section-link" href="../../mining-terms.html#episode-expansion" data-i18n="artQRmr.ep.seriesBtn">Explore Mining Terms Masterclass →</a>
+        </div>
+
+        <!-- Episode 05 Feature Card (hydrates embed & links directly from SITE_CONFIG) -->
+        <article class="featured-episode" aria-labelledby="ep05-companion-title">
+          <div class="episode-media" data-embed-key="ep05" data-embed-title="Episode 05: Q-System, Q′ &amp; RMR">
+            <img src="../../assets/images/ep05-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="artQRmr.ep.imgAlt" alt="Episode 05 schematic (not to scale) comparing Barton Q-System and Modified Q prime on the 0.001 to 1000 logarithmic scale against Bieniawski RMR89 five-parameter rating and the RMR ≈ 9 ln Q + 44 empirical correlation">
+          </div>
+
+          <div class="episode-body">
+            <div class="episode-meta">
+              <span class="episode-badge" data-i18n="artQRmr.ep.badge">EP 05</span>
+              <span class="episode-date-pill" data-ep05-status>Coming in 2027</span>
+              <span data-i18n="artQRmr.ep.meta">~6 min · English · Rock Mass Classification</span>
+            </div>
+            <h3 id="ep05-companion-title" class="episode-title" data-i18n="artQRmr.ep.title">Q-System, Q′ &amp; RMR — How Rock Mass Classification Works</h3>
+            <p class="episode-summary" data-i18n-html="artQRmr.ep.summary">
+              Companion episode in the <strong>Mining Terms Masterclass</strong> series — visually walking through Barton’s Q and Modified Q′, Bieniawski’s five basic RMR₈₉ parameters plus orientation adjustment, the fictional Q = 2.5 / RMR = 54 comparison, and why empirical Q–RMR correlations are never exact conversions.
+            </p>
+            <div class="episode-links">
+              <a class="btn btn-primary btn-sm is-coming-soon" data-link-key="ep05Youtube" data-label-active="btn.youtube" data-label-soon="artQRmr.ep.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Coming in 2027</a>
+              <a class="btn btn-secondary btn-sm is-coming-soon" data-link-key="ep05Linkedin" data-label-active="btn.linkedin" data-label-soon="artQRmr.ep.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming in 2027</a>
+              <a class="btn btn-secondary btn-sm" href="../../mining-terms.html#episode-expansion" data-i18n="artQRmr.ep.seriesBtn">Explore Mining Terms Masterclass →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Related Technical Guides (Episodes 01–04 & Companion Tools) -->
+        <div class="article-refs-card article-gloss-card">
+          <div class="section-header article-gloss-header">
+            <div>
+              <h3 class="article-refs-title article-gloss-title" data-i18n="artQRmr.guides.title">Previous Guides in Mining Terms Masterclass</h3>
+              <p class="article-p article-gloss-lead" data-i18n="artQRmr.guides.lead">See how rock mass classification (Q / Q′ &amp; RMR) connects directly to stope geometry, stability, dilution, and reserve conversion:</p>
+            </div>
+            <a class="section-link" href="../../calculators/" data-i18n="artQRmr.guides.calcAll">All 5 Interactive Tools →</a>
+          </div>
+
+          <div class="related-glossary-grid">
+            <a class="related-term-link" href="../what-is-hydraulic-radius/">
+              <div>
+                <span class="related-term-name" data-i18n="artQRmr.guides.ep01En">EP 01 · What is Hydraulic Radius (HR) &amp; ERF?</span>
+                <span class="related-term-zh" data-i18n="artQRmr.guides.ep01Sub">Stope wall geometry, spans &amp; pillar sizing</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../what-is-stability-number/">
+              <div>
+                <span class="related-term-name" data-i18n="artQRmr.guides.ep02En">EP 02 · What is Stability Number (N′)?</span>
+                <span class="related-term-zh" data-i18n="artQRmr.guides.ep02Sub">How Modified Q′ combines with A, B, and C factors</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../what-is-elos/">
+              <div>
+                <span class="related-term-name" data-i18n="artQRmr.guides.ep03En">EP 03 · What is ELOS &amp; Stope Dilution?</span>
+                <span class="related-term-zh" data-i18n="artQRmr.guides.ep03Sub">Wall overbreak, dilution denominators &amp; head grade impact</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../resource-vs-reserve/">
+              <div>
+                <span class="related-term-name" data-i18n="artQRmr.guides.ep04En">EP 04 · Mineral Resources vs. Ore Reserves</span>
+                <span class="related-term-zh" data-i18n="artQRmr.guides.ep04Sub">JORC classification &amp; geotechnical Modifying Factors</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../calculators/q-rmr/">
+              <div>
+                <span class="related-term-name" data-i18n="artQRmr.guides.calcQEn">Tool · Q / Q′ &amp; RMR Calculator</span>
+                <span class="related-term-zh" data-i18n="artQRmr.guides.calcQSub">Live Episode 05 preset (Q = 2.50 · Basic RMR₈₉ = 59)</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../calculators/stability-number/">
+              <div>
+                <span class="related-term-name" data-i18n="artQRmr.guides.calcSnEn">Tool · Stability Number (N′) Calculator</span>
+                <span class="related-term-zh" data-i18n="artQRmr.guides.calcSnSub">Carry Q′ directly into N′ = Q′ × A × B × C</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Related Glossary Entries (All IDs verified in assets/js/glossary-data.js) -->
+        <div class="article-refs-card article-gloss-card">
+          <div class="section-header article-gloss-header">
+            <div>
+              <h3 class="article-refs-title article-gloss-title" data-i18n="artQRmr.gloss.title">Related Glossary Entries</h3>
+              <p class="article-p article-gloss-lead" data-i18n="artQRmr.gloss.lead">Jump straight to concise bilingual definitions in the 800-term glossary:</p>
+            </div>
+            <a class="section-link" href="../../mining-terms.html#glossary" data-i18n="artQRmr.gloss.allBtn">Explore Full 800-Term Glossary →</a>
+          </div>
+
+          <div class="related-glossary-grid">
+            <a class="related-term-link" href="../../mining-terms.html#term-q-system">
+              <div>
+                <span class="related-term-name">Q-System <span class="term-abbr">Q</span></span>
+                <span class="related-term-zh">Q 系统</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-rmr">
+              <div>
+                <span class="related-term-name">Rock Mass Rating <span class="term-abbr">RMR</span></span>
+                <span class="related-term-zh">岩体质量分级</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-rqd">
+              <div>
+                <span class="related-term-name">Rock Quality Designation <span class="term-abbr">RQD</span></span>
+                <span class="related-term-zh">岩石质量指标</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-ucs">
+              <div>
+                <span class="related-term-name">Uniaxial Compressive Strength <span class="term-abbr">UCS</span></span>
+                <span class="related-term-zh">单轴抗压强度</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-gsi">
+              <div>
+                <span class="related-term-name">Geological Strength Index <span class="term-abbr">GSI</span></span>
+                <span class="related-term-zh">地质强度指标</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-discontinuity">
+              <div>
+                <span class="related-term-name">Discontinuity</span>
+                <span class="related-term-zh">结构面</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-joint-set">
+              <div>
+                <span class="related-term-name">Joint Set</span>
+                <span class="related-term-zh">节理组</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-joint-spacing">
+              <div>
+                <span class="related-term-name">Joint Spacing</span>
+                <span class="related-term-zh">节理间距</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-joint-infill">
+              <div>
+                <span class="related-term-name">Joint Infill</span>
+                <span class="related-term-zh">结构面充填物</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-groundwater">
+              <div>
+                <span class="related-term-name">Groundwater</span>
+                <span class="related-term-zh">地下水</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-in-situ-stress">
+              <div>
+                <span class="related-term-name">In-situ Stress</span>
+                <span class="related-term-zh">原岩应力</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="related-term-link" href="../../mining-terms.html#term-n-prime">
+              <div>
+                <span class="related-term-name">Stability Number <span class="term-abbr">N′</span></span>
+                <span class="related-term-zh">稳定数</span>
+              </div>
+              <span class="related-term-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Public Textbook & Literature References -->
+        <div class="article-refs-card">
+          <div class="section-kicker" data-i18n="artQRmr.refs.kicker">Public Textbook &amp; Literature References</div>
+          <h3 class="article-refs-title" data-i18n="artQRmr.refs.title">Further Reading</h3>
+          <ol class="article-refs-list">
+            <li>
+              Barton, N., Lien, R., &amp; Lunde, J. (1974).
+              <em>Engineering classification of rock masses for the design of tunnel support</em>.
+              Rock Mechanics, Vol. 6, No. 4, pp. 189–236.
+            </li>
+            <li>
+              Bieniawski, Z. T. (1976).
+              <em>Rock mass classification in rock engineering</em>.
+              Proceedings of the Symposium on Exploration for Rock Engineering, Johannesburg, Vol. 1, pp. 97–106.
+            </li>
+            <li>
+              Mathews, K. E., Hoek, E., Wyllie, D. C., &amp; Stewart, S. B. V. (1981).
+              <em>Prediction of stable excavation spans for mining at depths below 1,000 metres in hard rock</em>.
+              CANMET Report DSS Serial No. OSQ80-00081; and Potvin, Y. (1988), <em>Empirical open stope design in Canada</em>, PhD Thesis, UBC.
+            </li>
+            <li>
+              Bieniawski, Z. T. (1989).
+              <em>Engineering Rock Mass Classifications: A Complete Manual for Engineers and Geologists in Mining, Civil, and Petroleum Engineering</em>.
+              John Wiley &amp; Sons, New York.
+            </li>
+            <li>
+              Barton, N. (1995).
+              <em>The influence of joint properties in modelling jointed rock masses</em>.
+              Keynote Lecture, 8th ISRM Congress on Rock Mechanics, Tokyo, Vol. 3, pp. 1023–1032.
+            </li>
+            <li>
+              Norwegian Geotechnical Institute (NGI). (2015).
+              <em>Using the Q-system: Rock mass classification and support design</em>.
+              NGI Handbook, Oslo.
+            </li>
+          </ol>
+
+          <p class="article-footer-disclaimer" data-i18n="artQRmr.refs.disclaimer">
+            Disclaimer: This guide is an independent educational resource summarising public textbook frameworks for Barton’s Q-System and Bieniawski’s RMR89. All schematics are not to scale and all worked figures are purely fictional teaching numbers. It contains no company, mine, or proprietary data and must not be used as a substitute for qualified site-specific geotechnical engineering design or ground support prescriptions.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Launching 7 Jan 2027</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Launching 7 Jan 2027</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
