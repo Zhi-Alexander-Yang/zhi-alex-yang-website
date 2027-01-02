@@ -28,6 +28,8 @@ window.SITE_CONFIG = {
     ep03Linkedin: "",
     ep04Youtube: "",
     ep04Linkedin: "",
+    ep05Youtube: "",
+    ep05Linkedin: "",
     ep06Youtube: "",
     ep06Linkedin: "",
 
@@ -51,6 +53,7 @@ window.SITE_CONFIG = {
     ep02: "",
     ep03: "",
     ep04: "",
+    ep05: "",
     ep06: ""
   },
 

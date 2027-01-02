@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Episode 05 Schematic: Barton Q-System, Modified Q prime, and Bieniawski RMR89 Rock Mass Classification, not to scale">
+  <title>Episode 05 Schematic: Barton Q-System, Modified Q prime, and Bieniawski RMR89 Rock Mass Classification, not to scale</title>
+  <style>
+    .m{font-family:Consolas,monospace}
+    .s{font-family:'Segoe UI',sans-serif}
+    .c{text-anchor:middle}
+    .b{font-weight:700}
+    .g{fill:#B0B8C5}
+    .w{fill:#F2F4F7}
+    .y{fill:#E8A317}
+    .n{fill:#949EAD}
+    .k{fill:#171B22}
+    .f{fill:#101317;stroke:#363E4D}
+  </style>
+  <defs>
+    <pattern id="ep05-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#222731"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="#101317"/>
+  <rect width="1280" height="720" fill="url(#ep05-grid)"/>
+  <rect x="32" y="32" width="1216" height="656" fill="none" stroke="#2C3341" stroke-width="1.5"/>
+
+  <!-- Top Header Strip -->
+  <rect x="64" y="58" width="320" height="44" rx="4" class="k" stroke="#E8A317" stroke-opacity=".55"/>
+  <text x="84" y="87" class="m b y" font-size="20" letter-spacing="1.2">EP 05 · COMING IN 2027</text>
+  <text x="1216" y="87" text-anchor="end" class="m g" font-size="18" letter-spacing=".8">SCHEMATIC — NOT TO SCALE</text>
+
+  <!-- Left Panel: 01 / BARTON Q-SYSTEM & Q' -->
+  <g transform="translate(80 152)">
+    <text fill="#D5DCE6" class="m b" font-size="21" letter-spacing="1">01 / BARTON Q-SYSTEM &amp; Q′</text>
+
+    <!-- Formula Card -->
+    <rect y="26" width="524" height="106" rx="6" class="k" stroke="#363E4D" stroke-width="2"/>
+    <text x="22" y="54" class="m g" font-size="13.5" letter-spacing=".4">MULTIPLICATIVE LOGARITHMIC SCALE (0.001 – 1000)</text>
+    <text x="22" y="88" class="m b w" font-size="20">Q = (RQD / Jn) × (Jr / Ja) × (Jw / SRF)</text>
+    <text x="22" y="116" class="m b y" font-size="15.5">Q′ = (RQD / Jn) × (Jr / Ja)   [Jw = 1, SRF = 1]</text>
+
+    <!-- Three Quotient Boxes -->
+    <rect x="0" y="148" width="166" height="72" rx="5" class="f"/>
+    <text x="83" y="176" class="m c b y" font-size="16">RQD / Jn</text>
+    <text x="83" y="198" class="m c n" font-size="12.5">Block size</text>
+    <text x="83" y="213" class="m c g" font-size="11.5">80 / 12 = 6.67</text>
+
+    <rect x="179" y="148" width="166" height="72" rx="5" class="f"/>
+    <text x="262" y="176" class="m c b y" font-size="16">Jr / Ja</text>
+    <text x="262" y="198" class="m c n" font-size="12.5">Joint shear</text>
+    <text x="262" y="213" class="m c g" font-size="11.5">1.5 / 4 = 0.375</text>
+
+    <rect x="358" y="148" width="166" height="72" rx="5" class="f"/>
+    <text x="441" y="176" class="m c b w" font-size="16">Jw / SRF</text>
+    <text x="441" y="198" class="m c n" font-size="12.5">Water &amp; stress</text>
+    <text x="441" y="213" class="m c g" font-size="11.5">1.0 / 1.0 = 1.00</text>
+
+    <!-- Compact Log Scale Bar (0.001 to 1000 over 504px: 84px per decade) -->
+    <rect y="238" width="524" height="100" rx="6" class="k" stroke="#E8A317" stroke-opacity=".55" stroke-width="1.6"/>
+    <text x="20" y="264" class="m n" font-size="12.5">FICTIONAL EXAMPLE · Q = Q′ = 2.50 (POOR: 1–4)</text>
+
+    <!-- 9 log segments from x=20 to x=504 (width=484px, 80.67px/decade) -->
+    <rect x="20" y="280" width="80.7" height="22" fill="#7B2F2F"/>
+    <rect x="100.7" y="280" width="80.7" height="22" fill="#9C3F3B"/>
+    <rect x="181.3" y="280" width="80.7" height="22" fill="#BA5349"/>
+    <rect x="262.0" y="280" width="48.6" height="22" fill="#C9722E"/>
+    <rect x="310.6" y="280" width="32.1" height="22" fill="#C98D18"/>
+    <rect x="342.7" y="280" width="48.6" height="22" fill="#3C8E78"/>
+    <rect x="391.2" y="280" width="32.1" height="22" fill="#2A9D7A"/>
+    <rect x="423.3" y="280" width="48.6" height="22" fill="#2BB686"/>
+    <rect x="471.9" y="280" width="32.1" height="22" fill="#34D399"/>
+
+    <!-- Q = 2.5 Marker: u = 3.3979/6 = 0.5663 -> x = 20 + 274.1 = 294.1 -->
+    <line x1="294.1" y1="272" x2="294.1" y2="308" stroke="#E8A317" stroke-width="2.5"/>
+    <polygon points="294.1,271 288.5,263 299.7,263" fill="#E8A317"/>
+
+    <text x="20" y="324" class="m n" font-size="11">0.001</text>
+    <text x="100.7" y="324" class="m c n" font-size="11">0.01</text>
+    <text x="181.3" y="324" class="m c n" font-size="11">0.1</text>
+    <text x="262.0" y="324" class="m c w" font-size="11">1</text>
+    <text x="342.7" y="324" class="m c n" font-size="11">10</text>
+    <text x="423.3" y="324" class="m c n" font-size="11">100</text>
+    <text x="504" y="324" text-anchor="end" class="m n" font-size="11">1000</text>
+
+    <text x="262" y="366" class="s c g" font-size="18.5">Six-decade logarithmic rock mass quality scale</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <path d="M640 146v386" stroke="#282F3C" stroke-width="1.5" stroke-dasharray="6"/>
+
+  <!-- Right Panel: 02 / BIENIAWSKI RMR89 & CORRELATION -->
+  <g transform="translate(684 152)">
+    <text fill="#D5DCE6" class="m b" font-size="21" letter-spacing="1">02 / BIENIAWSKI RMR₈₉ &amp; CORRELATION</text>
+
+    <!-- RMR89 Composition Card -->
+    <rect y="26" width="516" height="178" rx="6" class="k" stroke="#363E4D" stroke-width="2"/>
+    <text x="22" y="54" class="m g" font-size="13.5" letter-spacing=".4">FIVE BASIC PARAMETERS (A1–A5) + ORIENTATION (A6)</text>
+
+    <!-- Stacked Bar for Fictional Example: 59 pts basic out of 100 (472px scale -> 4.72px per pt) -->
+    <rect x="22" y="70" width="472" height="28" rx="3" fill="#101317" stroke="#2E3645"/>
+    <rect x="22" y="70" width="56.6" height="28" rx="2" fill="#4E79A7"/>
+    <rect x="78.6" y="70" width="80.2" height="28" fill="#3C8E78"/>
+    <rect x="158.8" y="70" width="47.2" height="28" fill="#C98D18"/>
+    <rect x="206.0" y="70" width="47.2" height="28" fill="#E8A317"/>
+    <rect x="253.2" y="70" width="47.2" height="28" fill="#7D8CA3"/>
+    <!-- A6 -5 deduction zone (from 54 to 59: x=276.9 to 300.5) -->
+    <rect x="276.9" y="70" width="23.6" height="28" fill="#D96B52" fill-opacity=".45" stroke="#D96B52" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+    <text x="50" y="88" class="m c b w" font-size="11.5">12</text>
+    <text x="118.7" y="88" class="m c b w" font-size="11.5">17</text>
+    <text x="182.4" y="88" class="m c b" fill="#0E1012" font-size="11.5">10</text>
+    <text x="229.6" y="88" class="m c b" fill="#0E1012" font-size="11.5">10</text>
+    <text x="265" y="88" class="m c b w" font-size="10.5">10</text>
+
+    <text x="22" y="122" class="m g" font-size="12.5">A1 UCS 12/15 · A2 RQD 17/20 · A3 Spacing 10/20</text>
+    <text x="22" y="142" class="m g" font-size="12.5">A4 Condition 10/30 · A5 Water 10/15  →  Basic = 59</text>
+    <text x="22" y="168" class="m b y" font-size="15.5">Adjusted RMR₈₉ = 59 − 5 (A6) = 54  [Class III · Fair]</text>
+    <text x="22" y="190" class="m n" font-size="11.5">Classes: V (0–20) · IV (21–40) · III (41–60) · II (61–80) · I (81–100)</text>
+
+    <!-- Empirical Correlation Warning Card -->
+    <rect y="220" width="516" height="118" rx="6" class="k" stroke="#E8A317" stroke-width="1.8"/>
+    <text x="22" y="248" class="m y b" font-size="13.5" letter-spacing=".4">EMPIRICAL CORRELATION (BIENIAWSKI, 1976)</text>
+    <text x="22" y="284" class="m b w" font-size="25">RMR ≈ 9 ln(Q) + 44</text>
+    <text x="22" y="310" class="m g" font-size="13">Fictional check: 9 ln(2.5) + 44 ≈ 52.2  (wide scatter — never exact)</text>
+    <text x="22" y="328" class="m n" font-size="12">Always rate Q and RMR independently from field logging</text>
+
+    <text x="258" y="366" class="s c g" font-size="18.5">Linear 0–100 additive score + orientation adjustment</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="32" y="566" width="1216" height="122" fill="#0C0E11" fill-opacity=".96"/>
+  <path d="M32 566h1216" stroke="#2C3341" stroke-width="1.5"/>
+  <text x="68" y="614" class="s w" font-size="29" font-weight="600">Mining Terms Masterclass #05 — Q-System, Q′ &amp; RMR₈₉</text>
+  <text x="68" y="654" class="m g" font-size="18" letter-spacing=".6">ZHI (ALEX) YANG · ENGLISH · ~6 MIN · SCHEMATIC — NOT TO SCALE</text>
+  <rect x="1102" y="600" width="114" height="46" rx="4" fill="#1B2028" stroke="#3B4354"/>
+  <text x="1159" y="630" class="m c b w" font-size="20">~06:00</text>
+</svg>
