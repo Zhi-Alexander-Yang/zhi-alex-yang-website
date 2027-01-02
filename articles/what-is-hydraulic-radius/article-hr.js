@@ -196,8 +196,8 @@
       "artHr.ep.seriesBtn": "View Episode 1 on Mining Terms Masterclass →",
 
       "artHr.gloss.title": "Related Glossary Entries",
-      "artHr.gloss.lead": "Jump straight to concise bilingual definitions in the 460-term glossary:",
-      "artHr.gloss.allBtn": "Explore Full 460-Term Glossary →",
+      "artHr.gloss.lead": "Jump straight to concise bilingual definitions in the 540-term glossary:",
+      "artHr.gloss.allBtn": "Explore Full 540-Term Glossary →",
 
       "artHr.refs.kicker": "Public Textbook & Literature References",
       "artHr.refs.title": "Further Reading",
@@ -389,7 +389,7 @@
       "artHr.ep.seriesBtn": "前往矿业术语精讲查看第 01 集 →",
 
       "artHr.gloss.title": "相关双语术语词条",
-      "artHr.gloss.lead": "点击下方词条，直接跳转至 460 词双语术语表对应条目：",
+      "artHr.gloss.lead": "点击下方词条，直接跳转至 540 词双语术语表对应条目：",
       "artHr.gloss.allBtn": "浏览完整 420 条双语术语表 →",
 
       "artHr.refs.kicker": "公开教材与经典文献",

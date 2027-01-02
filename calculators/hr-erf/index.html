@@ -38,23 +38,51 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "@id": "https://zhialexyang.com/calculators/hr-erf/#app",
-      "name": "Hydraulic Radius (HR) & Effective Radius Factor (ERF) Calculator",
-      "url": "https://zhialexyang.com/calculators/hr-erf/",
-      "description": "Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.",
-      "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "inLanguage": ["en-AU", "zh-Hans"],
-      "author": {
-        "@type": "Person",
-        "@id": "https://zhialexyang.com/#person",
-        "name": "Zhi (Alex) Yang"
-      },
-      "isPartOf": {
-        "@id": "https://zhialexyang.com/#website"
-      }
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://zhialexyang.com/calculators/hr-erf/#app",
+          "name": "Hydraulic Radius (HR) & Effective Radius Factor (ERF) Calculator",
+          "url": "https://zhialexyang.com/calculators/hr-erf/",
+          "description": "Interactive educational calculator comparing Hydraulic Radius (HR), Effective Radius Factor (ERF), and Radius Factor (RF) with 5° ray casting and ERF heatmap.",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Any",
+          "isAccessibleForFree": true,
+          "inLanguage": ["en-AU", "zh-Hans"],
+          "author": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang"
+          },
+          "isPartOf": {
+            "@id": "https://zhialexyang.com/#website"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://zhialexyang.com/calculators/hr-erf/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zhialexyang.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Geotechnical Calculators",
+              "item": "https://zhialexyang.com/calculators/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "HR / ERF Calculator",
+              "item": "https://zhialexyang.com/calculators/hr-erf/"
+            }
+          ]
+        }
+      ]
     }
   </script>
 </head>

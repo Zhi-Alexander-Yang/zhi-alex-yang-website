@@ -37,23 +37,51 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "@id": "https://zhialexyang.com/calculators/backfill/#app",
-      "name": "Backfill (CRF / Paste Fill) Interactive Calculator",
-      "url": "https://zhialexyang.com/calculators/backfill/",
-      "description": "Interactive educational calculator for underground mine backfill (CRF and Paste Fill) covering primary/secondary stoping sequence, backfill tonnage and binder requirements, Mitchell et al. (1982) exposed-face UCS, and fresh liquid backfill hydrostatic pressure.",
-      "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Any",
-      "isAccessibleForFree": true,
-      "inLanguage": ["en-AU", "zh-Hans"],
-      "author": {
-        "@type": "Person",
-        "@id": "https://zhialexyang.com/#person",
-        "name": "Zhi (Alex) Yang"
-      },
-      "isPartOf": {
-        "@id": "https://zhialexyang.com/#website"
-      }
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://zhialexyang.com/calculators/backfill/#app",
+          "name": "Backfill (CRF / Paste Fill) Interactive Calculator",
+          "url": "https://zhialexyang.com/calculators/backfill/",
+          "description": "Interactive educational calculator for underground mine backfill (CRF and Paste Fill) covering primary/secondary stoping sequence, backfill tonnage and binder requirements, Mitchell et al. (1982) exposed-face UCS, and fresh liquid backfill hydrostatic pressure.",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Any",
+          "isAccessibleForFree": true,
+          "inLanguage": ["en-AU", "zh-Hans"],
+          "author": {
+            "@type": "Person",
+            "@id": "https://zhialexyang.com/#person",
+            "name": "Zhi (Alex) Yang"
+          },
+          "isPartOf": {
+            "@id": "https://zhialexyang.com/#website"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://zhialexyang.com/calculators/backfill/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zhialexyang.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Geotechnical Calculators",
+              "item": "https://zhialexyang.com/calculators/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Backfill (CRF / Paste Fill) Calculator",
+              "item": "https://zhialexyang.com/calculators/backfill/"
+            }
+          ]
+        }
+      ]
     }
   </script>
 </head>
