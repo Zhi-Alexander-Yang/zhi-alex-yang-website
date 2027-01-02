@@ -1045,3 +1045,524 @@
     width: 100%;
   }
 }
+
+/* ==========================================================================
+   Quick Mode Jump Bar & Local DXF Stope Analyzer
+   ========================================================================== */
+.mode-jump-bar {
+  position: relative;
+  z-index: 1;
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mode-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--ease), color var(--ease), background-color var(--ease);
+}
+
+.mode-jump-btn:hover {
+  color: var(--text-primary);
+  border-color: var(--gold);
+  background-color: var(--bg-elevated);
+}
+
+.mode-jump-btn.is-primary {
+  border-color: var(--gold-border);
+  color: var(--text-primary);
+}
+
+.mode-jump-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--gold);
+  background-color: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  border-radius: 3px;
+  padding: 2px 6px;
+}
+
+.dxf-workspace-section {
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.dxf-section-header {
+  margin-bottom: 18px;
+}
+
+.dxf-section-lead {
+  margin: 10px 0 0;
+  max-width: 78ch;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.dxf-privacy-bar {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 15px;
+  margin-bottom: 22px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-sm);
+}
+
+.dxf-privacy-icon {
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.dxf-privacy-text {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.dxf-grid {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.92fr) minmax(0, 1.38fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.dxf-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.dxf-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px 16px;
+  background-color: var(--bg-base);
+  border: 1.5px dashed var(--border-control);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--ease), background-color var(--ease);
+}
+
+.dxf-dropzone.is-dragover {
+  border-color: var(--gold);
+  background-color: rgba(232, 163, 23, 0.08);
+}
+
+.dxf-drop-icon {
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.dxf-drop-title {
+  margin: 0 0 6px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dxf-drop-sub {
+  margin: 0 0 14px;
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--text-muted);
+}
+
+.dxf-upload-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dxf-upload-actions .btn,
+.dxf-upload-actions .tool-btn {
+  min-height: 44px;
+}
+
+.tool-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.tool-btn:disabled:hover {
+  border-color: var(--border-control);
+  color: var(--text-secondary);
+  background-color: var(--bg-surface);
+}
+
+.dxf-upload-meta-row {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  flex-wrap: wrap;
+}
+
+.dxf-unit-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dxf-unit-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.dxf-select {
+  min-height: 44px;
+  padding: 6px 10px;
+  background-color: var(--bg-base);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.dxf-select-compact {
+  min-height: 44px;
+  padding: 4px 8px;
+  font-size: 0.76rem;
+}
+
+.dxf-sample-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dxf-sample-link:hover {
+  color: var(--gold-hover);
+}
+
+.dxf-notice {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  line-height: 1.48;
+}
+
+.dxf-notice-ok {
+  color: #D1FAE5;
+  background-color: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.dxf-notice-warn {
+  color: #FDE68A;
+  background-color: rgba(232, 163, 23, 0.1);
+  border: 1px solid rgba(232, 163, 23, 0.4);
+}
+
+.dxf-notice-error {
+  color: #FCA5A5;
+  background-color: rgba(224, 90, 90, 0.12);
+  border: 1px solid rgba(224, 90, 90, 0.45);
+}
+
+.dxf-count-pill {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--gold);
+  background-color: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  border-radius: 3px;
+  padding: 2px 8px;
+}
+
+.dxf-faces-body {
+  padding-top: 14px;
+}
+
+.dxf-faces-hint {
+  margin: 0 0 12px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.dxf-face-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 230px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.dxf-faces-empty {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  padding: 8px 0;
+}
+
+.dxf-face-chip {
+  width: 100%;
+  min-height: 48px;
+  padding: 9px 12px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background-color: var(--bg-base);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: border-color var(--ease), background-color var(--ease), color var(--ease);
+}
+
+.dxf-face-chip:hover {
+  border-color: var(--gold-border);
+  color: var(--text-primary);
+}
+
+.dxf-face-chip.is-active {
+  background-color: var(--gold-dim);
+  border-color: var(--gold);
+  color: var(--text-primary);
+}
+
+.dxf-face-chip-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.dxf-face-id {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--gold);
+  background-color: rgba(232, 163, 23, 0.14);
+  border: 1px solid var(--gold-border);
+  padding: 1px 6px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.dxf-face-layer {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dxf-face-chip-meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.dxf-primary-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.dxf-primary-box {
+  background-color: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 12px 13px;
+}
+
+.dxf-primary-box-gold {
+  border-color: var(--gold-border);
+  background-color: rgba(232, 163, 23, 0.05);
+}
+
+.dxf-primary-box .metric-value {
+  margin-top: 8px;
+  font-size: 1.48rem;
+}
+
+.dxf-sub-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dxf-meta-val {
+  white-space: normal;
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+/* DXF Viewer Toolbar & Canvas */
+.dxf-toolbar {
+  gap: 6px;
+}
+
+.tool-btn-icon {
+  padding: 8px 10px;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.dxf-canvas {
+  height: 450px;
+  cursor: grab;
+}
+
+/* Side-by-Side Comparison Card */
+.dxf-compare-card {
+  margin-top: 24px;
+}
+
+.dxf-compare-body {
+  padding: 20px;
+}
+
+.dxf-compare-waiting {
+  margin: 0 0 14px;
+  padding: 10px 13px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background-color: var(--bg-base);
+  border: 1px dashed var(--border-control);
+  border-radius: var(--radius-sm);
+}
+
+.dxf-compare-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.dxf-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.dxf-compare-table th,
+.dxf-compare-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+
+.dxf-compare-table thead th {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background-color: var(--bg-base);
+}
+
+.dxf-compare-th-sub {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: none;
+  color: var(--text-primary);
+}
+
+.dxf-compare-table tbody th {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dxf-cmp-num,
+.dxf-cmp-delta {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dxf-cmp-num {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dxf-cmp-accent {
+  color: #F2F4F7;
+}
+
+.dxf-cmp-gold {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.dxf-cmp-delta {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.dxf-compare-footnote {
+  margin: 14px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 980px) {
+  .dxf-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dxf-canvas {
+    height: 330px;
+  }
+
+  .dxf-primary-metrics,
+  .dxf-sub-metrics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dxf-compare-body {
+    padding: 16px;
+  }
+
+  .dxf-compare-table th,
+  .dxf-compare-table td {
+    padding: 10px 10px;
+  }
+}
+

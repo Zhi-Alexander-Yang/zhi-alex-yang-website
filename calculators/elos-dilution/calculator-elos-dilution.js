@@ -14,9 +14,9 @@
   var CALC_I18N = {
     en: {
       "meta.title.calcElos": "ELOS & Dilution Calculator — Equivalent Linear Overbreak Slough | Zhi (Alex) Yang",
-      "meta.desc.calcElos": "Interactive educational calculator for Equivalent Linear Overbreak Slough (ELOS), planned vs. unplanned dilution denominators, grade dilution and metal conservation, and orebody width sensitivity — companion to Mining Terms Episode 3.",
+      "meta.desc.calcElos": "Interactive educational calculator for Equivalent Linear Overbreak Slough (ELOS), planned vs. unplanned dilution denominators, grade dilution and metal conservation, and orebody width sensitivity — companion to Mining Terms Masterclass Episode 3.",
 
-      "elos.intro.kicker": "Interactive Calculator · Mining Terms Episode 3",
+      "elos.intro.kicker": "Interactive Calculator · Mining Terms Masterclass Episode 3",
       "elos.intro.title": "ELOS & Dilution Calculator",
       "elos.intro.lead": "Explore Equivalent Linear Overbreak Slough (ELOS), compare dilution denominator conventions side by side, trace grade dilution under metal conservation, and see why identical wall overbreak hits narrow stopes far harder than wide ones.",
       "elos.disclaimer.primary": "Schematic educational tool only — not for design.",
@@ -141,12 +141,12 @@
       "elos.safety.p2": "ELOS is a post-mining or empirical wall-performance metric, never a safety clearance. Non-entry zones, barricades, ground support standards, and site procedures always take precedence.",
 
       "elos.ep.badge": "EP 03",
-      "elos.ep.series": "MINING TERMS SERIES",
+      "elos.ep.series": "MINING TERMS MASTERCLASS",
       "elos.ep.title": "Mining Terms Masterclass — Episode 3",
       "elos.ep.desc": "Explore the companion Episode 3 walkthrough on the Mining Terms Masterclass page covering ELOS, planned vs. unplanned dilution, CMS scanning, and grade impact.",
       "elos.ep.cta": "Watch Episode 3: ELOS & Dilution",
 
-      "elos.related.kicker": "Related Calculators",
+      "elos.related.kicker": "Related Tools",
       "elos.related.hrTitle": "HR / ERF Calculator",
       "elos.related.hrDesc": "Episode 1 · Hydraulic Radius & Effective Radius Factor",
       "elos.related.nTitle": "Stability Number (N′) Calculator",
@@ -158,9 +158,9 @@
 
     "zh-Hans": {
       "meta.title.calcElos": "ELOS 等效线性超挖厚度与贫化率互动计算器 | 杨志 Zhi (Alex) Yang",
-      "meta.desc.calcElos": "配套 Mining Terms 第 03 集的互动教学计算器：直观演示 ELOS 等效线性超挖厚度、计划贫化与非计划贫化双分母对比、品位稀释与金属量守恒，以及矿体宽度对贫化率的影响。",
+      "meta.desc.calcElos": "配套《矿业术语精讲》第 03 集的互动教学计算器：直观演示 ELOS 等效线性超挖厚度、计划贫化与非计划贫化双分母对比、品位稀释与金属量守恒，以及矿体宽度对贫化率的影响。",
 
-      "elos.intro.kicker": "互动计算器 · Mining Terms 第 03 集",
+      "elos.intro.kicker": "互动计算器 · 《矿业术语精讲》第 03 集",
       "elos.intro.title": "ELOS 与贫化率计算器",
       "elos.intro.lead": "直观理解等效线性超挖厚度（ELOS）、并排对比两种贫化率分母口径、追踪贫化对出矿品位与金属量守恒的影响，并观察相同墙面超挖在窄矿体与宽矿体中的巨大差异。",
       "elos.disclaimer.primary": "本工具仅为教学示意，不得用于工程设计。",
@@ -285,12 +285,12 @@
       "elos.safety.p2": "ELOS 是采场墙面表现指标，不是安全许可；任何时候均应以非进入区、隔离屏障（barricade）、支护规范与现场安全程序为最高准则。",
 
       "elos.ep.badge": "第 03 集",
-      "elos.ep.series": "MINING TERMS 系列",
-      "elos.ep.title": "矿业术语精讲 — 第 03 集",
-      "elos.ep.desc": "前往站内「矿业术语精讲」页面查看配套第 03 集内容，系统梳理 ELOS、计划与非计划贫化、CMS 激光扫描与品位影响。",
+      "elos.ep.series": "矿业术语精讲",
+      "elos.ep.title": "《矿业术语精讲》— 第 03 集",
+      "elos.ep.desc": "前往站内《矿业术语精讲》页面查看配套第 03 集内容，系统梳理 ELOS、计划与非计划贫化、CMS 激光扫描与品位影响。",
       "elos.ep.cta": "观看第 03 集：ELOS 与贫化",
 
-      "elos.related.kicker": "相关互动计算器",
+      "elos.related.kicker": "相关互动工具",
       "elos.related.hrTitle": "HR / ERF 互动计算器",
       "elos.related.hrDesc": "第 01 集 · 水力半径与有效半径系数",
       "elos.related.nTitle": "稳定数 N′ 计算器",
@@ -303,10 +303,10 @@
 
   if (window.I18N) {
     if (!window.I18N.en["nav.calculators"]) {
-      window.I18N.en["nav.calculators"] = "Calculators";
+      window.I18N.en["nav.calculators"] = "Tools";
     }
     if (window.I18N["zh-Hans"] && !window.I18N["zh-Hans"]["nav.calculators"]) {
-      window.I18N["zh-Hans"]["nav.calculators"] = "计算器";
+      window.I18N["zh-Hans"]["nav.calculators"] = "工具";
     }
     Object.keys(CALC_I18N.en).forEach(function (k) {
       window.I18N.en[k] = CALC_I18N.en[k];
