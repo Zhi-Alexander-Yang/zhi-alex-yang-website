@@ -1,15 +1,21 @@
 #!/usr/bin/env node
 /**
- * Mining Terms Masterclass — Cheat Sheet Batch Renderer
+ * Mining Terms Masterclass — Dual-Format Cheat Sheet Batch Renderer
  *
- * Renders an episode JSON (data/<episode>.json) into:
- *   out/<episode>/cheatsheet-<episode>.pdf  (6-page 4:5 PDF, 1080×1350 px ratio)
- *   out/<episode>/page1.png ... pageN.png   (1080×1350 px PNG per page)
+ * Renders an episode JSON (data/<episode>.json) into out/<episode>/:
+ *   4:5 Slides (6 pages, 1080×1350 px):
+ *     <episode>-cheatsheet-4x5.pdf
+ *     page1.png ... pageN.png          (1080×1350 px)
+ *   A4 Print Edition (2 pages, 210×297 mm / 595.28×841.89 pt, print-light):
+ *     <episode>-cheatsheet-a4.pdf
+ *     a4-page1.png, a4-page2.png       (2480×3508 px @ 300 dpi)
  *
  * Zero npm dependencies, zero external CDNs. Uses local headless Chrome/Chromium.
  *
  * Usage:
  *   node render.mjs ep01
+ *   node render.mjs ep01 --format a4
+ *   node render.mjs ep01 --theme screen-dark
  *   node render.mjs ep01 --chrome /path/to/chrome
  *   node render.mjs ep01 --serve [port]
  */
@@ -25,6 +31,20 @@ const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const PAGE_W = 1080;
 const PAGE_H = 1350;
 const CSS_DPI = 96;
+
+// ISO A4 portrait geometry (210 × 297 mm = 595.28 × 841.89 pt; 2480 × 3508 px @ 300 dpi)
+const A4_MM_W = 210;
+const A4_MM_H = 297;
+const A4_IN_W = A4_MM_W / 25.4;
+const A4_IN_H = A4_MM_H / 25.4;
+const A4_PNG_W = 2480;
+const A4_PNG_H = 3508;
+const A4_PNG_SCALE = 300 / CSS_DPI; // 3.125
+const A4_CLIP_W = A4_PNG_W / A4_PNG_SCALE; // 793.6 CSS px (vs 793.70 px for 210 mm)
+const A4_CLIP_H = A4_PNG_H / A4_PNG_SCALE; // 1122.56 CSS px (vs 1122.52 px for 297 mm)
+const A4_VIEWPORT_W = Math.ceil((A4_MM_W * CSS_DPI) / 25.4); // 794
+const A4_VIEWPORT_H = Math.ceil((A4_MM_H * CSS_DPI) / 25.4); // 1123
+const A4_TOTAL_PAGES = 2;
 
 const MIME_TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -45,10 +65,12 @@ function printUsage() {
   console.log(
     [
       "Usage:",
-      "  node render.mjs <episode> [--chrome <path>] [--serve [port]]",
+      "  node render.mjs <episode> [--format both|4x5|a4] [--theme print-light|screen-dark] [--chrome <path>] [--serve [port]]",
       "",
       "Examples:",
       "  node render.mjs ep01",
+      "  node render.mjs ep01 --format a4",
+      "  node render.mjs ep01 --theme screen-dark",
       "  CHROME_PATH=/usr/bin/chromium node render.mjs ep01",
       "  node render.mjs ep01 --serve 8765"
     ].join("\n")
@@ -58,6 +80,8 @@ function printUsage() {
 function parseArgs(argv) {
   let episode = "";
   let chromeArg = "";
+  let format = "both";
+  let theme = "print-light";
   let serve = false;
   let servePort = 8765;
 
@@ -70,6 +94,14 @@ function parseArgs(argv) {
       chromeArg = argv[++i];
     } else if (arg.startsWith("--chrome=")) {
       chromeArg = arg.slice("--chrome=".length);
+    } else if (arg === "--format" && argv[i + 1]) {
+      format = argv[++i].toLowerCase();
+    } else if (arg.startsWith("--format=")) {
+      format = arg.slice("--format=".length).toLowerCase();
+    } else if (arg === "--theme" && argv[i + 1]) {
+      theme = argv[++i].toLowerCase();
+    } else if (arg.startsWith("--theme=")) {
+      theme = arg.slice("--theme=".length).toLowerCase();
     } else if (arg === "--serve") {
       serve = true;
       if (argv[i + 1] && /^\d+$/.test(argv[i + 1])) {
@@ -84,6 +116,18 @@ function parseArgs(argv) {
     episode = "ep01";
   }
 
+  if (!["both", "4x5", "a4"].includes(format)) {
+    console.error(`Invalid --format "${format}". Expected: both, 4x5, or a4.`);
+    process.exit(1);
+  }
+
+  if (theme === "dark") theme = "screen-dark";
+  if (theme === "light") theme = "print-light";
+  if (!["print-light", "screen-dark"].includes(theme)) {
+    console.error(`Invalid --theme "${theme}". Expected: print-light or screen-dark.`);
+    process.exit(1);
+  }
+
   // Normalize e.g. "data/ep01.json" or "ep01.json" -> "ep01"
   episode = path.basename(episode).replace(/\.json$/i, "");
   if (!/^[a-zA-Z0-9_-]+$/.test(episode)) {
@@ -91,7 +135,7 @@ function parseArgs(argv) {
     process.exit(1);
   }
 
-  return { episode, chromeArg, serve, servePort };
+  return { episode, chromeArg, format, theme, serve, servePort };
 }
 
 function findChrome(explicitPath) {
@@ -164,7 +208,19 @@ function startStaticServer(rootDir, port = 0) {
       try {
         const urlObj = new URL(req.url || "/", "http://127.0.0.1");
         let reqPath = decodeURIComponent(urlObj.pathname);
-        if (reqPath === "/") reqPath = "/template.html";
+        const fmt = (urlObj.searchParams.get("format") || "").trim().toLowerCase();
+
+        if (reqPath === "/") {
+          reqPath = fmt === "a4" ? "/a4.html" : "/template.html";
+        } else if (reqPath === "/template.html" && fmt === "a4") {
+          res.writeHead(302, { Location: "/a4.html" + urlObj.search });
+          res.end();
+          return;
+        } else if (reqPath === "/a4.html" && fmt === "4x5") {
+          res.writeHead(302, { Location: "/template.html" + urlObj.search });
+          res.end();
+          return;
+        }
 
         const absPath = path.resolve(resolvedRoot, "." + reqPath);
         if (!absPath.startsWith(resolvedRoot + path.sep) && absPath !== resolvedRoot) {
@@ -394,7 +450,7 @@ async function navigateAndAwaitReady(cdp, url) {
     throw new Error("Page script exception: " + JSON.stringify(evalRes.exceptionDetails));
   }
 
-  // Allow one animation frame for final paint stability
+  // Allow two animation frames for final layout & paint stability
   await cdp.send("Runtime.evaluate", {
     expression: "new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))",
     awaitPromise: true
@@ -403,10 +459,19 @@ async function navigateAndAwaitReady(cdp, url) {
   return evalRes.result ? evalRes.result.value : null;
 }
 
-async function renderViaCdp(chromePath, baseUrl, episode, totalPages, outDir) {
+async function renderViaCdp(chromePath, baseUrl, episode, totalPages, outDir, options) {
+  const { format, theme } = options;
+  const do4x5 = format === "both" || format === "4x5";
+  const doA4 = format === "both" || format === "a4";
+
   const tmpProfile = fs.mkdtempSync(path.join(os.tmpdir(), "cheatsheet-chrome-"));
   let chromeProc = null;
   let cdp = null;
+
+  const results = {
+    slides4x5: null,
+    a4: null
+  };
 
   try {
     const launched = await launchChromeForCdp(chromePath, tmpProfile);
@@ -418,48 +483,11 @@ async function renderViaCdp(chromePath, baseUrl, episode, totalPages, outDir) {
 
     await cdp.send("Page.enable");
     await cdp.send("Runtime.enable");
-    await cdp.send("Emulation.setDeviceMetricsOverride", {
-      width: PAGE_W,
-      height: PAGE_H,
-      deviceScaleFactor: 1,
-      mobile: false
-    });
 
-    // 1. Render full multi-page PDF + run layout audit
-    const pdfUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&mode=print`;
-    const readyInfo = await navigateAndAwaitReady(cdp, pdfUrl);
-    if (readyInfo && readyInfo.error) {
-      throw new Error(`Template failed to load ${episode}: ${readyInfo.error}`);
-    }
-
-    const auditEval = await cdp.send("Runtime.evaluate", {
-      expression: "window.__CHEATSHEET_AUDIT__ ? window.__CHEATSHEET_AUDIT__() : []",
-      returnByValue: true
-    });
-    const audit = (auditEval.result && auditEval.result.value) || [];
-
-    const pdfRes = await cdp.send("Page.printToPDF", {
-      landscape: false,
-      displayHeaderFooter: false,
-      printBackground: true,
-      preferCSSPageSize: true,
-      paperWidth: PAGE_W / CSS_DPI,
-      paperHeight: PAGE_H / CSS_DPI,
-      marginTop: 0,
-      marginBottom: 0,
-      marginLeft: 0,
-      marginRight: 0,
-      scale: 1
-    });
-
-    const pdfPath = path.join(outDir, `cheatsheet-${episode}.pdf`);
-    fs.writeFileSync(pdfPath, Buffer.from(pdfRes.data, "base64"));
-
-    // 2. Render each single 1080×1350 PNG page
-    const pngPaths = [];
-    for (let p = 1; p <= totalPages; p += 1) {
-      const pageUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&page=${p}`;
-      await navigateAndAwaitReady(cdp, pageUrl);
+    // ----------------------------------------------------------------------
+    // 1. 4:5 Slides (6-page PDF + 6 × 1080×1350 PNG)
+    // ----------------------------------------------------------------------
+    if (do4x5) {
       await cdp.send("Emulation.setDeviceMetricsOverride", {
         width: PAGE_W,
         height: PAGE_H,
@@ -467,24 +495,138 @@ async function renderViaCdp(chromePath, baseUrl, episode, totalPages, outDir) {
         mobile: false
       });
 
-      const shot = await cdp.send("Page.captureScreenshot", {
-        format: "png",
-        fromSurface: true,
-        clip: {
-          x: 0,
-          y: 0,
-          width: PAGE_W,
-          height: PAGE_H,
-          scale: 1
-        }
+      const pdfUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&mode=print`;
+      const readyInfo = await navigateAndAwaitReady(cdp, pdfUrl);
+      if (readyInfo && readyInfo.error) {
+        throw new Error(`4:5 template failed to load ${episode}: ${readyInfo.error}`);
+      }
+
+      const auditEval = await cdp.send("Runtime.evaluate", {
+        expression: "window.__CHEATSHEET_AUDIT__ ? window.__CHEATSHEET_AUDIT__() : []",
+        returnByValue: true
+      });
+      const audit = (auditEval.result && auditEval.result.value) || [];
+
+      const pdfRes = await cdp.send("Page.printToPDF", {
+        landscape: false,
+        displayHeaderFooter: false,
+        printBackground: true,
+        preferCSSPageSize: true,
+        paperWidth: PAGE_W / CSS_DPI,
+        paperHeight: PAGE_H / CSS_DPI,
+        marginTop: 0,
+        marginBottom: 0,
+        marginLeft: 0,
+        marginRight: 0,
+        scale: 1
       });
 
-      const pngPath = path.join(outDir, `page${p}.png`);
-      fs.writeFileSync(pngPath, Buffer.from(shot.data, "base64"));
-      pngPaths.push(pngPath);
+      const pdfPath = path.join(outDir, `${episode}-cheatsheet-4x5.pdf`);
+      fs.writeFileSync(pdfPath, Buffer.from(pdfRes.data, "base64"));
+
+      const pngPaths = [];
+      for (let p = 1; p <= totalPages; p += 1) {
+        const pageUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&page=${p}`;
+        await navigateAndAwaitReady(cdp, pageUrl);
+        await cdp.send("Emulation.setDeviceMetricsOverride", {
+          width: PAGE_W,
+          height: PAGE_H,
+          deviceScaleFactor: 1,
+          mobile: false
+        });
+
+        const shot = await cdp.send("Page.captureScreenshot", {
+          format: "png",
+          fromSurface: true,
+          clip: {
+            x: 0,
+            y: 0,
+            width: PAGE_W,
+            height: PAGE_H,
+            scale: 1
+          }
+        });
+
+        const pngPath = path.join(outDir, `page${p}.png`);
+        fs.writeFileSync(pngPath, Buffer.from(shot.data, "base64"));
+        pngPaths.push(pngPath);
+      }
+
+      results.slides4x5 = { pdfPath, pngPaths, audit };
     }
 
-    return { pdfPath, pngPaths, audit };
+    // ----------------------------------------------------------------------
+    // 2. A4 Print Edition (2-page A4 PDF + 2 × 2480×3508 PNG @ 300 dpi)
+    // ----------------------------------------------------------------------
+    if (doA4) {
+      await cdp.send("Emulation.setDeviceMetricsOverride", {
+        width: A4_VIEWPORT_W,
+        height: A4_VIEWPORT_H,
+        deviceScaleFactor: 1,
+        mobile: false
+      });
+
+      const a4PdfUrl = `${baseUrl}/a4.html?ep=${encodeURIComponent(episode)}&mode=print&theme=${encodeURIComponent(theme)}`;
+      const a4Ready = await navigateAndAwaitReady(cdp, a4PdfUrl);
+      if (a4Ready && a4Ready.error) {
+        throw new Error(`A4 template failed to load ${episode}: ${a4Ready.error}`);
+      }
+
+      const a4AuditEval = await cdp.send("Runtime.evaluate", {
+        expression: "window.__CHEATSHEET_AUDIT__ ? window.__CHEATSHEET_AUDIT__() : []",
+        returnByValue: true
+      });
+      const a4Audit = (a4AuditEval.result && a4AuditEval.result.value) || [];
+
+      const a4PdfRes = await cdp.send("Page.printToPDF", {
+        landscape: false,
+        displayHeaderFooter: false,
+        printBackground: true,
+        preferCSSPageSize: true,
+        paperWidth: A4_IN_W,
+        paperHeight: A4_IN_H,
+        marginTop: 0,
+        marginBottom: 0,
+        marginLeft: 0,
+        marginRight: 0,
+        scale: 1
+      });
+
+      const a4PdfPath = path.join(outDir, `${episode}-cheatsheet-a4.pdf`);
+      fs.writeFileSync(a4PdfPath, Buffer.from(a4PdfRes.data, "base64"));
+
+      const a4PngPaths = [];
+      for (let p = 1; p <= A4_TOTAL_PAGES; p += 1) {
+        const a4PageUrl = `${baseUrl}/a4.html?ep=${encodeURIComponent(episode)}&page=${p}&theme=${encodeURIComponent(theme)}`;
+        await navigateAndAwaitReady(cdp, a4PageUrl);
+        await cdp.send("Emulation.setDeviceMetricsOverride", {
+          width: A4_VIEWPORT_W,
+          height: A4_VIEWPORT_H,
+          deviceScaleFactor: 1,
+          mobile: false
+        });
+
+        const shot = await cdp.send("Page.captureScreenshot", {
+          format: "png",
+          fromSurface: true,
+          clip: {
+            x: 0,
+            y: 0,
+            width: A4_CLIP_W,
+            height: A4_CLIP_H,
+            scale: A4_PNG_SCALE
+          }
+        });
+
+        const pngPath = path.join(outDir, `a4-page${p}.png`);
+        fs.writeFileSync(pngPath, Buffer.from(shot.data, "base64"));
+        a4PngPaths.push(pngPath);
+      }
+
+      results.a4 = { pdfPath: a4PdfPath, pngPaths: a4PngPaths, audit: a4Audit };
+    }
+
+    return results;
   } finally {
     if (cdp) cdp.close();
     if (chromeProc && !chromeProc.killed) {
@@ -511,48 +653,114 @@ function runChromeCli(chromePath, args) {
   }
 }
 
-function renderViaCliFallback(chromePath, baseUrl, episode, totalPages, outDir) {
+function renderViaCliFallback(chromePath, baseUrl, episode, totalPages, outDir, options) {
+  const { format, theme } = options;
+  const do4x5 = format === "both" || format === "4x5";
+  const doA4 = format === "both" || format === "a4";
+
   const baseFlags = [
     "--headless=new",
     "--disable-gpu",
     "--no-sandbox",
     "--disable-dev-shm-usage",
     "--hide-scrollbars",
-    "--force-device-scale-factor=1",
     "--virtual-time-budget=5000"
   ];
 
-  const pdfPath = path.join(outDir, `cheatsheet-${episode}.pdf`);
-  const pdfUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&mode=print`;
-  runChromeCli(chromePath, [
-    ...baseFlags,
-    "--no-pdf-header-footer",
-    `--print-to-pdf=${pdfPath}`,
-    pdfUrl
-  ]);
+  const results = { slides4x5: null, a4: null };
 
-  const pngPaths = [];
-  for (let p = 1; p <= totalPages; p += 1) {
-    const pngPath = path.join(outDir, `page${p}.png`);
-    const pageUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&page=${p}`;
+  if (do4x5) {
+    const pdfPath = path.join(outDir, `${episode}-cheatsheet-4x5.pdf`);
+    const pdfUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&mode=print`;
     runChromeCli(chromePath, [
       ...baseFlags,
-      `--window-size=${PAGE_W},${PAGE_H}`,
-      `--screenshot=${pngPath}`,
-      pageUrl
+      "--force-device-scale-factor=1",
+      "--no-pdf-header-footer",
+      `--print-to-pdf=${pdfPath}`,
+      pdfUrl
     ]);
-    pngPaths.push(pngPath);
+
+    const pngPaths = [];
+    for (let p = 1; p <= totalPages; p += 1) {
+      const pngPath = path.join(outDir, `page${p}.png`);
+      const pageUrl = `${baseUrl}/template.html?ep=${encodeURIComponent(episode)}&page=${p}`;
+      runChromeCli(chromePath, [
+        ...baseFlags,
+        "--force-device-scale-factor=1",
+        `--window-size=${PAGE_W},${PAGE_H}`,
+        `--screenshot=${pngPath}`,
+        pageUrl
+      ]);
+      pngPaths.push(pngPath);
+    }
+
+    results.slides4x5 = { pdfPath, pngPaths, audit: [] };
   }
 
-  return { pdfPath, pngPaths, audit: [] };
+  if (doA4) {
+    const a4PdfPath = path.join(outDir, `${episode}-cheatsheet-a4.pdf`);
+    const a4PdfUrl = `${baseUrl}/a4.html?ep=${encodeURIComponent(episode)}&mode=print&theme=${encodeURIComponent(theme)}`;
+    runChromeCli(chromePath, [
+      ...baseFlags,
+      "--force-device-scale-factor=1",
+      "--no-pdf-header-footer",
+      `--print-to-pdf=${a4PdfPath}`,
+      a4PdfUrl
+    ]);
+
+    const a4PngPaths = [];
+    for (let p = 1; p <= A4_TOTAL_PAGES; p += 1) {
+      const pngPath = path.join(outDir, `a4-page${p}.png`);
+      const pageUrl = `${baseUrl}/a4.html?ep=${encodeURIComponent(episode)}&page=${p}&theme=${encodeURIComponent(theme)}`;
+      runChromeCli(chromePath, [
+        ...baseFlags,
+        `--force-device-scale-factor=${A4_PNG_SCALE}`,
+        `--window-size=${A4_VIEWPORT_W},${A4_VIEWPORT_H}`,
+        `--screenshot=${pngPath}`,
+        pageUrl
+      ]);
+      a4PngPaths.push(pngPath);
+    }
+
+    results.a4 = { pdfPath: a4PdfPath, pngPaths: a4PngPaths, audit: [] };
+  }
+
+  return results;
 }
 
 /* ==========================================================================
    Main Entry Point
    ========================================================================== */
 
+function printAuditSection(label, auditRows) {
+  if (!auditRows || auditRows.length === 0) return false;
+  console.log("");
+  console.log(`Layout audit (${label}):`);
+  let anyFailed = false;
+  for (const row of auditRows) {
+    const status = row.ok ? "PASS" : "FAIL";
+    if (!row.ok) anyFailed = true;
+    const missingNote =
+      row.missingImages.length > 0
+        ? ` | placeholders: ${row.missingImages.join(", ")}`
+        : " | all images loaded";
+    if (row.format === "a4") {
+      const m = row.marginsMm;
+      const formulaNote = row.minFormulaPt !== null ? ` formula>=${row.minFormulaPt}pt` : "";
+      console.log(
+        `  A4 Page ${row.page} (${row.type}): ${status} [${row.width}x${row.height}px, margins=${m.top}/${m.right}/${m.bottom}/${m.left}mm, fonts: title=${row.titlePt}pt${formulaNote} min=${row.minTextPt}pt, overflowX=${row.pageOverflowX}/${row.bodyOverflowX}/${row.maxChildOverflowX}, overflowY=${row.pageOverflowY}/${row.bodyOverflowY}/${row.maxChildOverflowY}, footer="${row.pageNumText}"]${missingNote}`
+      );
+    } else {
+      console.log(
+        `  Page ${row.page} (${row.type}): ${status} [${row.width}x${row.height}, overflowX=${row.pageOverflowX}/${row.bodyOverflowX}/${row.maxChildOverflowX}, overflowY=${row.pageOverflowY}/${row.bodyOverflowY}/${row.maxChildOverflowY}]${missingNote}`
+      );
+    }
+  }
+  return anyFailed;
+}
+
 async function main() {
-  const { episode, chromeArg, serve, servePort } = parseArgs(process.argv.slice(2));
+  const { episode, chromeArg, format, theme, serve, servePort } = parseArgs(process.argv.slice(2));
 
   const dataPath = path.join(SCRIPT_DIR, "data", `${episode}.json`);
   if (!fs.existsSync(dataPath)) {
@@ -576,10 +784,15 @@ async function main() {
 
   if (serve) {
     const { port } = await startStaticServer(SCRIPT_DIR, servePort);
-    const previewUrl = `http://127.0.0.1:${port}/template.html?ep=${encodeURIComponent(episode)}`;
-    console.log(`Preview server running for ${episode} (${totalPages} pages):`);
-    console.log(`  ${previewUrl}`);
-    console.log("Open the URL in any browser to inspect pages or Print -> Save as PDF.");
+    const encEp = encodeURIComponent(episode);
+    console.log(`Preview server running for ${episode}:`);
+    console.log(`  4:5 Slides (${totalPages} pages): http://127.0.0.1:${port}/template.html?ep=${encEp}`);
+    console.log(`  A4 Print  (2 pages): http://127.0.0.1:${port}/a4.html?ep=${encEp}`);
+    console.log(`  A4 Alias  (URL param): http://127.0.0.1:${port}/template.html?ep=${encEp}&format=a4`);
+    if (theme !== "print-light") {
+      console.log(`  A4 Dark   (optional):  http://127.0.0.1:${port}/a4.html?ep=${encEp}&theme=${encodeURIComponent(theme)}`);
+    }
+    console.log("Open either URL in any browser to inspect pages or Print -> Save as PDF.");
     console.log("Press Ctrl+C to stop.");
     return;
   }
@@ -591,10 +804,10 @@ async function main() {
     console.error("Options:");
     console.error("  1. Install Google Chrome or Chromium, or pass --chrome /path/to/chrome");
     console.error("     (or set CHROME_PATH=/path/to/chrome).");
-    console.error(`  2. Preview and export PDF manually in any browser:`);
+    console.error("  2. Preview and export PDF manually in any browser:");
     console.error(`       node render.mjs ${episode} --serve`);
-    console.error(`     then open http://127.0.0.1:8765/template.html?ep=${episode}`);
-    console.error("     and click 'Print / Save 6-Page PDF' (Margins: None, Background graphics: On).");
+    console.error(`     4:5: http://127.0.0.1:8765/template.html?ep=${episode} (Margins: None, Background graphics: On)`);
+    console.error(`     A4:  http://127.0.0.1:8765/template.html?ep=${episode}&format=a4 (Paper: A4, Margins: Default / built-in @page margins, Background graphics: On)`);
     process.exit(1);
   }
 
@@ -605,38 +818,41 @@ async function main() {
   const baseUrl = `http://127.0.0.1:${port}`;
 
   try {
-    console.log(`Rendering ${episode} (${totalPages} pages) using: ${chromePath}`);
+    console.log(`Rendering ${episode} [format=${format}, a4-theme=${theme}] using: ${chromePath}`);
     const useCdp = typeof globalThis.WebSocket === "function";
     const result = useCdp
-      ? await renderViaCdp(chromePath, baseUrl, episode, totalPages, outDir)
-      : renderViaCliFallback(chromePath, baseUrl, episode, totalPages, outDir);
+      ? await renderViaCdp(chromePath, baseUrl, episode, totalPages, outDir, { format, theme })
+      : renderViaCliFallback(chromePath, baseUrl, episode, totalPages, outDir, { format, theme });
 
     console.log("");
     console.log("Output files:");
-    console.log(`  PDF: ${path.relative(SCRIPT_DIR, result.pdfPath)} (${fs.statSync(result.pdfPath).size} bytes)`);
-    for (const p of result.pngPaths) {
-      console.log(`  PNG: ${path.relative(SCRIPT_DIR, p)} (${fs.statSync(p).size} bytes)`);
+    if (result.slides4x5) {
+      console.log(
+        `  [4:5] PDF: ${path.relative(SCRIPT_DIR, result.slides4x5.pdfPath)} (${fs.statSync(result.slides4x5.pdfPath).size} bytes)`
+      );
+      for (const p of result.slides4x5.pngPaths) {
+        console.log(`  [4:5] PNG: ${path.relative(SCRIPT_DIR, p)} (${fs.statSync(p).size} bytes)`);
+      }
+    }
+    if (result.a4) {
+      console.log(
+        `  [A4]  PDF: ${path.relative(SCRIPT_DIR, result.a4.pdfPath)} (${fs.statSync(result.a4.pdfPath).size} bytes)`
+      );
+      for (const p of result.a4.pngPaths) {
+        console.log(`  [A4]  PNG: ${path.relative(SCRIPT_DIR, p)} (${fs.statSync(p).size} bytes)`);
+      }
     }
 
-    if (result.audit.length > 0) {
-      console.log("");
-      console.log("Layout audit:");
-      let anyFailed = false;
-      for (const row of result.audit) {
-        const status = row.ok ? "PASS" : "FAIL";
-        if (!row.ok) anyFailed = true;
-        const missingNote =
-          row.missingImages.length > 0
-            ? ` | placeholders: ${row.missingImages.join(", ")}`
-            : " | all images loaded";
-        console.log(
-          `  Page ${row.page} (${row.type}): ${status} [${row.width}x${row.height}, overflowX=${row.pageOverflowX}/${row.bodyOverflowX}/${row.maxChildOverflowX}, overflowY=${row.pageOverflowY}/${row.bodyOverflowY}/${row.maxChildOverflowY}]${missingNote}`
-        );
-      }
-      if (anyFailed) {
-        console.error("\nWarning: One or more pages reported layout overflow!");
-        process.exitCode = 2;
-      }
+    let anyFailed = false;
+    if (result.slides4x5) {
+      if (printAuditSection("4:5 Slides", result.slides4x5.audit)) anyFailed = true;
+    }
+    if (result.a4) {
+      if (printAuditSection("A4 Print", result.a4.audit)) anyFailed = true;
+    }
+    if (anyFailed) {
+      console.error("\nWarning: One or more pages failed layout/print audit!");
+      process.exitCode = 2;
     }
   } finally {
     server.close();

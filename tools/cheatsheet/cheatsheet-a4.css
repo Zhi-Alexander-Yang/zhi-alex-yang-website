@@ -1,0 +1,1245 @@
+/* ==========================================================================
+   Mining Terms Masterclass — A4 Print Cheat Sheet Stylesheet
+   Page format: ISO A4 Portrait (210 × 297 mm / 595.28 × 841.89 pt), 2 pages
+   Zero external fonts / zero CDN dependencies.
+
+   THEME SWITCH (single place):
+   - Default is ink-saving light print mode: <html data-theme="print-light">
+   - Switch to dark screen palette by changing data-theme to "screen-dark"
+     (or appending ?theme=dark in the URL / clicking the toolbar toggle).
+   ========================================================================== */
+
+:root,
+html[data-theme="print-light"] {
+  /* Fixed page dimensions & safe print margins (>= 12 mm on every edge) */
+  --a4-w: 210mm;
+  --a4-h: 297mm;
+  --margin-y: 13mm;
+  --margin-x: 14mm;
+  --inner-w: 182mm;
+  --inner-h: 271mm;
+
+  /* Brand primitives (identical to 4:5 visual system) */
+  --brand-navy: #081828;
+  --brand-panel: #0D263B;
+  --brand-recessed: #06121F;
+  --brand-gold: #E8A317;
+  --brand-teal: #40CDBE;
+  --brand-muted: #B2C6D8;
+  --brand-warn: #FA8080;
+
+  /* Print-light semantic theme (default — minimal ink, crisp white paper) */
+  --surface-stage: #DCE3EC;
+  --surface-paper: #FFFFFF;
+  --surface-page: #FFFFFF;
+  --surface-panel: #F5F7FA;
+  --surface-panel-alt: #EDF2F7;
+  --surface-formula: #081828;
+  --text-formula: #E8A317;
+  --border-formula: #081828;
+
+  --surface-tint-gold: #FDF8EC;
+  --surface-tint-teal: #EFFAF8;
+  --surface-tint-warn: #FFF4F4;
+
+  --text-primary: #081828;
+  --text-body: #1E3246;
+  --text-muted: #4A6278;
+  --text-on-gold: #081828;
+
+  /* High-contrast ink accents paired with exact brand rules/stripes */
+  --accent-gold-rule: #E8A317;
+  --accent-gold-display: #D6920E;
+  --accent-gold-ink: #A86F05;
+  --accent-teal-rule: #40CDBE;
+  --accent-teal-ink: #0F766E;
+  --accent-warn-rule: #FA8080;
+  --accent-warn-ink: #B4232C;
+
+  --border-panel: #D4DFE9;
+  --border-media: #BCCCD9;
+  --border-gold: #E8A317;
+  --border-teal: #40CDBE;
+  --border-warn: #F09595;
+
+  /* Ink-saving light blueprint placeholder for missing diagrams */
+  --placeholder-frame-bg: #F7FAFC;
+  --placeholder-bg: #F1F5F9;
+  --placeholder-grid: rgba(13, 38, 59, 0.06);
+  --placeholder-border: rgba(232, 163, 23, 0.65);
+  --placeholder-pill-bg: #FFFFFF;
+  --placeholder-pill-border: #BCCCD9;
+
+  --inner-pad-y: 0mm;
+  --inner-pad-x: 0mm;
+  --inner-radius: 0mm;
+
+  /* Cross-platform system font stacks (zero CDN / zero external font files) */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Liberation Sans", "Helvetica Neue", "DejaVu Sans", Arial, sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Mono", "Consolas",
+    "Liberation Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+
+  /* Dynamic browser preview scale */
+  --preview-scale: 1;
+}
+
+/* Optional dark screen theme — flipped in one place via data-theme="screen-dark" */
+html[data-theme="screen-dark"] {
+  --surface-stage: #040D16;
+  --surface-paper: #FFFFFF;
+  --surface-page: #081828;
+  --surface-panel: #0D263B;
+  --surface-panel-alt: #06121F;
+  --surface-formula: #06121F;
+  --text-formula: #E8A317;
+  --border-formula: rgba(232, 163, 23, 0.42);
+
+  --surface-tint-gold: rgba(232, 163, 23, 0.12);
+  --surface-tint-teal: rgba(64, 205, 190, 0.09);
+  --surface-tint-warn: rgba(250, 128, 128, 0.11);
+
+  --text-primary: #FFFFFF;
+  --text-body: #EDF4FA;
+  --text-muted: #B2C6D8;
+  --text-on-gold: #081828;
+
+  --accent-gold-rule: #E8A317;
+  --accent-gold-display: #E8A317;
+  --accent-gold-ink: #E8A317;
+  --accent-teal-rule: #40CDBE;
+  --accent-teal-ink: #40CDBE;
+  --accent-warn-rule: #FA8080;
+  --accent-warn-ink: #FA8080;
+
+  --border-panel: rgba(178, 198, 216, 0.22);
+  --border-media: rgba(178, 198, 216, 0.30);
+  --border-gold: rgba(232, 163, 23, 0.58);
+  --border-teal: rgba(64, 205, 190, 0.42);
+  --border-warn: rgba(250, 128, 128, 0.50);
+
+  --placeholder-frame-bg: #06121F;
+  --placeholder-bg: rgba(13, 38, 59, 0.65);
+  --placeholder-grid: rgba(64, 205, 190, 0.06);
+  --placeholder-border: rgba(232, 163, 23, 0.45);
+  --placeholder-pill-bg: rgba(8, 24, 40, 0.92);
+  --placeholder-pill-border: rgba(64, 205, 190, 0.40);
+
+  /* Keep white print margins around the dark inner canvas so ink never bleeds to edge */
+  --inner-pad-y: 3.5mm;
+  --inner-pad-x: 4mm;
+  --inner-radius: 2.5mm;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background: var(--surface-stage);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* ==========================================================================
+   Browser Preview Chrome (Hidden in headless render/single modes & @media print)
+   ========================================================================== */
+
+.preview-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  padding: 11px 22px;
+  background: rgba(8, 24, 40, 0.96);
+  border-bottom: 1px solid rgba(232, 163, 23, 0.40);
+  backdrop-filter: blur(8px);
+  color: #FFFFFF;
+}
+
+.preview-toolbar-left,
+.preview-toolbar-nav,
+.preview-toolbar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.toolbar-brand {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #E8A317;
+}
+
+.toolbar-episode {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(64, 205, 190, 0.14);
+  border: 1px solid rgba(64, 205, 190, 0.35);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: #40CDBE;
+}
+
+.toolbar-meta {
+  font-size: 13px;
+  color: #B2C6D8;
+}
+
+.toolbar-nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1px solid rgba(178, 198, 216, 0.25);
+  background: #0D263B;
+  color: #B2C6D8;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.toolbar-nav-link:hover {
+  border-color: #E8A317;
+  color: #FFFFFF;
+}
+
+.toolbar-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(178, 198, 216, 0.28);
+  border-radius: 8px;
+  padding: 7px 13px;
+  background: #0D263B;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.toolbar-btn:hover {
+  border-color: #E8A317;
+}
+
+.toolbar-btn-primary {
+  background: #E8A317;
+  border-color: #E8A317;
+  color: #081828;
+  font-weight: 700;
+}
+
+.toolbar-btn-primary:hover {
+  filter: brightness(1.06);
+}
+
+.status-banner {
+  max-width: 780px;
+  margin: 24px auto;
+  padding: 20px 24px;
+  border-radius: 12px;
+  background: #0D263B;
+  border: 1.5px solid rgba(250, 128, 128, 0.55);
+  color: #FFFFFF;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.status-banner h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #FA8080;
+}
+
+.status-banner code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: #06121F;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: #40CDBE;
+}
+
+.status-banner .file-fallback {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(178, 198, 216, 0.25);
+}
+
+.status-banner input[type="file"] {
+  margin-top: 8px;
+  color: #B2C6D8;
+}
+
+.pages-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 28px 20px 48px;
+}
+
+.page-slot {
+  position: relative;
+  width: calc(var(--a4-w) * var(--preview-scale));
+  height: calc(var(--a4-h) * var(--preview-scale));
+  flex: 0 0 auto;
+}
+
+.page-slot > .a4-page {
+  transform: scale(var(--preview-scale));
+  transform-origin: top left;
+  box-shadow: 0 18px 48px rgba(8, 24, 40, 0.22), 0 0 0 1px rgba(8, 24, 40, 0.10);
+}
+
+/* Headless render modes (PDF capture or single-page PNG capture) */
+body.mode-render,
+body.mode-single {
+  background: var(--surface-paper);
+  overflow-x: hidden;
+}
+
+body.mode-render .preview-toolbar,
+body.mode-single .preview-toolbar {
+  display: none !important;
+}
+
+body.mode-render .pages-stage,
+body.mode-single .pages-stage {
+  display: block;
+  padding: 0;
+  gap: 0;
+}
+
+body.mode-render .page-slot,
+body.mode-single .page-slot {
+  width: var(--a4-w);
+  height: var(--a4-h);
+  margin: 0;
+}
+
+body.mode-render .page-slot > .a4-page,
+body.mode-single .page-slot > .a4-page {
+  transform: none;
+  box-shadow: none;
+}
+
+body.mode-single {
+  width: var(--a4-w);
+  height: var(--a4-h);
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   Core A4 Page Frame (210 × 297 mm with >= 13 mm White Margins)
+   ========================================================================== */
+
+.a4-page {
+  position: relative;
+  width: var(--a4-w);
+  height: var(--a4-h);
+  padding: var(--margin-y) var(--margin-x);
+  background: var(--surface-paper);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.a4-inner {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-page);
+  padding: var(--inner-pad-y) var(--inner-pad-x);
+  border-radius: var(--inner-radius);
+  overflow: hidden;
+}
+
+/* Header: gold hairline + eyebrow */
+.a4-header {
+  flex: 0 0 auto;
+  margin-bottom: 2.8mm;
+}
+
+.a4-top-rule {
+  height: 2.2pt;
+  width: 100%;
+  background: var(--accent-gold-rule);
+  border-radius: 1pt;
+  margin-bottom: 1.8mm;
+}
+
+.a4-header-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4mm;
+}
+
+.a4-eyebrow {
+  margin: 0;
+  font-size: 9pt;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  color: var(--accent-gold-ink);
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+
+.a4-header-badge {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Main content area between header and footer */
+.a4-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Footer: gold hairline + brand line + page counter (A4 1 / 2, A4 2 / 2) */
+.a4-footer {
+  flex: 0 0 auto;
+  margin-top: 2.6mm;
+}
+
+.a4-footer-rule {
+  height: 1.5pt;
+  width: 100%;
+  background: var(--accent-gold-rule);
+  border-radius: 1pt;
+  margin-bottom: 1.8mm;
+}
+
+.a4-footer-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4mm;
+}
+
+.a4-footer-text {
+  margin: 0;
+  font-size: 9pt;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.a4-page-num {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.a4-page-num .num-current {
+  color: var(--accent-gold-ink);
+  font-weight: 800;
+}
+
+/* Shared section header block */
+.a4-section {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.a4-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3mm;
+  margin-bottom: 1.8mm;
+  padding-bottom: 1mm;
+  border-bottom: 1pt solid var(--border-panel);
+}
+
+.a4-section-title {
+  margin: 0;
+  font-size: 12.5pt;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+.a4-section-eyebrow {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  color: var(--accent-gold-ink);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Fault-Tolerant Media Frame & Light Blueprint Placeholder
+   ========================================================================== */
+
+.media-frame {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  border-radius: 3mm;
+  background: var(--placeholder-frame-bg);
+  border: 1pt solid var(--border-media);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+}
+
+.media-frame.fit-cover .media-img {
+  object-fit: cover;
+}
+
+.media-placeholder {
+  display: none;
+  position: absolute;
+  inset: 2.2mm;
+  border-radius: 2mm;
+  border: 1.2pt dashed var(--placeholder-border);
+  background-color: var(--placeholder-bg);
+  background-image:
+    linear-gradient(var(--placeholder-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--placeholder-grid) 1px, transparent 1px);
+  background-size: 6mm 6mm;
+  padding: 3mm 4mm;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1.6mm;
+}
+
+.media-frame.is-missing .media-img {
+  display: none;
+}
+
+.media-frame.is-missing .media-placeholder {
+  display: flex;
+}
+
+.placeholder-icon {
+  width: 8mm;
+  height: 8mm;
+  color: var(--accent-teal-ink);
+  opacity: 0.9;
+  flex: 0 0 auto;
+}
+
+.placeholder-badge {
+  font-size: 9pt;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-gold-ink);
+}
+
+.placeholder-filename {
+  font-family: var(--font-mono);
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--placeholder-pill-bg);
+  border: 1pt solid var(--placeholder-pill-border);
+  border-radius: 1.5mm;
+  padding: 1mm 3mm;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.placeholder-path {
+  font-family: var(--font-mono);
+  font-size: 9pt;
+  color: var(--text-muted);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================================================
+   A4 PAGE 1 — QUICK REFERENCE (Cover + Formulas + Core Diagrams + Chips)
+   ========================================================================== */
+
+.a4-page-1 .a4-body {
+  justify-content: space-between;
+  gap: 4mm;
+}
+
+/* Cover Hero Block */
+.a4-cover-hero {
+  flex: 0 0 auto;
+  padding-bottom: 3mm;
+  border-bottom: 1pt solid var(--border-panel);
+}
+
+.a4-cover-title {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5mm;
+  font-size: 27pt;
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.a4-cover-title-line {
+  display: block;
+}
+
+.a4-cover-title-line.is-accent {
+  color: var(--accent-gold-display);
+}
+
+.a4-cover-subtitle {
+  margin: 2.5mm 0 0;
+  font-size: 10.5pt;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+}
+
+/* Formulas Section */
+.a4-formulas-section {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.4mm;
+}
+
+.a4-formulas-intro {
+  margin: -0.8mm 0 0.6mm;
+  font-size: 9.5pt;
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+}
+
+.a4-formulas-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+}
+
+.a4-formula-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface-panel);
+  border: 1pt solid var(--border-panel);
+  border-radius: 3mm;
+  padding: 3mm 4mm 3mm 5.2mm;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2mm;
+}
+
+.a4-formula-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1.6mm;
+  background: var(--accent-gold-rule);
+}
+
+.a4-formula-card.is-secondary {
+  border-color: var(--border-teal);
+}
+
+.a4-formula-card.is-secondary::before {
+  background: var(--accent-teal-rule);
+}
+
+.a4-formula-heading {
+  margin: 0;
+  font-size: 10.5pt;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--accent-gold-ink);
+  overflow-wrap: break-word;
+}
+
+.a4-formula-card.is-secondary .a4-formula-heading {
+  color: var(--accent-teal-ink);
+}
+
+/* Compact dark-navy equation bar with brand gold text (small ink footprint) */
+.a4-formula-equation {
+  margin: 0;
+  padding: 2.4mm 4mm;
+  border-radius: 2mm;
+  background: var(--surface-formula);
+  border: 1pt solid var(--border-formula);
+  font-size: 16pt;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--text-formula);
+  overflow-wrap: break-word;
+}
+
+.a4-formula-notes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3mm;
+}
+
+.a4-formula-note {
+  position: relative;
+  padding-left: 4.2mm;
+  font-size: 9.5pt;
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--text-body);
+  overflow-wrap: break-word;
+}
+
+.a4-formula-note::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.75mm;
+  width: 1.8mm;
+  height: 1.8mm;
+  border-radius: 50%;
+  background: var(--accent-gold-rule);
+}
+
+.a4-formula-card.is-secondary .a4-formula-note::before {
+  background: var(--accent-teal-rule);
+}
+
+/* Core Diagrams Strip (1-2 diagrams, prioritizing erf-rays & shape) */
+.a4-diagrams-grid {
+  flex: 1 1 auto;
+  min-height: 52mm;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4mm;
+  align-items: stretch;
+}
+
+.a4-diagrams-grid.is-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.a4-diagram-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.a4-diagram-card .media-frame {
+  flex: 1 1 auto;
+  height: 100%;
+  min-height: 48mm;
+}
+
+/* Key Summary Chips Strip (3 items) */
+.a4-chips-list {
+  flex: 0 0 auto;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3mm;
+}
+
+.a4-chip {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 2.2mm;
+  padding: 2.4mm 3mm 2.4mm 3.8mm;
+  border-radius: 2.2mm;
+  background: var(--surface-panel);
+  border: 1pt solid var(--border-teal);
+  font-size: 9.2pt;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+.a4-chip::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1.3mm;
+  background: var(--accent-teal-rule);
+}
+
+.a4-chip:first-child {
+  border-color: var(--border-gold);
+}
+
+.a4-chip:first-child::before {
+  background: var(--accent-gold-rule);
+}
+
+/* ==========================================================================
+   A4 PAGE 2 — WORKED EXAMPLE, COMPARISON, 5 TRAPS & CLOSING GUIDE
+   ========================================================================== */
+
+.a4-page-2 .a4-body {
+  justify-content: space-between;
+  gap: 2.5mm;
+}
+
+.a4-page-title {
+  margin: 0 0 1.8mm;
+  font-size: 20pt;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+/* Worked Example: Main Box + Warning Box (full-width stacked for unbroken equation lines) */
+.a4-worked-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.9mm;
+}
+
+.a4-worked-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2.4mm;
+  padding: 2mm 3.4mm 2mm 4.6mm;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85mm;
+}
+
+.a4-worked-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1.5mm;
+}
+
+.a4-worked-card-main {
+  background: var(--surface-tint-teal);
+  border: 1pt solid var(--border-teal);
+}
+
+.a4-worked-card-main::before {
+  background: var(--accent-teal-rule);
+}
+
+.a4-worked-card-warn {
+  background: var(--surface-tint-warn);
+  border: 1pt solid var(--border-warn);
+}
+
+.a4-worked-card-warn::before {
+  background: var(--accent-warn-rule);
+}
+
+.a4-worked-heading {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 1.8mm;
+  font-size: 10pt;
+  font-weight: 800;
+  line-height: 1.18;
+  color: var(--accent-teal-ink);
+  overflow-wrap: break-word;
+}
+
+.a4-worked-card-warn .a4-worked-heading {
+  color: var(--accent-warn-ink);
+}
+
+.a4-warn-icon {
+  width: 3.6mm;
+  height: 3.6mm;
+  flex: 0 0 auto;
+  color: var(--accent-warn-ink);
+}
+
+.a4-worked-line {
+  margin: 0;
+  font-size: 10.4pt;
+  font-weight: 800;
+  line-height: 1.22;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+.a4-worked-note {
+  margin: 0;
+  font-size: 9.2pt;
+  font-weight: 500;
+  line-height: 1.26;
+  color: var(--text-body);
+  overflow-wrap: break-word;
+}
+
+/* Comparison: Two Key Points */
+.a4-comparison-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8mm;
+}
+
+.a4-comparison-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2.3mm;
+  background: var(--surface-panel);
+  border: 1pt solid var(--border-panel);
+  padding: 1.85mm 3.4mm 1.85mm 4.6mm;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75mm;
+}
+
+.a4-comparison-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1.4mm;
+  background: var(--accent-gold-rule);
+}
+
+.a4-comparison-card.is-second {
+  border-color: var(--border-teal);
+}
+
+.a4-comparison-card.is-second::before {
+  background: var(--accent-teal-rule);
+}
+
+.a4-comparison-caption {
+  margin: 0;
+  font-size: 9.5pt;
+  font-weight: 700;
+  line-height: 1.26;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+.a4-comparison-note {
+  margin: 0;
+  font-size: 9.1pt;
+  font-weight: 500;
+  line-height: 1.26;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+}
+
+/* Pitfalls: 5 Numbered Traps + Closing Note */
+.a4-pitfalls-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.45mm;
+}
+
+.a4-pitfall-row {
+  display: flex;
+  align-items: center;
+  gap: 2.6mm;
+  padding: 1.55mm 3mm;
+  border-radius: 2mm;
+  background: var(--surface-panel);
+  border: 1pt solid var(--border-panel);
+}
+
+.a4-pitfall-num {
+  flex: 0 0 auto;
+  width: 5.8mm;
+  height: 5.8mm;
+  border-radius: 1.4mm;
+  background: var(--accent-gold-rule);
+  color: var(--text-on-gold);
+  font-family: var(--font-mono);
+  font-size: 9.5pt;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.a4-pitfall-content {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3mm 2.2mm;
+}
+
+.a4-pitfall-title {
+  margin: 0;
+  font-size: 9.4pt;
+  font-weight: 800;
+  line-height: 1.24;
+  color: var(--text-primary);
+}
+
+.a4-pitfall-note {
+  margin: 0;
+  padding-left: 2.2mm;
+  border-left: 1pt solid var(--border-media);
+  font-size: 9.1pt;
+  font-weight: 500;
+  line-height: 1.24;
+  color: var(--text-muted);
+}
+
+.a4-pitfalls-closing {
+  position: relative;
+  overflow: hidden;
+  margin-top: 1.7mm;
+  padding: 1.9mm 3.4mm 1.9mm 4.6mm;
+  border-radius: 2.2mm;
+  background: var(--surface-tint-gold);
+  border: 1.2pt solid var(--border-gold);
+}
+
+.a4-pitfalls-closing::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1.5mm;
+  background: var(--accent-gold-rule);
+}
+
+.a4-pitfalls-closing-text {
+  margin: 0;
+  font-size: 9.4pt;
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+/* Closing Section: 4 Action Items + Question + Save Line + Disclaimer */
+.a4-closing-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6mm;
+}
+
+.a4-closing-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6mm 2.8mm;
+}
+
+.a4-closing-item {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35mm;
+  padding: 1.65mm 2.8mm 1.65mm 3.8mm;
+  border-radius: 2mm;
+  background: var(--surface-panel);
+  border: 1pt solid var(--border-panel);
+}
+
+.a4-closing-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1.2mm;
+  background: var(--accent-teal-rule);
+}
+
+.a4-closing-item-title {
+  margin: 0;
+  font-size: 9.2pt;
+  font-weight: 800;
+  line-height: 1.18;
+  color: var(--text-primary);
+}
+
+.a4-closing-item-note {
+  margin: 0;
+  font-size: 9pt;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--accent-teal-ink);
+  overflow-wrap: anywhere;
+}
+
+.a4-closing-question {
+  padding: 1.85mm 3.2mm;
+  border-radius: 2.2mm;
+  background: var(--surface-tint-gold);
+  border: 1.2pt solid var(--border-gold);
+}
+
+.a4-closing-question-text {
+  margin: 0;
+  font-size: 9.4pt;
+  font-weight: 700;
+  line-height: 1.26;
+  color: var(--text-primary);
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.a4-closing-save {
+  margin: 0;
+  font-size: 9.2pt;
+  font-weight: 700;
+  line-height: 1.24;
+  color: var(--accent-gold-ink);
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.a4-closing-disclaimer {
+  margin: 0;
+  font-size: 9pt;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--text-muted);
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+/* ==========================================================================
+   Print / Save-as-PDF Rules (ISO A4 Portrait with Built-In >= 13 mm Margins)
+   ========================================================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 13mm 14mm;
+}
+
+@media print {
+  html,
+  body {
+    width: 182mm;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .preview-toolbar,
+  .status-banner {
+    display: none !important;
+  }
+
+  .pages-stage {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+  }
+
+  .page-slot {
+    width: 182mm !important;
+    height: 270.4mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .page-slot:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .page-slot > .a4-page {
+    width: 182mm !important;
+    height: 270.4mm !important;
+    padding: 0 !important;
+    transform: none !important;
+    box-shadow: none !important;
+    background: #FFFFFF !important;
+  }
+}

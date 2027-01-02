@@ -9,13 +9,31 @@
 
   const PAGE_W = 1080;
   const PAGE_H = 1350;
+  const A4_CSS_W = (210 * 96) / 25.4;
+  const A4_CSS_H = (297 * 96) / 25.4;
+  const PX_PER_MM = 96 / 25.4;
+  const PX_PER_PT = 96 / 72;
 
   const params = new URLSearchParams(window.location.search);
+  const rawFormat = (params.get("format") || document.body.dataset.format || "4x5").trim().toLowerCase();
+  const isA4Template = document.body.dataset.format === "a4";
+
+  // Allow ?ep=ep01&format=a4 (or format=4x5) to route cleanly between dedicated templates
+  if (rawFormat === "a4" && !isA4Template) {
+    window.location.replace("a4.html" + window.location.search + window.location.hash);
+    return;
+  }
+  if (rawFormat === "4x5" && isA4Template) {
+    window.location.replace("template.html" + window.location.search + window.location.hash);
+    return;
+  }
+
   const rawEp = (params.get("ep") || "ep01").trim();
   const episodeId = /^[a-zA-Z0-9_-]+$/.test(rawEp) ? rawEp : "ep01";
   const singlePageParam = params.get("page");
   const singlePageIndex = singlePageParam ? parseInt(singlePageParam, 10) : null;
   const renderMode = params.get("mode") || "";
+  const rawTheme = (params.get("theme") || "").trim().toLowerCase();
 
   const stageEl = document.getElementById("pagesStage");
   const statusEl = document.getElementById("statusBanner");
@@ -24,8 +42,19 @@
   const toolbarNavEl = document.getElementById("toolbarPageNav");
   const btnToggleZoom = document.getElementById("btnToggleZoom");
   const btnPrintPdf = document.getElementById("btnPrintPdf");
+  const btnToggleTheme = document.getElementById("btnToggleTheme");
+  const linkFormat4x5 = document.getElementById("linkFormat4x5");
 
   let fitWidthEnabled = true;
+
+  if (isA4Template) {
+    const initialTheme =
+      rawTheme === "dark" || rawTheme === "screen-dark" ? "screen-dark" : "print-light";
+    document.documentElement.setAttribute("data-theme", initialTheme);
+    if (linkFormat4x5) {
+      linkFormat4x5.href = "template.html?ep=" + encodeURIComponent(episodeId);
+    }
+  }
 
   if (singlePageIndex !== null && !Number.isNaN(singlePageIndex)) {
     document.body.classList.add("mode-single");
@@ -433,8 +462,398 @@
   }
 
   /* ------------------------------------------------------------------------
+     A4 Print Edition (2 Pages, Single Source of Truth from data/<ep>.json)
+     ------------------------------------------------------------------------ */
+
+  function createA4Header(eyebrow) {
+    const header = el("header", "a4-header");
+    header.appendChild(el("div", "a4-top-rule"));
+    const row = el("div", "a4-header-row");
+    row.appendChild(el("p", "a4-eyebrow", eyebrow || ""));
+    header.appendChild(row);
+    return header;
+  }
+
+  function createA4Footer(footerText, pageNum, totalPages) {
+    const footer = el("footer", "a4-footer");
+    footer.appendChild(el("div", "a4-footer-rule"));
+
+    const row = el("div", "a4-footer-row");
+    row.appendChild(el("p", "a4-footer-text", footerText || ""));
+
+    const pager = el("div", "a4-page-num");
+    pager.appendChild(document.createTextNode("A4 "));
+    pager.appendChild(el("span", "num-current", String(pageNum)));
+    pager.appendChild(document.createTextNode(" / " + String(totalPages)));
+    row.appendChild(pager);
+
+    footer.appendChild(row);
+    return footer;
+  }
+
+  function createA4SectionHead(titleText, eyebrowText) {
+    const head = el("div", "a4-section-head");
+    head.appendChild(el("h2", "a4-section-title", titleText || ""));
+    if (eyebrowText) {
+      head.appendChild(el("p", "a4-section-eyebrow", eyebrowText));
+    }
+    return head;
+  }
+
+  function pickA4CoreDiagrams(cover, formulas, comparison) {
+    const picked = [];
+    const seen = new Set();
+    const pushIfValid = (src, imageFit) => {
+      if (!src || seen.has(src)) return;
+      seen.add(src);
+      picked.push({ src, imageFit: imageFit || "" });
+    };
+
+    if (formulas && Array.isArray(formulas.boxes)) {
+      formulas.boxes.forEach((box) => {
+        if (box && box.image) {
+          pushIfValid(box.image, box.imageFit || formulas.imageFit);
+        }
+      });
+    }
+    if (comparison && comparison.image1) {
+      pushIfValid(comparison.image1, comparison.imageFit);
+    }
+    if (picked.length < 2 && cover && cover.image) {
+      pushIfValid(cover.image, cover.imageFit);
+    }
+    if (picked.length < 2 && comparison && comparison.image2) {
+      pushIfValid(comparison.image2, comparison.imageFit);
+    }
+    return picked.slice(0, 2);
+  }
+
+  function renderA4Page1(sections, footerText, imagePromises) {
+    const { cover, formulas, comparison } = sections;
+    const slot = el("div", "page-slot");
+    slot.id = "page-1";
+
+    const article = el("article", "a4-page a4-page-1");
+    article.setAttribute("data-page", "1");
+    article.setAttribute("data-type", "a4-quick-ref");
+
+    const inner = el("div", "a4-inner");
+    inner.appendChild(createA4Header((cover && cover.eyebrow) || (formulas && formulas.eyebrow) || ""));
+
+    const body = el("div", "a4-body");
+
+    // 1. Cover 3-line title + subtitle (verbatim)
+    if (cover) {
+      const hero = el("section", "a4-cover-hero");
+      const titleEl = el("h1", "a4-cover-title");
+      const lines = Array.isArray(cover.titleLines) ? cover.titleLines : [];
+      lines.forEach((line, idx) => {
+        titleEl.appendChild(
+          el(
+            "span",
+            "a4-cover-title-line" + (idx === lines.length - 1 ? " is-accent" : ""),
+            line
+          )
+        );
+      });
+      hero.appendChild(titleEl);
+      if (cover.subtitle) {
+        hero.appendChild(el("p", "a4-cover-subtitle", cover.subtitle));
+      }
+      body.appendChild(hero);
+    }
+
+    // 2. Both formula cards (HR + ERF, full symbol notes verbatim)
+    if (formulas) {
+      const formulaSection = el("section", "a4-section a4-formulas-section");
+      formulaSection.appendChild(createA4SectionHead(formulas.title, formulas.eyebrow));
+      if (formulas.intro) {
+        formulaSection.appendChild(el("p", "a4-formulas-intro", formulas.intro));
+      }
+
+      const stack = el("div", "a4-formulas-stack");
+      const boxes = Array.isArray(formulas.boxes) ? formulas.boxes : [];
+      boxes.forEach((box, idx) => {
+        const card = el("div", "a4-formula-card" + (idx > 0 ? " is-secondary" : ""));
+        if (box.heading) {
+          card.appendChild(el("h3", "a4-formula-heading", box.heading));
+        }
+        if (box.formula) {
+          card.appendChild(el("p", "a4-formula-equation", box.formula));
+        }
+        const notesList = el("ul", "a4-formula-notes");
+        (Array.isArray(box.notes) ? box.notes : []).forEach((note) => {
+          notesList.appendChild(el("li", "a4-formula-note", note));
+        });
+        card.appendChild(notesList);
+        stack.appendChild(card);
+      });
+      formulaSection.appendChild(stack);
+      body.appendChild(formulaSection);
+    }
+
+    // 3. Core diagrams (1-2 frames, prioritizing erf-rays & shape)
+    const diagrams = pickA4CoreDiagrams(cover, formulas, comparison);
+    if (diagrams.length > 0) {
+      const grid = el("div", "a4-diagrams-grid" + (diagrams.length === 1 ? " is-single" : ""));
+      diagrams.forEach((item) => {
+        const card = el("div", "a4-diagram-card");
+        card.appendChild(createMediaFrame(item.src, "", item.imageFit, imagePromises));
+        grid.appendChild(card);
+      });
+      body.appendChild(grid);
+    }
+
+    // 4. Three summary chips (verbatim)
+    if (cover && Array.isArray(cover.chips) && cover.chips.length > 0) {
+      const chipsList = el("ul", "a4-chips-list");
+      cover.chips.forEach((chipText) => {
+        chipsList.appendChild(el("li", "a4-chip", chipText));
+      });
+      body.appendChild(chipsList);
+    }
+
+    inner.appendChild(body);
+    inner.appendChild(createA4Footer(footerText, 1, 2));
+    article.appendChild(inner);
+    slot.appendChild(article);
+    return slot;
+  }
+
+  function renderA4Page2(sections, footerText) {
+    const { cover, worked, comparison, pitfalls, closing } = sections;
+    const slot = el("div", "page-slot");
+    slot.id = "page-2";
+
+    const article = el("article", "a4-page a4-page-2");
+    article.setAttribute("data-page", "2");
+    article.setAttribute("data-type", "a4-examples-notes");
+
+    const inner = el("div", "a4-inner");
+    inner.appendChild(createA4Header((worked && worked.eyebrow) || (cover && cover.eyebrow) || ""));
+
+    const body = el("div", "a4-body");
+
+    // 1. Worked Example (Page 2 title + mainBox + warningBox)
+    if (worked) {
+      const workedSection = el("section", "a4-section a4-worked-section");
+      workedSection.appendChild(el("h1", "a4-page-title", worked.title || ""));
+
+      const grid = el("div", "a4-worked-grid");
+
+      if (worked.mainBox) {
+        const mainCard = el("div", "a4-worked-card a4-worked-card-main");
+        mainCard.appendChild(el("h2", "a4-worked-heading", worked.mainBox.heading || ""));
+        mainCard.appendChild(el("p", "a4-worked-line", worked.mainBox.line || ""));
+        if (worked.mainBox.note) {
+          mainCard.appendChild(el("p", "a4-worked-note", worked.mainBox.note));
+        }
+        grid.appendChild(mainCard);
+      }
+
+      if (worked.warningBox) {
+        const warnCard = el("div", "a4-worked-card a4-worked-card-warn");
+        const warnHeading = el("h2", "a4-worked-heading");
+        warnHeading.appendChild(
+          createSvgIcon(
+            '<path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>' +
+              '<line x1="12" y1="9" x2="12" y2="13"></line>' +
+              '<line x1="12" y1="17" x2="12.01" y2="17"></line>',
+            "a4-warn-icon"
+          )
+        );
+        warnHeading.appendChild(document.createTextNode(worked.warningBox.heading || ""));
+        warnCard.appendChild(warnHeading);
+        warnCard.appendChild(el("p", "a4-worked-line", worked.warningBox.line || ""));
+        if (worked.warningBox.note) {
+          warnCard.appendChild(el("p", "a4-worked-note", worked.warningBox.note));
+        }
+        grid.appendChild(warnCard);
+      }
+
+      workedSection.appendChild(grid);
+      body.appendChild(workedSection);
+    }
+
+    // 2. Comparison (two key points verbatim)
+    if (comparison) {
+      const compSection = el("section", "a4-section a4-comparison-section");
+      compSection.appendChild(createA4SectionHead(comparison.title, comparison.eyebrow));
+
+      const stack = el("div", "a4-comparison-stack");
+      const pairs = [
+        { caption: comparison.caption1, note: comparison.note1, extra: "" },
+        { caption: comparison.caption2, note: comparison.note2, extra: "is-second" }
+      ];
+      pairs.forEach((pair) => {
+        if (!pair.caption && !pair.note) return;
+        const card = el("div", "a4-comparison-card" + (pair.extra ? " " + pair.extra : ""));
+        if (pair.caption) {
+          card.appendChild(el("p", "a4-comparison-caption", pair.caption));
+        }
+        if (pair.note) {
+          card.appendChild(el("p", "a4-comparison-note", pair.note));
+        }
+        stack.appendChild(card);
+      });
+
+      compSection.appendChild(stack);
+      body.appendChild(compSection);
+    }
+
+    // 3. Pitfalls (5 numbered traps + closingNote verbatim)
+    if (pitfalls) {
+      const pitSection = el("section", "a4-section a4-pitfalls-section");
+      pitSection.appendChild(createA4SectionHead(pitfalls.title, pitfalls.eyebrow));
+
+      const list = el("ol", "a4-pitfalls-list");
+      const items = Array.isArray(pitfalls.items) ? pitfalls.items : [];
+      items.forEach((item, idx) => {
+        const li = el("li", "a4-pitfall-row");
+        li.appendChild(el("div", "a4-pitfall-num", String(idx + 1)));
+
+        const content = el("div", "a4-pitfall-content");
+        content.appendChild(el("h3", "a4-pitfall-title", item.title || ""));
+        if (item.note) {
+          content.appendChild(el("p", "a4-pitfall-note", item.note));
+        }
+        li.appendChild(content);
+        list.appendChild(li);
+      });
+      pitSection.appendChild(list);
+
+      if (pitfalls.closingNote) {
+        const closingBox = el("aside", "a4-pitfalls-closing");
+        closingBox.appendChild(el("p", "a4-pitfalls-closing-text", pitfalls.closingNote));
+        pitSection.appendChild(closingBox);
+      }
+
+      body.appendChild(pitSection);
+    }
+
+    // 4. Closing guide (4 action items + question + saveLine + disclaimer verbatim)
+    if (closing) {
+      const closeSection = el("section", "a4-section a4-closing-section");
+      closeSection.appendChild(createA4SectionHead(closing.title, closing.eyebrow));
+
+      if (Array.isArray(closing.items) && closing.items.length > 0) {
+        const itemsList = el("ul", "a4-closing-items");
+        closing.items.forEach((item) => {
+          const li = el("li", "a4-closing-item");
+          li.appendChild(el("span", "a4-closing-item-title", item.title || ""));
+          li.appendChild(el("span", "a4-closing-item-note", item.note || ""));
+          itemsList.appendChild(li);
+        });
+        closeSection.appendChild(itemsList);
+      }
+
+      if (closing.question) {
+        const qBox = el("div", "a4-closing-question");
+        qBox.appendChild(el("p", "a4-closing-question-text", closing.question));
+        closeSection.appendChild(qBox);
+      }
+
+      if (closing.saveLine) {
+        closeSection.appendChild(el("p", "a4-closing-save", closing.saveLine));
+      }
+
+      if (closing.disclaimer) {
+        closeSection.appendChild(el("p", "a4-closing-disclaimer", closing.disclaimer));
+      }
+
+      body.appendChild(closeSection);
+    }
+
+    inner.appendChild(body);
+    inner.appendChild(createA4Footer(footerText, 2, 2));
+    article.appendChild(inner);
+    slot.appendChild(article);
+    return slot;
+  }
+
+  function renderA4EpisodeData(data) {
+    stageEl.innerHTML = "";
+    const pages = Array.isArray(data.pages) ? data.pages : [];
+    const findByType = (typeName) => pages.find((p) => p && p.type === typeName) || null;
+    const sections = {
+      cover: findByType("cover"),
+      formulas: findByType("formulas"),
+      worked: findByType("worked-example"),
+      comparison: findByType("comparison"),
+      pitfalls: findByType("pitfalls"),
+      closing: findByType("closing")
+    };
+    const footerText = data.footer || "";
+    const totalA4Pages = 2;
+
+    document.title =
+      "Mining Terms Masterclass — Episode " +
+      (data.episode !== undefined ? data.episode : episodeId) +
+      " A4 Cheat Sheet";
+
+    if (toolbarEpEl) {
+      toolbarEpEl.textContent = episodeId + " (A4 · " + totalA4Pages + " pages)";
+    }
+    if (toolbarMetaEl) {
+      toolbarMetaEl.textContent = "210 × 297 mm · A4 Portrait";
+    }
+    if (toolbarNavEl) {
+      toolbarNavEl.innerHTML = "";
+      for (let i = 1; i <= totalA4Pages; i += 1) {
+        const link = el("a", "toolbar-nav-link", "A4 " + i);
+        link.href = "#page-" + i;
+        link.title = "Jump to A4 page " + i;
+        toolbarNavEl.appendChild(link);
+      }
+    }
+
+    const imagePromises = [];
+    const buildPage = (pageNum) =>
+      pageNum === 1
+        ? renderA4Page1(sections, footerText, imagePromises)
+        : renderA4Page2(sections, footerText);
+
+    if (singlePageIndex !== null && !Number.isNaN(singlePageIndex)) {
+      if (singlePageIndex >= 1 && singlePageIndex <= totalA4Pages) {
+        stageEl.appendChild(buildPage(singlePageIndex));
+      } else {
+        showLoadError(
+          "page=" + singlePageIndex,
+          new Error("A4 page index out of range (1-" + totalA4Pages + ")")
+        );
+      }
+    } else {
+      stageEl.appendChild(buildPage(1));
+      stageEl.appendChild(buildPage(2));
+    }
+
+    updatePreviewScale();
+    syncThemeButtonLabel();
+
+    return Promise.all([
+      Promise.all(imagePromises),
+      document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()
+    ]).then(([imageResults]) => ({
+      episode: data.episode,
+      episodeId,
+      format: "a4",
+      theme: document.documentElement.getAttribute("data-theme") || "print-light",
+      totalPages: totalA4Pages,
+      renderedPages: stageEl.querySelectorAll(".a4-page").length,
+      images: imageResults
+    }));
+  }
+
+  /* ------------------------------------------------------------------------
      Preview Scale, Toolbar, and Error Fallback
      ------------------------------------------------------------------------ */
+
+  function syncThemeButtonLabel() {
+    if (!btnToggleTheme) return;
+    const theme = document.documentElement.getAttribute("data-theme") || "print-light";
+    btnToggleTheme.textContent =
+      theme === "screen-dark" ? "Theme: Screen Dark" : "Theme: Print Light";
+  }
 
   function updatePreviewScale() {
     if (
@@ -451,8 +870,9 @@
       return;
     }
 
+    const targetW = isA4Template ? A4_CSS_W : PAGE_W;
     const available = Math.max(320, window.innerWidth - 48);
-    const scale = Math.min(1, available / PAGE_W);
+    const scale = Math.min(1, available / targetW);
     document.documentElement.style.setProperty("--preview-scale", scale.toFixed(4));
     if (btnToggleZoom) btnToggleZoom.textContent = "Actual Size (100%)";
   }
@@ -460,6 +880,7 @@
   function showLoadError(dataPath, err) {
     statusEl.hidden = false;
     const isFileProtocol = window.location.protocol === "file:";
+    const targetFile = isA4Template ? "a4.html" : "template.html";
     statusEl.innerHTML = "";
 
     statusEl.appendChild(el("h2", "", "Could not load " + dataPath));
@@ -468,7 +889,11 @@
         "p",
         "",
         isFileProtocol
-          ? "Browsers block fetch() when opening template.html directly via file://. Start a local static server from tools/cheatsheet/ (e.g. python3 -m http.server 8765) and open http://localhost:8765/template.html?ep=" +
+          ? "Browsers block fetch() when opening " +
+              targetFile +
+              " directly via file://. Start a local static server from tools/cheatsheet/ (e.g. python3 -m http.server 8765) and open http://localhost:8765/" +
+              targetFile +
+              "?ep=" +
               episodeId +
               ", or run node render.mjs " +
               episodeId +
@@ -504,6 +929,10 @@
   }
 
   function renderEpisodeData(data) {
+    if (isA4Template) {
+      return renderA4EpisodeData(data);
+    }
+
     stageEl.innerHTML = "";
     const pages = Array.isArray(data.pages) ? data.pages : [];
     const totalPages = pages.length;
@@ -564,9 +993,146 @@
 
   /**
    * Layout audit helper usable from render.mjs or DevTools console.
-   * Checks every rendered page for vertical/horizontal overflow and footer collisions.
+   * Checks every rendered page for vertical/horizontal overflow, footer collisions,
+   * and (in A4 mode) >=12mm print margins and typography floors.
    */
   window.__CHEATSHEET_AUDIT__ = function () {
+    if (isA4Template) {
+      const pages = Array.from(document.querySelectorAll(".a4-page"));
+      return pages.map((pageEl) => {
+        const pageNum = parseInt(pageEl.getAttribute("data-page") || "0", 10);
+        const pageType = pageEl.getAttribute("data-type") || "";
+        const innerEl = pageEl.querySelector(".a4-inner");
+        const bodyEl = pageEl.querySelector(".a4-body");
+        const footerEl = pageEl.querySelector(".a4-footer");
+        const headerEl = pageEl.querySelector(".a4-header");
+
+        const pageRect = pageEl.getBoundingClientRect();
+        const innerRect = innerEl ? innerEl.getBoundingClientRect() : pageRect;
+        const footerRect = footerEl ? footerEl.getBoundingClientRect() : null;
+        const scale = pageRect.width ? pageRect.width / A4_CSS_W : 1;
+
+        const marginTopMm = Number(((innerRect.top - pageRect.top) / scale / PX_PER_MM).toFixed(2));
+        const marginBottomMm = Number(((pageRect.bottom - innerRect.bottom) / scale / PX_PER_MM).toFixed(2));
+        const marginLeftMm = Number(((innerRect.left - pageRect.left) / scale / PX_PER_MM).toFixed(2));
+        const marginRightMm = Number(((pageRect.right - innerRect.right) / scale / PX_PER_MM).toFixed(2));
+
+        const pageOverflowX = pageEl.scrollWidth - pageEl.clientWidth;
+        const pageOverflowY = pageEl.scrollHeight - pageEl.clientHeight;
+        const innerOverflowX = innerEl ? innerEl.scrollWidth - innerEl.clientWidth : 0;
+        const innerOverflowY = innerEl ? innerEl.scrollHeight - innerEl.clientHeight : 0;
+        const bodyOverflowX = bodyEl ? bodyEl.scrollWidth - bodyEl.clientWidth : 0;
+        const bodyOverflowY = bodyEl ? bodyEl.scrollHeight - bodyEl.clientHeight : 0;
+
+        let maxChildOverflowY = 0;
+        let maxChildOverflowX = 0;
+        if (bodyEl) {
+          const descendants = bodyEl.querySelectorAll("*");
+          const limitBottom = footerRect ? footerRect.top - 0.5 : innerRect.bottom;
+          const limitRight = innerRect.right + 0.5;
+          descendants.forEach((node) => {
+            const r = node.getBoundingClientRect();
+            if (r.width === 0 && r.height === 0) return;
+            if (r.bottom - limitBottom > 1) {
+              maxChildOverflowY = Math.max(maxChildOverflowY, Math.round((r.bottom - limitBottom) / scale));
+            }
+            if (r.right - limitRight > 1) {
+              maxChildOverflowX = Math.max(maxChildOverflowX, Math.round((r.right - limitRight) / scale));
+            }
+          });
+        }
+
+        // Audit computed font sizes in pt across visible text nodes, formulas, and page title
+        let minTextPt = Infinity;
+        const walker = document.createTreeWalker(pageEl, NodeFilter.SHOW_TEXT);
+        let textNode;
+        while ((textNode = walker.nextNode())) {
+          if (!textNode.nodeValue || !textNode.nodeValue.trim()) continue;
+          const parent = textNode.parentElement;
+          if (!parent) continue;
+          const style = window.getComputedStyle(parent);
+          if (style.display === "none" || style.visibility === "hidden") continue;
+          const rect = parent.getBoundingClientRect();
+          if (rect.width === 0 && rect.height === 0) continue;
+          const pt = parseFloat(style.fontSize) / PX_PER_PT;
+          if (pt < minTextPt) minTextPt = pt;
+        }
+        minTextPt = Number.isFinite(minTextPt) ? Number(minTextPt.toFixed(2)) : 0;
+
+        const formulaEls = Array.from(pageEl.querySelectorAll(".a4-formula-equation"));
+        let minFormulaPt = null;
+        if (formulaEls.length > 0) {
+          minFormulaPt = Number(
+            Math.min(
+              ...formulaEls.map((n) => parseFloat(window.getComputedStyle(n).fontSize) / PX_PER_PT)
+            ).toFixed(2)
+          );
+        }
+
+        const titleEl = pageEl.querySelector(".a4-cover-title, .a4-page-title");
+        const titlePt = titleEl
+          ? Number((parseFloat(window.getComputedStyle(titleEl).fontSize) / PX_PER_PT).toFixed(2))
+          : 0;
+
+        const missingImages = Array.from(pageEl.querySelectorAll(".media-frame.is-missing")).map(
+          (f) => f.querySelector(".placeholder-path, .placeholder-filename")?.textContent || ""
+        );
+
+        const sizeOk =
+          Math.abs(pageEl.offsetWidth - A4_CSS_W) <= 2 &&
+          Math.abs(pageEl.offsetHeight - A4_CSS_H) <= 2;
+        const marginsOk =
+          marginTopMm >= 12 &&
+          marginBottomMm >= 12 &&
+          marginLeftMm >= 12 &&
+          marginRightMm >= 12;
+        const fontsOk =
+          minTextPt >= 8.95 &&
+          (minFormulaPt === null || minFormulaPt >= 13.95) &&
+          titlePt >= 19.95;
+
+        return {
+          page: pageNum,
+          type: pageType,
+          format: "a4",
+          width: pageEl.offsetWidth,
+          height: pageEl.offsetHeight,
+          marginsMm: {
+            top: marginTopMm,
+            right: marginRightMm,
+            bottom: marginBottomMm,
+            left: marginLeftMm
+          },
+          minTextPt,
+          minFormulaPt,
+          titlePt,
+          hasHeader: Boolean(headerEl && headerEl.textContent.trim()),
+          hasFooter: Boolean(footerEl && footerEl.textContent.trim()),
+          footerText: footerEl ? footerEl.querySelector(".a4-footer-text")?.textContent.trim() || "" : "",
+          pageNumText: pageEl.querySelector(".a4-page-num")?.textContent.trim() || "",
+          pageOverflowX,
+          pageOverflowY,
+          bodyOverflowX: Math.max(innerOverflowX, bodyOverflowX),
+          bodyOverflowY: Math.max(innerOverflowY, bodyOverflowY),
+          maxChildOverflowX,
+          maxChildOverflowY,
+          missingImages,
+          ok:
+            sizeOk &&
+            marginsOk &&
+            fontsOk &&
+            pageOverflowX <= 0 &&
+            pageOverflowY <= 0 &&
+            innerOverflowX <= 0 &&
+            innerOverflowY <= 0 &&
+            bodyOverflowX <= 0 &&
+            bodyOverflowY <= 0 &&
+            maxChildOverflowX <= 0 &&
+            maxChildOverflowY <= 0
+        };
+      });
+    }
+
     const pages = Array.from(document.querySelectorAll(".cs-page"));
     return pages.map((pageEl) => {
       const pageNum = parseInt(pageEl.getAttribute("data-page") || "0", 10);
@@ -637,6 +1203,16 @@
       };
     });
   };
+
+  if (btnToggleTheme) {
+    syncThemeButtonLabel();
+    btnToggleTheme.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme") || "print-light";
+      const next = current === "screen-dark" ? "print-light" : "screen-dark";
+      document.documentElement.setAttribute("data-theme", next);
+      syncThemeButtonLabel();
+    });
+  }
 
   if (btnToggleZoom) {
     btnToggleZoom.addEventListener("click", () => {
