@@ -29,6 +29,7 @@
   <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/hub-refresh.css">
   <script src="assets/js/site-config.js" defer></script>
   <script src="assets/js/i18n.js" defer></script>
   <script src="assets/js/main.js" defer></script>
@@ -73,7 +74,7 @@
     }
   </script>
 </head>
-<body data-title-key="meta.title.home" data-desc-key="meta.desc.home">
+<body class="page-hub page-home" data-title-key="meta.title.home" data-desc-key="meta.desc.home">
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
 
   <!-- Header -->
@@ -132,78 +133,503 @@
   </div>
 
   <main id="main-content" tabindex="-1">
-    <!-- Hero Section -->
+    <!-- Hero Section: Visual-First + Glossary Search Above the Fold -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-eyebrow">
+      <div class="container hero-refresh-grid">
+        <div class="hero-left">
+          <div class="hero-byline">
             <span class="hero-eyebrow-bar" aria-hidden="true"></span>
-            <span data-i18n="hero.eyebrow">Open Pit &amp; Underground Gold · Geotechnical Engineering · Perth, WA</span>
+            <span data-i18n="hero.bylineRole">Senior Geotechnical Engineer</span>
+            <span class="hero-byline-sep" aria-hidden="true">·</span>
+            <span class="hero-byline-muted" data-i18n="hero.bylineLoc">Perth, WA</span>
           </div>
 
-          <div class="hero-identity">
-            <picture class="avatar-picture">
-              <source type="image/webp" srcset="assets/images/avatar-256.webp 256w, assets/images/avatar-512.webp 512w" sizes="(max-width: 420px) 52px, (max-width: 768px) 60px, 72px">
-              <img
-                class="avatar-img hero-avatar"
-                src="assets/images/avatar-256.png"
-                srcset="assets/images/avatar-256.png 256w, assets/images/avatar-512.png 512w"
-                sizes="(max-width: 420px) 52px, (max-width: 768px) 60px, 72px"
-                width="72"
-                height="72"
-                fetchpriority="high"
-                decoding="async"
-                data-i18n-alt="avatar.alt"
-                alt="Illustrated channel avatar of Zhi (Alex) Yang wearing glasses, a gold mining hard hat with headlamp, and an orange work shirt"
-              >
-            </picture>
-            <div class="hero-identity-text">
-              <h1 class="hero-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></h1>
-              <p class="hero-role" data-i18n="hero.role">Senior Geotechnical Engineer · Open Pit &amp; Underground Gold Mining, Australia</p>
-            </div>
-          </div>
-          <p class="hero-positioning" data-i18n="hero.positioning">Making mining terms clear to everyone.</p>
-          <p class="hero-summary" data-i18n="hero.summary">
-            Field-grounded geotechnical concepts from underground gold mining in Western Australia — unpacked in Mining Terms Masterclass (~6-minute English videos) and Mining Terms in a Minute (&lt;60s videos), launching 2027.
+          <h1 class="hero-headline" data-i18n="hero.positioning">Making mining terms clear to everyone.</h1>
+          <p class="hero-sublead" data-i18n="hero.sublead">
+            Field-grounded open pit &amp; underground gold mining terminology, interactive geotechnical tools, technical guides, and video explainers in English &amp; Chinese.
           </p>
 
-          <div class="hero-actions">
+          <!-- Search-First Glossary Entry -->
+          <div class="hero-search-panel">
+            <div class="hero-search-label-row">
+              <span class="hero-search-label-accent" data-i18n="hero.search.kicker">GLOSSARY QUICK SEARCH</span>
+              <span data-i18n="hero.search.count">800 TERMS · EN / 中文</span>
+            </div>
+            <form id="home-glossary-search-form" class="hero-search-form" action="mining-terms.html#glossary" method="get" role="search">
+              <div class="hero-search-field">
+                <svg class="hero-search-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+                  <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M13.6 13.6L17.4 17.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <input
+                  type="search"
+                  id="home-glossary-search"
+                  name="q"
+                  class="hero-search-input"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="Search terms, abbreviations, or 中文 (e.g. HR, N′, ELOS, RQD)..."
+                  aria-label="Search the 800-term mining and geotechnical glossary"
+                  data-i18n-placeholder="hero.search.placeholder"
+                  data-i18n-aria="hero.search.aria"
+                >
+              </div>
+              <button type="submit" class="btn btn-primary hero-search-btn" data-i18n="hero.search.btn">Search</button>
+            </form>
+            <div class="hero-quick-terms">
+              <span class="hero-quick-label" data-i18n="hero.search.try">Try:</span>
+              <a class="quick-term-chip" href="mining-terms.html?q=HR#glossary">HR</a>
+              <a class="quick-term-chip" href="mining-terms.html?q=ERF#glossary">ERF</a>
+              <a class="quick-term-chip" href="mining-terms.html?q=N%27#glossary">N′</a>
+              <a class="quick-term-chip" href="mining-terms.html?q=ELOS#glossary">ELOS</a>
+              <a class="quick-term-chip" href="mining-terms.html?q=RQD#glossary">RQD</a>
+              <a class="quick-term-chip" href="mining-terms.html?q=Paste+Fill#glossary">Paste Fill</a>
+            </div>
+          </div>
+
+          <div class="hero-actions-row">
             <a class="btn btn-primary" href="mining-terms.html" data-i18n="hero.cta.primary">Explore Mining Terms Masterclass</a>
+            <a class="btn btn-secondary" href="calculators/" data-i18n="hero.cta.tools">Open 5 Tools</a>
             <a class="btn btn-secondary" href="shorts.html" data-i18n="hero.cta.secondary">Mining Terms in a Minute</a>
           </div>
         </div>
 
-        <aside class="spec-card" aria-label="Channel Overview" data-i18n-aria="a11y.channelOverview">
-          <div class="spec-card-header">
-            <span data-i18n="spec.header">Channel Overview</span>
-            <span class="spec-status">
-              <span class="spec-dot" aria-hidden="true"></span>
-              <span data-i18n="spec.status">2027 SLATE</span>
-            </span>
+        <!-- Right Column: Procedural Mathews Stability Graph + Finalized Avatar + Schematic Asset -->
+        <aside class="hero-visual-plate" aria-label="Channel Overview" data-i18n-aria="a11y.channelOverview">
+          <div class="visual-chart-frame">
+            <div class="visual-plate-bar">
+              <span data-i18n="hero.visual.plateTitle">FIG 01 · STABILITY GRAPH (N′ vs HR)</span>
+              <span class="visual-plate-tag" data-i18n="hero.visual.plateTag">SCHEMATIC</span>
+            </div>
+            <div class="visual-plate-canvas">
+              <svg viewBox="0 0 540 278" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic Mathews-Potvin stability graph showing Stable, Transition, and Caving zones with reference point HR = 6.0 m and N prime = 15">
+                <!-- Plot background -->
+                <rect x="58" y="18" width="460" height="210" rx="4" fill="#13171E" stroke="#28303E" stroke-width="1.2"/>
+                <!-- Horizontal log10-spaced guide lines: 100(y=24), 10(y=76), 1.0(y=128), 0.1(y=180) -->
+                <line x1="58" y1="76" x2="518" y2="76" stroke="#202632" stroke-width="1"/>
+                <line x1="58" y1="128" x2="518" y2="128" stroke="#202632" stroke-width="1"/>
+                <line x1="58" y1="180" x2="518" y2="180" stroke="#202632" stroke-width="1"/>
+                <!-- Vertical HR guide lines: 5(x=150), 10(x=242), 15(x=334), 20(x=426) -->
+                <line x1="150" y1="18" x2="150" y2="228" stroke="#202632" stroke-width="1"/>
+                <line x1="242" y1="18" x2="242" y2="228" stroke="#202632" stroke-width="1"/>
+                <line x1="334" y1="18" x2="334" y2="228" stroke="#202632" stroke-width="1"/>
+                <line x1="426" y1="18" x2="426" y2="228" stroke="#202632" stroke-width="1"/>
+                <!-- Empirical Zone Fills (Schematic) -->
+                <path d="M58 18 H518 V44 C410 72 300 112 195 162 C145 186 102 204 58 214 Z" fill="#3D9970" fill-opacity="0.09"/>
+                <path d="M58 214 C102 204 145 186 195 162 C300 112 410 72 518 44 V104 C414 130 312 164 216 202 C175 218 148 224 120 228 H58 Z" fill="#E8A317" fill-opacity="0.14"/>
+                <path d="M120 228 C148 224 175 218 216 202 C312 164 414 130 518 104 V228 Z" fill="#D96B52" fill-opacity="0.11"/>
+                <!-- Zone Boundary Curves -->
+                <path d="M58 214 C102 204 145 186 195 162 C300 112 410 72 518 44" stroke="#E8A317" stroke-width="2" stroke-linecap="round"/>
+                <path d="M120 228 C154 222 180 215 216 202 C312 164 414 130 518 104" stroke="#D96B52" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/>
+                <!-- Zone Labels -->
+                <text x="80" y="42" fill="#7AC7A2" font-family="Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1">STABLE ZONE</text>
+                <text x="342" y="128" fill="#E8A317" font-family="Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" transform="rotate(-17 342 128)">TRANSITION / SUPPORT</text>
+                <text x="378" y="200" fill="#E08B77" font-family="Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1">CAVING ZONE</text>
+                <!-- Log-accurate Reference Stope Point: HR = 6.0 m (x=168), N' = 15 (y=67, cleanly above N'=10 at y=76) -->
+                <line x1="168" y1="67" x2="168" y2="228" stroke="#E8A317" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.75"/>
+                <line x1="58" y1="67" x2="168" y2="67" stroke="#E8A317" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.75"/>
+                <circle cx="168" cy="67" r="10.5" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.4"/>
+                <circle cx="168" cy="67" r="4.2" fill="#E8A317"/>
+                <!-- Callout tag -->
+                <rect x="188" y="44" width="146" height="34" rx="4" fill="#0E1012" stroke="#E8A317" stroke-opacity="0.75"/>
+                <text x="198" y="60" fill="#F2F4F7" font-family="Consolas,monospace" font-size="10.5" font-weight="700">HR = 6.0 m · N′ = 15</text>
+                <text x="198" y="72" fill="#949EAD" font-family="Consolas,monospace" font-size="9">30 × 20 m open stope</text>
+                <!-- Y-Axis Labels (N') -->
+                <text x="50" y="28" text-anchor="end" fill="#949EAD" font-family="Consolas,monospace" font-size="10">100</text>
+                <text x="50" y="80" text-anchor="end" fill="#949EAD" font-family="Consolas,monospace" font-size="10">10</text>
+                <text x="50" y="132" text-anchor="end" fill="#949EAD" font-family="Consolas,monospace" font-size="10">1.0</text>
+                <text x="50" y="184" text-anchor="end" fill="#949EAD" font-family="Consolas,monospace" font-size="10">0.1</text>
+                <text x="16" y="128" text-anchor="middle" fill="#D5DCE6" font-family="Consolas,monospace" font-size="10.5" font-weight="700" transform="rotate(-90 16 128)">STABILITY NUMBER (N′)</text>
+                <!-- X-Axis Labels (HR) -->
+                <text x="64" y="244" fill="#949EAD" font-family="Consolas,monospace" font-size="10">2</text>
+                <text x="150" y="244" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="10">5</text>
+                <text x="242" y="244" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="10">10</text>
+                <text x="334" y="244" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="10">15</text>
+                <text x="426" y="244" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="10">20</text>
+                <text x="514" y="244" text-anchor="end" fill="#949EAD" font-family="Consolas,monospace" font-size="10">25 m</text>
+                <text x="288" y="266" text-anchor="middle" fill="#D5DCE6" font-family="Consolas,monospace" font-size="10.5" font-weight="700">HYDRAULIC RADIUS HR = A / P (m)</text>
+              </svg>
+            </div>
           </div>
-          <dl class="spec-list">
-            <div class="spec-row">
-              <dt class="spec-key" data-i18n="spec.domain.k">Focus</dt>
-              <dd class="spec-val" data-i18n="spec.domain.v">Open Pit &amp; Underground Geotech</dd>
-            </div>
-            <div class="spec-row">
-              <dt class="spec-key" data-i18n="spec.location.k">Base</dt>
-              <dd class="spec-val" data-i18n="spec.location.v">Perth, Western Australia</dd>
-            </div>
-            <div class="spec-row">
-              <dt class="spec-key" data-i18n="spec.series1.k">Series 01</dt>
-              <dd class="spec-val" data-i18n="spec.series1.v">Mining Terms Masterclass (~5 min · EN)</dd>
-            </div>
-            <div class="spec-row">
-              <dt class="spec-key" data-i18n="spec.series2.k">Series 02</dt>
-              <dd class="spec-val" data-i18n="spec.series2.v">Mining Terms in a Minute (&lt;60s · EN / 中文)</dd>
-            </div>
-            <div class="spec-row">
-              <dt class="spec-key" data-i18n="spec.platforms.k">Platforms</dt>
-              <dd class="spec-val" data-i18n="spec.platforms.v">YouTube · LinkedIn · 小红书 · Bilibili</dd>
-            </div>
-          </dl>
+
+          <div class="hero-visual-subrow">
+            <a class="hero-creator-tile" href="about.html">
+              <picture class="avatar-picture">
+                <source type="image/webp" srcset="assets/images/avatar-256.webp 256w, assets/images/avatar-512.webp 512w" sizes="54px">
+                <img
+                  class="avatar-img hero-tile-avatar"
+                  src="assets/images/avatar-256.png"
+                  srcset="assets/images/avatar-256.png 256w, assets/images/avatar-512.png 512w"
+                  sizes="54px"
+                  width="54"
+                  height="54"
+                  fetchpriority="high"
+                  decoding="async"
+                  data-i18n-alt="avatar.alt"
+                  alt="Illustrated channel avatar of Zhi (Alex) Yang wearing glasses, a gold mining hard hat with headlamp, and an orange work shirt"
+                >
+              </picture>
+              <span class="hero-creator-meta">
+                <span class="hero-creator-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+                <span class="hero-creator-role" data-i18n="hero.visual.creatorRole">Senior Geotechnical Engineer</span>
+                <span class="hero-creator-loc" data-i18n="hero.visual.creatorLoc">Open Pit &amp; UG Gold · Perth, WA</span>
+              </span>
+            </a>
+
+            <a class="hero-schematic-tile" href="mining-terms.html#ep-01">
+              <span class="hero-schematic-thumb">
+                <img src="assets/images/ep01-schematic.svg" width="1280" height="720" fetchpriority="high" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic (not to scale) comparing Hydraulic Radius (HR = Area / Perimeter) on a rectangular stope face with Effective Radius Factor (ERF) radial boundary distances on an irregular surface">
+              </span>
+              <span class="hero-schematic-info">
+                <span class="hero-schematic-code" data-i18n="hero.visual.epCode">EP 01 SCHEMATIC</span>
+                <span class="hero-schematic-title" data-i18n="hero.visual.epTitle">HR &amp; ERF Geometry</span>
+                <span class="hero-schematic-sub" data-i18n="hero.visual.epSub">View episode →</span>
+              </span>
+            </a>
+          </div>
         </aside>
+      </div>
+    </section>
+
+    <!-- Live Metrics Telemetry Strip -->
+    <section class="metrics-strip-section" aria-label="Site content overview" data-i18n-aria="metrics.aria">
+      <div class="container">
+        <div class="metrics-strip">
+          <a class="metric-cell" href="mining-terms.html#glossary">
+            <div class="metric-val-row">
+              <span class="metric-val" data-live-count="terms">800</span>
+            </div>
+            <div class="metric-label" data-i18n="metrics.terms.label">Glossary Terms</div>
+            <div class="metric-sub" data-i18n="metrics.terms.sub">EN / 中文 · 6 domains</div>
+          </a>
+          <a class="metric-cell" href="calculators/">
+            <div class="metric-val-row">
+              <span class="metric-val" data-live-count="tools">5</span>
+            </div>
+            <div class="metric-label" data-i18n="metrics.tools.label">Interactive Tools</div>
+            <div class="metric-sub" data-i18n="metrics.tools.sub">Browser-based · DXF ready</div>
+          </a>
+          <a class="metric-cell" href="#guides">
+            <div class="metric-val-row">
+              <span class="metric-val" data-live-count="guides">4</span>
+            </div>
+            <div class="metric-label" data-i18n="metrics.guides.label">Technical Guides</div>
+            <div class="metric-sub" data-i18n="metrics.guides.sub">Worked examples &amp; FAQs</div>
+          </a>
+          <a class="metric-cell" href="mining-terms.html">
+            <div class="metric-val-row">
+              <span class="metric-val" data-live-count="episodes">2</span>
+            </div>
+            <div class="metric-label" data-i18n="metrics.masterclass.label">Masterclass Episodes</div>
+            <div class="metric-sub" data-i18n="metrics.masterclass.sub">~6 min EN · 2027 lineup</div>
+          </a>
+          <a class="metric-cell" href="shorts.html#schedule">
+            <div class="metric-val-row">
+              <span class="metric-val" data-live-count="shorts">267</span>
+            </div>
+            <div class="metric-label" data-i18n="metrics.shorts.label">Short-Form Scripts</div>
+            <div class="metric-sub" data-i18n="metrics.shorts.sub">&lt;60s · EN &amp; 中文 channels</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- "I want to..." / "我想…" Four-Quadrant Entry Grid -->
+    <section id="quick-entry" class="section" aria-labelledby="intent-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="intent.kicker">Quick Entry</div>
+            <h2 id="intent-heading" class="section-title" data-i18n="intent.title">I want to…</h2>
+          </div>
+        </div>
+
+        <div class="intent-grid">
+          <!-- 01: Look up terms / 查术语 -->
+          <a class="intent-card" href="mining-terms.html#glossary">
+            <div>
+              <div class="intent-card-top">
+                <div class="intent-head-group">
+                  <span class="ui-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15.5H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/>
+                      <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/>
+                      <circle cx="12" cy="9.5" r="2.75"/>
+                      <path d="M14 11.5L15.8 13.3"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="intent-kicker" data-i18n="intent.c1.kicker">01 · GLOSSARY</div>
+                    <h3 class="intent-title" data-i18n="intent.c1.title">Look up terms</h3>
+                  </div>
+                </div>
+                <span class="intent-count-pill" data-i18n="intent.c1.pill">800 terms</span>
+              </div>
+              <p class="intent-desc" data-i18n="intent.c1.desc">
+                Instant bilingual lookup across open pit, underground mining, rock mass &amp; support, geology, drill &amp; blast, and processing.
+              </p>
+            </div>
+            <div class="intent-foot">
+              <span data-i18n="intent.c1.cta">Open Glossary</span>
+              <span class="intent-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- 02: Use tools / 用工具 -->
+          <a class="intent-card" href="calculators/">
+            <div>
+              <div class="intent-card-top">
+                <div class="intent-head-group">
+                  <span class="ui-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="18" height="18" rx="2.5"/>
+                      <path d="M7 16.5L10.5 12L13.5 14L17 8.5"/>
+                      <circle cx="17" cy="8.5" r="1.2" fill="currentColor"/>
+                      <path d="M7 8H10.5"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="intent-kicker" data-i18n="intent.c2.kicker">02 · INTERACTIVE TOOLS</div>
+                    <h3 class="intent-title" data-i18n="intent.c2.title">Use tools</h3>
+                  </div>
+                </div>
+                <span class="intent-count-pill" data-i18n="intent.c2.pill">5 live tools</span>
+              </div>
+              <p class="intent-desc" data-i18n="intent.c2.desc">
+                Hands-on HR/ERF (with local DXF stope import), Stability Number N′, ELOS &amp; dilution, Q / Q′ &amp; RMR, and Backfill tools.
+              </p>
+            </div>
+            <div class="intent-foot">
+              <span data-i18n="intent.c2.cta">Open Tools Hub</span>
+              <span class="intent-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- 03: Watch videos / 看视频 -->
+          <a class="intent-card" href="#videos">
+            <div>
+              <div class="intent-card-top">
+                <div class="intent-head-group">
+                  <span class="ui-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                      <polygon points="10,9 16,12 10,15"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="intent-kicker" data-i18n="intent.c3.kicker">03 · VIDEO SERIES</div>
+                    <h3 class="intent-title" data-i18n="intent.c3.title">Watch videos</h3>
+                  </div>
+                </div>
+                <span class="intent-count-pill" data-i18n="intent.c3.pill">2 series · 2027</span>
+              </div>
+              <p class="intent-desc" data-i18n="intent.c3.desc">
+                Mining Terms Masterclass (~6-min English deep dives) and Mining Terms in a Minute (&lt;60s English &amp; Chinese shorts).
+              </p>
+            </div>
+            <div class="intent-foot">
+              <span data-i18n="intent.c3.cta">Explore Video Series</span>
+              <span class="intent-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- 04: Read articles / 读文章 -->
+          <a class="intent-card" href="#guides">
+            <div>
+              <div class="intent-card-top">
+                <div class="intent-head-group">
+                  <span class="ui-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M6 3.5H14.5L19 8V20.5H6V3.5Z"/>
+                      <path d="M14.5 3.5V8H19"/>
+                      <line x1="9" y1="12" x2="16" y2="12"/>
+                      <line x1="9" y1="15.5" x2="14" y2="15.5"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="intent-kicker" data-i18n="intent.c4.kicker">04 · TECHNICAL GUIDES</div>
+                    <h3 class="intent-title" data-i18n="intent.c4.title">Read articles</h3>
+                  </div>
+                </div>
+                <span class="intent-count-pill" data-i18n="intent.c4.pill">4 guides</span>
+              </div>
+              <p class="intent-desc" data-i18n="intent.c4.desc">
+                Textbook-grounded illustrated guides covering HR/ERF, Stability Number N′, ELOS dilution, and JORC Resources vs. Reserves.
+              </p>
+            </div>
+            <div class="intent-foot">
+              <span data-i18n="intent.c4.cta">Browse Articles</span>
+              <span class="intent-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Interactive Tools Visual Card Grid -->
+    <section id="tools-showcase" class="section" aria-labelledby="home-tools-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="homeTools.kicker">Interactive Tools</div>
+            <h2 id="home-tools-heading" class="section-title" data-i18n="homeTools.title">5 Geotechnical Tools</h2>
+          </div>
+          <a class="section-link" href="calculators/" data-i18n="homeTools.all">All 5 tools →</a>
+        </div>
+
+        <div class="visual-card-grid-5">
+          <!-- Tool 1: HR / ERF -->
+          <a class="media-card" href="calculators/hr-erf/" data-tool-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeTools.t1.ep">Ep01</span>
+                <span class="media-card-domain-pill" data-i18n="homeTools.t1.domain">Stope Geometry</span>
+              </div>
+              <div class="media-card-thumb">
+                <img src="assets/images/ep01-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic (not to scale) comparing Hydraulic Radius and Effective Radius Factor">
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeTools.t1.title">Hydraulic Radius (HR) &amp; ERF</h3>
+                <span class="media-card-formula">HR = A / P · ERF · DXF</span>
+                <p class="media-card-desc" data-i18n="homeTools.t1.desc">Live 5° ray casting, spatial ERF mapping, and local DXF stope wall import.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeTools.cta">Open Tool</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 2: Stability Number N' -->
+          <a class="media-card" href="calculators/stability-number/" data-tool-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeTools.t2.ep">Ep02</span>
+                <span class="media-card-domain-pill" data-i18n="homeTools.t2.domain">Empirical Stability</span>
+              </div>
+              <div class="media-card-thumb">
+                <img src="assets/images/ep02-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep02.imgAlt" alt="Episode 02 schematic (not to scale) showing Modified Stability Number N prime factors">
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeTools.t2.title">Stability Number (N′)</h3>
+                <span class="media-card-formula">N′ = Q′ × A × B × C</span>
+                <p class="media-card-desc" data-i18n="homeTools.t2.desc">Mathews–Potvin Q′, A, B, C factors plotted against HR on a schematic stability graph.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeTools.cta">Open Tool</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 3: ELOS & Dilution -->
+          <a class="media-card" href="calculators/elos-dilution/" data-tool-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeTools.t3.ep">Ep03</span>
+                <span class="media-card-domain-pill" data-i18n="homeTools.t3.domain">Overbreak &amp; Dilution</span>
+              </div>
+              <div class="media-card-thumb">
+                <img src="assets/images/ep03-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" alt="Episode 03 schematic (not to scale) illustrating ELOS overbreak and stope dilution">
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeTools.t3.title">ELOS &amp; Dilution</h3>
+                <span class="media-card-formula">ELOS = V / A · Dilution %</span>
+                <p class="media-card-desc" data-i18n="homeTools.t3.desc">Compare dilution denominator conventions and trace grade impact across orebody widths.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeTools.cta">Open Tool</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 4: Q / Q' & RMR (Procedural Schematic SVG) -->
+          <a class="media-card" href="calculators/q-rmr/" data-tool-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeTools.t4.ep">Ep05</span>
+                <span class="media-card-domain-pill" data-i18n="homeTools.t4.domain">Rock Mass</span>
+              </div>
+              <div class="media-card-thumb">
+                <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="640" height="360" fill="#101317"/>
+                  <rect x="24" y="24" width="592" height="312" rx="6" fill="#14181F" stroke="#28303E"/>
+                  <text x="48" y="88" fill="#E8A317" font-family="Consolas,monospace" font-size="17" font-weight="700">BARTON Q-SYSTEM &amp; BIENIAWSKI RMR₈₉</text>
+                  <rect x="48" y="106" width="544" height="58" rx="4" fill="#0E1012" stroke="#363E4D"/>
+                  <text x="320" y="142" text-anchor="middle" fill="#F2F4F7" font-family="Consolas,monospace" font-size="22" font-weight="700">Q = (RQD / Jn) × (Jr / Ja) × (Jw / SRF)</text>
+                  <!-- Classification Scale Bar -->
+                  <text x="48" y="200" fill="#949EAD" font-family="Consolas,monospace" font-size="14">ROCK MASS QUALITY SCALE (SCHEMATIC)</text>
+                  <rect x="48" y="214" width="90" height="24" rx="2" fill="#D96B52" fill-opacity="0.45"/>
+                  <rect x="142" y="214" width="110" height="24" rx="2" fill="#D99B52" fill-opacity="0.45"/>
+                  <rect x="256" y="214" width="120" height="24" rx="2" fill="#E8A317" fill-opacity="0.55"/>
+                  <rect x="380" y="214" width="110" height="24" rx="2" fill="#4FA381" fill-opacity="0.5"/>
+                  <rect x="494" y="214" width="98" height="24" rx="2" fill="#3B8D6D" fill-opacity="0.65"/>
+                  <polygon points="338,206 346,214 330,214" fill="#E8A317"/>
+                  <text x="48" y="260" fill="#949EAD" font-family="Consolas,monospace" font-size="13">0.01 POOR</text>
+                  <text x="320" y="260" text-anchor="middle" fill="#E8A317" font-family="Consolas,monospace" font-size="13" font-weight="700">FAIR — GOOD (Q′ / RMR)</text>
+                  <text x="592" y="260" text-anchor="end" fill="#949EAD" font-family="Consolas,monospace" font-size="13">100+ EXC.</text>
+                  <text x="48" y="308" fill="#7E8899" font-family="Consolas,monospace" font-size="13">SIDE-BY-SIDE Q, Q′ (Jw=SRF=1) &amp; RMR₈₉ TABLES</text>
+                </svg>
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeTools.t4.title">Q / Q′ &amp; RMR</h3>
+                <span class="media-card-formula">Q · Q′ · RMR₈₉</span>
+                <p class="media-card-desc" data-i18n="homeTools.t4.desc">Barton Q, Modified Q′, and Bieniawski RMR₈₉ side by side with classification scales.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeTools.cta">Open Tool</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 5: Backfill (Procedural Schematic SVG) -->
+          <a class="media-card" href="calculators/backfill/" data-tool-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeTools.t5.ep">Ep08</span>
+                <span class="media-card-domain-pill" data-i18n="homeTools.t5.domain">Backfill</span>
+              </div>
+              <div class="media-card-thumb">
+                <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="640" height="360" fill="#101317"/>
+                  <rect x="24" y="24" width="592" height="312" rx="6" fill="#14181F" stroke="#28303E"/>
+                  <!-- Primary Filled Stope + Exposed Face + Secondary Stope -->
+                  <g transform="translate(64 82)">
+                    <rect x="0" y="22" width="142" height="170" fill="#1B222D" stroke="#E8A317" stroke-width="2"/>
+                    <path d="M0 192 L142 94" stroke="#E8A317" stroke-width="1.6" stroke-dasharray="6 4"/>
+                    <text x="71" y="64" text-anchor="middle" fill="#E8A317" font-family="Consolas,monospace" font-size="14" font-weight="700">PRIMARY FILL</text>
+                    <text x="71" y="84" text-anchor="middle" fill="#B4BCC9" font-family="Consolas,monospace" font-size="12">CRF / PASTE</text>
+                    <!-- Exposed Secondary Stope Void -->
+                    <rect x="142" y="22" width="132" height="170" fill="#0E1012" stroke="#616D80" stroke-width="1.8" stroke-dasharray="6 4"/>
+                    <text x="208" y="108" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="13">SECONDARY</text>
+                    <text x="208" y="128" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="13">MINED VOID</text>
+                    <!-- Height H marker -->
+                    <line x1="-18" y1="22" x2="-18" y2="192" stroke="#949EAD" stroke-width="1.5"/>
+                    <text x="-26" y="112" text-anchor="end" fill="#F2F4F7" font-family="Consolas,monospace" font-size="15" font-weight="700">H</text>
+                    <text x="71" y="214" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="13">STRIKE (L)</text>
+                  </g>
+                  <!-- Mitchell Formula Box -->
+                  <rect x="366" y="104" width="222" height="136" rx="6" fill="#0E1012" stroke="#363E4D"/>
+                  <text x="384" y="136" fill="#E8A317" font-family="Consolas,monospace" font-size="14" font-weight="700">MITCHELL (1982)</text>
+                  <text x="384" y="174" fill="#F2F4F7" font-family="Consolas,monospace" font-size="18" font-weight="700">UCS = γH / (1+H/L)</text>
+                  <line x1="384" y1="194" x2="570" y2="194" stroke="#28303E"/>
+                  <text x="384" y="220" fill="#B4BCC9" font-family="Consolas,monospace" font-size="13">Binder · Barricade P</text>
+                </svg>
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeTools.t5.title">Backfill (CRF / Paste Fill)</h3>
+                <span class="media-card-formula">UCS = γH / (1 + H/L)</span>
+                <p class="media-card-desc" data-i18n="homeTools.t5.desc">Stope sequence, fill tonnage &amp; binder, Mitchell exposed-face UCS, and barricade pressure.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeTools.cta">Open Tool</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -256,98 +682,251 @@
       </div>
     </section>
 
-    <!-- Two Video Projects Section -->
-    <section class="section" aria-labelledby="projects-heading">
+    <!-- Video Series & Episodes Section (Card-ified with Existing Visual Assets) -->
+    <section id="videos" class="section" aria-labelledby="projects-heading">
       <div class="container">
         <div class="section-header">
           <div>
             <div class="section-kicker" data-i18n="projects.kicker">2027 Projects</div>
             <h2 id="projects-heading" class="section-title" data-i18n="projects.title">Two Formats, One Goal</h2>
           </div>
+          <a class="section-link" href="mining-terms.html" data-i18n="latest.all">All episodes &amp; glossary →</a>
         </div>
 
         <div class="projects-grid">
-          <a class="project-card" href="mining-terms.html">
-            <div>
-              <div class="project-top">
-                <span class="project-code" data-i18n="proj1.code">PROJECT 01</span>
-                <span class="project-format" data-i18n="proj1.format">~5 MIN · ENGLISH</span>
-              </div>
-              <h3 class="project-title" data-i18n="proj1.title">Mining Terms Masterclass</h3>
-              <p class="project-desc" data-i18n="proj1.desc">
-                Concise ~6-minute English videos unpacking core underground mining and geotechnical terminology — starting with Hydraulic Radius (HR) &amp; ERF and Stability Number (N′). Launching on LinkedIn and YouTube in 2027.
-              </p>
-              <div class="tag-row">
-                <span class="tag" data-i18n="proj1.tag1">English</span>
-                <span class="tag" data-i18n="proj1.tag2">YouTube</span>
-                <span class="tag" data-i18n="proj1.tag3">LinkedIn</span>
-                <span class="tag" data-i18n="proj1.tag4">800-Term Glossary</span>
-              </div>
+          <!-- Series 01: Mining Terms Masterclass -->
+          <a class="project-card series-visual-card" href="mining-terms.html">
+            <div class="series-visual-banner">
+              <img src="assets/images/ep01-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic (not to scale) comparing Hydraulic Radius and Effective Radius Factor">
             </div>
-            <div class="project-cta">
-              <span data-i18n="proj1.cta">View Episodes &amp; Glossary</span>
-              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            <div class="series-visual-content">
+              <div>
+                <div class="project-top">
+                  <span class="project-code" data-i18n="proj1.code">PROJECT 01</span>
+                  <span class="project-format" data-i18n="proj1.format">~5 MIN · ENGLISH</span>
+                </div>
+                <h3 class="project-title" data-i18n="proj1.title">Mining Terms Masterclass</h3>
+                <p class="project-desc" data-i18n="proj1.desc">
+                  Concise ~6-minute English videos unpacking core underground mining and geotechnical terminology — starting with Hydraulic Radius (HR) &amp; ERF and Stability Number (N′). Launching on LinkedIn and YouTube in 2027.
+                </p>
+                <div class="tag-row">
+                  <span class="tag" data-i18n="proj1.tag1">English</span>
+                  <span class="tag" data-i18n="proj1.tag2">YouTube</span>
+                  <span class="tag" data-i18n="proj1.tag3">LinkedIn</span>
+                  <span class="tag" data-i18n="proj1.tag4">800-Term Glossary</span>
+                </div>
+              </div>
+              <div class="project-cta">
+                <span data-i18n="proj1.cta">View Episodes &amp; Glossary</span>
+                <span class="project-cta-arrow" aria-hidden="true">→</span>
+              </div>
             </div>
           </a>
 
-          <a class="project-card" href="shorts.html">
-            <div>
-              <div class="project-top">
-                <span class="project-code" data-i18n="proj2.code">PROJECT 02</span>
-                <span class="project-format" data-i18n="proj2.format">&lt;60 SEC · EN / 中文</span>
-              </div>
-              <h3 class="project-title" data-i18n="proj2.title">Mining Terms in a Minute</h3>
-              <p class="project-desc" data-i18n="proj2.desc">
-                Fast, focused short-form videos across Mining Terms (English) and 矿业术语说 (Chinese) — covering mining concepts, underground &amp; FIFO life, and surprising field facts.
-              </p>
-              <div class="tag-row">
-                <span class="tag" data-i18n="proj2.tag1">Mining Terms (EN)</span>
-                <span class="tag" data-i18n="proj2.tag2">矿业术语说 (ZH)</span>
-                <span class="tag" data-i18n="proj2.tag3">Short-Form</span>
-                <span class="tag" data-i18n="proj2.tag4">FIFO &amp; Facts</span>
-              </div>
+          <!-- Series 02: Mining Terms in a Minute -->
+          <a class="project-card series-visual-card" href="shorts.html">
+            <div class="series-visual-banner">
+              <svg viewBox="0 0 640 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="640" height="340" fill="#101317"/>
+                <rect x="24" y="20" width="592" height="300" rx="6" fill="#14181F" stroke="#28303E"/>
+                <!-- Left 9:16 Frame: EN Channel -->
+                <rect x="64" y="46" width="144" height="222" rx="10" fill="#0E1012" stroke="#E8A317" stroke-width="1.8"/>
+                <rect x="78" y="62" width="64" height="20" rx="3" fill="#E8A317" fill-opacity="0.18"/>
+                <text x="86" y="76" fill="#E8A317" font-family="Consolas,monospace" font-size="11" font-weight="700">EN · &lt;60S</text>
+                <circle cx="136" cy="144" r="22" fill="#171C24" stroke="#E8A317" stroke-width="1.6"/>
+                <polygon points="131,135 146,144 131,153" fill="#E8A317"/>
+                <text x="136" y="204" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI,sans-serif" font-size="15" font-weight="700">Mining Terms</text>
+                <text x="136" y="226" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="11">YouTube Shorts</text>
+                <!-- Right 9:16 Frame: ZH Channel -->
+                <rect x="234" y="46" width="144" height="222" rx="10" fill="#0E1012" stroke="#616D80" stroke-width="1.8"/>
+                <rect x="248" y="62" width="64" height="20" rx="3" fill="#E8A317" fill-opacity="0.18"/>
+                <text x="256" y="76" fill="#E8A317" font-family="Consolas,monospace" font-size="11" font-weight="700">中文 · &lt;60S</text>
+                <circle cx="306" cy="144" r="22" fill="#171C24" stroke="#E8A317" stroke-width="1.6"/>
+                <polygon points="301,135 316,144 301,153" fill="#E8A317"/>
+                <text x="306" y="204" text-anchor="middle" fill="#F2F4F7" font-family="Segoe UI,sans-serif" font-size="15" font-weight="700">矿业术语说</text>
+                <text x="306" y="226" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="10.5">YT · 小红书 · B站</text>
+                <!-- Right Pipeline Column -->
+                <rect x="406" y="46" width="182" height="222" rx="8" fill="#101317" stroke="#28303E"/>
+                <text x="424" y="82" fill="#E8A317" font-family="Consolas,monospace" font-size="30" font-weight="700">267</text>
+                <text x="424" y="102" fill="#B4BCC9" font-family="Consolas,monospace" font-size="11">SCRIPTS READY</text>
+                <line x1="424" y1="118" x2="570" y2="118" stroke="#28303E"/>
+                <text x="424" y="144" fill="#F2F4F7" font-family="Consolas,monospace" font-size="12" font-weight="700">14 DAILY LAUNCH</text>
+                <text x="424" y="162" fill="#949EAD" font-family="Consolas,monospace" font-size="11">7–20 JAN 2027</text>
+                <rect x="424" y="176" width="146" height="6" rx="3" fill="#252B35"/>
+                <rect x="424" y="176" width="24" height="6" rx="3" fill="#E8A317"/>
+                <text x="424" y="212" fill="#F2F4F7" font-family="Consolas,monospace" font-size="12" font-weight="700">253 RESERVE</text>
+                <text x="424" y="230" fill="#949EAD" font-family="Consolas,monospace" font-size="11">DAILY / ALT-DAY</text>
+                <text x="424" y="254" fill="#7E8899" font-family="Consolas,monospace" font-size="10">TERMS · FIFO · FACTS</text>
+              </svg>
             </div>
-            <div class="project-cta">
-              <span data-i18n="proj2.cta">Explore Both Channels</span>
-              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            <div class="series-visual-content">
+              <div>
+                <div class="project-top">
+                  <span class="project-code" data-i18n="proj2.code">PROJECT 02</span>
+                  <span class="project-format" data-i18n="proj2.format">&lt;60 SEC · EN / 中文</span>
+                </div>
+                <h3 class="project-title" data-i18n="proj2.title">Mining Terms in a Minute</h3>
+                <p class="project-desc" data-i18n="proj2.desc">
+                  Fast, focused short-form videos across Mining Terms (English) and 矿业术语说 (Chinese) — covering mining concepts, underground &amp; FIFO life, and surprising field facts.
+                </p>
+                <div class="tag-row">
+                  <span class="tag" data-i18n="proj2.tag1">Mining Terms (EN)</span>
+                  <span class="tag" data-i18n="proj2.tag2">矿业术语说 (ZH)</span>
+                  <span class="tag" data-i18n="proj2.tag3">Short-Form</span>
+                  <span class="tag" data-i18n="proj2.tag4">FIFO &amp; Facts</span>
+                </div>
+              </div>
+              <div class="project-cta">
+                <span data-i18n="proj2.cta">Explore Both Channels</span>
+                <span class="project-cta-arrow" aria-hidden="true">→</span>
+              </div>
             </div>
           </a>
+        </div>
+
+        <!-- Episode 01 & Episode 02 Featured Launch Cards -->
+        <div class="home-ep-grid">
+          <article class="home-ep-card">
+            <div class="video-placeholder-frame" data-embed-key="ep01" data-embed-title="Episode 01: Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)">
+              <img src="assets/images/ep01-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic (not to scale) comparing Hydraulic Radius (HR = Area / Perimeter) on a rectangular stope face with Effective Radius Factor (ERF) radial boundary distances on an irregular surface">
+            </div>
+            <div class="home-ep-body">
+              <div>
+                <div class="episode-meta">
+                  <span class="episode-badge" data-i18n="latest.badge">EP 01</span>
+                  <span class="episode-date-pill" data-i18n="latest.date">7 JAN 2027</span>
+                  <span data-i18n="latest.meta">Mining Terms Masterclass · 6.5 min · English</span>
+                </div>
+                <h3 class="episode-title" data-i18n="latest.epTitle">Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)</h3>
+                <p class="episode-summary" data-i18n="latest.epDesc">
+                  How geotechnical engineers quantify the geometry of an exposed stope wall — why HR works for regular stopes, where it falls short on irregular shapes, and how ERF evaluates local wall geometry.
+                </p>
+              </div>
+              <div class="episode-links">
+                <a class="btn btn-primary btn-sm is-coming-soon" data-link-key="ep01Youtube" data-label-active="btn.youtube" data-label-soon="btn.youtubeSoon" aria-disabled="true" tabindex="-1">YouTube · Launching 7 Jan 2027</a>
+                <a class="btn btn-secondary btn-sm is-coming-soon" data-link-key="ep01Linkedin" data-label-active="btn.linkedin" data-label-soon="btn.linkedinSoon" aria-disabled="true" tabindex="-1">LinkedIn · Launching 7 Jan 2027</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-ep-card">
+            <div class="video-placeholder-frame" data-embed-key="ep02" data-embed-title="Episode 02: Stability Number (N′)">
+              <img src="assets/images/ep02-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep02.imgAlt" alt="Episode 02 schematic (not to scale) showing Modified Q′ rock mass quality, rock stress factor A, joint orientation factor B, and gravity factor C combining into Modified Stability Number N′">
+            </div>
+            <div class="home-ep-body">
+              <div>
+                <div class="episode-meta">
+                  <span class="episode-badge" data-i18n="ep02.badge">EP 02</span>
+                  <span class="episode-date-pill" data-i18n="ep02.status">Coming in 2027</span>
+                  <span data-i18n="ep02.meta">~6 min · English · Empirical Stability</span>
+                </div>
+                <h3 class="episode-title" data-i18n="ep02.title">Stability Number (N′)</h3>
+                <p class="episode-summary" data-i18n="ep02.desc">
+                  How the Modified Stability Number (N′) combines rock mass quality with stress, joint orientation, and gravity factors to assess open stope surface stability.
+                </p>
+              </div>
+              <div class="episode-links">
+                <a class="btn btn-primary btn-sm is-coming-soon" data-link-key="ep02Youtube" data-label-active="btn.youtube" data-label-soon="btn.youtubeSoon" aria-disabled="true" tabindex="-1">YouTube · Launching 7 Jan 2027</a>
+                <a class="btn btn-secondary btn-sm is-coming-soon" data-link-key="ep02Linkedin" data-label-active="btn.linkedin" data-label-soon="btn.linkedinSoon" aria-disabled="true" tabindex="-1">LinkedIn · Launching 7 Jan 2027</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Episode 01 Launch Section -->
-    <section class="section" aria-labelledby="latest-heading">
+    <!-- 4 Technical Articles / Guides Visual Grid -->
+    <section id="guides" class="section" aria-labelledby="guides-heading">
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker" data-i18n="latest.kicker">Episode 01</div>
-            <h2 id="latest-heading" class="section-title" data-i18n="latest.title">Launching 7 January 2027</h2>
+            <div class="section-kicker" data-i18n="homeGuides.kicker">Technical Guides</div>
+            <h2 id="guides-heading" class="section-title" data-i18n="homeGuides.title">Illustrated Engineering Articles</h2>
           </div>
-          <a class="section-link" href="mining-terms.html" data-i18n="latest.all">All episodes &amp; glossary →</a>
+          <a class="section-link" href="mining-terms.html#glossary" data-i18n="homeGuides.all">All episodes &amp; glossary →</a>
         </div>
 
-        <article class="featured-episode">
-          <div class="video-placeholder-frame" data-embed-key="ep01" data-embed-title="Episode 01: Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)">
-            <img src="assets/images/ep01-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic (not to scale) comparing Hydraulic Radius (HR = Area / Perimeter) on a rectangular stope face with Effective Radius Factor (ERF) radial boundary distances on an irregular surface">
-          </div>
+        <div class="visual-card-grid-2">
+          <a class="media-card" href="articles/what-is-hydraulic-radius/" data-guide-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeGuides.g1.badge">GUIDE 01 · EP 01</span>
+                <span class="media-card-domain-pill" data-i18n="homeGuides.g1.domain">Stope Geometry</span>
+              </div>
+              <div class="media-card-thumb">
+                <img src="assets/images/ep01-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic comparing Hydraulic Radius and Effective Radius Factor">
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeGuides.g1.title">What is Hydraulic Radius (HR) in Underground Mining?</h3>
+                <p class="media-card-desc" data-i18n="homeGuides.g1.desc">Formula HR = A/P, 30 × 20 m worked example (HR = 6.0 m), why stope shape governs stability, and ERF.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeGuides.cta">Read Guide</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
 
-          <div>
-            <div class="episode-meta">
-              <span class="episode-badge" data-i18n="latest.badge">EP 01</span>
-              <span class="episode-date-pill" data-i18n="latest.date">7 JAN 2027</span>
-              <span data-i18n="latest.meta">Mining Terms Masterclass · ~5 min · English</span>
+          <a class="media-card" href="articles/what-is-stability-number/" data-guide-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeGuides.g2.badge">GUIDE 02 · EP 02</span>
+                <span class="media-card-domain-pill" data-i18n="homeGuides.g2.domain">Empirical Stability</span>
+              </div>
+              <div class="media-card-thumb">
+                <img src="assets/images/ep02-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep02.imgAlt" alt="Episode 02 schematic showing Modified Stability Number N prime factors">
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeGuides.g2.title">What is Stability Number (N′) in Underground Mining?</h3>
+                <p class="media-card-desc" data-i18n="homeGuides.g2.desc">Unpacking Q′, A, B, and C factors, worked example (N′ = 15, HR = 6.0 m), and the Potvin stability graph.</p>
+              </div>
             </div>
-            <h3 class="episode-title" data-i18n="latest.epTitle">Hydraulic Radius (HR) &amp; Effective Radius Factor (ERF)</h3>
-            <p class="episode-summary" data-i18n="latest.epDesc">
-              How geotechnical engineers quantify the geometry of an exposed stope wall — why HR works for regular stopes, where it falls short on irregular shapes, and how ERF evaluates local wall geometry.
-            </p>
-            <div class="episode-links">
-              <a class="btn btn-primary btn-sm is-coming-soon" data-link-key="ep01Youtube" data-label-active="btn.youtube" data-label-soon="btn.youtubeSoon" aria-disabled="true" tabindex="-1">YouTube · Coming soon</a>
-              <a class="btn btn-secondary btn-sm is-coming-soon" data-link-key="ep01Linkedin" data-label-active="btn.linkedin" data-label-soon="btn.linkedinSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming soon</a>
+            <div class="media-card-foot">
+              <span data-i18n="homeGuides.cta">Read Guide</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
             </div>
-          </div>
-        </article>
+          </a>
+
+          <a class="media-card" href="articles/what-is-elos/" data-guide-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeGuides.g3.badge">GUIDE 03 · EP 03</span>
+                <span class="media-card-domain-pill" data-i18n="homeGuides.g3.domain">Overbreak &amp; Dilution</span>
+              </div>
+              <div class="media-card-thumb">
+                <img src="assets/images/ep03-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" alt="Episode 03 schematic illustrating ELOS overbreak, dilution denominators, and head grade cascade">
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeGuides.g3.title">What is ELOS in Underground Mining?</h3>
+                <p class="media-card-desc" data-i18n="homeGuides.g3.desc">ELOS = overbreak volume ÷ wall area, dual dilution conventions (31.3% vs. 23.8%), and head grade cascade.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeGuides.cta">Read Guide</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="media-card" href="articles/resource-vs-reserve/" data-guide-card>
+            <div>
+              <div class="media-card-head">
+                <span class="media-card-badge" data-i18n="homeGuides.g4.badge">GUIDE 04 · EP 04</span>
+                <span class="media-card-domain-pill" data-i18n="homeGuides.g4.domain">JORC Framework</span>
+              </div>
+              <div class="media-card-thumb">
+                <img src="assets/images/ep04-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" alt="Episode 04 schematic illustrating JORC Mineral Resources converting via Modifying Factors into Ore Reserves">
+              </div>
+              <div class="media-card-body">
+                <h3 class="media-card-title" data-i18n="homeGuides.g4.title">Mineral Resources vs. Ore Reserves (JORC Guide)</h3>
+                <p class="media-card-desc" data-i18n="homeGuides.g4.desc">Inferred, Indicated &amp; Measured vs. Probable &amp; Proved, Modifying Factors, and 10.0 Mt → 6.0 Mt funnel.</p>
+              </div>
+            </div>
+            <div class="media-card-foot">
+              <span data-i18n="homeGuides.cta">Read Guide</span>
+              <span class="project-cta-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
   </main>

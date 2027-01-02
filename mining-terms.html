@@ -29,6 +29,7 @@
   <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/hub-refresh.css">
   <link rel="preload" as="image" href="assets/images/ep01-schematic.svg" fetchpriority="high">
   <script src="assets/js/site-config.js" defer></script>
   <script src="assets/js/glossary-data.js" defer></script>
@@ -64,7 +65,7 @@
     }
   </script>
 </head>
-<body data-title-key="meta.title.terms" data-desc-key="meta.desc.terms">
+<body class="page-hub page-terms" data-title-key="meta.title.terms" data-desc-key="meta.desc.terms">
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
 
   <!-- Header -->
@@ -125,14 +126,49 @@
   <main id="main-content" tabindex="-1">
     <!-- Page Intro -->
     <section class="page-intro">
-      <div class="container">
+      <div class="container hub-intro-grid">
         <div class="page-intro-inner">
           <div class="section-kicker" data-i18n="terms.intro.kicker">Project 01 · Long-Form Series</div>
           <h1 class="page-title" data-i18n="terms.intro.title">Mining Terms Masterclass</h1>
           <p class="page-lead" data-i18n="terms.intro.lead">
             Structured ~6-minute English videos launching on LinkedIn and YouTube in 2027, paired with a searchable 800-term bilingual glossary of open pit, underground mining, and geotechnical concepts.
           </p>
+          <div class="hub-intro-actions">
+            <a class="btn btn-primary" href="#glossary" data-i18n="terms.ep.jumpGlossary">Jump to glossary ↓</a>
+            <a class="btn btn-secondary" href="calculators/" data-i18n="hub.terms.jumpTools">Open 5 Tools →</a>
+          </div>
         </div>
+
+        <aside class="hub-visual-card" aria-label="Masterclass visual preview">
+          <div class="visual-plate-bar">
+            <span data-i18n="hub.terms.plateTitle">MASTERCLASS · SCHEMATIC PREVIEW</span>
+            <span class="visual-plate-tag" data-i18n="hub.terms.plateTag">2027 LINEUP</span>
+          </div>
+          <div class="hub-visual-thumbs">
+            <a class="hub-mini-thumb" href="#ep-01">
+              <img src="assets/images/ep01-schematic.svg" width="1280" height="720" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic comparing HR and ERF">
+              <div class="hub-mini-thumb-cap">EP 01 · HR &amp; ERF</div>
+            </a>
+            <a class="hub-mini-thumb" href="#ep-02">
+              <img src="assets/images/ep02-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep02.imgAlt" alt="Episode 02 schematic showing Stability Number N prime">
+              <div class="hub-mini-thumb-cap">EP 02 · Stability N′</div>
+            </a>
+          </div>
+          <div class="hub-visual-stats">
+            <div class="hub-visual-stat">
+              <div class="hub-visual-stat-val" data-live-count="terms">800</div>
+              <div class="hub-visual-stat-label" data-i18n="hub.terms.stat1">Glossary Terms</div>
+            </div>
+            <div class="hub-visual-stat">
+              <div class="hub-visual-stat-val" data-live-count="episodes">2</div>
+              <div class="hub-visual-stat-label" data-i18n="hub.terms.stat2">Episodes Listed</div>
+            </div>
+            <div class="hub-visual-stat">
+              <div class="hub-visual-stat-val">4</div>
+              <div class="hub-visual-stat-label" data-i18n="hub.terms.stat3">Technical Guides</div>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -232,9 +268,18 @@
 
         <a class="project-card" href="calculators/">
           <div>
-            <div class="project-top">
-              <span class="project-code" data-i18n="terms.calc.code">5 TOOLS</span>
-              <span class="project-format" data-i18n="terms.calc.format">EP01 · EP02 · EP03 · EP05 · EP08</span>
+            <div class="channel-card-head">
+              <div class="project-top" style="margin-bottom:0;">
+                <span class="project-code" data-i18n="terms.calc.code">5 TOOLS</span>
+                <span class="project-format" data-i18n="terms.calc.format">EP01 · EP02 · EP03 · EP05 · EP08</span>
+              </div>
+              <span class="ui-icon-box ui-icon-box-sm" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2.5"/>
+                  <path d="M7 16.5L10.5 12L13.5 14L17 8.5"/>
+                  <circle cx="17" cy="8.5" r="1.2" fill="currentColor"/>
+                </svg>
+              </span>
             </div>
             <h3 class="project-title" data-i18n="terms.calc.cardTitle">Explore Episode Companion Tools</h3>
             <p class="project-desc" data-i18n="terms.calc.desc">

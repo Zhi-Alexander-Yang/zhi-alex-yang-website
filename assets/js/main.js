@@ -2024,6 +2024,63 @@
     }
   }
 
+  function initHomeGlossarySearch() {
+    var form = document.getElementById("home-glossary-search-form");
+    var input = document.getElementById("home-glossary-search");
+    if (!form || !input) return;
+
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var q = (input.value || "").trim();
+      var target = q
+        ? "mining-terms.html?q=" + encodeURIComponent(q) + "#glossary"
+        : "mining-terms.html#glossary";
+      window.location.href = target;
+    });
+  }
+
+  function syncLiveSiteMetrics() {
+    var epCount = window.SITE_CONFIG && Array.isArray(window.SITE_CONFIG.episodes)
+      ? window.SITE_CONFIG.episodes.length
+      : null;
+    if (epCount !== null) {
+      var epNodes = document.querySelectorAll('[data-live-count="episodes"]');
+      for (var i = 0; i < epNodes.length; i++) {
+        epNodes[i].textContent = String(epCount);
+      }
+    }
+
+    if (Array.isArray(window.GLOSSARY_TERMS)) {
+      var termNodes = document.querySelectorAll('[data-live-count="terms"]');
+      for (var j = 0; j < termNodes.length; j++) {
+        termNodes[j].textContent = String(window.GLOSSARY_TERMS.length);
+      }
+    }
+
+    if (window.SHORTS_SCHEDULE && window.SHORTS_SCHEDULE.meta && window.SHORTS_SCHEDULE.meta.totalShorts) {
+      var shortNodes = document.querySelectorAll('[data-live-count="shorts"]');
+      for (var s = 0; s < shortNodes.length; s++) {
+        shortNodes[s].textContent = String(window.SHORTS_SCHEDULE.meta.totalShorts);
+      }
+    }
+
+    var renderedTools = document.querySelectorAll("[data-tool-card]");
+    if (renderedTools.length > 0) {
+      var toolNodes = document.querySelectorAll('[data-live-count="tools"]');
+      for (var t = 0; t < toolNodes.length; t++) {
+        toolNodes[t].textContent = String(renderedTools.length);
+      }
+    }
+
+    var renderedGuides = document.querySelectorAll("[data-guide-card]");
+    if (renderedGuides.length > 0) {
+      var guideNodes = document.querySelectorAll('[data-live-count="guides"]');
+      for (var g = 0; g < guideNodes.length; g++) {
+        guideNodes[g].textContent = String(renderedGuides.length);
+      }
+    }
+  }
+
   function initGlossaryDeepLink() {
     var grid = document.getElementById("glossary-grid");
     if (!grid) return;
@@ -2035,6 +2092,12 @@
       glossaryState.query = qParam;
       if (input) input.value = qParam;
       renderGlossary();
+      if (!window.location.hash || window.location.hash === "#glossary") {
+        var glossarySec = document.getElementById("glossary");
+        if (glossarySec && typeof glossarySec.scrollIntoView === "function") {
+          glossarySec.scrollIntoView({ behavior: "auto", block: "start" });
+        }
+      }
     }
 
     highlightGlossaryHash(true);
@@ -2051,6 +2114,8 @@
     initLangSwitcher();
     initGlossaryControls();
     initShortsScheduleControls();
+    initHomeGlossarySearch();
+    syncLiveSiteMetrics();
     applyLanguage(initialLang);
     initLaunchCountdown();
     initGlossaryDeepLink();
