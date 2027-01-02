@@ -1,0 +1,1159 @@
+/* ==========================================================================
+   Mining Terms Masterclass — Cheat Sheet Template Stylesheet
+   Page format: 1080 × 1350 px (4:5 vertical), zero external fonts / zero CDN
+   ========================================================================== */
+
+:root {
+  --page-w: 1080px;
+  --page-h: 1350px;
+
+  /* Core brand palette */
+  --bg-navy: #081828;
+  --bg-panel: #0D263B;
+  --bg-recessed: #06121F;
+  --gold: #E8A317;
+  --teal: #40CDBE;
+  --white: #FFFFFF;
+  --text-muted: #B2C6D8;
+  --warn-red: #FA8080;
+
+  /* Derived structural surfaces & hairlines */
+  --border-panel: rgba(178, 198, 216, 0.22);
+  --border-media: rgba(178, 198, 216, 0.30);
+  --border-teal: rgba(64, 205, 190, 0.38);
+  --border-gold: rgba(232, 163, 23, 0.55);
+  --border-warn: rgba(250, 128, 128, 0.48);
+
+  --tint-gold: rgba(232, 163, 23, 0.11);
+  --tint-teal: rgba(64, 205, 190, 0.08);
+  --tint-warn: rgba(250, 128, 128, 0.10);
+
+  /* System sans-serif & monospace stacks (zero CDN / external files) */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Liberation Sans", "Helvetica Neue", "DejaVu Sans", Arial, sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Mono", "Consolas",
+    "Liberation Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+
+  /* Preview scale controlled dynamically in browser preview mode */
+  --preview-scale: 1;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--white);
+  background: #040D16;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* ==========================================================================
+   Browser Preview Chrome (Hidden in render/single-page modes & @media print)
+   ========================================================================== */
+
+.preview-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 12px 24px;
+  background: rgba(8, 24, 40, 0.96);
+  border-bottom: 1px solid rgba(232, 163, 23, 0.35);
+  backdrop-filter: blur(8px);
+}
+
+.preview-toolbar-left,
+.preview-toolbar-nav,
+.preview-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toolbar-brand {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+}
+
+.toolbar-episode {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(64, 205, 190, 0.14);
+  border: 1px solid rgba(64, 205, 190, 0.35);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--teal);
+}
+
+.toolbar-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.toolbar-nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border-panel);
+  background: var(--bg-panel);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.toolbar-nav-link:hover {
+  border-color: var(--gold);
+  color: var(--white);
+}
+
+.toolbar-btn {
+  appearance: none;
+  border: 1px solid var(--border-panel);
+  border-radius: 8px;
+  padding: 7px 14px;
+  background: var(--bg-panel);
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.toolbar-btn:hover {
+  border-color: var(--gold);
+}
+
+.toolbar-btn-primary {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bg-navy);
+  font-weight: 700;
+}
+
+.toolbar-btn-primary:hover {
+  filter: brightness(1.06);
+}
+
+.status-banner {
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 24px 28px;
+  border-radius: 14px;
+  background: var(--bg-panel);
+  border: 1.5px solid var(--border-warn);
+  color: var(--white);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.status-banner h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: var(--warn-red);
+}
+
+.status-banner code {
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--bg-recessed);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: var(--teal);
+}
+
+.status-banner .file-fallback {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-panel);
+}
+
+.status-banner input[type="file"] {
+  margin-top: 8px;
+  color: var(--text-muted);
+}
+
+.pages-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+  padding: 36px 24px 56px;
+}
+
+.page-slot {
+  position: relative;
+  width: calc(var(--page-w) * var(--preview-scale));
+  height: calc(var(--page-h) * var(--preview-scale));
+  flex: 0 0 auto;
+}
+
+.page-slot > .cs-page {
+  transform: scale(var(--preview-scale));
+  transform-origin: top left;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(178, 198, 216, 0.14);
+}
+
+/* Headless render modes (single-page PNG capture or full-document PDF capture) */
+body.mode-render,
+body.mode-single {
+  background: var(--bg-navy);
+  overflow-x: hidden;
+}
+
+body.mode-render .preview-toolbar,
+body.mode-single .preview-toolbar {
+  display: none !important;
+}
+
+body.mode-render .pages-stage,
+body.mode-single .pages-stage {
+  display: block;
+  padding: 0;
+  gap: 0;
+}
+
+body.mode-render .page-slot,
+body.mode-single .page-slot {
+  width: var(--page-w);
+  height: var(--page-h);
+  margin: 0;
+}
+
+body.mode-render .page-slot > .cs-page,
+body.mode-single .page-slot > .cs-page {
+  transform: none;
+  box-shadow: none;
+}
+
+body.mode-single {
+  width: var(--page-w);
+  height: var(--page-h);
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   Core 1080 × 1350 Cheat Sheet Page Frame
+   ========================================================================== */
+
+.cs-page {
+  position: relative;
+  width: var(--page-w);
+  height: var(--page-h);
+  padding: 34px 64px 30px;
+  background-color: var(--bg-navy);
+  background-image:
+    radial-gradient(circle at 92% 6%, rgba(64, 205, 190, 0.08), transparent 44%),
+    radial-gradient(circle at 8% 94%, rgba(232, 163, 23, 0.07), transparent 42%);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Top gold hairline + eyebrow + page number */
+.cs-header {
+  flex: 0 0 auto;
+  margin-bottom: 24px;
+}
+
+.cs-top-rule {
+  height: 3px;
+  width: 100%;
+  background: var(--gold);
+  border-radius: 2px;
+  margin-bottom: 14px;
+}
+
+.cs-header-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cs-eyebrow {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.10em;
+  line-height: 1.25;
+  color: var(--gold);
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+
+.cs-page-num {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.cs-page-num .num-current {
+  color: var(--gold);
+}
+
+/* Main content container between header and footer */
+.cs-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Bottom gold hairline + brand footer */
+.cs-footer {
+  flex: 0 0 auto;
+  margin-top: 22px;
+}
+
+.cs-footer-rule {
+  height: 2px;
+  width: 100%;
+  background: rgba(232, 163, 23, 0.85);
+  border-radius: 2px;
+  margin-bottom: 13px;
+}
+
+.cs-footer-text {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  line-height: 1.25;
+  color: var(--text-muted);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Shared page title */
+.cs-title {
+  margin: 0;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  overflow-wrap: break-word;
+}
+
+/* ==========================================================================
+   Fault-Tolerant Media Frame & Missing-Image Placeholder
+   ========================================================================== */
+
+.media-frame {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  border-radius: 16px;
+  background: var(--bg-recessed);
+  border: 2px solid var(--border-media);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+}
+
+.media-frame.fit-cover .media-img {
+  object-fit: cover;
+}
+
+.media-placeholder {
+  display: none;
+  position: absolute;
+  inset: 12px;
+  border-radius: 11px;
+  border: 2px dashed rgba(232, 163, 23, 0.42);
+  background-color: rgba(13, 38, 59, 0.65);
+  background-image:
+    linear-gradient(rgba(64, 205, 190, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(64, 205, 190, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  padding: 18px 22px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.media-frame.is-missing .media-img {
+  display: none;
+}
+
+.media-frame.is-missing .media-placeholder {
+  display: flex;
+}
+
+.placeholder-icon {
+  width: 44px;
+  height: 44px;
+  color: var(--teal);
+  opacity: 0.9;
+  flex: 0 0 auto;
+}
+
+.placeholder-badge {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.placeholder-filename {
+  font-family: var(--font-mono);
+  font-size: 27px;
+  font-weight: 700;
+  color: var(--white);
+  background: rgba(8, 24, 40, 0.9);
+  border: 1px solid rgba(64, 205, 190, 0.4);
+  border-radius: 8px;
+  padding: 6px 16px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.placeholder-path {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--text-muted);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================================================
+   Page Type 1: COVER
+   ========================================================================== */
+
+.page-cover .cs-body {
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.cover-hero {
+  flex: 0 0 auto;
+}
+
+.cover-title {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 80px;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--white);
+}
+
+.cover-title-line {
+  display: block;
+}
+
+.cover-title-line.is-accent {
+  color: var(--gold);
+}
+
+.cover-subtitle {
+  margin: 18px 0 0;
+  font-size: 29px;
+  font-weight: 500;
+  line-height: 1.36;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.cover-media {
+  flex: 1 1 auto;
+  min-height: 360px;
+}
+
+.cover-bottom {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cover-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cover-chip {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 22px;
+  border-radius: 12px;
+  background: var(--bg-panel);
+  border: 1.5px solid var(--border-teal);
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.28;
+  color: var(--white);
+  overflow-wrap: break-word;
+}
+
+.cover-chip::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--teal);
+  flex: 0 0 auto;
+}
+
+.cover-chip:first-child {
+  border-color: var(--border-gold);
+}
+
+.cover-chip:first-child::before {
+  background: var(--gold);
+}
+
+.cover-swipe-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.cover-swipe {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 22px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--bg-navy);
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+/* ==========================================================================
+   Page Type 2: FORMULAS
+   ========================================================================== */
+
+.page-formulas .cs-body {
+  gap: 18px;
+}
+
+.formulas-intro {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.34;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.formulas-stack {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.formula-box {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-panel);
+  border: 1.5px solid var(--border-panel);
+  border-radius: 16px;
+  padding: 20px 26px 20px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.formula-box::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: var(--gold);
+}
+
+.formula-box.is-secondary {
+  flex: 1 1 auto;
+  min-height: 0;
+  border-color: var(--border-teal);
+}
+
+.formula-box.is-secondary::before {
+  background: var(--teal);
+}
+
+.formula-heading {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--gold);
+  overflow-wrap: break-word;
+}
+
+.formula-box.is-secondary .formula-heading {
+  color: var(--teal);
+}
+
+.formula-equation {
+  margin: 0;
+  padding: 13px 22px;
+  border-radius: 12px;
+  background: var(--bg-recessed);
+  border: 1.5px solid rgba(232, 163, 23, 0.32);
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--white);
+  overflow-wrap: break-word;
+}
+
+.formula-box.is-secondary .formula-equation {
+  border-color: rgba(64, 205, 190, 0.35);
+}
+
+.formula-split {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.formula-notes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.formula-note {
+  position: relative;
+  padding-left: 24px;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--white);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.formula-note::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 13px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.formula-box.is-secondary .formula-note::before {
+  background: var(--teal);
+}
+
+.formula-media {
+  height: 100%;
+  min-height: 220px;
+}
+
+/* ==========================================================================
+   Page Type 3: WORKED EXAMPLE
+   ========================================================================== */
+
+.page-worked-example .cs-body {
+  gap: 22px;
+}
+
+.worked-images {
+  flex: 1 1 auto;
+  min-height: 360px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.worked-images .media-frame {
+  height: 100%;
+}
+
+.worked-card {
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 auto;
+  border-radius: 16px;
+  padding: 26px 28px 26px 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.worked-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+}
+
+.worked-card-main {
+  background: var(--bg-panel);
+  border: 1.5px solid var(--border-teal);
+}
+
+.worked-card-main::before {
+  background: var(--teal);
+}
+
+.worked-card-warn {
+  background: var(--tint-warn);
+  border: 1.5px solid var(--border-warn);
+}
+
+.worked-card-warn::before {
+  background: var(--warn-red);
+}
+
+.worked-card-heading {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--teal);
+  overflow-wrap: break-word;
+}
+
+.worked-card-warn .worked-card-heading {
+  color: var(--warn-red);
+}
+
+.warn-icon {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  color: var(--warn-red);
+}
+
+.worked-card-line {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+  color: var(--white);
+  overflow-wrap: break-word;
+}
+
+.worked-card-note {
+  margin: 2px 0 0;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.34;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.worked-card-warn .worked-card-note {
+  color: #F4DCE0;
+}
+
+/* ==========================================================================
+   Page Type 4: COMPARISON
+   ========================================================================== */
+
+.page-comparison .cs-body {
+  gap: 20px;
+}
+
+.comparison-stack {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.comparison-card {
+  position: relative;
+  overflow: hidden;
+  flex: 1 1 0;
+  min-height: 0;
+  background: var(--bg-panel);
+  border: 1.5px solid var(--border-panel);
+  border-radius: 16px;
+  padding: 18px 22px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comparison-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: var(--gold);
+}
+
+.comparison-card.is-second {
+  flex: 1.15 1 0;
+  border-color: var(--border-teal);
+}
+
+.comparison-card.is-second::before {
+  background: var(--teal);
+}
+
+.comparison-media {
+  flex: 1 1 auto;
+  min-height: 200px;
+}
+
+.comparison-caption {
+  margin: 2px 0 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--white);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.comparison-note {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.32;
+  letter-spacing: -0.006em;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   Page Type 5: PITFALLS
+   ========================================================================== */
+
+.page-pitfalls .cs-body {
+  gap: 22px;
+}
+
+.pitfalls-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pitfall-card {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 16px 24px;
+  border-radius: 16px;
+  background: var(--bg-panel);
+  border: 1.5px solid var(--border-panel);
+}
+
+.pitfall-num {
+  flex: 0 0 auto;
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: var(--gold);
+  color: var(--bg-navy);
+  font-family: var(--font-mono);
+  font-size: 32px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pitfall-content {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pitfall-title {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.22;
+  color: var(--white);
+  overflow-wrap: break-word;
+}
+
+.pitfall-note {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--text-muted);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.pitfalls-closing {
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 auto;
+  padding: 24px 28px 24px 34px;
+  border-radius: 16px;
+  background: var(--tint-gold);
+  border: 2px solid var(--border-gold);
+}
+
+.pitfalls-closing::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: var(--gold);
+}
+
+.pitfalls-closing-text {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--white);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   Page Type 6: CLOSING
+   ========================================================================== */
+
+.page-closing .cs-body {
+  gap: 18px;
+}
+
+.closing-media {
+  flex: 1 1 auto;
+  min-height: 240px;
+  max-height: 440px;
+}
+
+.closing-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.closing-item {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 15px 24px 15px 28px;
+  border-radius: 14px;
+  background: var(--bg-panel);
+  border: 1.5px solid var(--border-panel);
+}
+
+.closing-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--teal);
+}
+
+.closing-item-title {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--white);
+}
+
+.closing-item-note {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--teal);
+  overflow-wrap: anywhere;
+}
+
+.closing-question {
+  flex: 0 0 auto;
+  padding: 22px 28px;
+  border-radius: 16px;
+  background: var(--tint-gold);
+  border: 2px solid var(--gold);
+}
+
+.closing-question-text {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--white);
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.closing-save {
+  flex: 0 0 auto;
+  margin: 4px 0 0;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--gold);
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.closing-disclaimer {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.36;
+  color: var(--text-muted);
+  text-align: center;
+  opacity: 0.92;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+/* ==========================================================================
+   Print / Save-as-PDF Rules (Exact 1080 × 1350 px = 810 × 1012.5 pt, 4:5)
+   ========================================================================== */
+
+@page {
+  size: 810pt 1012.5pt;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 1080px;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: var(--bg-navy) !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .preview-toolbar,
+  .status-banner {
+    display: none !important;
+  }
+
+  .pages-stage {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+  }
+
+  .page-slot {
+    width: 1080px !important;
+    height: 1350px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .page-slot:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .page-slot > .cs-page {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+}

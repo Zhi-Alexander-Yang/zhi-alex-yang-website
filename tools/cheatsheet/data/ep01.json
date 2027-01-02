@@ -1,0 +1,136 @@
+{
+  "episode": 1,
+  "footer": "Mining Terms Masterclass · Zhi (Alex) Yang · zhialexyang.com",
+  "pages": [
+    {
+      "type": "cover",
+      "eyebrow": "MINING TERMS MASTERCLASS · EPISODE 1 CHEAT SHEET",
+      "titleLines": [
+        "Same area.",
+        "Different shape.",
+        "Different risk."
+      ],
+      "subtitle": "HR & ERF — Hydraulic Radius and Effective Radius Factor, on six saveable pages.",
+      "image": "assets/ep01/cover.jpg",
+      "chips": [
+        "HR = Area ÷ Perimeter",
+        "ERF = a map, not one average",
+        "Worked example: 6.8 m → 7.5 m"
+      ],
+      "swipe": "Swipe →"
+    },
+    {
+      "type": "formulas",
+      "eyebrow": "EPISODE 1 · THE TWO FORMULAS",
+      "title": "How far is the rock from solid support?",
+      "intro": "HR and ERF measure the same thing. Bigger value = further from support = more exposed.",
+      "boxes": [
+        {
+          "heading": "HR — Hydraulic Radius",
+          "formula": "HR = Area ÷ Perimeter",
+          "notes": [
+            "Area (m²) — of ONE exposed surface",
+            "Perimeter (m) — around that same surface",
+            "Result in metres. Every surface has its own HR; hangingwall / footwall are usually biggest — and critical."
+          ]
+        },
+        {
+          "heading": "ERF — Effective Radius Factor (Milne, 1996)",
+          "formula": "ERF = 0.5 ÷ average(1 / rθ)",
+          "image": "assets/ep01/erf-rays.jpg",
+          "notes": [
+            "rθ = distance to solid rock, pillar or brow in direction θ",
+            "Rays every 5°, from each point",
+            "1/r → nearby support counts most",
+            "0.5 → same scale as HR"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "worked-example",
+      "eyebrow": "EPISODE 1 · WORKED EXAMPLE",
+      "title": "One stope, three different answers",
+      "images": [
+        "assets/ep01/hr-calc.jpg",
+        "assets/ep01/drive.jpg"
+      ],
+      "mainBox": {
+        "heading": "Hangingwall 30 × 25 m",
+        "line": "Area 750 m² · Perimeter 110 m · HR = 750 ÷ 110 = 6.8 m",
+        "note": "Sidewall 8 × 25 m: 200 ÷ 66 = 3.0 m — same stope, different surface."
+      },
+      "warningBox": {
+        "heading": "Add the connected 5 m ore drive",
+        "line": "30 × 30 m → 900 ÷ 120 → HR = 7.5 m",
+        "note": "Forget the drive and you underestimate HR. Follow your mine's convention — and state which one you used."
+      }
+    },
+    {
+      "type": "comparison",
+      "eyebrow": "EPISODE 1 · SHAPE MATTERS",
+      "title": "Shape beats area alone",
+      "image1": "assets/ep01/shape.jpg",
+      "caption1": "Both 100 m²: 10 × 10 m → HR 2.50 m · 20 × 5 m → HR 2.00 m",
+      "note1": "The narrow face sits closer to solid rock — usually more stable.",
+      "image2": "assets/ep01/erf-map.jpg",
+      "caption2": "Where HR hides the hot spot: L-shaped hangingwall HR = 7.5 m, but the critical point near the inside corner reaches RF = 8.5 m.",
+      "note2": "A 6 × 6 m pillar in a 40 × 40 m back cuts the maximum from 11.1 m to 7.7 m."
+    },
+    {
+      "type": "pitfalls",
+      "eyebrow": "EPISODE 1 · AVOID THE TRAPS",
+      "title": "5 traps to avoid",
+      "items": [
+        {
+          "title": "One HR for the whole stope",
+          "note": "No — each surface has its own HR."
+        },
+        {
+          "title": "Measuring the design outline only",
+          "note": "Connected drives may count. State your convention."
+        },
+        {
+          "title": "Judging by area alone",
+          "note": "Same area, different shape, different HR."
+        },
+        {
+          "title": "Trusting HR on irregular shapes",
+          "note": "It can hide the critical point. Use the ERF map."
+        },
+        {
+          "title": "Calling ERF “the average”",
+          "note": "ERF is the map; the quoted number is its maximum (RF)."
+        }
+      ],
+      "closingNote": "Regular rectangular stope? HR is fine. ERF doesn't replace HR — it adds detail where shape and pillars matter."
+    },
+    {
+      "type": "closing",
+      "eyebrow": "EPISODE 1 · KEEP THIS ONE",
+      "title": "Watch it. Try it. Save it.",
+      "image": "assets/ep01/faces.jpg",
+      "items": [
+        {
+          "title": "Watch Episode 1",
+          "note": "Full video link in the comments."
+        },
+        {
+          "title": "Try the calculator",
+          "note": "zhialexyang.com/calculators/hr-erf/"
+        },
+        {
+          "title": "540-term bilingual glossary",
+          "note": "zhialexyang.com"
+        },
+        {
+          "title": "Every Thursday",
+          "note": "A new Mining Terms Masterclass episode."
+        }
+      ],
+      "question": "Does your mine include connected drives in HR? Tell me in the comments.",
+      "saveLine": "Save this cheat sheet · Share it with a geotech who'd use it.",
+      "disclaimer": "Educational schematic only — not for design. Follow your mine's standards and your geotechnical engineer's judgement."
+    }
+  ]
+}

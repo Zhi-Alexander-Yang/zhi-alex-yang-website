@@ -1,0 +1,13 @@
+# Episode 01 image drop folder
+#
+# Place the 7 Episode 01 diagrams here with these exact filenames:
+#   - cover.jpg
+#   - erf-rays.jpg
+#   - hr-calc.jpg
+#   - drive.jpg
+#   - shape.jpg
+#   - erf-map.jpg
+#   - faces.jpg
+#
+# Any missing image automatically renders a framed placeholder panel showing
+# the expected filename without breaking layout or throwing errors.
