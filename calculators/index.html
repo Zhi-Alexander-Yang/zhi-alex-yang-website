@@ -29,6 +29,7 @@
   <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/hub-refresh.css">
   <script src="../assets/js/site-config.js" defer></script>
   <script src="../assets/js/i18n.js" defer></script>
   <script src="../assets/js/main.js" defer></script>
@@ -353,7 +354,7 @@
     }
   </style>
 </head>
-<body data-title-key="meta.title.calculators" data-desc-key="meta.desc.calculators">
+<body class="page-hub page-calculators" data-title-key="meta.title.calculators" data-desc-key="meta.desc.calculators">
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
 
   <!-- Header -->
@@ -414,25 +415,69 @@
   <main id="main-content" tabindex="-1">
     <!-- Page Intro -->
     <section class="page-intro calc-hub-intro">
-      <div class="container">
+      <div class="container hub-intro-grid">
         <div class="page-intro-inner">
           <div class="section-kicker" data-i18n="calcHub.intro.kicker">Interactive Tools · Mining Terms Masterclass</div>
           <h1 class="page-title" data-i18n="calcHub.intro.title">Geotechnical Tools</h1>
           <p class="page-lead" data-i18n="calcHub.intro.lead">
             Five hands-on educational tools paired with Mining Terms Masterclass — explore stope geometry, empirical stability, dilution metrics, rock mass classification, and underground backfill interactively.
           </p>
+
+          <div class="calc-disclaimer" role="note" aria-label="Educational disclaimer" data-i18n-aria="a11y.disclaimer">
+            <svg class="calc-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+            </svg>
+            <p class="calc-disclaimer-text" data-i18n="calcHub.disclaimer">
+              Schematic educational tools only — not for site-specific engineering design.
+            </p>
+          </div>
         </div>
 
-        <div class="calc-disclaimer" role="note" aria-label="Educational disclaimer" data-i18n-aria="a11y.disclaimer">
-          <svg class="calc-disclaimer-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
-            <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-            <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
-          </svg>
-          <p class="calc-disclaimer-text" data-i18n="calcHub.disclaimer">
-            Schematic educational tools only — not for site-specific engineering design.
-          </p>
-        </div>
+        <aside class="hub-visual-card" aria-label="Geotechnical workflow diagram">
+          <div class="visual-plate-bar">
+            <span data-i18n="hub.calc.plateTitle">GEOTECHNICAL WORKFLOW · 5 TOOLS</span>
+            <span class="visual-plate-tag" data-i18n="hub.calc.plateTag">BROWSER-BASED</span>
+          </div>
+          <div class="hub-visual-canvas">
+            <svg viewBox="0 0 540 208" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Workflow diagram connecting Q/RMR rock mass rating, HR/ERF geometry, Stability Number N prime, ELOS dilution, and Backfill tools">
+              <!-- Top Row: 3 Core Open Stope Nodes -->
+              <rect x="12" y="16" width="152" height="72" rx="6" fill="#14181F" stroke="#363E4D" stroke-width="1.5"/>
+              <text x="26" y="40" fill="#E8A317" font-family="Consolas,monospace" font-size="11" font-weight="700">EP05 · ROCK MASS</text>
+              <text x="26" y="61" fill="#F2F4F7" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">Q / Q′ &amp; RMR₈₉</text>
+              <text x="26" y="78" fill="#949EAD" font-family="Consolas,monospace" font-size="10">Rock quality input</text>
+
+              <path d="M166 52 H190 M184 46 L190 52 L184 58" stroke="#E8A317" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <rect x="194" y="16" width="152" height="72" rx="6" fill="#14181F" stroke="#E8A317" stroke-width="1.6"/>
+              <text x="208" y="40" fill="#E8A317" font-family="Consolas,monospace" font-size="11" font-weight="700">EP02 · STABILITY</text>
+              <text x="208" y="61" fill="#F2F4F7" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">Stability N′</text>
+              <text x="208" y="78" fill="#949EAD" font-family="Consolas,monospace" font-size="10">Q′ × A × B × C</text>
+
+              <path d="M348 52 H372 M366 46 L372 52 L366 58" stroke="#E8A317" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <rect x="376" y="16" width="152" height="72" rx="6" fill="#14181F" stroke="#363E4D" stroke-width="1.5"/>
+              <text x="390" y="40" fill="#E8A317" font-family="Consolas,monospace" font-size="11" font-weight="700">EP01 · GEOMETRY</text>
+              <text x="390" y="61" fill="#F2F4F7" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">HR / ERF + DXF</text>
+              <text x="390" y="78" fill="#949EAD" font-family="Consolas,monospace" font-size="10">5° ray casting</text>
+
+              <!-- Vertical Connectors -->
+              <path d="M270 88 V108 H138 V122 M270 108 H402 V122" stroke="#616D80" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+              <!-- Bottom Row: 2 Production & Sequence Nodes -->
+              <rect x="44" y="124" width="212" height="70" rx="6" fill="#14181F" stroke="#363E4D" stroke-width="1.5"/>
+              <text x="60" y="148" fill="#E8A317" font-family="Consolas,monospace" font-size="11" font-weight="700">EP03 · OVERBREAK</text>
+              <text x="60" y="169" fill="#F2F4F7" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">ELOS &amp; Dilution %</text>
+              <text x="60" y="185" fill="#949EAD" font-family="Consolas,monospace" font-size="10">Wall slough &amp; head grade</text>
+
+              <rect x="284" y="124" width="212" height="70" rx="6" fill="#14181F" stroke="#363E4D" stroke-width="1.5"/>
+              <text x="300" y="148" fill="#E8A317" font-family="Consolas,monospace" font-size="11" font-weight="700">EP08 · SEQUENCE</text>
+              <text x="300" y="169" fill="#F2F4F7" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">Backfill (CRF / Paste)</text>
+              <text x="300" y="185" fill="#949EAD" font-family="Consolas,monospace" font-size="10">Mitchell UCS &amp; barricade P</text>
+            </svg>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -449,11 +494,14 @@
 
         <div class="calc-hub-grid">
           <!-- Ep01: HR / ERF Calculator -->
-          <a id="calc-card-hr-erf" class="calc-hub-card" href="hr-erf/">
+          <a id="calc-card-hr-erf" class="calc-hub-card" href="hr-erf/" data-tool-card>
             <div>
               <div class="calc-hub-card-head">
                 <span class="calc-hub-ep-badge" data-i18n="calcHub.c1.ep">Ep01</span>
                 <span class="calc-hub-domain" data-i18n="calcHub.c1.domain">Stope Geometry</span>
+              </div>
+              <div class="calc-hub-thumb">
+                <img src="../assets/images/ep01-schematic.svg" width="1280" height="720" decoding="async" data-i18n-alt="ep01.imgAlt" alt="Episode 01 schematic comparing Hydraulic Radius and Effective Radius Factor">
               </div>
               <div class="calc-hub-card-body">
                 <h3 class="calc-hub-title" data-i18n="calcHub.c1.title">Hydraulic Radius (HR) &amp; ERF Calculator</h3>
@@ -470,11 +518,14 @@
           </a>
 
           <!-- Ep02: Stability Number (N′) Calculator -->
-          <a id="calc-card-stability-number" class="calc-hub-card" href="stability-number/">
+          <a id="calc-card-stability-number" class="calc-hub-card" href="stability-number/" data-tool-card>
             <div>
               <div class="calc-hub-card-head">
                 <span class="calc-hub-ep-badge" data-i18n="calcHub.c2.ep">Ep02</span>
                 <span class="calc-hub-domain" data-i18n="calcHub.c2.domain">Empirical Stability</span>
+              </div>
+              <div class="calc-hub-thumb">
+                <img src="../assets/images/ep02-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" data-i18n-alt="ep02.imgAlt" alt="Episode 02 schematic showing Modified Stability Number N prime factors">
               </div>
               <div class="calc-hub-card-body">
                 <h3 class="calc-hub-title" data-i18n="calcHub.c2.title">Stability Number (N′) Calculator</h3>
@@ -491,11 +542,14 @@
           </a>
 
           <!-- Ep03: ELOS & Dilution Calculator -->
-          <a id="calc-card-elos-dilution" class="calc-hub-card" href="elos-dilution/">
+          <a id="calc-card-elos-dilution" class="calc-hub-card" href="elos-dilution/" data-tool-card>
             <div>
               <div class="calc-hub-card-head">
                 <span class="calc-hub-ep-badge" data-i18n="calcHub.c3.ep">Ep03</span>
                 <span class="calc-hub-domain" data-i18n="calcHub.c3.domain">Overbreak &amp; Dilution</span>
+              </div>
+              <div class="calc-hub-thumb">
+                <img src="../assets/images/ep03-schematic.svg" width="1280" height="720" loading="lazy" decoding="async" alt="Episode 03 schematic illustrating ELOS overbreak and dilution denominators">
               </div>
               <div class="calc-hub-card-body">
                 <h3 class="calc-hub-title" data-i18n="calcHub.c3.title">ELOS &amp; Dilution Calculator</h3>
@@ -512,11 +566,31 @@
           </a>
 
           <!-- Ep05: Q / Q′ & RMR Calculator -->
-          <a id="calc-card-q-rmr" class="calc-hub-card" href="q-rmr/">
+          <a id="calc-card-q-rmr" class="calc-hub-card" href="q-rmr/" data-tool-card>
             <div>
               <div class="calc-hub-card-head">
                 <span class="calc-hub-ep-badge" data-i18n="calcHub.c4.ep">Ep05</span>
                 <span class="calc-hub-domain" data-i18n="calcHub.c4.domain">Rock Mass Classification</span>
+              </div>
+              <div class="calc-hub-thumb">
+                <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="640" height="360" fill="#101317"/>
+                  <rect x="24" y="24" width="592" height="312" rx="6" fill="#14181F" stroke="#28303E"/>
+                  <text x="48" y="84" fill="#E8A317" font-family="Consolas,monospace" font-size="17" font-weight="700">BARTON Q-SYSTEM &amp; BIENIAWSKI RMR₈₉</text>
+                  <rect x="48" y="102" width="544" height="58" rx="4" fill="#0E1012" stroke="#363E4D"/>
+                  <text x="320" y="138" text-anchor="middle" fill="#F2F4F7" font-family="Consolas,monospace" font-size="22" font-weight="700">Q = (RQD / Jn) × (Jr / Ja) × (Jw / SRF)</text>
+                  <text x="48" y="198" fill="#949EAD" font-family="Consolas,monospace" font-size="14">ROCK MASS QUALITY SCALE (SCHEMATIC)</text>
+                  <rect x="48" y="212" width="90" height="24" rx="2" fill="#D96B52" fill-opacity="0.45"/>
+                  <rect x="142" y="212" width="110" height="24" rx="2" fill="#D99B52" fill-opacity="0.45"/>
+                  <rect x="256" y="212" width="120" height="24" rx="2" fill="#E8A317" fill-opacity="0.55"/>
+                  <rect x="380" y="212" width="110" height="24" rx="2" fill="#4FA381" fill-opacity="0.5"/>
+                  <rect x="494" y="212" width="98" height="24" rx="2" fill="#3B8D6D" fill-opacity="0.65"/>
+                  <polygon points="338,204 346,212 330,212" fill="#E8A317"/>
+                  <text x="48" y="258" fill="#949EAD" font-family="Consolas,monospace" font-size="13">0.01 POOR</text>
+                  <text x="320" y="258" text-anchor="middle" fill="#E8A317" font-family="Consolas,monospace" font-size="13" font-weight="700">FAIR — GOOD (Q′ / RMR)</text>
+                  <text x="592" y="258" text-anchor="end" fill="#949EAD" font-family="Consolas,monospace" font-size="13">100+ EXC.</text>
+                  <text x="48" y="306" fill="#7E8899" font-family="Consolas,monospace" font-size="13">SIDE-BY-SIDE Q, Q′ (Jw=SRF=1) &amp; RMR₈₉ TABLES</text>
+                </svg>
               </div>
               <div class="calc-hub-card-body">
                 <h3 class="calc-hub-title" data-i18n="calcHub.c4.title">Q / Q′ &amp; RMR Calculator</h3>
@@ -533,11 +607,34 @@
           </a>
 
           <!-- Ep08: Backfill (CRF / Paste Fill) Calculator -->
-          <a id="calc-card-backfill" class="calc-hub-card" href="backfill/">
+          <a id="calc-card-backfill" class="calc-hub-card" href="backfill/" data-tool-card>
             <div>
               <div class="calc-hub-card-head">
                 <span class="calc-hub-ep-badge" data-i18n="calcHub.c5.ep">Ep08</span>
                 <span class="calc-hub-domain" data-i18n="calcHub.c5.domain">Backfill</span>
+              </div>
+              <div class="calc-hub-thumb">
+                <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="640" height="360" fill="#101317"/>
+                  <rect x="24" y="24" width="592" height="312" rx="6" fill="#14181F" stroke="#28303E"/>
+                  <g transform="translate(64 78)">
+                    <rect x="0" y="22" width="142" height="170" fill="#1B222D" stroke="#E8A317" stroke-width="2"/>
+                    <path d="M0 192 L142 94" stroke="#E8A317" stroke-width="1.6" stroke-dasharray="6 4"/>
+                    <text x="71" y="64" text-anchor="middle" fill="#E8A317" font-family="Consolas,monospace" font-size="14" font-weight="700">PRIMARY FILL</text>
+                    <text x="71" y="84" text-anchor="middle" fill="#B4BCC9" font-family="Consolas,monospace" font-size="12">CRF / PASTE</text>
+                    <rect x="142" y="22" width="132" height="170" fill="#0E1012" stroke="#616D80" stroke-width="1.8" stroke-dasharray="6 4"/>
+                    <text x="208" y="108" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="13">SECONDARY</text>
+                    <text x="208" y="128" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="13">MINED VOID</text>
+                    <line x1="-18" y1="22" x2="-18" y2="192" stroke="#949EAD" stroke-width="1.5"/>
+                    <text x="-26" y="112" text-anchor="end" fill="#F2F4F7" font-family="Consolas,monospace" font-size="15" font-weight="700">H</text>
+                    <text x="71" y="214" text-anchor="middle" fill="#949EAD" font-family="Consolas,monospace" font-size="13">STRIKE (L)</text>
+                  </g>
+                  <rect x="366" y="100" width="222" height="136" rx="6" fill="#0E1012" stroke="#363E4D"/>
+                  <text x="384" y="132" fill="#E8A317" font-family="Consolas,monospace" font-size="14" font-weight="700">MITCHELL (1982)</text>
+                  <text x="384" y="170" fill="#F2F4F7" font-family="Consolas,monospace" font-size="18" font-weight="700">UCS = γH / (1+H/L)</text>
+                  <line x1="384" y1="190" x2="570" y2="190" stroke="#28303E"/>
+                  <text x="384" y="216" fill="#B4BCC9" font-family="Consolas,monospace" font-size="13">Binder · Barricade P</text>
+                </svg>
               </div>
               <div class="calc-hub-card-body">
                 <h3 class="calc-hub-title" data-i18n="calcHub.c5.title">Backfill (CRF / Paste Fill) Calculator</h3>
@@ -569,9 +666,17 @@
         <div class="projects-grid">
           <a class="project-card" href="../mining-terms.html">
             <div>
-              <div class="project-top">
-                <span class="project-code" data-i18n="calcHub.ref1.code">LONG-FORM SERIES</span>
-                <span class="project-format" data-i18n="calcHub.ref1.format">ENGLISH · 2027</span>
+              <div class="channel-card-head">
+                <div class="project-top" style="margin-bottom:0;">
+                  <span class="project-code" data-i18n="calcHub.ref1.code">LONG-FORM SERIES</span>
+                  <span class="project-format" data-i18n="calcHub.ref1.format">ENGLISH · 2027</span>
+                </div>
+                <span class="ui-icon-box ui-icon-box-sm" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                    <polygon points="10,9 16,12 10,15"/>
+                  </svg>
+                </span>
               </div>
               <h3 class="project-title" data-i18n="calcHub.ref1.title">Mining Terms Masterclass</h3>
               <p class="project-desc" data-i18n="calcHub.ref1.desc">
@@ -586,13 +691,23 @@
 
           <a class="project-card" href="../mining-terms.html#glossary">
             <div>
-              <div class="project-top">
-                <span class="project-code" data-i18n="calcHub.ref2.code">GLOSSARY</span>
-                <span class="project-format" data-i18n="calcHub.ref2.format">540 TERMS · EN / 中文</span>
+              <div class="channel-card-head">
+                <div class="project-top" style="margin-bottom:0;">
+                  <span class="project-code" data-i18n="calcHub.ref2.code">GLOSSARY</span>
+                  <span class="project-format" data-i18n="calcHub.ref2.format">800 TERMS · EN / 中文</span>
+                </div>
+                <span class="ui-icon-box ui-icon-box-sm" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15.5H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/>
+                    <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/>
+                    <circle cx="12" cy="9.5" r="2.75"/>
+                    <path d="M14 11.5L15.8 13.3"/>
+                  </svg>
+                </span>
               </div>
               <h3 class="project-title" data-i18n="calcHub.ref2.title">Mining &amp; Geotechnical Glossary</h3>
               <p class="project-desc" data-i18n="calcHub.ref2.desc">
-                Search 540 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.
+                Search 800 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.
               </p>
             </div>
             <div class="project-cta">
@@ -668,9 +783,9 @@
           "calcHub.ref1.desc": "Watch concise English video walkthroughs explaining the geotechnical intuition behind each tool — from stope geometry to rock mass classification.",
           "calcHub.ref1.cta": "View Episodes",
           "calcHub.ref2.code": "GLOSSARY",
-          "calcHub.ref2.format": "540 TERMS · EN / 中文",
+          "calcHub.ref2.format": "800 TERMS · EN / 中文",
           "calcHub.ref2.title": "Mining & Geotechnical Glossary",
-          "calcHub.ref2.desc": "Search 540 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.",
+          "calcHub.ref2.desc": "Search 800 open pit, underground mining, rock mass, and ground support terms with plain bilingual definitions and abbreviations.",
           "calcHub.ref2.cta": "Browse Glossary"
         },
         "zh-Hans": {
@@ -718,9 +833,9 @@
           "calcHub.ref1.desc": "配合各期英文长视频讲解，串联采场几何、经验稳定性、超挖贫化与岩体质量分级背后的工程直觉。",
           "calcHub.ref1.cta": "查看视频集数",
           "calcHub.ref2.code": "双语术语表",
-          "calcHub.ref2.format": "540 条术语 · 中英双语",
+          "calcHub.ref2.format": "800 条术语 · 中英双语",
           "calcHub.ref2.title": "矿山与岩土术语表",
-          "calcHub.ref2.desc": "实时搜索 540 条露天与地下矿山、岩体与支护常用术语，支持中英文、缩写与别名检索。",
+          "calcHub.ref2.desc": "实时搜索 800 条露天与地下矿山、岩体与支护常用术语，支持中英文、缩写与别名检索。",
           "calcHub.ref2.cta": "浏览术语表"
         }
       };
