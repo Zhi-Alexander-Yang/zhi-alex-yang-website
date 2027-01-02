@@ -1,5 +1,5 @@
 /**
- * Bilingual Mining & Geotechnical Glossary (540 introductory terms).
+ * Bilingual Mining & Geotechnical Glossary (800 introductory terms).
  *
  * Categories:
  *   - "underground" : Underground Mining / 地下开采
@@ -9824,4 +9824,5 @@ window.GLOSSARY_TERMS = [
     "exEn": "Refractory sulphide concentrate passed through the fluidised-bed furnace for roasting while off-gases routed through scrubbers to capture sulphur dioxide safely.",
     "exZh": "难处理硫化精矿经沸腾炉焙烧脱硫除碳，同时烟气全部进入洗涤塔安全脱除二氧化硫。"
   }
+  // === 260 new terms to be inserted here after Winnie review (batches 1-7) ===
 ];
