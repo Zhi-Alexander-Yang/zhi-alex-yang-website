@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mining Unit Converter — Grade, Length, Mass, Pressure, Density &amp; Contained Metal | Zhi (Alex) Yang</title>
+  <meta name="description" content="Interactive bidirectional mining and geotechnical unit converter — grade (g/t, troy oz/short ton, ppm, %), length (m, ft, mm, in), mass (t, short ton, kg, lb), pressure (MPa, kPa, psi), density (t/m³, kN/m³, SG), and contained metal quick calculator.">
+  <link rel="canonical" href="https://zhialexyang.com/calculators/unit-converter/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zhi (Alex) Yang">
+  <meta property="og:url" content="https://zhialexyang.com/calculators/unit-converter/">
+  <meta property="og:title" content="Mining Unit Converter | Zhi (Alex) Yang">
+  <meta property="og:description" content="Bidirectional quick-reference mining unit converter covering grade, length, mass, rock strength/pressure, unit weight/SG, and contained metal arithmetic.">
+  <meta property="og:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://zhialexyang.com/calculators/unit-converter/">
+  <meta name="twitter:title" content="Mining Unit Converter | Zhi (Alex) Yang">
+  <meta name="twitter:description" content="Bidirectional quick-reference mining unit converter covering grade, length, mass, rock strength/pressure, unit weight/SG, and contained metal arithmetic.">
+  <meta name="twitter:image" content="https://zhialexyang.com/assets/images/og-cover.png">
+  <meta name="twitter:image:alt" content="Zhi (Alex) Yang — Senior Geotechnical Engineer in Australian open pit and underground gold mining. Making mining terms clear to everyone.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="./calculator-unit-converter.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "@id": "https://zhialexyang.com/calculators/unit-converter/#app",
+      "name": "Mining Unit Converter",
+      "url": "https://zhialexyang.com/calculators/unit-converter/",
+      "description": "Bidirectional quick-reference mining and geotechnical unit converter covering grade, length, mass, pressure and strength, unit weight and specific gravity, and contained metal calculation.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en-AU", "zh-Hans"],
+      "author": {
+        "@type": "Person",
+        "@id": "https://zhialexyang.com/#person",
+        "name": "Zhi (Alex) Yang"
+      },
+      "isPartOf": {
+        "@id": "https://zhialexyang.com/#website"
+      }
+    }
+  </script>
+</head>
+<body data-title-key="meta.title.calcUnitConverter" data-desc-key="meta.desc.calcUnitConverter">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="Zhi (Alex) Yang Home" data-i18n-aria="a11y.brandHome">
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="26" height="26" rx="5" fill="#14171C" stroke="#363E4D" stroke-width="1.5"/>
+          <line x1="4.5" y1="9.5" x2="10.8" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="18.2" y1="9.5" x2="23.5" y2="9.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="14" x2="9.8" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17.2" y1="14" x2="23.5" y2="14" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.5" y1="18.5" x2="8.8" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="16.2" y1="18.5" x2="23.5" y2="18.5" stroke="#7E8899" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.2 5.5H18.4L14.8 22.5H9.6L13.2 5.5Z" fill="#E8A317" fill-opacity="0.16" stroke="#E8A317" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="11.4" y1="14" x2="16.6" y2="14" stroke="#E8A317" stroke-width="1.4"/>
+        </svg>
+        <span class="brand-name"><span class="name-zh">杨志</span><span class="name-en">Zhi (Alex) Yang</span></span>
+        <span class="brand-sub" data-i18n="nav.tagline">GEOTECHNICAL CHANNEL</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation" data-i18n-aria="a11y.primaryNav">
+          <a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+          <a class="nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
+          <a class="nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
+          <a class="nav-link is-active" href="../" data-i18n="nav.calculators">Calculators</a>
+          <a class="nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="zh-Hans" aria-pressed="false">中文</button>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation" data-i18n-aria="a11y.mobileNav">
+      <a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav-link" href="../../mining-terms.html" data-i18n="nav.terms">Masterclass</a>
+      <a class="mobile-nav-link" href="../../shorts.html" data-i18n="nav.shorts">In a Minute</a>
+      <a class="mobile-nav-link is-active" href="../" data-i18n="nav.calculators">Calculators</a>
+      <a class="mobile-nav-link" href="../../about.html" data-i18n="nav.about">About</a>
+    </nav>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Page Intro -->
+    <section class="page-intro calc-intro">
+      <div class="container">
+        <div class="page-intro-inner">
+          <div class="section-kicker" data-i18n="uc.intro.kicker">Quick Tool · Bidirectional Mining Reference</div>
+          <h1 class="page-title" data-i18n="uc.intro.title">Mining Unit Converter</h1>
+          <p class="page-lead" data-i18n="uc.intro.lead">
+            Instant bidirectional conversion across everyday mining and geotechnical units — grade, length, mass, rock strength &amp; pressure, unit weight &amp; specific gravity, plus a contained metal quick calculator. Type into either side to update the other in real time.
+          </p>
+        </div>
+
+        <!-- Prominent Educational / Quick-Reference Disclaimer -->
+        <div class="calc-disclaimer" role="note" aria-label="Educational quick-reference disclaimer" data-i18n-aria="uc.disclaimer.aria">
+          <div class="calc-disclaimer-head">
+            <svg class="calc-disclaimer-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">
+              <circle cx="10" cy="10" r="8.25" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="10" y1="6.2" x2="10" y2="10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <circle cx="10" cy="13.8" r="1" fill="currentColor"/>
+            </svg>
+            <p class="calc-disclaimer-text" data-i18n="uc.disclaimer.primary">
+              Educational &amp; quick-reference schematic tool only — NOT for engineering design or commercial settlement.
+            </p>
+          </div>
+          <p class="calc-disclaimer-sub" data-i18n="uc.disclaimer.detail">
+            Uses publicly available standard conversion factors only (zero site or company parameters). Always verify critical values against original assay, survey, or laboratory source data.
+          </p>
+        </div>
+
+        <!-- Jump Pills & Utility Actions -->
+        <div class="module-nav-bar">
+          <nav class="module-jump-nav" aria-label="Jump to conversion group" data-i18n-aria="uc.nav.aria">
+            <a class="module-pill" href="#group-grade"><span class="pill-num">01</span><span data-i18n="uc.nav.grade">Grade</span></a>
+            <a class="module-pill" href="#group-length"><span class="pill-num">02</span><span data-i18n="uc.nav.length">Length</span></a>
+            <a class="module-pill" href="#group-mass"><span class="pill-num">03</span><span data-i18n="uc.nav.mass">Mass</span></a>
+            <a class="module-pill" href="#group-pressure"><span class="pill-num">04</span><span data-i18n="uc.nav.pressure">Pressure / Strength</span></a>
+            <a class="module-pill" href="#group-density"><span class="pill-num">05</span><span data-i18n="uc.nav.density">Density / SG</span></a>
+            <a class="module-pill" href="#group-metal"><span class="pill-num">06</span><span data-i18n="uc.nav.metal">Contained Metal</span></a>
+          </nav>
+
+          <div class="tool-actions">
+            <button type="button" id="btn-reset-defaults" class="tool-btn" data-i18n="uc.btn.reset">Reset Examples</button>
+            <button type="button" id="btn-clear-all" class="tool-btn tool-btn-subtle" data-i18n="uc.btn.clear">Clear All</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Bidirectional Unit Conversion Groups (01–05)
+         ==================================================================== -->
+    <section class="section uc-groups-section" aria-labelledby="uc-groups-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="uc.groups.kicker">Bidirectional Real-Time Conversion</div>
+            <h2 id="uc-groups-heading" class="section-title" data-i18n="uc.groups.title">Standard Mining &amp; Geotechnical Units</h2>
+          </div>
+          <span class="context-pill" data-i18n="uc.groups.pill">Type either side · Syncs live</span>
+        </div>
+
+        <div class="uc-grid">
+          <!-- Group 01: Grade -->
+          <article id="group-grade" class="calc-card uc-group-card uc-group-wide">
+            <div class="spec-card-header">
+              <div class="uc-card-title-wrap">
+                <span class="uc-group-num">01</span>
+                <span data-i18n="uc.g1.title">Grade &amp; Assay Concentration</span>
+              </div>
+              <span class="formula-tag" data-i18n="uc.g1.tag">4 Pairs · Troy oz &amp; SI</span>
+            </div>
+            <div class="calc-card-body">
+              <div class="uc-pair-grid uc-pair-grid-2col">
+                <!-- Pair: g/t <-> troy oz/short ton -->
+                <div class="conv-pair" id="pair-gt-ozt" data-pair="gt-ozt">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.gtOzt.name">Grams / tonne ↔ Troy oz / short ton</span>
+                    <span class="conv-factor-badge">1 oz/t = 34.2857 g/t</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-gt-ozt-left">
+                      <span class="sr-only" data-i18n="uc.p.gtOzt.leftAria">Grade in grams per metric tonne (g/t)</span>
+                      <input id="in-gt-ozt-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="5" data-pair-id="gt-ozt" data-side="left">
+                      <span class="conv-unit">g/t</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-gt-ozt-right">
+                      <span class="sr-only" data-i18n="uc.p.gtOzt.rightAria">Grade in troy ounces per short ton (oz/t)</span>
+                      <input id="in-gt-ozt-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="0.1458" data-pair-id="gt-ozt" data-side="right">
+                      <span class="conv-unit">oz/t</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.gtOzt.note">1 troy oz (31.1035 g) per short ton (0.907185 t) = 34.2857 g/t.</div>
+                  <p id="err-gt-ozt" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Pair: g/t <-> ppm -->
+                <div class="conv-pair" id="pair-gt-ppm" data-pair="gt-ppm">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.gtPpm.name">Grams / tonne ↔ Parts per million</span>
+                    <span class="conv-factor-badge">1 g/t = 1 ppm</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-gt-ppm-left">
+                      <span class="sr-only" data-i18n="uc.p.gtPpm.leftAria">Grade in grams per tonne (g/t)</span>
+                      <input id="in-gt-ppm-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="5" data-pair-id="gt-ppm" data-side="left">
+                      <span class="conv-unit">g/t</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-gt-ppm-right">
+                      <span class="sr-only" data-i18n="uc.p.gtPpm.rightAria">Concentration in parts per million (ppm)</span>
+                      <input id="in-gt-ppm-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="5" data-pair-id="gt-ppm" data-side="right">
+                      <span class="conv-unit">ppm</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.gtPpm.note">Exact 1 : 1 equivalence (1 g per 1,000,000 g = 1 ppm by mass).</div>
+                  <p id="err-gt-ppm" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Pair: % <-> ppm -->
+                <div class="conv-pair" id="pair-pct-ppm" data-pair="pct-ppm">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.pctPpm.name">Weight percent (%) ↔ ppm</span>
+                    <span class="conv-factor-badge">1% = 10,000 ppm</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-pct-ppm-left">
+                      <span class="sr-only" data-i18n="uc.p.pctPpm.leftAria">Grade in percent (%)</span>
+                      <input id="in-pct-ppm-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="1" data-pair-id="pct-ppm" data-side="left">
+                      <span class="conv-unit">%</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-pct-ppm-right">
+                      <span class="sr-only" data-i18n="uc.p.pctPpm.rightAria">Concentration in ppm</span>
+                      <input id="in-pct-ppm-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10,000" data-pair-id="pct-ppm" data-side="right">
+                      <span class="conv-unit">ppm</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.pctPpm.note">Base-metal assays (Cu, Ni, Pb, Zn) often convert between % and ppm.</div>
+                  <p id="err-pct-ppm" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Pair: % <-> g/t -->
+                <div class="conv-pair" id="pair-pct-gt" data-pair="pct-gt">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.pctGt.name">Weight percent (%) ↔ g/t</span>
+                    <span class="conv-factor-badge">1% = 10,000 g/t</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-pct-gt-left">
+                      <span class="sr-only" data-i18n="uc.p.pctGt.leftAria">Grade in percent (%)</span>
+                      <input id="in-pct-gt-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="1" data-pair-id="pct-gt" data-side="left">
+                      <span class="conv-unit">%</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-pct-gt-right">
+                      <span class="sr-only" data-i18n="uc.p.pctGt.rightAria">Grade in grams per tonne (g/t)</span>
+                      <input id="in-pct-gt-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10,000" data-pair-id="pct-gt" data-side="right">
+                      <span class="conv-unit">g/t</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.pctGt.note">1% = 10 kg/t = 10,000 g/t (exact metric definition).</div>
+                  <p id="err-pct-gt" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Group 02: Length -->
+          <article id="group-length" class="calc-card uc-group-card">
+            <div class="spec-card-header">
+              <div class="uc-card-title-wrap">
+                <span class="uc-group-num">02</span>
+                <span data-i18n="uc.g2.title">Length &amp; Drill Dimensions</span>
+              </div>
+              <span class="formula-tag" data-i18n="uc.g2.tag">Metric ↔ Imperial</span>
+            </div>
+            <div class="calc-card-body">
+              <div class="uc-pair-grid">
+                <!-- Pair: m <-> ft -->
+                <div class="conv-pair" id="pair-m-ft" data-pair="m-ft">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.mFt.name">Metres ↔ Feet</span>
+                    <span class="conv-factor-badge">1 m = 3.28084 ft</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-m-ft-left">
+                      <span class="sr-only" data-i18n="uc.p.mFt.leftAria">Length in metres (m)</span>
+                      <input id="in-m-ft-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="100" data-pair-id="m-ft" data-side="left">
+                      <span class="conv-unit">m</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-m-ft-right">
+                      <span class="sr-only" data-i18n="uc.p.mFt.rightAria">Length in feet (ft)</span>
+                      <input id="in-m-ft-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="328.08" data-pair-id="m-ft" data-side="right">
+                      <span class="conv-unit">ft</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.mFt.note">International foot: 1 ft = 0.3048 m exact (1 m = 3.28084 ft).</div>
+                  <p id="err-m-ft" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Pair: mm <-> inch -->
+                <div class="conv-pair" id="pair-mm-in" data-pair="mm-in">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.mmIn.name">Millimetres ↔ Inches</span>
+                    <span class="conv-factor-badge">1 in = 25.4 mm</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-mm-in-left">
+                      <span class="sr-only" data-i18n="uc.p.mmIn.leftAria">Length in millimetres (mm)</span>
+                      <input id="in-mm-in-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="25.4" data-pair-id="mm-in" data-side="left">
+                      <span class="conv-unit">mm</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-mm-in-right">
+                      <span class="sr-only" data-i18n="uc.p.mmIn.rightAria">Length in inches (in)</span>
+                      <input id="in-mm-in-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="1" data-pair-id="mm-in" data-side="right">
+                      <span class="conv-unit">in</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.mmIn.note">Useful for drill bit, bolt diameter, core size, and mesh aperture (1 mm = 0.03937 in).</div>
+                  <p id="err-mm-in" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Group 03: Mass -->
+          <article id="group-mass" class="calc-card uc-group-card">
+            <div class="spec-card-header">
+              <div class="uc-card-title-wrap">
+                <span class="uc-group-num">03</span>
+                <span data-i18n="uc.g3.title">Mass &amp; Tonnage</span>
+              </div>
+              <span class="formula-tag" data-i18n="uc.g3.tag">Metric ↔ US Short Ton</span>
+            </div>
+            <div class="calc-card-body">
+              <div class="uc-pair-grid">
+                <!-- Pair: metric tonne <-> short ton -->
+                <div class="conv-pair" id="pair-t-st" data-pair="t-st">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.tSt.name">Metric tonne ↔ Short ton</span>
+                    <span class="conv-factor-badge">1 t = 1.10231 st</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-t-st-left">
+                      <span class="sr-only" data-i18n="uc.p.tSt.leftAria">Mass in metric tonnes (t)</span>
+                      <input id="in-t-st-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="100" data-pair-id="t-st" data-side="left">
+                      <span class="conv-unit">t</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-t-st-right">
+                      <span class="sr-only" data-i18n="uc.p.tSt.rightAria">Mass in US short tons (st)</span>
+                      <input id="in-t-st-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="110.23" data-pair-id="t-st" data-side="right">
+                      <span class="conv-unit">short ton</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.tSt.note">1 metric tonne = 1,000 kg; 1 US short ton = 2,000 lb = 0.907185 t.</div>
+                  <p id="err-t-st" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Pair: kg <-> lb -->
+                <div class="conv-pair" id="pair-kg-lb" data-pair="kg-lb">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.kgLb.name">Kilograms ↔ Pounds</span>
+                    <span class="conv-factor-badge">1 kg = 2.20462 lb</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-kg-lb-left">
+                      <span class="sr-only" data-i18n="uc.p.kgLb.leftAria">Mass in kilograms (kg)</span>
+                      <input id="in-kg-lb-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="100" data-pair-id="kg-lb" data-side="left">
+                      <span class="conv-unit">kg</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-kg-lb-right">
+                      <span class="sr-only" data-i18n="uc.p.kgLb.rightAria">Mass in pounds (lb)</span>
+                      <input id="in-kg-lb-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="220.46" data-pair-id="kg-lb" data-side="right">
+                      <span class="conv-unit">lb</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.kgLb.note">International avoirdupois pound: 1 lb = 0.453592 kg (1 kg = 2.20462 lb).</div>
+                  <p id="err-kg-lb" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Group 04: Pressure & Strength -->
+          <article id="group-pressure" class="calc-card uc-group-card">
+            <div class="spec-card-header">
+              <div class="uc-card-title-wrap">
+                <span class="uc-group-num">04</span>
+                <span data-i18n="uc.g4.title">Pressure &amp; Rock Strength</span>
+              </div>
+              <span class="formula-tag" data-i18n="uc.g4.tag">UCS · Stress · Pore Pressure</span>
+            </div>
+            <div class="calc-card-body">
+              <div class="uc-pair-grid">
+                <!-- Pair: MPa <-> psi -->
+                <div class="conv-pair" id="pair-mpa-psi" data-pair="mpa-psi">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.mpaPsi.name">Megapascals ↔ psi</span>
+                    <span class="conv-factor-badge">1 MPa = 145.038 psi</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-mpa-psi-left">
+                      <span class="sr-only" data-i18n="uc.p.mpaPsi.leftAria">Pressure or strength in megapascals (MPa)</span>
+                      <input id="in-mpa-psi-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="30" data-pair-id="mpa-psi" data-side="left">
+                      <span class="conv-unit">MPa</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-mpa-psi-right">
+                      <span class="sr-only" data-i18n="uc.p.mpaPsi.rightAria">Pressure or strength in pounds per square inch (psi)</span>
+                      <input id="in-mpa-psi-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="4,351" data-pair-id="mpa-psi" data-side="right">
+                      <span class="conv-unit">psi</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.mpaPsi.note">Common for rock UCS, in-situ stress, and shotcrete/backfill strength (1 MPa = 1,000 kPa).</div>
+                  <p id="err-mpa-psi" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Pair: kPa <-> psi -->
+                <div class="conv-pair" id="pair-kpa-psi" data-pair="kpa-psi">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.kpaPsi.name">Kilopascals ↔ psi</span>
+                    <span class="conv-factor-badge">1 kPa = 0.145038 psi</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-kpa-psi-left">
+                      <span class="sr-only" data-i18n="uc.p.kpaPsi.leftAria">Pressure in kilopascals (kPa)</span>
+                      <input id="in-kpa-psi-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="100" data-pair-id="kpa-psi" data-side="left">
+                      <span class="conv-unit">kPa</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-kpa-psi-right">
+                      <span class="sr-only" data-i18n="uc.p.kpaPsi.rightAria">Pressure in pounds per square inch (psi)</span>
+                      <input id="in-kpa-psi-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="14.5" data-pair-id="kpa-psi" data-side="right">
+                      <span class="conv-unit">psi</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.kpaPsi.note">Common for support pressure, barricade pressure, and water head (1 psi = 6.89476 kPa).</div>
+                  <p id="err-kpa-psi" class="input-error is-hidden" role="alert"></p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Group 05: Unit Weight & Density -->
+          <article id="group-density" class="calc-card uc-group-card">
+            <div class="spec-card-header">
+              <div class="uc-card-title-wrap">
+                <span class="uc-group-num">05</span>
+                <span data-i18n="uc.g5.title">Unit Weight &amp; Density</span>
+              </div>
+              <span class="formula-tag">g = 9.80665 m/s²</span>
+            </div>
+            <div class="calc-card-body">
+              <div class="uc-pair-grid">
+                <!-- Pair: t/m3 <-> kN/m3 -->
+                <div class="conv-pair" id="pair-tm3-knm3" data-pair="tm3-knm3">
+                  <div class="conv-pair-head">
+                    <span class="conv-pair-name" data-i18n="uc.p.tm3Knm3.name">Bulk density (t/m³) ↔ Unit weight (kN/m³)</span>
+                    <span class="conv-factor-badge">× 9.80665</span>
+                  </div>
+                  <div class="conv-inputs-row">
+                    <label class="conv-field" for="in-tm3-knm3-left">
+                      <span class="sr-only" data-i18n="uc.p.tm3Knm3.leftAria">Density in tonnes per cubic metre (t/m³)</span>
+                      <input id="in-tm3-knm3-left" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="2.7" data-pair-id="tm3-knm3" data-side="left">
+                      <span class="conv-unit">t/m³</span>
+                    </label>
+                    <span class="conv-swap-icon" aria-hidden="true">↔</span>
+                    <label class="conv-field" for="in-tm3-knm3-right">
+                      <span class="sr-only" data-i18n="uc.p.tm3Knm3.rightAria">Unit weight in kilonewtons per cubic metre (kN/m³)</span>
+                      <input id="in-tm3-knm3-right" class="conv-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="26.48" data-pair-id="tm3-knm3" data-side="right">
+                      <span class="conv-unit">kN/m³</span>
+                    </label>
+                  </div>
+                  <div class="conv-pair-note" data-i18n="uc.p.tm3Knm3.note">γ (kN/m³) = ρ (t/m³) × g, using standard gravity g = 9.80665 m/s².</div>
+                  <p id="err-tm3-knm3" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- SG vs t/m3 Equivalence Callout -->
+                <div class="sg-explain-box" role="note">
+                  <div class="sg-explain-head">
+                    <span class="sg-badge" data-i18n="uc.sg.badge">SG = t/m³ = g/cm³</span>
+                    <span id="sg-live-val" class="sg-live-val">SG = 2.7</span>
+                  </div>
+                  <p class="sg-explain-text" data-i18n="uc.sg.body">
+                    Specific Gravity (SG) is dimensionless (ratio to pure water at 1.000 t/m³), so it is numerically equal to density in t/m³ or g/cm³. In mining practice, distinguish intact rock SG from in-situ bulk density (which includes porosity/voids) and loose broken density after swell.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Group 06: Contained Metal Quick Calculator
+         ==================================================================== -->
+    <section id="group-metal" class="section uc-metal-section" aria-labelledby="uc-metal-heading">
+      <div class="container">
+        <div class="module-head">
+          <div>
+            <div class="section-kicker" data-i18n="uc.metal.kicker">Module 06 · Contained Metal Arithmetic</div>
+            <h2 id="uc-metal-heading" class="section-title" data-i18n="uc.metal.title">Contained Metal Quick Calculator</h2>
+          </div>
+          <span class="context-pill">1 troy oz = 31.1035 g</span>
+        </div>
+
+        <p class="module-takeaway" data-i18n="uc.metal.takeaway">
+          Multiply ore tonnage (metric tonnes) by grade (g/t) to estimate in-situ contained metal in grams, kilograms, and troy ounces — a fast sanity check for stope blocks, grade-control polygons, and drill-hole summaries.
+        </p>
+
+        <div class="calc-grid">
+          <!-- Left: Inputs -->
+          <div class="calc-sidebar">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="uc.metal.inputsTitle">Ore Tonnage &amp; Grade</span>
+                <span class="formula-tag">M = T × G</span>
+              </div>
+              <div class="calc-card-body">
+                <!-- Tonnage Input -->
+                <div class="control-group" id="group-metal-tonnes">
+                  <div class="control-top">
+                    <div>
+                      <label class="control-label" for="input-metal-tonnes" data-i18n="uc.metal.tonnesLabel">Ore Tonnage (T)</label>
+                      <span class="control-hint" data-i18n="uc.metal.tonnesHint">Dry metric tonnes (example: 100,000 t)</span>
+                    </div>
+                  </div>
+                  <div class="conv-field conv-field-full">
+                    <input id="input-metal-tonnes" class="conv-input conv-input-lg" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="100,000">
+                    <span class="conv-unit">t</span>
+                  </div>
+                  <p id="error-metal-tonnes" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <!-- Grade Input -->
+                <div class="control-group" id="group-metal-grade">
+                  <div class="control-top">
+                    <div>
+                      <label class="control-label" for="input-metal-grade" data-i18n="uc.metal.gradeLabel">Head Grade (G)</label>
+                      <span class="control-hint" id="metal-grade-equiv">≈ 0.1458 troy oz/short ton</span>
+                    </div>
+                  </div>
+                  <div class="conv-field conv-field-full">
+                    <input id="input-metal-grade" class="conv-input conv-input-lg" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="5">
+                    <span class="conv-unit">g/t</span>
+                  </div>
+                  <p id="error-metal-grade" class="input-error is-hidden" role="alert"></p>
+                </div>
+
+                <div class="inline-note inline-note-amber" data-i18n="uc.metal.recoveryNote">
+                  Contained metal only (100% basis). Recoverable metal requires applying mining recovery, dilution, and plant metallurgical recovery factors.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Output Tiles & Equation -->
+          <div class="calc-main-col">
+            <div class="calc-card">
+              <div class="spec-card-header">
+                <span data-i18n="uc.metal.resultsTitle">Contained Metal Readout</span>
+                <span class="formula-tag">1 kg = 1,000 g · 1 oz = 31.1035 g</span>
+              </div>
+              <div class="calc-card-body">
+                <div class="metal-tiles-grid">
+                  <div class="metric-tile">
+                    <span class="tile-label" data-i18n="uc.metal.outGrams">Contained Grams</span>
+                    <span id="out-metal-g" class="tile-val">500,000 g</span>
+                    <span class="tile-sub" data-i18n="uc.metal.outGramsSub">T (t) × G (g/t)</span>
+                  </div>
+
+                  <div class="metric-tile">
+                    <span class="tile-label" data-i18n="uc.metal.outKg">Contained Kilograms</span>
+                    <span id="out-metal-kg" class="tile-val">500 kg</span>
+                    <span class="tile-sub" data-i18n="uc.metal.outKgSub">Grams ÷ 1,000</span>
+                  </div>
+
+                  <div class="metric-tile metric-tile-gold">
+                    <span class="tile-label" data-i18n="uc.metal.outOz">Contained Troy Ounces</span>
+                    <span id="out-metal-oz" class="tile-val tile-val-gold">16,075 oz</span>
+                    <span id="out-metal-oz-sub" class="tile-sub">16,075.36 troy oz (÷ 31.1035)</span>
+                  </div>
+                </div>
+
+                <div class="formula-box">
+                  <div class="formula-symbolic" data-i18n="uc.metal.eqSym">Contained Metal = Tonnage (t) × Grade (g/t) → g / 1,000 = kg · g / 31.1035 = troy oz</div>
+                  <div id="out-metal-live-eq" class="formula-live">100,000 t × 5 g/t = 500,000 g = 500 kg ≈ 16,075 troy oz</div>
+                </div>
+
+                <div class="metal-note-strip">
+                  <span class="metal-note-label" data-i18n="uc.metal.troyNoteLabel">Troy vs. Avoirdupois:</span>
+                  <span class="metal-note-text" data-i18n="uc.metal.troyNoteBody">Precious metals (Au, Ag, Pt, Pd) are always quoted in troy ounces (31.1035 g), heavier than the everyday avoirdupois ounce (28.3495 g).</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Reference Factor Summary & Related Tools
+         ==================================================================== -->
+    <section class="section uc-bottom-section" aria-labelledby="uc-ref-heading">
+      <div class="container">
+        <div class="bottom-grid">
+          <!-- Left: Factor Cheat Sheet Table -->
+          <div class="refs-card">
+            <div class="section-kicker" data-i18n="uc.refTable.kicker">Conversion Reference</div>
+            <h2 id="uc-ref-heading" class="refs-title" data-i18n="uc.refTable.title">Standard Conversion Factors Used on This Page</h2>
+            <div class="factor-table-wrap">
+              <table class="factor-table">
+                <thead>
+                  <tr>
+                    <th scope="col" data-i18n="uc.refTable.colGroup">Category</th>
+                    <th scope="col" data-i18n="uc.refTable.colEq">Standard Equivalence</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-i18n="uc.nav.grade">Grade</td>
+                    <td class="mono-cell" data-i18n="uc.refTable.r1">1 troy oz/short ton = 34.2857 g/t · 1 g/t = 1 ppm · 1% = 10,000 ppm = 10,000 g/t</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="uc.nav.length">Length</td>
+                    <td class="mono-cell" data-i18n="uc.refTable.r2">1 m = 3.28084 ft · 1 ft = 0.3048 m · 1 inch = 25.4 mm</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="uc.nav.mass">Mass</td>
+                    <td class="mono-cell" data-i18n="uc.refTable.r3">1 metric tonne = 1.10231 short ton · 1 kg = 2.20462 lb · 1 troy oz = 31.1035 g</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="uc.nav.pressure">Pressure / Strength</td>
+                    <td class="mono-cell" data-i18n="uc.refTable.r4">1 MPa = 145.038 psi · 1 kPa = 0.145038 psi · 1 psi = 6.89476 kPa</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="uc.nav.density">Density / SG</td>
+                    <td class="mono-cell" data-i18n="uc.refTable.r5">1 t/m³ = 9.80665 kN/m³ (g = 9.80665 m/s²) · SG = t/m³ = g/cm³ (numerically)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="refs-footnote" data-i18n="uc.refTable.source">
+              Sources: NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1, and SME Mining Engineering Handbook.
+            </p>
+          </div>
+
+          <!-- Right: Related Tools -->
+          <div class="related-calcs-card">
+            <div class="section-kicker" data-i18n="uc.related.kicker">More Tools &amp; References</div>
+            <div class="related-calcs-list">
+              <a class="related-calc-link" href="../true-dip/">
+                <div>
+                  <div class="related-calc-name" data-i18n="uc.related.dipTitle">True Dip / Apparent Dip &amp; True Thickness</div>
+                  <div class="related-calc-desc" data-i18n="uc.related.dipDesc">Quick Tool · Structural dip conversion &amp; drillhole true thickness</div>
+                </div>
+                <span class="related-calc-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="related-calc-link" href="../">
+                <div>
+                  <div class="related-calc-name" data-i18n="uc.related.hubTitle">All Geotechnical Calculators</div>
+                  <div class="related-calc-desc" data-i18n="uc.related.hubDesc">HR / ERF, Stability Number N′, ELOS &amp; Dilution, Q / RMR, Backfill</div>
+                </div>
+                <span class="related-calc-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="related-calc-link" href="../../mining-terms.html#glossary">
+                <div>
+                  <div class="related-calc-name" data-i18n="uc.related.glossaryTitle">Bilingual Mining &amp; Geotech Glossary</div>
+                  <div class="related-calc-desc" data-i18n="uc.related.glossaryDesc">Search plain English &amp; Simplified Chinese mining definitions</div>
+                </div>
+                <span class="related-calc-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand" data-i18n="footer.copy">© 2026–2027 Zhi (Alex) Yang</div>
+        <p class="footer-note" data-i18n="footer.disclaimer">Independent educational channel · Personal views only · Perth, Western Australia</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link is-coming-soon" data-link-key="youtubeMain" data-label-active="footer.yt" data-label-soon="footer.ytSoon" aria-disabled="true" tabindex="-1">YouTube · Coming soon</a>
+        <a class="footer-link is-coming-soon" data-link-key="linkedinProfile" data-label-active="footer.li" data-label-soon="footer.liSoon" aria-disabled="true" tabindex="-1">LinkedIn · Coming soon</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site-config.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="./calculator-unit-converter.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

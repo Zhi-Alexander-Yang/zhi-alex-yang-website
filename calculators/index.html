@@ -263,6 +263,32 @@
         padding: 14px 18px;
       }
     }
+
+    /* Quick Tools subsection (2 equal cards side-by-side on tablet/desktop) */
+    .quick-tools-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 769px) {
+      .quick-tools-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 1fr;
+        gap: 20px;
+      }
+
+      .quick-tools-grid > .calc-hub-card,
+      .quick-tools-grid > .calc-hub-card:nth-child(n) {
+        grid-column: auto;
+      }
+    }
+
+    @media (min-width: 980px) {
+      .quick-tools-grid {
+        gap: 24px;
+      }
+    }
   </style>
 </head>
 <body data-title-key="meta.title.calculators" data-desc-key="meta.desc.calculators">
@@ -465,6 +491,62 @@
       </div>
     </section>
 
+    <!-- Quick Tools Section -->
+    <section class="section" aria-labelledby="quick-tools-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="calcHub.qt.kicker">Everyday Reference · 2 Quick Tools</div>
+            <h2 id="quick-tools-heading" class="section-title" data-i18n="calcHub.qt.title">Quick Tools</h2>
+          </div>
+        </div>
+
+        <div class="quick-tools-grid">
+          <!-- Quick Tool 1: Mining Unit Converter -->
+          <a id="calc-card-unit-converter" class="calc-hub-card" href="unit-converter/">
+            <div>
+              <div class="calc-hub-card-head">
+                <span class="calc-hub-ep-badge" data-i18n="calcHub.qt1.badge">Quick Tool</span>
+                <span class="calc-hub-domain" data-i18n="calcHub.qt1.domain">Units &amp; Metal Arithmetic</span>
+              </div>
+              <div class="calc-hub-card-body">
+                <h3 class="calc-hub-title" data-i18n="calcHub.qt1.title">Mining Unit Converter</h3>
+                <span class="calc-hub-formula">g/t ↔ oz/t · MPa ↔ psi · t × g/t → troy oz</span>
+                <p class="calc-hub-desc" data-i18n="calcHub.qt1.desc">
+                  Bidirectional real-time conversions for grade, length, mass, rock strength/pressure, unit weight &amp; SG, plus a contained metal quick calculator.
+                </p>
+              </div>
+            </div>
+            <div class="calc-hub-card-foot">
+              <span data-i18n="calcHub.qt.cta">Open Tool</span>
+              <span class="calc-hub-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- Quick Tool 2: True Dip / Apparent Dip & True Thickness -->
+          <a id="calc-card-true-dip" class="calc-hub-card" href="true-dip/">
+            <div>
+              <div class="calc-hub-card-head">
+                <span class="calc-hub-ep-badge" data-i18n="calcHub.qt2.badge">Quick Tool</span>
+                <span class="calc-hub-domain" data-i18n="calcHub.qt2.domain">Structural Geometry</span>
+              </div>
+              <div class="calc-hub-card-body">
+                <h3 class="calc-hub-title" data-i18n="calcHub.qt2.title">True Dip / Apparent Dip &amp; True Thickness</h3>
+                <span class="calc-hub-formula">tan α = tan δ · sin β · T = L · sin γ</span>
+                <p class="calc-hub-desc" data-i18n="calcHub.qt2.desc">
+                  Convert true dip and apparent dip on oblique sections with small-angle sensitivity alerts, and calculate drillhole true thickness with live plan and cross-section schematics.
+                </p>
+              </div>
+            </div>
+            <div class="calc-hub-card-foot">
+              <span data-i18n="calcHub.qt.cta">Open Tool</span>
+              <span class="calc-hub-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Companion Learning Resources -->
     <section class="section" aria-labelledby="resources-heading">
       <div class="container">
@@ -569,6 +651,18 @@
           "calcHub.c5.title": "Backfill (CRF / Paste Fill) Calculator",
           "calcHub.c5.desc": "Stope sequence, fill tonnage and binder, Mitchell exposed-face strength, and fresh-fill liquid pressure.",
 
+          "calcHub.qt.kicker": "Everyday Reference · 2 Quick Tools",
+          "calcHub.qt.title": "Quick Tools",
+          "calcHub.qt.cta": "Open Tool",
+          "calcHub.qt1.badge": "Quick Tool",
+          "calcHub.qt1.domain": "Units & Metal Arithmetic",
+          "calcHub.qt1.title": "Mining Unit Converter",
+          "calcHub.qt1.desc": "Bidirectional real-time conversions for grade, length, mass, rock strength/pressure, unit weight & SG, plus a contained metal quick calculator.",
+          "calcHub.qt2.badge": "Quick Tool",
+          "calcHub.qt2.domain": "Structural Geometry",
+          "calcHub.qt2.title": "True Dip / Apparent Dip & True Thickness",
+          "calcHub.qt2.desc": "Convert true dip and apparent dip on oblique sections with small-angle sensitivity alerts, and calculate drillhole true thickness with live plan and cross-section schematics.",
+
           "calcHub.ref.kicker": "Companion Resources",
           "calcHub.ref.title": "Videos & Bilingual Glossary",
           "calcHub.ref1.code": "VIDEO SERIES",
@@ -618,6 +712,18 @@
           "calcHub.c5.domain": "矿山充填",
           "calcHub.c5.title": "充填（CRF / 膏体充填）计算器",
           "calcHub.c5.desc": "采场回采顺序、充填量与胶结剂、Mitchell 暴露面所需强度、鲜充填液态压力。",
+
+          "calcHub.qt.kicker": "日常速查 · 两款实用小工具",
+          "calcHub.qt.title": "快速工具",
+          "calcHub.qt.cta": "打开工具",
+          "calcHub.qt1.badge": "快速工具",
+          "calcHub.qt1.domain": "单位换算与金属量",
+          "calcHub.qt1.title": "矿业单位换算",
+          "calcHub.qt1.desc": "双向实时换算品位、长度、质量、压力与岩石强度、容重密度与比重（SG），并附带矿石金属量速算。",
+          "calcHub.qt2.badge": "快速工具",
+          "calcHub.qt2.domain": "构造几何换算",
+          "calcHub.qt2.title": "真倾角 / 视倾角与真厚度换算",
+          "calcHub.qt2.desc": "支持斜交剖面真倾角与视倾角正反换算（含小 β 角误差预警）及钻孔真厚度计算，配备动态平面图与剖面图。",
 
           "calcHub.ref.kicker": "配套学习资源",
           "calcHub.ref.title": "系列视频与双语术语表",
