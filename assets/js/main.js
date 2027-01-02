@@ -1835,6 +1835,10 @@
     if (ogLocale) {
       ogLocale.setAttribute("content", lang === "zh-Hans" ? "zh_CN" : "en_AU");
     }
+    var ogLocaleAlt = document.querySelector('meta[property="og:locale:alternate"]');
+    if (ogLocaleAlt) {
+      ogLocaleAlt.setAttribute("content", lang === "zh-Hans" ? "en_AU" : "zh_CN");
+    }
 
     // Update switcher button state
     var buttons = document.querySelectorAll("[data-lang-set]");

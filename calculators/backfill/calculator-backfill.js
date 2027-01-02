@@ -20,7 +20,7 @@
   var CALC_I18N = {
     en: {
       "meta.title.calcBackfill": "Backfill (CRF / Paste Fill) Calculator — Stope Sequence, Binder, Mitchell UCS & Fresh Fill Pressure | Zhi (Alex) Yang",
-      "meta.desc.calcBackfill": "Interactive educational underground mine backfill calculator (CRF / Paste Fill) paired with Mining Terms Episode 8 — stope volume & primary/secondary extraction sequence, fill tonnage & binder savings, Mitchell et al. (1982) exposed-face UCS, and fresh liquid backfill pressure.",
+      "meta.desc.calcBackfill": "Interactive educational underground mine backfill calculator (CRF / Paste Fill) paired with Mining Terms Masterclass Episode 8 — stope volume & primary/secondary extraction sequence, fill tonnage & binder savings, Mitchell et al. (1982) exposed-face UCS, and fresh liquid backfill pressure.",
 
       "bf.intro.kicker": "Interactive Calculator · Mining Terms Episode 8",
       "bf.intro.title": "Backfill (CRF / Paste Fill) Calculator",
@@ -207,7 +207,7 @@
 
     "zh-Hans": {
       "meta.title.calcBackfill": "充填（CRF / 膏体充填）互动计算器 | 杨志 Zhi (Alex) Yang",
-      "meta.desc.calcBackfill": "配套 Mining Terms 第 08 集的地下矿山充填（胶结废石充填 CRF / 膏体充填 Paste Fill）互动教学计算器：演示采场体积与一期/二期回采顺序、充填吨数与胶结剂配比对比、Mitchell (1982) 暴露面所需强度及鲜充填液态静水压力。",
+      "meta.desc.calcBackfill": "配套《矿业术语精讲》第 08 集的地下矿山充填（胶结废石充填 CRF / 膏体充填 Paste Fill）互动教学计算器：演示采场体积与一期/二期回采顺序、充填吨数与胶结剂配比对比、Mitchell (1982) 暴露面所需强度及鲜充填液态静水压力。",
 
       "bf.intro.kicker": "互动计算器 · Mining Terms 第 08 集",
       "bf.intro.title": "充填（CRF / 膏体充填）计算器",

@@ -14,7 +14,7 @@
   var CALC_I18N = {
     en: {
       "meta.title.calcElos": "ELOS & Dilution Calculator — Equivalent Linear Overbreak Slough | Zhi (Alex) Yang",
-      "meta.desc.calcElos": "Interactive educational calculator for Equivalent Linear Overbreak Slough (ELOS), planned vs. unplanned dilution denominators, grade dilution and metal conservation, and orebody width sensitivity — companion to Mining Terms Episode 3.",
+      "meta.desc.calcElos": "Interactive educational calculator for Equivalent Linear Overbreak Slough (ELOS), planned vs. unplanned dilution denominators, grade dilution and metal conservation, and orebody width sensitivity — companion to Mining Terms Masterclass Episode 3.",
 
       "elos.intro.kicker": "Interactive Calculator · Mining Terms Episode 3",
       "elos.intro.title": "ELOS & Dilution Calculator",
@@ -158,7 +158,7 @@
 
     "zh-Hans": {
       "meta.title.calcElos": "ELOS 等效线性超挖厚度与贫化率互动计算器 | 杨志 Zhi (Alex) Yang",
-      "meta.desc.calcElos": "配套 Mining Terms 第 03 集的互动教学计算器：直观演示 ELOS 等效线性超挖厚度、计划贫化与非计划贫化双分母对比、品位稀释与金属量守恒，以及矿体宽度对贫化率的影响。",
+      "meta.desc.calcElos": "配套《矿业术语精讲》第 03 集的互动教学计算器：直观演示 ELOS 等效线性超挖厚度、计划贫化与非计划贫化双分母对比、品位稀释与金属量守恒，以及矿体宽度对贫化率的影响。",
 
       "elos.intro.kicker": "互动计算器 · Mining Terms 第 03 集",
       "elos.intro.title": "ELOS 与贫化率计算器",

@@ -171,7 +171,7 @@
     "zh-Hans": {
       // Meta
       "meta.title.about": "关于 | 杨志 Zhi (Alex) Yang",
-      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，《矿业术语精讲》英文长视频系列、一分钟矿业术语、460 词双语术语表与五款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
+      "meta.desc.about": "杨志 Zhi (Alex) Yang — 澳大利亚露天与地下金矿高级岩土工程师，《矿业术语精讲》英文长视频系列、《一分钟矿业术语》、460 词双语术语表与五款互动岩土计算器作者。欢迎通过 LinkedIn 联系交流。",
 
       // Nav fallback
       "nav.calculators": "计算器",
